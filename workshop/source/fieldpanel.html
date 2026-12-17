@@ -1,0 +1,22 @@
+<div id="jroute"><div id="pill"></div><div class="jtools"><label><input type="checkbox" id="lidDone"> 已核對位置</label><button id="light" aria-pressed="false">顯示黃標</button></div></div>
+<!--gap-->
+<div id="itemTools"><button id="itemOnly">單件</button><button id="itemNear">裝配位置</button><button id="itemFull">全臂</button><button id="itemReset">重設</button></div>
+<!--gap-->
+<div class="caution">拆裝前拔除電源和 USB，托穩手臂。</div>
+<section id="pieceInfo">
+<div class="serial">J　/　PART FINDER</div><h1 id="pieceHead"></h1>
+<p id="pieceLoc"></p><div id="sampleHue"></div>
+<label class="markP"><input id="pieceDone" type="checkbox"> 拆支撐後已清點</label>
+<div class="jtools"><button id="earlier">前一件</button><button id="later">下一件</button></div>
+<p>單件顯示列印配色。裝配位置及全臂視圖保留本件實色，周圍零件淡化以顯示內部。可旋轉及縮放。</p>
+<button id="toHood" class="primary">查看線蓋與藏線</button>
+<button id="returnStock">返回清單</button>
+<p>僅供定位。方向依組裝座標顯示，實際列印請沿用 3MF 擺向。夾爪幾何開口 0–84 mm，100 g 待實測。請避免全伸。</p>
+</section>
+<!--gap-->
+<dialog id="stock" aria-labelledby="stockTitle"><div id="stockTop"><div class="between"><h2 id="stockTitle">J 版分色清點</h2><button id="closeStock">關閉 ✕</button></div>
+<p>勾選已清點的零件。點件號可看模型，線蓋可查看退蓋路徑。</p>
+<div class="jtools"><input id="filterPart" type="search" autocomplete="off" placeholder="件號、名稱或顏色" aria-label="搜尋件號、名稱或顏色"><label><input id="toDo" type="checkbox"> 尚未清點</label></div>
+<div class="jtools progress"><span id="pResult"></span><button id="exportData">匯出</button><button id="importData">合併</button><input id="uploadJ" hidden type="file" accept=".json,application/json"></div>
+<div id="msgJ" role="status">離開前請匯出紀錄。合併僅加入檔案中已勾選的項目。</div></div>
+<div id="shelves"></div><p class="footnote">本表只含 J 版 56 件。試片、工具與備用蓋另計。盤號依各色檔獨立編號。黃色僅用於畫面定位。</p></dialog>

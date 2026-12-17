@@ -1,0 +1,57 @@
+# SO-ARM103 · Unseen Hand
+
+[English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · **Português** · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
+
+[Montagem e testes](BUILD.md) · [Catálogo de peças](PARTS.md) · [Lista de verificação interativa](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#pt) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf)
+
+Dois braços para ensinar um movimento à mão. O operador guia a empunhadura do braço de comando e aciona um gatilho. O braço seguidor foi projetado para reproduzir o gesto e mover dois dedos paralelos por meio de um pinhão e duas cremalheiras opostas.
+
+**[Guia de montagem e testes](BUILD.md)** · [Lista de materiais](../../engineering/01_inputs/BOM.csv) · [Visualizador de peças](../../workshop/Service.html)
+
+![Vista frontal · SO-ARM103 · UH02H J](../../engineering/06_design/colors/J_cover.png)
+
+> **UH02H · edição J · protótipo digital.** A geometria e o fatiamento foram verificados. O desempenho do conjunto físico ainda precisa ser medido. A carga de 100 g é uma meta de teste. Evite a extensão máxima mesmo sem carga. O projeto inclui simulações locais e arquivos de fabricação. O controle dos motores exige uma implementação independente.
+
+## Por onde começar
+
+**[Pacote de oficina · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Arquivo completo de engenharia · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Somas de verificação](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+
+[00 · Corpos de prova de encaixe](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
+
+Extraia a pasta inteira e abra `START.html` localmente no Chrome ou Edge. No repositório, comece por [engineering/START.html](../../engineering/START.html). Para localizar uma peça, abra [Service.html](../../workshop/Service.html) localmente e pesquise pelo código na lista no canto superior direito. Por exemplo, `F52` é a tampa da saída do cabo da câmera, na primeira mesa vermelha. Exporte os registros em JSON antes de sair. O PDF interativo mantém suas próprias marcações.
+
+A interface de engenharia e os PDFs originais estão em chinês tradicional. Os códigos em inglês são os mesmos nas ilustrações e nos arquivos. **L** indica *Leader* (comando), **F** indica *Follower* (seguidor), **BUS** identifica os cabos dos servos e **CAM** a passagem reservada para a câmera. Na garra, o lado esquerdo ou direito aparece no fim do código, como em F62L e F62R.
+
+## Quatro projetos de PETG para um par de braços
+
+| Projeto 3MF | Conteúdo | Peças | Mesas | PETG | Tempo |
+|---|---|---:|---:|---:|---:|
+| [01 Roxo](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | Comando, estrutura e gatilho | 11 | 2 | 442,28 g | 44 h 07 |
+| [02 Verde](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | Empunhadura L51 e oito tampas | 9 | 2 | 61,52 g | 7 h 16 |
+| [03 Laranja](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | Seguidor, estrutura e transmissão | 18 | 4 | 465,58 g | 47 h 36 |
+| [04 Vermelho](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | Dois dedos e 16 tampas | 18 | 2 | 74,72 g | 13 h 11 |
+| **Total** | **J** | **56** | **10** | **1 044,10 g** | **112 h 10** |
+
+A estimativa inclui suportes e bordas de adesão. Reserve material extra para corpos de prova, gabaritos e reimpressões. Cada arquivo usa um único filamento e dispensa AMS. Antes de reservar mais de quatro dias de impressão para o conjunto, comece pelos [corpos de prova 00](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf).
+
+<p align="center">
+  <img src="../../engineering/06_design/colors/J_G1.png" width="30%" alt="L51 / L60">
+  <img src="../../engineering/06_design/colors/J_J1.png" width="30%" alt="F60 / F61 / F62">
+  <img src="../../engineering/06_design/colors/J_J2.png" width="30%" alt="F62L / F62R">
+</p>
+
+![Vista traseira · Empunhadura, dedos paralelos e cabeamento oculto](../../engineering/06_design/colors/J_back.png)
+
+## Como surgiram as ramificações
+
+A [otimização topológica](../../engineering/06_design/Topology.html) reuniu 16 estudos tridimensionais e 2 234 iterações. Os mapas de densidade e energia de deformação orientaram a reconstrução das nervuras arredondadas e imprimíveis. Foram preservadas as superfícies de apoio, as guias, os dentes, os acessos aos parafusos e as passagens de cabos. Compare as [variantes pelo mesmo ângulo](../../engineering/04_cad/comparison/index.html) e examine a [repetibilidade do cálculo](../../engineering/03_analysis/volume/repeatability.json).
+
+Em [840 comparações visuais](../../engineering/06_design/conceal/paths.html), as tampas longas reduziram em 44,1% a área visível projetada dos cabos dos servos em relação às curtas. Incluindo o trajeto da câmera, a redução foi de 40,9%. A comparação exclui conectores, sombras e sobreposição entre os braços. Curvas livres junto aos eixos permitem que os cabos acompanhem o movimento.
+
+## Arquivos de engenharia e origem
+
+[STEP L](../../engineering/04_cad/UH02H_Leader.step) · [STEP F](../../engineering/04_cad/UH02H_Follower.step) · [STEP F60–F65](../../engineering/04_cad/UH02H_ParallelTool.step) · [URDF](../../engineering/04_cad/kinematics/README.md) · [STEP/STL](../../engineering/04_cad/production_parts.json)
+
+O sistema aproveita o método de ensino e as interfaces dos servos do [SO-101](https://github.com/TheRobotStudio/SO-ARM100) e adapta a garra paralela do [SO-102](https://github.com/roboninecom/SO-ARM102). Consulte as [alterações e os créditos](../../engineering/NOTICE.md) e as [licenças por componente](../../LICENSING.md) antes de redistribuir.
+
+[Montagem e testes](BUILD.md) · [Catálogo de peças](PARTS.md) · [Engineering](../../docs/ENGINEERING.md) · [GitHub Releases](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases) · [LICENSE](../../LICENSING.md)
