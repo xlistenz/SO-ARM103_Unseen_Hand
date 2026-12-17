@@ -1,0 +1,11 @@
+﻿part,slot,colour,modifier,walls,infill,pattern,matrix_local_mm
+Q20 - Upper root 1x,2,#51C7A6,Branch root sample,7,54%,gyroid,1 0 0 -11.74 0 1 0 1.29 0 0 1 0 0 0 0 1
+F60 - Guide frame,3,#FA974F,Guide lock left,7,45%,gyroid,1 0 0 -57.625 0 1 0 -5.75 0 0 1 -7.8250000000000002 0 0 0 1
+F60 - Guide frame,3,#FA974F,Guide lock right,7,45%,gyroid,1 0 0 57.625 0 1 0 -5.75 0 0 1 -7.8250000000000002 0 0 0 1
+F30 - Forearm,2,#51C7A6,Driven fork and outer chord,7,58%,gyroid,1 0 0 33.202528559999998 0 1 0 21.649999999999999 0 0 1 -0.69416149739999999 0 0 0 1
+F20 - Upper arm,2,#51C7A6,Driven fork and outer chord,7,58%,gyroid,1 0 0 38.700000000000003 0 1 0 -21.649999999999999 0 0 1 -0.37929624830000003 0 0 0 1
+F20 - Upper arm,2,#51C7A6,Case to lattice transition,7,54%,gyroid,1 0 0 -27.190000000000001 0 1 0 0 0 0 1 -1.979296248 0 0 0 1
+L30 - Forearm,1,#9274CD,Driven fork and outer chord,7,58%,gyroid,1 0 0 33.202528559999998 0 1 0 22.725000000000001 0 0 1 -0.71914174200000003 0 0 0 1
+L30 - Forearm,1,#9274CD,Case to lattice transition,7,54%,gyroid,1 0 0 -32.687471440000003 0 1 0 1.075 0 0 1 -2.3191417419999998 0 0 0 1
+L20 - Upper arm,1,#9274CD,Driven fork and outer chord,7,58%,gyroid,1 0 0 38.700000000000003 0 1 0 -22.725000000000001 0 0 1 -0.72129038300000003 0 0 0 1
+L20 - Upper arm,1,#9274CD,Case to lattice transition,7,54%,gyroid,1 0 0 -27.190000000000001 0 1 0 -1.075 0 0 1 -2.321290383 0 0 0 1

@@ -1,0 +1,523 @@
+{
+  "01_rods": {
+    "translation_from": [
+      128.0,
+      0,
+      0
+    ],
+    "step_limit": 0.5,
+    "min_clipped": 0.3,
+    "allowed_contacts": [],
+    "pair_distances": {
+      "rail1 / F62R": {
+        "minimum": 0.0985646237008118,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 257
+      },
+      "rail1 / F62L": {
+        "minimum": 0.09856462370079923,
+        "where": 3.5,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 257
+      },
+      "rail2 / F62R": {
+        "minimum": 0.09856462370084026,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 257
+      },
+      "rail2 / F62L": {
+        "minimum": 0.09856462370084888,
+        "where": 3.5,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 257
+      }
+    }
+  },
+  "02_gauge": {
+    "translation_from": [
+      0,
+      0,
+      81.0
+    ],
+    "step_limit": 0.25,
+    "min_clipped": 0.75,
+    "allowed_contacts": [],
+    "pair_distances": {
+      "T74 / F62R": {
+        "minimum": 0.14000000000000057,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 325
+      },
+      "T74 / F62L": {
+        "minimum": 0.14000000000000057,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 325
+      },
+      "T74 / rail1": {
+        "minimum": 0.14000603142641843,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 325
+      },
+      "T74 / rail2": {
+        "minimum": 0.14000603142579315,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 325
+      }
+    }
+  },
+  "03_drop_F63R": {
+    "translation_from": [
+      0,
+      0,
+      -10.0
+    ],
+    "step_limit": 0.05,
+    "min_clipped": 0.75,
+    "allowed_contacts": [
+      "F63R / F62R"
+    ],
+    "pair_distances": {
+      "F63R / F62R": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 0.0,
+        "contacts": 1,
+        "steps": 201
+      },
+      "F63R / T74": {
+        "minimum": 0.11999999999999922,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 201
+      }
+    }
+  },
+  "03_drop_F63L": {
+    "translation_from": [
+      0,
+      0,
+      -10.0
+    ],
+    "step_limit": 0.05,
+    "min_clipped": 0.75,
+    "allowed_contacts": [
+      "F63L / F62L"
+    ],
+    "pair_distances": {
+      "F63L / F62L": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 0.0,
+        "contacts": 1,
+        "steps": 201
+      },
+      "F63L / T74": {
+        "minimum": 0.12000000000000277,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 201
+      }
+    }
+  },
+  "04_lower": {
+    "translation_from": [
+      0,
+      0,
+      19.0
+    ],
+    "step_limit": 0.075,
+    "min_clipped": 0.75,
+    "allowed_contacts": [
+      "rail1 / F60",
+      "rail2 / F60"
+    ],
+    "pair_distances": {
+      "rail1 / F60": {
+        "minimum": 0.0,
+        "where": 0.2992125984251969,
+        "last_contact": 2.169291338582677,
+        "contacts": 26,
+        "steps": 255
+      },
+      "rail2 / F60": {
+        "minimum": 0.0,
+        "where": 0.2992125984251969,
+        "last_contact": 2.169291338582677,
+        "contacts": 26,
+        "steps": 255
+      },
+      "F63R / bearing1": {
+        "minimum": 0.30502218455107055,
+        "where": 0.44881889763779526,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 255
+      },
+      "F63L / bearing2": {
+        "minimum": 0.30502218455169583,
+        "where": 0.5984251968503937,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 255
+      }
+    }
+  },
+  "05_remove_T74": {
+    "translation_from": [
+      0,
+      0,
+      82.0
+    ],
+    "step_limit": 0.2,
+    "min_clipped": 0.75,
+    "allowed_contacts": [],
+    "pair_distances": {
+      "T74 / F62R": {
+        "minimum": 0.14000000000000057,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 411
+      },
+      "T74 / F62L": {
+        "minimum": 0.14000000000000057,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 411
+      },
+      "T74 / rail1": {
+        "minimum": 0.14000603142641843,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 411
+      },
+      "T74 / rail2": {
+        "minimum": 0.14000603142579315,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 411
+      },
+      "T74 / F63R": {
+        "minimum": 0.11999999999999922,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 411
+      },
+      "T74 / F63L": {
+        "minimum": 0.12000000000000277,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 411
+      }
+    }
+  },
+  "06_seat_F63R": {
+    "translation_from": [
+      0.0,
+      0.84,
+      0.0
+    ],
+    "step_limit": 0.02,
+    "min_clipped": 0.75,
+    "allowed_contacts": [
+      "F63R / F62R"
+    ],
+    "pair_distances": {
+      "F63R / F62R": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 0.84,
+        "contacts": 43,
+        "steps": 43
+      },
+      "F63R / bearing1": {
+        "minimum": 0.06501980763485093,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 43
+      }
+    }
+  },
+  "06_seat_F63L": {
+    "translation_from": [
+      0.0,
+      -0.84,
+      0.0
+    ],
+    "step_limit": 0.02,
+    "min_clipped": 0.75,
+    "allowed_contacts": [
+      "F63L / F62L"
+    ],
+    "pair_distances": {
+      "F63L / F62L": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 0.84,
+        "contacts": 43,
+        "steps": 43
+      },
+      "F63L / bearing2": {
+        "minimum": 0.06501980763547976,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 43
+      }
+    }
+  },
+  "07_pin_F64R": {
+    "translation_from": [
+      0.0,
+      0.0,
+      -30.0
+    ],
+    "step_limit": 0.1,
+    "min_clipped": 1.5,
+    "allowed_contacts": [
+      "F64R / F62R"
+    ],
+    "pair_distances": {
+      "F64R / F62R": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 3.1000000000000005,
+        "contacts": 32,
+        "steps": 301
+      },
+      "F64R / F63R": {
+        "minimum": 0.04999999999999005,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 301
+      },
+      "F64R / F60": {
+        "minimum": 1.1058332855934259,
+        "where": 5.800000000000001,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 301
+      }
+    }
+  },
+  "07_pin_F64L": {
+    "translation_from": [
+      0.0,
+      0.0,
+      -30.0
+    ],
+    "step_limit": 0.1,
+    "min_clipped": 1.5,
+    "allowed_contacts": [
+      "F64L / F62L"
+    ],
+    "pair_distances": {
+      "F64L / F62L": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 3.1000000000000005,
+        "contacts": 32,
+        "steps": 301
+      },
+      "F64L / F63L": {
+        "minimum": 0.04999999999999716,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 301
+      },
+      "F64L / F60": {
+        "minimum": 0.7593971467547234,
+        "where": 5.7,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 301
+      }
+    }
+  },
+  "08_spacer": {
+    "translation_from": [
+      0.0,
+      0.0,
+      25.0
+    ],
+    "step_limit": 0.25,
+    "min_clipped": 0.75,
+    "allowed_contacts": [
+      "T82 / F62R",
+      "T82 / F62L"
+    ],
+    "pair_distances": {
+      "T82 / F62R": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 20.5,
+        "contacts": 83,
+        "steps": 101
+      },
+      "T82 / F62L": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 20.5,
+        "contacts": 83,
+        "steps": 101
+      }
+    }
+  },
+  "09_drive": {
+    "translation_from": [
+      0,
+      0,
+      16.0
+    ],
+    "step_limit": 0.05,
+    "min_clipped": 0.75,
+    "allowed_contacts": [
+      "F60 / F6servo13"
+    ],
+    "pair_distances": {
+      "F63R / F61": {
+        "minimum": 0.12450927618080346,
+        "where": 1.9500000000000002,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 321
+      },
+      "F63L / F61": {
+        "minimum": 0.12450927618080175,
+        "where": 1.8,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 321
+      },
+      "F60 / F6horn": {
+        "minimum": 0.7423194226829425,
+        "where": 0.1,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 321
+      },
+      "F60 / F6servo13": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 0.0,
+        "contacts": 1,
+        "steps": 321
+      }
+    }
+  },
+  "10_front": {
+    "F6casebolt42": [
+      [
+        0.1485314800553282,
+        "F60"
+      ],
+      [
+        7.4867696041033485,
+        "bearing2"
+      ],
+      [
+        8.050006031427003,
+        "rail1"
+      ],
+      [
+        9.62679221993593,
+        "F65L"
+      ],
+      [
+        10.236822382110448,
+        "bearing_bolt18"
+      ]
+    ],
+    "F6casebolt49": [
+      [
+        0.14853148005533176,
+        "F60"
+      ],
+      [
+        7.486942378448425,
+        "bearing2"
+      ],
+      [
+        8.050006031427003,
+        "rail1"
+      ],
+      [
+        9.626792219935927,
+        "F65L"
+      ],
+      [
+        10.237017567453195,
+        "bearing_bolt18"
+      ]
+    ],
+    "F6casebolt50": [
+      [
+        0.14853148005533703,
+        "F60"
+      ],
+      [
+        2.0473486933137717,
+        "T82"
+      ],
+      [
+        2.7500060314252153,
+        "rail1"
+      ],
+      [
+        4.300000000000008,
+        "F63L"
+      ],
+      [
+        6.5630347138762115,
+        "bearing2"
+      ],
+      [
+        8.70307052029088,
+        "F65L"
+      ],
+      [
+        9.313017661711061,
+        "bearing_bolt18"
+      ],
+      [
+        12.760928022680439,
+        "F63R"
+      ]
+    ]
+  },
+  "driver_limits": {
+    "diameter": 3.9,
+    "without_gauge": true,
+    "min_distance": 0.1,
+    "openings": [
+      [
+        73.75,
+        84.0
+      ]
+    ]
+  }
+}

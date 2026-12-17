@@ -1,0 +1,477 @@
+{
+  "rack_pinion": {
+    "footprints": {
+      "F61": {
+        "count": 9715,
+        "unique_segments": 4608,
+        "bounds": [
+          -7.8835,
+          -7.9454,
+          7.8834,
+          7.9456
+        ],
+        "outer_area": 151.8255792799996
+      },
+      "F63R": {
+        "count": 7399,
+        "unique_segments": 2196,
+        "bounds": [
+          -25.0,
+          -15.0,
+          36.0,
+          -2.0
+        ],
+        "outer_area": 384.7073297399996
+      },
+      "F63L": {
+        "count": 7399,
+        "unique_segments": 2196,
+        "bounds": [
+          -36.0,
+          2.0,
+          25.0,
+          15.0
+        ],
+        "outer_area": 384.7071644900002
+      }
+    },
+    "tests": 1681,
+    "min_R": [
+      49.75,
+      0.12514626685577362,
+      0.12519049954537087,
+      0.0,
+      0.0
+    ],
+    "min_L": [
+      49.75,
+      0.12514626685577362,
+      0.12519049954537087,
+      0.0,
+      0.0
+    ],
+    "max_area": 0.0,
+    "steps_with_any_contact": 0
+  },
+  "inscribed": {
+    "F62R": [
+      {
+        "center": [
+          78.0,
+          120.49999999999997
+        ],
+        "min_radial_diameter": 6.149970344199754,
+        "gap_to_nominal_6": 0.07498517209987687,
+        "at_z": 4.36000020802021,
+        "minimum_after_first_layer": 6.149970344199754,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          77.99800109863281,
+          117.2145004272461
+        ]
+      },
+      {
+        "center": [
+          46.0,
+          120.49999999999997
+        ],
+        "min_radial_diameter": 6.149970344199754,
+        "gap_to_nominal_6": 0.07498517209987687,
+        "at_z": 4.36000020802021,
+        "minimum_after_first_layer": 6.149970344199754,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          45.99800109863281,
+          117.2145004272461
+        ]
+      }
+    ],
+    "F62L": [
+      {
+        "center": [
+          116.00000000000003,
+          120.49999999999997
+        ],
+        "min_radial_diameter": 6.149970344199753,
+        "gap_to_nominal_6": 0.07498517209987643,
+        "at_z": 4.36000020802021,
+        "minimum_after_first_layer": 6.149970344199753,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          115.99800109863281,
+          117.2145004272461
+        ]
+      },
+      {
+        "center": [
+          148.00000000000003,
+          120.49999999999997
+        ],
+        "min_radial_diameter": 6.149970344199753,
+        "gap_to_nominal_6": 0.07498517209987643,
+        "at_z": 4.36000020802021,
+        "minimum_after_first_layer": 6.149970344199753,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          147.9980010986328,
+          117.2145004272461
+        ]
+      }
+    ],
+    "VAR": [
+      {
+        "center": [
+          106.0,
+          155.49999999999997
+        ],
+        "min_radial_diameter": 5.9575279790025535,
+        "gap_to_nominal_6": -0.021236010498723257,
+        "at_z": 3.7200001031160355,
+        "minimum_after_first_layer": 5.9575279790025535,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          107.8740005493164,
+          152.9199981689453
+        ]
+      },
+      {
+        "center": [
+          74.0,
+          155.49999999999997
+        ],
+        "min_radial_diameter": 5.957527979002554,
+        "gap_to_nominal_6": -0.021236010498722813,
+        "at_z": 12.199999883770943,
+        "minimum_after_first_layer": 5.957527979002554,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          75.8740005493164,
+          152.9199981689453
+        ]
+      }
+    ],
+    "VAL": [
+      {
+        "center": [
+          150.0,
+          155.49999999999997
+        ],
+        "min_radial_diameter": 5.957518976063676,
+        "gap_to_nominal_6": -0.02124051196816179,
+        "at_z": 12.199999883770943,
+        "minimum_after_first_layer": 5.957518976063676,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          151.87399291992188,
+          152.9199981689453
+        ]
+      },
+      {
+        "center": [
+          182.0,
+          155.49999999999997
+        ],
+        "min_radial_diameter": 5.957518976063676,
+        "gap_to_nominal_6": -0.02124051196816179,
+        "at_z": 3.7200001031160355,
+        "minimum_after_first_layer": 5.957518976063676,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          183.87399291992188,
+          152.9199981689453
+        ]
+      }
+    ],
+    "VBR": [
+      {
+        "center": [
+          106.0,
+          155.49999999999997
+        ],
+        "min_radial_diameter": 6.054698994647363,
+        "gap_to_nominal_6": 0.027349497323681415,
+        "at_z": 0.35999999940395355,
+        "minimum_after_first_layer": 6.054698994647363,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          102.91999816894531,
+          154.50100708007812
+        ]
+      },
+      {
+        "center": [
+          74.0,
+          155.49999999999997
+        ],
+        "min_radial_diameter": 6.054698994647363,
+        "gap_to_nominal_6": 0.027349497323681415,
+        "at_z": 0.35999999940395355,
+        "minimum_after_first_layer": 6.054698994647363,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          70.91999816894531,
+          154.50100708007812
+        ]
+      }
+    ],
+    "VBL": [
+      {
+        "center": [
+          150.0,
+          155.49999999999997
+        ],
+        "min_radial_diameter": 6.054698994647363,
+        "gap_to_nominal_6": 0.027349497323681415,
+        "at_z": 0.35999999940395355,
+        "minimum_after_first_layer": 6.054698994647363,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          146.9199981689453,
+          154.50100708007812
+        ]
+      },
+      {
+        "center": [
+          182.0,
+          155.49999999999997
+        ],
+        "min_radial_diameter": 6.054698994647363,
+        "gap_to_nominal_6": 0.027349497323681415,
+        "at_z": 0.35999999940395355,
+        "minimum_after_first_layer": 6.054698994647363,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          178.9199981689453,
+          154.50100708007812
+        ]
+      }
+    ],
+    "VCR": [
+      {
+        "center": [
+          106.0,
+          155.49999999999997
+        ],
+        "min_radial_diameter": 6.248384067369089,
+        "gap_to_nominal_6": 0.12419203368454435,
+        "at_z": 0.35999999940395355,
+        "minimum_after_first_layer": 6.248384067369089,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          107.95850372314453,
+          152.80099487304688
+        ]
+      },
+      {
+        "center": [
+          74.0,
+          155.49999999999997
+        ],
+        "min_radial_diameter": 6.248384067369089,
+        "gap_to_nominal_6": 0.12419203368454435,
+        "at_z": 0.35999999940395355,
+        "minimum_after_first_layer": 6.248384067369089,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          75.95850372314453,
+          152.80099487304688
+        ]
+      }
+    ],
+    "VCL": [
+      {
+        "center": [
+          150.0,
+          155.49999999999997
+        ],
+        "min_radial_diameter": 6.248374886789512,
+        "gap_to_nominal_6": 0.12418744339475607,
+        "at_z": 0.35999999940395355,
+        "minimum_after_first_layer": 6.248374886789512,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          151.95849609375,
+          152.80099487304688
+        ]
+      },
+      {
+        "center": [
+          182.0,
+          155.49999999999997
+        ],
+        "min_radial_diameter": 6.248374886789512,
+        "gap_to_nominal_6": 0.12418744339475607,
+        "at_z": 0.35999999940395355,
+        "minimum_after_first_layer": 6.248374886789512,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          183.95849609375,
+          152.80099487304688
+        ]
+      }
+    ],
+    "Q01": [
+      {
+        "center": [
+          47.0,
+          174.0
+        ],
+        "min_radial_diameter": 5.957779078380657,
+        "gap_to_nominal_6": -0.021110460809671494,
+        "at_z": 0.35999999940395355,
+        "minimum_after_first_layer": 5.957779078380657,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          46.99800109863281,
+          170.8105010986328
+        ]
+      },
+      {
+        "center": [
+          79.0,
+          174.0
+        ],
+        "min_radial_diameter": 5.957779078380657,
+        "gap_to_nominal_6": -0.021110460809671494,
+        "at_z": 0.35999999940395355,
+        "minimum_after_first_layer": 5.957779078380657,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          78.99800109863281,
+          170.8105010986328
+        ]
+      }
+    ],
+    "Q02": [
+      {
+        "center": [
+          47.0,
+          150.0
+        ],
+        "min_radial_diameter": 6.0546989946473815,
+        "gap_to_nominal_6": 0.02734949732369074,
+        "at_z": 0.35999999940395355,
+        "minimum_after_first_layer": 6.0546989946473815,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          43.91999816894531,
+          149.00100708007812
+        ]
+      },
+      {
+        "center": [
+          79.0,
+          150.0
+        ],
+        "min_radial_diameter": 6.0546989946473815,
+        "gap_to_nominal_6": 0.02734949732369074,
+        "at_z": 0.35999999940395355,
+        "minimum_after_first_layer": 6.0546989946473815,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          82.08000183105469,
+          150.99899291992188
+        ]
+      }
+    ],
+    "Q03": [
+      {
+        "center": [
+          47.0,
+          126.0
+        ],
+        "min_radial_diameter": 6.150175282745848,
+        "gap_to_nominal_6": 0.07508764137292401,
+        "at_z": 8.680000379681587,
+        "minimum_after_first_layer": 6.150175282745848,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          45.067501068115234,
+          123.34300231933594
+        ]
+      },
+      {
+        "center": [
+          79.0,
+          126.0
+        ],
+        "min_radial_diameter": 6.149985600749586,
+        "gap_to_nominal_6": 0.07499280037479306,
+        "at_z": 11.720000341534615,
+        "minimum_after_first_layer": 6.149985600749586,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          79.00199890136719,
+          129.28550720214844
+        ]
+      }
+    ],
+    "Q04": [
+      {
+        "center": [
+          47.0,
+          102.0
+        ],
+        "min_radial_diameter": 6.246875521655371,
+        "gap_to_nominal_6": 0.12343776082768532,
+        "at_z": 3.240000084042549,
+        "minimum_after_first_layer": 6.246875521655371,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          46.99800109863281,
+          98.66600036621094
+        ]
+      },
+      {
+        "center": [
+          79.0,
+          102.0
+        ],
+        "min_radial_diameter": 6.246875521655371,
+        "gap_to_nominal_6": 0.12343776082768532,
+        "at_z": 3.240000084042549,
+        "minimum_after_first_layer": 6.246875521655371,
+        "min_feature": "Outer wall",
+        "min_loc": [
+          78.99800109863281,
+          98.66600036621094
+        ]
+      }
+    ]
+  },
+  "drive_pins": [
+    {
+      "axis": [
+        134.89365427108547,
+        129.2155372436685
+      ],
+      "D_max_footprint": 2.2478603528136425,
+      "layer_at_max": 8.48000007495284
+    },
+    {
+      "axis": [
+        129.2155372436685,
+        121.10634572891455
+      ],
+      "D_max_footprint": 2.247924210405654,
+      "layer_at_max": 9.320000227540731
+    },
+    {
+      "axis": [
+        121.10634572891455,
+        126.7844627563315
+      ],
+      "D_max_footprint": 2.247932845256925,
+      "layer_at_max": 8.120000418275595
+    },
+    {
+      "axis": [
+        126.7844627563315,
+        134.89365427108547
+      ],
+      "D_max_footprint": 2.248229564639515,
+      "layer_at_max": 8.360000189393759
+    }
+  ],
+  "method": "Closed outer envelopes of recorded perimeter strokes over the common height range, projected onto G. Nominal widths, round endcaps. Not tolerance guaranteed. Bores refer to all model extrusion strokes including first layer, not support or actual printed PETG."
+}

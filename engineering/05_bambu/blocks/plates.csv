@@ -1,0 +1,3 @@
+﻿index,name,parts,part_g,support_brim_g,residual_g,total_g,studio_time,seconds,warning
+1,B1   Light test block,1,49.523,0,0.335,49.858,3 h 35 m,12913.1,
+2,B2   Heavy test block,1,104.344,0,0.335,104.679,5 h 46 m,20777.48,

@@ -1,0 +1,185 @@
+{
+  "clamps_per_base": 2,
+  "edge_x": -65.0,
+  "thickness": 24.0,
+  "center_spacing": 500.0,
+  "clamp_contact": [
+    -40.0,
+    32.75,
+    17.5
+  ],
+  "model": {
+    "F": {
+      "USB": [
+        0.3199999999999896,
+        [
+          "USB",
+          "FPCB_USB"
+        ]
+      ],
+      "power": [
+        0.10999999999999233,
+        [
+          "power",
+          "FPCB_jack"
+        ]
+      ],
+      "driver": [
+        0.0,
+        [
+          "driver",
+          "F03"
+        ]
+      ],
+      "C1": [
+        3.0451526982568815,
+        [
+          "C1",
+          "F02"
+        ]
+      ],
+      "C2": [
+        3.3201213750178713,
+        [
+          "C2",
+          "F02"
+        ]
+      ],
+      "USB|clamp": [
+        12.100000000000001,
+        [
+          "USB",
+          "C2"
+        ]
+      ],
+      "power|clamp": [
+        7.949999999999999,
+        [
+          "power",
+          "C1"
+        ]
+      ],
+      "driver|clamp": [
+        13.714040957209201,
+        [
+          "driver",
+          "C1"
+        ]
+      ],
+      "power|USB": [
+        30.508098924711774,
+        [
+          "power",
+          "USB"
+        ]
+      ],
+      "C1_foot": {
+        "sampled": 1080,
+        "cells": 1080,
+        "fraction": 1.0,
+        "covered_mm2": 270.0,
+        "zmax": 17.500000000000256
+      },
+      "C1_base_distance_mm": 0.0,
+      "C2_foot": {
+        "sampled": 1080,
+        "cells": 1080,
+        "fraction": 1.0,
+        "covered_mm2": 270.0,
+        "zmax": 17.500000000000256
+      },
+      "C2_base_distance_mm": 0.0,
+      "cable_origin": [
+        -87.4,
+        14.75,
+        59.25
+      ]
+    },
+    "L": {
+      "USB": [
+        0.3199999999999896,
+        [
+          "USB",
+          "LPCB_USB"
+        ]
+      ],
+      "power": [
+        0.10999999999999233,
+        [
+          "power",
+          "LPCB_jack"
+        ]
+      ],
+      "driver": [
+        0.0,
+        [
+          "driver",
+          "L03"
+        ]
+      ],
+      "C1": [
+        3.0451526982568815,
+        [
+          "C1",
+          "L02"
+        ]
+      ],
+      "C2": [
+        3.3201213750178713,
+        [
+          "C2",
+          "L02"
+        ]
+      ],
+      "USB|clamp": [
+        12.100000000000001,
+        [
+          "USB",
+          "C2"
+        ]
+      ],
+      "power|clamp": [
+        7.949999999999999,
+        [
+          "power",
+          "C1"
+        ]
+      ],
+      "driver|clamp": [
+        13.714040957209201,
+        [
+          "driver",
+          "C1"
+        ]
+      ],
+      "power|USB": [
+        30.508098924711774,
+        [
+          "power",
+          "USB"
+        ]
+      ],
+      "C1_foot": {
+        "sampled": 1080,
+        "cells": 1080,
+        "fraction": 1.0,
+        "covered_mm2": 270.0,
+        "zmax": 17.500000000000256
+      },
+      "C1_base_distance_mm": 0.0,
+      "C2_foot": {
+        "sampled": 1080,
+        "cells": 1080,
+        "fraction": 1.0,
+        "covered_mm2": 270.0,
+        "zmax": 17.500000000000256
+      },
+      "C2_base_distance_mm": 0.0,
+      "cable_origin": [
+        -87.4,
+        14.75,
+        59.25
+      ]
+    }
+  }
+}

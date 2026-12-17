@@ -1,0 +1,6 @@
+﻿name,index,part_g,assigned_extras_g,layer_count,last_z,layer_height,walls,bottom_layers,top_layers,infill,pattern,support,plate_only,brim,brim_setting_mm,seam,segments
+S90 - Witness only,2,1.386,0,82,9.92,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,53307
+T90 - Stand with catch,1,32.487,0,111,22.2,0.2,4,6,6,20%,gyroid,0,0,no_brim,4,aligned,76498
+T91A - Top saddle,1,10.298,0,73,14.6,0.2,5,6,6,30%,gyroid,0,0,no_brim,4,aligned,58557
+T91B - Lower saddle,1,10.298,0,73,14.6,0.2,5,6,6,30%,gyroid,0,0,no_brim,4,aligned,58639
+T92 - Gravity arm,1,32.918,0,202,32.36,0.16,5,6,6,30%,gyroid,0,0,no_brim,4,aligned,199915

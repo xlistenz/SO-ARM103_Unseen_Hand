@@ -1,0 +1,264 @@
+{
+  "pixels": [
+    931,
+    1035
+  ],
+  "plane": [
+    [
+      11.627906976744187,
+      0.0,
+      0.0,
+      372.093023255814
+    ],
+    [
+      0.0,
+      0.0,
+      -11.627906976744187,
+      465.1162790697675
+    ]
+  ],
+  "mm_per_pixel": 0.086,
+  "crop_mm": [
+    -32.0,
+    57.0,
+    -40.0,
+    40.0
+  ],
+  "polygon_mm": [
+    [
+      40.5,
+      -25.8
+    ],
+    [
+      40.5,
+      25.8
+    ],
+    [
+      -17.0,
+      25.8
+    ],
+    [
+      -17.0,
+      -25.8
+    ],
+    [
+      40.5,
+      -25.8
+    ]
+  ],
+  "illustrations": [
+    {
+      "id": "F20_v01_part",
+      "markers": []
+    },
+    {
+      "id": "F20_v01_uncovered",
+      "markers": []
+    },
+    {
+      "id": "F20_v01_closed",
+      "markers": []
+    },
+    {
+      "id": "F20_v02_part",
+      "markers": [
+        [
+          408.0,
+          285.0
+        ],
+        [
+          431.0,
+          285.0
+        ],
+        [
+          649.0,
+          288.0
+        ],
+        [
+          210.0,
+          321.0
+        ],
+        [
+          502.5,
+          366.0
+        ],
+        [
+          362.0,
+          379.0
+        ],
+        [
+          333.0,
+          383.0
+        ],
+        [
+          339.0,
+          544.0
+        ],
+        [
+          369.0,
+          556.0
+        ],
+        [
+          498.0,
+          566.0
+        ],
+        [
+          516.0,
+          566.0
+        ],
+        [
+          211.0,
+          610.0
+        ],
+        [
+          406.0,
+          644.0
+        ],
+        [
+          647.0,
+          646.0
+        ],
+        [
+          787.0,
+          693.0
+        ]
+      ]
+    },
+    {
+      "id": "F20_v02_uncovered",
+      "markers": [
+        [
+          397.0,
+          285.0
+        ],
+        [
+          431.0,
+          285.0
+        ],
+        [
+          649.0,
+          288.0
+        ],
+        [
+          502.5,
+          366.0
+        ],
+        [
+          498.0,
+          566.0
+        ],
+        [
+          516.0,
+          566.0
+        ],
+        [
+          647.0,
+          646.0
+        ],
+        [
+          787.0,
+          693.0
+        ]
+      ]
+    },
+    {
+      "id": "F20_v02_closed",
+      "markers": [
+        [
+          397.0,
+          285.0
+        ],
+        [
+          431.0,
+          285.0
+        ],
+        [
+          649.0,
+          288.0
+        ],
+        [
+          502.5,
+          366.0
+        ],
+        [
+          498.0,
+          566.0
+        ],
+        [
+          516.0,
+          566.0
+        ],
+        [
+          647.0,
+          646.0
+        ],
+        [
+          787.0,
+          693.0
+        ]
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "part": "F20",
+      "projection_deg": 0,
+      "version": "v01",
+      "mode": "part",
+      "mask_pixels": 401400,
+      "opening_pixels": 82683,
+      "background_pct": 20.599,
+      "junctions": 0
+    },
+    {
+      "part": "F20",
+      "projection_deg": 0,
+      "version": "v01",
+      "mode": "uncovered",
+      "mask_pixels": 401400,
+      "opening_pixels": 73574,
+      "background_pct": 18.329,
+      "junctions": 0
+    },
+    {
+      "part": "F20",
+      "projection_deg": 0,
+      "version": "v01",
+      "mode": "closed",
+      "mask_pixels": 401400,
+      "opening_pixels": 73574,
+      "background_pct": 18.329,
+      "junctions": 0
+    },
+    {
+      "part": "F20",
+      "projection_deg": 0,
+      "version": "v02",
+      "mode": "part",
+      "mask_pixels": 401400,
+      "opening_pixels": 177851,
+      "background_pct": 44.308,
+      "junctions": 15
+    },
+    {
+      "part": "F20",
+      "projection_deg": 0,
+      "version": "v02",
+      "mode": "uncovered",
+      "mask_pixels": 401400,
+      "opening_pixels": 139805,
+      "background_pct": 34.829,
+      "junctions": 8
+    },
+    {
+      "part": "F20",
+      "projection_deg": 0,
+      "version": "v02",
+      "mode": "closed",
+      "mask_pixels": 401400,
+      "opening_pixels": 139805,
+      "background_pct": 34.829,
+      "junctions": 8
+    }
+  ]
+}

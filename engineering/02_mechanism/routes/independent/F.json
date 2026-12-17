@@ -1,0 +1,160 @@
+{
+  "arm": "F",
+  "poses": 5625,
+  "triangles_per_group": [
+    379534,
+    390736,
+    403278,
+    659580,
+    206270,
+    274926,
+    760
+  ],
+  "FCL_count": 272,
+  "worst_FCL_delta_mm": 3.824522652873252e-05,
+  "cap_mm": 0.75,
+  "pair_cap_mm": 3.0,
+  "max_polyline_chord_error_mm": 0.003,
+  "segment_count": 10693716,
+  "minimum_by_span": {
+    "01a": [
+      0.75,
+      0
+    ],
+    "01b": [
+      0.75,
+      0
+    ],
+    "12a": [
+      0.75,
+      0
+    ],
+    "12b": [
+      0.75,
+      0
+    ],
+    "23a": [
+      0.75,
+      0
+    ],
+    "23b": [
+      0.75,
+      0
+    ],
+    "34a": [
+      0.75,
+      0
+    ],
+    "34b": [
+      0.75,
+      0
+    ],
+    "45a": [
+      0.6220821978705571,
+      3967
+    ],
+    "45b": [
+      0.44246108213370716,
+      1161
+    ],
+    "56a": [
+      0.5867781340644822,
+      8207
+    ],
+    "56b": [
+      0.5769853686249182,
+      5059
+    ],
+    "C12": [
+      0.6175423839040763,
+      6671
+    ],
+    "C23": [
+      0.5431058304586793,
+      7184
+    ],
+    "C34": [
+      0.665798405189153,
+      7835
+    ],
+    "C45": [
+      0.75,
+      0
+    ],
+    "C56": [
+      0.5412890559867822,
+      7841
+    ],
+    "01g": [
+      0.75,
+      0
+    ],
+    "12g": [
+      0.75,
+      0
+    ],
+    "23g": [
+      0.75,
+      0
+    ],
+    "34g": [
+      0.75,
+      0
+    ],
+    "45g": [
+      0.75,
+      0
+    ],
+    "56g": [
+      0.75,
+      0
+    ],
+    "CG13": [
+      0.75,
+      0
+    ],
+    "CG25": [
+      0.75,
+      0
+    ],
+    "CG35": [
+      0.75,
+      0
+    ],
+    "CG41": [
+      0.75,
+      0
+    ],
+    "CG05": [
+      0.75,
+      0
+    ],
+    "CG52": [
+      0.75,
+      0
+    ]
+  },
+  "closest": [
+    1161,
+    0.44246108213370716,
+    "45b",
+    "FM4",
+    3.0,
+    "cap",
+    1903
+  ],
+  "closest_pair": [
+    0,
+    0.6589460039577137,
+    "45b",
+    "FM4",
+    3.0,
+    "cap",
+    1880
+  ],
+  "source_csv": "76c5fd9b5b440e35b4c4da69103057142349a5e716bdf6fa56d27c8bf0b6e60a",
+  "result_csv": "c08a426cfde795affb03873d8d5949188f85acba6fdc018082a7af3262237ed4",
+  "reference": "88b8b015e639be89ad01d0b73527b8958e11b3ca326685e98565abdc8b7c8ab2",
+  "chords": "Distance from each reduced line segment to the closest triangle on each posed collision mesh, less the cable radius and the maximum excess at all original polyline vertices. Rigid link poses use six-decimal angles from the accepted CSV rows. Segment to segment checks exclude immediately adjoining wire spans. Shared connector socket PCB_socket3 omitted for lead egress. Real slack, wire radius and deformation unmeasured.",
+  "clear": true
+}

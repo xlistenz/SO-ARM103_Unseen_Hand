@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light"><title>不可視之手 · 拓樸與負載</title>
+<style>
+:root{--ink:#132f43;--mut:#526b7d;--lite:#edf4f4;--edge:#d9e5e7;--sea:#006e68;--purple:#7655b6;--num:Consolas,"SFMono-Regular",monospace;--accent:var(--sea);font:15px/1.55 "Segoe UI","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink);background:#f2f6f7}
+*{box-sizing:border-box}body{margin:0}button,select,input{font:inherit;color:inherit;accent-color:var(--accent)}button,a,select{cursor:pointer;touch-action:manipulation}a{color:var(--accent);text-underline-offset:3px}button,select{display:inline-flex;align-items:center;justify-content:center;gap:6px;line-height:1.3;border:1px solid var(--edge);border-radius:8px;padding:9px 14px;background:white;font-size:14px;min-height:38px;font-weight:600}button:hover,a:hover,select:hover{color:var(--accent);border-color:var(--accent)}select{min-width:0;max-width:100%}button[aria-pressed=true]{color:#fff;background:var(--ink);border-color:var(--ink)}
+button:focus-visible,a:focus-visible,select:focus-visible,canvas:focus-visible{outline:3px solid #e47e39;outline-offset:2px}
+:disabled{cursor:default;opacity:.37}h1,h2,h3,p,figure{margin:0}small,.note{color:var(--mut);font-size:13px}p{line-height:1.75}b{font-weight:700}[hidden]{display:none!important}header{background:#fff;border-bottom:1px solid var(--edge)}
+.topbar{display:flex;gap:24px;align-items:center;max-width:1550px;margin:auto;padding:16px 36px}
+h1{letter-spacing:1px;font-size:19px}.logo{display:flex;align-items:center;gap:12px}.logo svg{width:36px;height:36px;color:var(--sea)}
+.eyebrow{font:600 12px/1.4 var(--num);letter-spacing:1.7px;color:var(--accent)}
+nav{display:flex;gap:7px;margin-left:auto}nav button{border:none}nav span{font:600 13px var(--num);opacity:.72}
+.mainLink{font-size:14px;white-space:nowrap}
+main{max-width:1550px;margin:auto;padding:23px 36px 12px}
+.intro{display:flex;align-items:center;gap:20px;justify-content:space-between;margin-bottom:18px;flex-wrap:wrap}
+h2{font-size:27px;line-height:1.3;letter-spacing:.8px}h3{font-size:17px;line-height:1.4}
+.fields,.group,.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.group{gap:3px}.group button{min-height:35px;padding:7px 10px}
+.group button[aria-pressed=true]{background:var(--accent);border-color:var(--accent)}
+.deck{display:grid;grid-template-columns:minmax(0,1fr) 342px;gap:18px;align-items:start}
+.figure,aside,.pane{border:1px solid var(--edge);border-radius:14px;background:#fff;overflow:hidden;min-width:0}
+.figure{padding:17px 20px 15px}aside{padding:21px}
+.row{justify-content:space-between}.note{font-size:13.5px;line-height:1.68}
+.read{background:#eff6f5;padding:12px 15px;color:#224657;border-radius:8px;font-size:14px}
+.alert{background:#fff0de;color:#864214}
+aside .read{margin:13px 0}aside h3{margin-bottom:9px}
+aside .note{margin-top:13px}
+.spec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 13px;margin:19px 0 12px}
+.spec div b{display:block;font:600 26px/1.32 var(--num);letter-spacing:-.5px;color:var(--accent)}
+.spec div>small{display:block;font-size:13px}
+.spec em{font:normal 13px var(--num);letter-spacing:0;color:var(--mut)}
+hr{border:0;border-top:1px solid var(--edge);margin:17px 0}
+.key{font-size:13px;color:var(--mut);display:flex;gap:15px;flex-wrap:wrap;align-items:center}
+.key i{display:inline-block;width:11px;height:11px;margin-right:6px;border-radius:3px;vertical-align:middle}
+.pane{padding:18px 20px;margin-top:16px}
+table{border-collapse:collapse;text-align:right;width:100%;font:14px var(--num)}
+th{font:600 13px/1.5 "Segoe UI","Microsoft JhengHei",sans-serif;color:var(--mut)}
+td,th{border-bottom:1px solid var(--edge);padding:10px 4px}td:first-child,th:first-child{text-align:left}
+tbody tr:last-child td{border-bottom:0}tr.chosen td{font-weight:bold;color:var(--accent);background:#eff7f6}
+.plot{display:block;width:100%;height:auto;max-width:900px;margin:auto}
+#rho{max-height:408px;aspect-ratio:1.4}#history{height:208px}#cloud{height:min(63vh,638px);min-height:453px;cursor:crosshair;touch-action:none}
+.label{font-size:13px;color:var(--mut);font-weight:600}
+label{display:flex;align-items:center;gap:9px;font-size:14px}
+#viewport{height:clamp(324px,48vh,550px);width:100%;margin:7px 0;position:relative;overflow:hidden;border-radius:9px;background:radial-gradient(ellipse at 45% 45%,#fff 10%,#edf2f5 97%)}
+#viewport canvas{touch-action:none;display:block;width:100%;height:100%;cursor:grab}
+#viewport canvas:active{cursor:grabbing}
+#marker{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);pointer-events:none;filter:drop-shadow(0 0 1.5px white)}
+#spot{position:absolute;left:14px;bottom:12px;background:#fffffff0;border-radius:6px;padding:5px 10px;pointer-events:none;max-width:90%;font-size:13px;line-height:1.4}
+#glhint{position:absolute;inset:25% 10%;background:#fff;padding:21px;line-height:1.8}
+#gradient{height:9px;margin:3px 0 5px;border-radius:3px}
+#graduation{font:13px var(--num);justify-content:space-between;color:var(--mut)}
+#legend{width:100%;max-width:360px}
+#mag{width:112px}output{min-width:50px;font:600 14px var(--num)}#arm{min-width:116px}
+.seg{border-radius:10px;display:flex;background:#dfe9eb;padding:4px}.seg button{background:transparent;border:none;min-height:34px}
+.seg button[aria-pressed=true]{background:white;color:var(--accent);box-shadow:0 1px 4px #1b44451c}
+footer{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;max-width:1550px;margin:0 auto;padding:8px 36px 20px;font-size:13px;color:var(--mut)}
+details{max-width:100%}pre{max-width:100%;white-space:pre-wrap;word-break:break-word}
+#loading{position:fixed;inset:0;background:#eff6f5;display:grid;place-items:center;padding:30px;font-size:20px;font-weight:bold;color:var(--sea);z-index:10}
+#selection{padding:10px 14px;min-height:73px}
+#loadTags{display:grid;gap:8px}#loadTags>div{display:flex;gap:13px;align-items:center;justify-content:space-between;font-size:14px}
+#loadTags progress{width:100%;accent-color:var(--accent);height:8px}#loadTags span{min-width:96px}#loadTags b{font:600 14px var(--num);min-width:32px}
+#armView select{width:auto}.data{font:600 15px var(--num);color:var(--accent)}
+.split{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(210px,1fr);gap:22px;align-items:center}
+#mapstats{margin:15px 0}.help{display:inline-block;background:var(--lite);font:13px/1.4 var(--num);padding:3px 7px;color:var(--mut);border-radius:5px}
+@media(max-width:1100px){.topbar{padding:14px 20px;gap:15px}main{padding:18px 20px}.deck{grid-template-columns:minmax(0,1fr) 308px;gap:13px}footer{padding:5px 20px}.figure,aside{padding:15px}.split{grid-template-columns:1fr}#armView select{max-width:190px}#legend{max-width:none}.seg button{padding:7px 11px}}
+@media(max-width:890px){.topbar{flex-wrap:wrap}nav{order:3;width:100%;margin:auto}nav button{flex:1}.mainLink{margin-left:auto}.deck{grid-template-columns:1fr}.fields{gap:6px}.spec{grid-template-columns:repeat(4,1fr)}#viewport{height:clamp(288px,44vh,425px)}#cloud{height:570px}.intro{gap:12px}#armView select{max-width:100%}}
+@media(max-width:580px){.topbar{padding:13px 11px 10px;gap:10px}h1{font-size:17px}.logo svg{width:30px;height:30px}.logo{gap:6px}.eyebrow{font-size:10.5px}nav button{padding:6px 2px;min-width:0;font-size:13px}nav{gap:3px}nav span{display:none}main{padding:15px 9px}h2{font-size:22px}h3{font-size:16px}.mainLink{font-size:12px}.deck{gap:10px}.figure,aside,.pane{padding:12px}.spec{grid-template-columns:repeat(2,1fr)}.spec div b{font-size:23px}.intro{margin-bottom:11px}.fields{width:100%}.seg{width:100%}.seg button{flex:1;font-size:13px;padding:6px 2px}.group{gap:3px}.group button{font-size:13px;padding:6px 8px}.row,.key{gap:7px}.note{font-size:13px}#viewport{height:300px}#cloud{height:430px;min-height:360px}#spot{font-size:12px}.label{font-size:12px}table{font-size:12px}th{font-size:12px}td,th{padding:8px 2px}#mag{width:95px}button,select{min-height:36px;padding:7px 8px;font-size:13px}footer{padding:10px 13px}.help{font-size:12px}}
+@media print{body{background:white}header nav,.fields,footer a{display:none}main{padding:8px 0}.deck{grid-template-columns:minmax(0,1fr) 294px}.figure,aside{padding:9px}.pane{break-inside:avoid}#viewport{height:305px}#cloud{height:470px}#loading{display:none}}
+.depth{margin:16px 0;padding:12px 14px;background:#f4f8f8;border-radius:9px;font-size:14px}.depth input{min-width:64px;flex:1;accent-color:var(--accent)}#depthNow{min-width:116px;text-align:right;color:var(--accent);font:700 14px Consolas,monospace}#loadTags progress{accent-color:var(--accent)}
+</style>
+</head><body>
+<div id="loading">正在讀取離線分析資料…</div>
+<header><div class="topbar">
+<div class="logo"><svg fill="none" viewBox="0 0 36 36" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"><path d="M2 32H20L15 24H7ZM11 24V13M8 8a4 4 0 1 1 8 0a4 4 0 1 1-8 0M16 7l9 5M14 12l9 5M24 15a3 3 0 1 1 6 0a3 3 0 1 1-6 0M26 19l-5 8 4 2m5-10 4 8-4 2"/></svg><div><h1>不可視之手</h1><div class="eyebrow">UH02H &nbsp; / &nbsp; ENGINEERING</div></div></div>
+<nav aria-label="分析分類"><button data-view="0"><span>01</span>拓樸最佳化</button><button data-view="1"><span>02</span>連桿受力</button><button data-view="2"><span>03</span>負載工作區</button></nav>
+<a class="mainLink" href="UnseenHand.html">雙臂檢視器 ↗</a>
+</div></header>
+<main>
+<div class="intro"><h2 id="heading"></h2>
+<div class="fields" id="common"><select aria-label="選擇手臂" id="arm"><option value="F">從動臂 F</option><option value="L">主動臂 L</option></select><div class="seg"><button data-link="0">上臂 20</button><button data-link="1">前臂 30</button></div></div>
+<div class="fields" id="payload" hidden><div class="seg"><button data-weight="0">空載</button><button data-weight="1">50 g</button><button data-weight="2">100 g</button><button data-weight="3">125 g</button><button data-weight="4">100 g + 相機</button></div></div>
+</div>
+<section id="topology">
+<div class="deck">
+<figure class="figure"><div class="row"><h3 id="densityLabel">設計域材料分布</h3><div class="group"><button data-rho="A">A 43%</button><button data-rho="B">B 35.5%</button><button data-rho="C">C 38.5%</button><button data-rho="D">D 34.5%</button></div></div>
+<div class="row depth"><label for="depth">切面深度</label><input id="depth" type="range" min="0" max="1000" value="470"><output id="depthNow" for="depth"></output></div>
+<canvas id="rho" class="plot" aria-label="設計域內拓樸密度分布"></canvas>
+<div class="row"><div class="key"><span><i style="background:#e8eeef"></i>低密度</span><span><i id="densitykey"></i>高密度</span><span><i style="background:#f3b560"></i>保留區</span></div><span class="label">局部 X-Z 面 · mm</span></div>
+<hr><div class="row"><h3>加權柔度的迭代歷程</h3><small id="progress"></small></div><canvas id="history" class="plot" aria-label="加權柔度收斂曲線"></canvas>
+<div class="note">虛線表示投影參數變更。每次提高材料分布的對比度，柔度可能上升。</div></figure>
+<aside><div class="eyebrow">01 &nbsp; / &nbsp; SIMP</div><h3 id="sourceName"></h3><div class="spec" id="simpvals"></div>
+<div id="status" class="read"></div><hr><h3>五組載況權重</h3><div id="loadTags"></div>
+<hr><div class="note"><b id="summaryVol"></b> 各層有獨立的設計變數。沿厚度拖曳切面可看到承力區如何變化。A、B 與 C、D 的設計域高度不同，柔度須連同設計域與網格解讀。</div>
+<div class="note">C 組是分枝重建的參考。實物曲面另保留線槽、鎖點及圓滑過渡。材料分率與切片填充率分開設定。</div><div class="row" style="margin-top:18px"><button data-goto="1">看重建後的連桿 →</button><a id="historyLink" download>迭代 CSV</a></div></aside>
+</div></section>
+<section id="elastic" hidden>
+<div class="deck">
+<div>
+<figure class="figure" id="armView">
+<div class="row"><div class="group"><button data-design="sliced">正式件</button><button data-design="reference">同功能基準</button></div><select id="load" aria-label="受力載況"></select></div>
+<div id="viewport"><span id="marker" hidden><svg style="display:block" width="44" height="44" viewBox="0 0 44 44" stroke="#ff772e" stroke-width="2" fill="none"><circle cx="22" cy="22" r="11"/><path d="M1 22h16m10 0h16M22 1v16m0 10v16"/></svg></span><span id="spot">拖曳旋轉 · 滾輪縮放 · 點選表面讀值</span><div id="glhint" hidden></div></div>
+<div class="row"><div class="group"><button data-field="stress">材料利用率</button><button data-field="delta">位移</button><button data-field="rho">沉積密度</button><button data-field="shape" id="buck">屈曲模態</button></div>
+<div class="group"><button id="front">正視</button><button id="back">反面</button><button id="iso">立體</button><button id="hot">定位峰值</button></div></div>
+<hr><div class="row"><div id="legend"><div id="gradient"></div><div class="row" id="graduation"></div></div><label id="rangeInfo" for="mag"><span id="scaleName">變形倍率</span><input id="mag" type="range" min="0" max="16" step="0.5" value="2"><output id="scale"></output></label></div>
+<p id="fieldNote" class="note" style="margin-top:12px"></p></figure>
+<div class="pane"><div class="row"><h3>兩支連桿合計撓度</h3><span class="label">網格與位移均為 mm</span></div>
+<table><thead><tr><th>網格</th><th>基準</th><th>正式件</th><th>變化</th></tr></thead><tbody id="meshRows"></tbody></table>
+<p class="note">顯示所選載況下，兩支連桿對指尖或掌心位置的合計影響。未含桌面、接頭、馬達、夾爪及控制誤差。</p></div>
+</div>
+<aside><div class="eyebrow">02 &nbsp; / &nbsp; LINEAR FEA</div><h3 id="feaName"></h3><div id="feaVals" class="spec"></div>
+<div class="read" id="feaStatus"></div><h3>全體積計算</h3><div id="stressVals"></div>
+<hr><p class="note" id="caseNote"></p><p class="note">表面顏色取外露三角面所屬四面體。全體積極值可能位於內部。載況使用小變形線彈性近似。畫面變形倍率只影響外觀。</p>
+<p class="note"><a href="03_analysis/strength.csv" download>強度 CSV</a>　<a href="03_analysis/elastic_stability.csv" download>穩定性 CSV</a></p>
+</aside></div></section>
+<section id="workspace" hidden>
+<div class="deck"><figure class="figure">
+<div class="row"><h3>從動臂指尖可達區</h3><label><input id="reserve" type="checkbox" checked>含設計餘量</label></div>
+<canvas id="cloud" class="plot" aria-label="指尖半徑與高度圖。方向鍵移動，點選格子讀值" tabindex="0"></canvas>
+<div class="key"><span><i style="background:#17646e"></i>低於 80%</span><span><i style="background:#50b799"></i>80% 到額定</span><span><i style="background:#ec9d50"></i>超額定</span><span><i style="background:#dbe4e6"></i>無合格幾何姿勢</span></div>
+<hr><p class="note">在圖中點選或拖曳，方向鍵每次移一格。每格 5 mm，逐一搜尋俯角與兩種肘位。固定 J1 = 0°、J5 = 2.789°。顏色表示五軸中需求最高的靜態扭矩占額定值的比例。</p>
+</figure><aside><div class="eyebrow">03 &nbsp; / &nbsp; STATIC REACH</div><h3 id="where"></h3><div class="spec" id="mapstats"></div><div class="read" id="selection"></div>
+<div id="jointdata"></div>
+<hr><h3>邊界的意思</h3><p id="mapNote" class="note"></p>
+<p class="note">這張圖只查運動學、剛體和桌面。實際取放還牽涉線束、夾持、來回路徑、負載中心及另一支手臂。請到雙臂檢視器查看九種動作。</p>
+<p class="note"><a href="03_analysis/reach/tip_xz.csv" download>工作區 CSV</a>　<a href="Guide_zh-TW.pdf">製作手冊</a></p></aside></div>
+</section>
+</main>
+<footer><span>UH02H　·　數位試製，實機待驗　·　離線分析，無硬體控制</span><details><summary>資料和授權</summary><p>資料來自隨附的參數化 CAD、SIMP、四面體模型與 Bambu Studio 切片。相關授權和來源請見 01_inputs。三維顯示使用 Three.js r169。</p><pre>@@LICENSE@@</pre></details></footer>
+<script type="application/json" id="extra">@@EXTRA@@</script>
+<script type="application/octet-stream" id="blob">@@BLOB@@</script>
+<script type="application/octet-stream" id="lib">@@THREE@@</script>
+<script type="module">@@JS@@</script></body>
+</html>

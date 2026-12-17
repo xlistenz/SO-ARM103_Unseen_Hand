@@ -1,0 +1,64 @@
+{
+  "scanned": 76664,
+  "geometric_and_angle_filter": 51599,
+  "selected": {
+    "R": 160.0,
+    "Z": 21.0,
+    "pitch": 90.0,
+    "j4": 82.47980018982611,
+    "item_clearance": 11.999999999999833,
+    "demand_Nm": 0.7855359103192457,
+    "axis": 3
+  },
+  "summary": {
+    "low": {
+      "count": 26263,
+      "best": {
+        "R": 165.0,
+        "Z": 21.0,
+        "pitch": 90.0,
+        "j4": 82.43717239043612,
+        "item_clearance": 11.999999999999833,
+        "demand_Nm": 0.7854855576420056,
+        "axis": 3
+      }
+    },
+    "upright": {
+      "count": 12,
+      "best": {
+        "R": 165.0,
+        "Z": 21.0,
+        "pitch": 90.0,
+        "j4": 82.43717239043612,
+        "item_clearance": 11.999999999999833,
+        "demand_Nm": 0.7854855576420056,
+        "axis": 3
+      }
+    },
+    "upright_160": {
+      "count": 1,
+      "best": {
+        "R": 160.0,
+        "Z": 21.0,
+        "pitch": 90.0,
+        "j4": 82.47980018982611,
+        "item_clearance": 11.999999999999833,
+        "demand_Nm": 0.7855359103192457,
+        "axis": 3
+      }
+    },
+    "divider_34": {
+      "count": 881,
+      "best": {
+        "R": 195.0,
+        "Z": 49.0,
+        "pitch": 79.5,
+        "j4": 82.48273509337223,
+        "item_clearance": 34.31916075304183,
+        "demand_Nm": 0.8766405787775031,
+        "axis": 3
+      }
+    }
+  },
+  "criteria": "Transfer-posture search only. R=140..195, Z=17..53 by 1 mm, pitch=72..90 by 0.5 degrees. Keep at least 12 mm below a full-depth sample and 1.5 degrees below the tested J4 ceiling. Prefer exactly upright orientation and constant R=160 to minimize change for hand guidance. Only the selected path has full two-arm checks."
+}

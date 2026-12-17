@@ -1,0 +1,428 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="UH02_Follower">
+  <!-- Kinematics and visual verification only. Zero effort and velocity are placeholders: never send this model to hardware. See README.md and NOTICE.md. -->
+  <material name="FO">
+    <color rgba="0.98823529411765 0.56862745098039 0.22745098039216 1" />
+  </material>
+  <material name="FR">
+    <color rgba="0.86274509803922 0.22352941176471 0.25882352941176 1" />
+  </material>
+  <material name="bus">
+    <color rgba="0.18039215686275 0.21960784313725 0.27058823529412 1" />
+  </material>
+  <material name="cap">
+    <color rgba="0.87843137254902 0.77254901960784 0.53333333333333 1" />
+  </material>
+  <material name="circuit">
+    <color rgba="0.086274509803922 0.49019607843137 0.44705882352941 1" />
+  </material>
+  <material name="dark">
+    <color rgba="0.086274509803922 0.11764705882353 0.16862745098039 1" />
+  </material>
+  <material name="housing">
+    <color rgba="0.14901960784314 0.18823529411765 0.24705882352941 1" />
+  </material>
+  <material name="idler">
+    <color rgba="0.28627450980392 0.34509803921569 0.40392156862745 1" />
+  </material>
+  <material name="metal">
+    <color rgba="0.73333333333333 0.77254901960784 0.80392156862745 1" />
+  </material>
+  <material name="plug">
+    <color rgba="0.89803921568627 0.90588235294118 0.91764705882353 1" />
+  </material>
+  <material name="power">
+    <color rgba="0.47058823529412 0.52156862745098 0.56862745098039 1" />
+  </material>
+  <material name="screw">
+    <color rgba="0.32156862745098 0.37254901960784 0.43137254901961 1" />
+  </material>
+  <link name="table_origin" />
+  <link name="base_link">
+    <visual name="F_base_link_FO">
+      <geometry>
+        <mesh filename="meshes/F_base_link_FO.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FO" />
+    </visual>
+    <visual name="F_base_link_housing">
+      <geometry>
+        <mesh filename="meshes/F_base_link_housing.obj" scale="1 1 1" />
+      </geometry>
+      <material name="housing" />
+    </visual>
+    <visual name="F_base_link_FR">
+      <geometry>
+        <mesh filename="meshes/F_base_link_FR.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FR" />
+    </visual>
+    <visual name="F_base_link_circuit">
+      <geometry>
+        <mesh filename="meshes/F_base_link_circuit.obj" scale="1 1 1" />
+      </geometry>
+      <material name="circuit" />
+    </visual>
+    <visual name="F_base_link_plug">
+      <geometry>
+        <mesh filename="meshes/F_base_link_plug.obj" scale="1 1 1" />
+      </geometry>
+      <material name="plug" />
+    </visual>
+    <visual name="F_base_link_metal">
+      <geometry>
+        <mesh filename="meshes/F_base_link_metal.obj" scale="1 1 1" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual name="F_base_link_dark">
+      <geometry>
+        <mesh filename="meshes/F_base_link_dark.obj" scale="1 1 1" />
+      </geometry>
+      <material name="dark" />
+    </visual>
+    <visual name="F_base_link_cap">
+      <geometry>
+        <mesh filename="meshes/F_base_link_cap.obj" scale="1 1 1" />
+      </geometry>
+      <material name="cap" />
+    </visual>
+    <visual name="F_base_link_screw">
+      <geometry>
+        <mesh filename="meshes/F_base_link_screw.obj" scale="1 1 1" />
+      </geometry>
+      <material name="screw" />
+    </visual>
+  </link>
+  <joint name="mount" type="fixed">
+    <parent link="table_origin" />
+    <child link="base_link" />
+    <origin xyz="-0.0388353 0 0.0024" rpy="0 0 0" />
+  </joint>
+  <link name="shoulder_link">
+    <visual name="F_shoulder_link_FO">
+      <geometry>
+        <mesh filename="meshes/F_shoulder_link_FO.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FO" />
+    </visual>
+    <visual name="F_shoulder_link_housing">
+      <geometry>
+        <mesh filename="meshes/F_shoulder_link_housing.obj" scale="1 1 1" />
+      </geometry>
+      <material name="housing" />
+    </visual>
+    <visual name="F_shoulder_link_FR">
+      <geometry>
+        <mesh filename="meshes/F_shoulder_link_FR.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FR" />
+    </visual>
+    <visual name="F_shoulder_link_power">
+      <geometry>
+        <mesh filename="meshes/F_shoulder_link_power.obj" scale="1 1 1" />
+      </geometry>
+      <material name="power" />
+    </visual>
+    <visual name="F_shoulder_link_idler">
+      <geometry>
+        <mesh filename="meshes/F_shoulder_link_idler.obj" scale="1 1 1" />
+      </geometry>
+      <material name="idler" />
+    </visual>
+    <visual name="F_shoulder_link_screw">
+      <geometry>
+        <mesh filename="meshes/F_shoulder_link_screw.obj" scale="1 1 1" />
+      </geometry>
+      <material name="screw" />
+    </visual>
+  </link>
+  <joint name="shoulder_pan" type="revolute">
+    <parent link="base_link" />
+    <child link="shoulder_link" />
+    <origin xyz="0.0388353 0 0.0624" rpy="3.1415926535898 0 3.1415926535898" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.221730476396" upper="1.221730476396" effort="0" velocity="0" />
+  </joint>
+  <link name="upper_arm_link">
+    <visual name="F_upper_arm_link_FO">
+      <geometry>
+        <mesh filename="meshes/F_upper_arm_link_FO.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FO" />
+    </visual>
+    <visual name="F_upper_arm_link_housing">
+      <geometry>
+        <mesh filename="meshes/F_upper_arm_link_housing.obj" scale="1 1 1" />
+      </geometry>
+      <material name="housing" />
+    </visual>
+    <visual name="F_upper_arm_link_FR">
+      <geometry>
+        <mesh filename="meshes/F_upper_arm_link_FR.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FR" />
+    </visual>
+    <visual name="F_upper_arm_link_power">
+      <geometry>
+        <mesh filename="meshes/F_upper_arm_link_power.obj" scale="1 1 1" />
+      </geometry>
+      <material name="power" />
+    </visual>
+    <visual name="F_upper_arm_link_idler">
+      <geometry>
+        <mesh filename="meshes/F_upper_arm_link_idler.obj" scale="1 1 1" />
+      </geometry>
+      <material name="idler" />
+    </visual>
+    <visual name="F_upper_arm_link_screw">
+      <geometry>
+        <mesh filename="meshes/F_upper_arm_link_screw.obj" scale="1 1 1" />
+      </geometry>
+      <material name="screw" />
+    </visual>
+  </link>
+  <joint name="shoulder_lift" type="revolute">
+    <parent link="shoulder_link" />
+    <child link="upper_arm_link" />
+    <origin xyz="-0.0303992 -0.0182778 -0.0542" rpy="-1.5707963267949 -1.5707963267949 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.4311699866354" upper="1.3613568165556" effort="0" velocity="0" />
+  </joint>
+  <link name="lower_arm_link">
+    <visual name="F_lower_arm_link_FO">
+      <geometry>
+        <mesh filename="meshes/F_lower_arm_link_FO.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FO" />
+    </visual>
+    <visual name="F_lower_arm_link_housing">
+      <geometry>
+        <mesh filename="meshes/F_lower_arm_link_housing.obj" scale="1 1 1" />
+      </geometry>
+      <material name="housing" />
+    </visual>
+    <visual name="F_lower_arm_link_FR">
+      <geometry>
+        <mesh filename="meshes/F_lower_arm_link_FR.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FR" />
+    </visual>
+    <visual name="F_lower_arm_link_power">
+      <geometry>
+        <mesh filename="meshes/F_lower_arm_link_power.obj" scale="1 1 1" />
+      </geometry>
+      <material name="power" />
+    </visual>
+    <visual name="F_lower_arm_link_idler">
+      <geometry>
+        <mesh filename="meshes/F_lower_arm_link_idler.obj" scale="1 1 1" />
+      </geometry>
+      <material name="idler" />
+    </visual>
+    <visual name="F_lower_arm_link_screw">
+      <geometry>
+        <mesh filename="meshes/F_lower_arm_link_screw.obj" scale="1 1 1" />
+      </geometry>
+      <material name="screw" />
+    </visual>
+  </link>
+  <joint name="elbow_flex" type="revolute">
+    <parent link="upper_arm_link" />
+    <child link="lower_arm_link" />
+    <origin xyz="-0.11257 -0.028 0" rpy="0 0 1.5707963267949" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.3439035240356" upper="1.3962634015955" effort="0" velocity="0" />
+  </joint>
+  <link name="wrist_link">
+    <visual name="F_wrist_link_FO">
+      <geometry>
+        <mesh filename="meshes/F_wrist_link_FO.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FO" />
+    </visual>
+    <visual name="F_wrist_link_housing">
+      <geometry>
+        <mesh filename="meshes/F_wrist_link_housing.obj" scale="1 1 1" />
+      </geometry>
+      <material name="housing" />
+    </visual>
+    <visual name="F_wrist_link_FR">
+      <geometry>
+        <mesh filename="meshes/F_wrist_link_FR.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FR" />
+    </visual>
+    <visual name="F_wrist_link_power">
+      <geometry>
+        <mesh filename="meshes/F_wrist_link_power.obj" scale="1 1 1" />
+      </geometry>
+      <material name="power" />
+    </visual>
+    <visual name="F_wrist_link_idler">
+      <geometry>
+        <mesh filename="meshes/F_wrist_link_idler.obj" scale="1 1 1" />
+      </geometry>
+      <material name="idler" />
+    </visual>
+    <visual name="F_wrist_link_screw">
+      <geometry>
+        <mesh filename="meshes/F_wrist_link_screw.obj" scale="1 1 1" />
+      </geometry>
+      <material name="screw" />
+    </visual>
+  </link>
+  <joint name="wrist_flex" type="revolute">
+    <parent link="lower_arm_link" />
+    <child link="wrist_link" />
+    <origin xyz="-0.1349 0.0052 0" rpy="0 0 -1.5707963267949" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.4486232791553" upper="1.4660765716752" effort="0" velocity="0" />
+  </joint>
+  <link name="gripper_link">
+    <visual name="F_gripper_link_FO">
+      <geometry>
+        <mesh filename="meshes/F_gripper_link_FO.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FO" />
+    </visual>
+    <visual name="F_gripper_link_metal">
+      <geometry>
+        <mesh filename="meshes/F_gripper_link_metal.obj" scale="1 1 1" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual name="F_gripper_link_housing">
+      <geometry>
+        <mesh filename="meshes/F_gripper_link_housing.obj" scale="1 1 1" />
+      </geometry>
+      <material name="housing" />
+    </visual>
+    <visual name="F_gripper_link_bus">
+      <geometry>
+        <mesh filename="meshes/F_gripper_link_bus.obj" scale="1 1 1" />
+      </geometry>
+      <material name="bus" />
+    </visual>
+    <visual name="F_gripper_link_screw">
+      <geometry>
+        <mesh filename="meshes/F_gripper_link_screw.obj" scale="1 1 1" />
+      </geometry>
+      <material name="screw" />
+    </visual>
+    <visual name="F_gripper_link_FR">
+      <geometry>
+        <mesh filename="meshes/F_gripper_link_FR.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FR" />
+    </visual>
+    <visual name="F_gripper_link_power">
+      <geometry>
+        <mesh filename="meshes/F_gripper_link_power.obj" scale="1 1 1" />
+      </geometry>
+      <material name="power" />
+    </visual>
+  </link>
+  <joint name="wrist_roll" type="revolute">
+    <parent link="wrist_link" />
+    <child link="gripper_link" />
+    <origin xyz="0 -0.0611 0.0181" rpy="1.5707963267949 0.0486795 3.1415926535898" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.3962634015955" upper="1.4835298641952" effort="0" velocity="0" />
+  </joint>
+  <link name="tool_frame" />
+  <joint name="tool_fixed" type="fixed">
+    <parent link="gripper_link" />
+    <child link="tool_frame" />
+    <origin xyz="0 0 -0.0618" rpy="3.1415926535898 0 1.5707963267949" />
+  </joint>
+  <link name="pinion_link">
+    <visual name="F_pinion_link_FO">
+      <geometry>
+        <mesh filename="meshes/F_pinion_link_FO.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FO" />
+    </visual>
+    <visual name="F_pinion_link_power">
+      <geometry>
+        <mesh filename="meshes/F_pinion_link_power.obj" scale="1 1 1" />
+      </geometry>
+      <material name="power" />
+    </visual>
+    <visual name="F_pinion_link_screw">
+      <geometry>
+        <mesh filename="meshes/F_pinion_link_screw.obj" scale="1 1 1" />
+      </geometry>
+      <material name="screw" />
+    </visual>
+  </link>
+  <joint name="gripper" type="revolute">
+    <parent link="tool_frame" />
+    <child link="pinion_link" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.6402273716475" upper="2.9181460423472" effort="0" velocity="0" />
+  </joint>
+  <link name="tcp" />
+  <joint name="tip_center" type="fixed">
+    <parent link="tool_frame" />
+    <child link="tcp" />
+    <origin xyz="0 0 0.0785" rpy="0 0 0" />
+  </joint>
+  <link name="finger_r">
+    <visual name="F_finger_r_FR">
+      <geometry>
+        <mesh filename="meshes/F_finger_r_FR.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FR" />
+    </visual>
+    <visual name="F_finger_r_FO">
+      <geometry>
+        <mesh filename="meshes/F_finger_r_FO.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FO" />
+    </visual>
+  </link>
+  <joint name="slide_r" type="prismatic">
+    <parent link="tool_frame" />
+    <child link="finger_r" />
+    <origin xyz="0.02 0 0.0785" rpy="0 0 0" />
+    <axis xyz="1 0 0" />
+    <limit lower="-0.019" upper="0.021" effort="0" velocity="0" />
+    <mimic joint="gripper" multiplier="0.0071963499068431" offset="0" />
+  </joint>
+  <link name="finger_l">
+    <visual name="F_finger_l_FR">
+      <geometry>
+        <mesh filename="meshes/F_finger_l_FR.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FR" />
+    </visual>
+    <visual name="F_finger_l_FO">
+      <geometry>
+        <mesh filename="meshes/F_finger_l_FO.obj" scale="1 1 1" />
+      </geometry>
+      <material name="FO" />
+    </visual>
+  </link>
+  <joint name="slide_l" type="prismatic">
+    <parent link="tool_frame" />
+    <child link="finger_l" />
+    <origin xyz="-0.02 0 0.0785" rpy="0 0 0" />
+    <axis xyz="-1 0 0" />
+    <limit lower="-0.019" upper="0.021" effort="0" velocity="0" />
+    <mimic joint="gripper" multiplier="0.0071963499068431" offset="0" />
+  </joint>
+  <link name="camera_optical_reference" />
+  <joint name="hypothetical_optical" type="fixed">
+    <parent link="tool_frame" />
+    <child link="camera_optical_reference" />
+    <origin xyz="0 0.054 -0.0115" rpy="0.61466295192217 0 0" />
+  </joint>
+  <link name="camera_cable_exit" />
+  <joint name="outlet_reference" type="fixed">
+    <parent link="tool_frame" />
+    <child link="camera_cable_exit" />
+    <origin xyz="-0.019715 0.05092 -0.0381" rpy="0 0 0" />
+  </joint>
+</robot>

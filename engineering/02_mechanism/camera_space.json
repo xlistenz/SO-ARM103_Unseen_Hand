@@ -1,0 +1,193 @@
+{
+  "ref": "G; hypothetical 30 g camera, no camera hardware in kit BOM, no fixture included",
+  "camera_box": [
+    30.0,
+    32.0,
+    25.0
+  ],
+  "center": [
+    0.0,
+    54.0,
+    -24.0
+  ],
+  "lens": [
+    0.0,
+    54.0,
+    -11.5
+  ],
+  "aim": [
+    0.0,
+    -0.5766831975986553,
+    0.8169678632647616
+  ],
+  "outlet": [
+    -19.715,
+    50.920000000000016,
+    -38.099999999999966
+  ],
+  "plug_bounds": [
+    [
+      -23.715,
+      50.920000000000016,
+      -44.099999999999966
+    ],
+    [
+      -15.715,
+      66.92000000000002,
+      -32.099999999999966
+    ]
+  ],
+  "hood_camera_distances": [
+    [
+      0.6499999999999986,
+      "F50"
+    ],
+    [
+      2.799999999999997,
+      "F6servo13"
+    ],
+    [
+      3.244191129083807,
+      "F52"
+    ]
+  ],
+  "minimum_side_entry": [
+    0.7149999999999999,
+    "camera"
+  ],
+  "minimum_to_J4_at_0p25": [
+    17.844945120068267,
+    58.25
+  ],
+  "field": {
+    "2.0": {
+      "0.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 0.938664519891993,
+        "vFOV_deg_min": 12.13423585275703,
+        "centre_visibility": 15
+      },
+      "15.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 1.0502936272781174,
+        "vFOV_deg_min": 23.34445316847896,
+        "centre_visibility": 15
+      }
+    },
+    "10.0": {
+      "0.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 5.627584543830437,
+        "vFOV_deg_min": 12.13423585275703,
+        "centre_visibility": 15
+      },
+      "15.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 6.295596488468622,
+        "vFOV_deg_min": 23.34445316847896,
+        "centre_visibility": 15
+      }
+    },
+    "20.0": {
+      "0.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 12.620972505659706,
+        "vFOV_deg_min": 12.13423585275703,
+        "centre_visibility": 15
+      },
+      "15.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 14.107651175642433,
+        "vFOV_deg_min": 23.34445316847896,
+        "centre_visibility": 15
+      }
+    },
+    "40.0": {
+      "0.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 26.28180193236282,
+        "vFOV_deg_min": 12.13423585275703,
+        "centre_visibility": 15
+      },
+      "15.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 29.279904221704744,
+        "vFOV_deg_min": 23.34445316847896,
+        "centre_visibility": 15
+      }
+    },
+    "60.0": {
+      "0.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 39.225380745202,
+        "vFOV_deg_min": 12.13423585275703,
+        "centre_visibility": 15
+      },
+      "15.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 43.4755457701542,
+        "vFOV_deg_min": 23.34445316847896,
+        "centre_visibility": 15
+      }
+    },
+    "75.0": {
+      "0.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 48.31140122648517,
+        "vFOV_deg_min": 12.13423585275703,
+        "centre_visibility": 15
+      },
+      "15.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 53.297505365968426,
+        "vFOV_deg_min": 23.34445316847896,
+        "centre_visibility": 15
+      }
+    },
+    "82.0": {
+      "0.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 52.34773382774777,
+        "vFOV_deg_min": 12.13423585275703,
+        "centre_visibility": 15
+      },
+      "15.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 57.616999956834086,
+        "vFOV_deg_min": 23.34445316847896,
+        "centre_visibility": 15
+      }
+    },
+    "84.0": {
+      "0.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 53.476281330031334,
+        "vFOV_deg_min": 12.13423585275703,
+        "centre_visibility": 15
+      },
+      "15.0": {
+        "visible": 285,
+        "samples": 285,
+        "hFOV_deg_min": 58.81961236355318,
+        "vFOV_deg_min": 23.34445316847896,
+        "centre_visibility": 15
+      }
+    }
+  },
+  "assumptions": "Probe an empty gap, X from within 1 mm of each finger, G.Z 50:2:78. Point optics aimed at G (0,0,65); visibility only against the rigid gripper assembly, no scene, plugged housing or image quality model. Plug gauge slides through 20 mm in -X in free space beyond outlet, never through a closed hood."
+}

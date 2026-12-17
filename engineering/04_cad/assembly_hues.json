@@ -1,0 +1,34 @@
+{
+  "regions": {
+    "LP": "#8664CC",
+    "LG": "#49BF8E",
+    "FO": "#FC913A",
+    "FR": "#DC3942"
+  },
+  "checks": {
+    "Leader": {
+      "items": 125,
+      "regions": {
+        "LP": 11,
+        "LG": 9
+      },
+      "sha256": "dab92e031fd037b894cdddaba17e29416c0c01a5223240c7aa52739cfe9cb654"
+    },
+    "Follower": {
+      "items": 146,
+      "regions": {
+        "FO": 18,
+        "FR": 18
+      },
+      "sha256": "d3b29a10dd79e9464116085e99986fc0c786bc253cccb69980452a9862592585"
+    },
+    "ParallelTool": {
+      "items": 35,
+      "regions": {
+        "FO": 9,
+        "FR": 3
+      },
+      "sha256": "bd353e5f60b63d9dd01c84ae5b1ccfa1cc5229ce2f3993814cbff8da26eb1d8b"
+    }
+  }
+}

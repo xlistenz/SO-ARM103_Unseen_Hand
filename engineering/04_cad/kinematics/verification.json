@@ -1,0 +1,129 @@
+{
+  "reader": "yourdfpy 0.0.60",
+  "models": {
+    "F": {
+      "urdf": "UH02_Follower.urdf",
+      "parts": 146,
+      "visual_files": 47,
+      "faces": 2488120,
+      "mesh_max_bound_error_m": 4.99516122909327e-11,
+      "part_positions_mm": 4.0880863109057125e-12,
+      "part_rotation_matrix_error": 1.672273430841642e-14,
+      "part_check_poses": 3
+    },
+    "L": {
+      "urdf": "UH02_Leader.urdf",
+      "parts": 125,
+      "visual_files": 40,
+      "faces": 2296304,
+      "mesh_max_bound_error_m": 4.99516122909327e-11,
+      "part_positions_mm": 3.8646337634669305e-12,
+      "part_rotation_matrix_error": 1.5931700403370996e-14,
+      "part_check_poses": 3
+    }
+  },
+  "cases": {
+    "near_160": {
+      "frames": 2761,
+      "max_streamed_width_mm": 1.7053025658242404e-13,
+      "refreshes": 0,
+      "tip_vs_trace_mm": 4.540112222167605e-06,
+      "width_mm": 1.7053025658242404e-13,
+      "jaw_center_mm": 1.464821375527116e-13,
+      "trigger_origin_mm": 2.6967580653445057e-12,
+      "trigger_rotation_matrix": 1.211530875622202e-14
+    },
+    "table_180": {
+      "frames": 2761,
+      "max_streamed_width_mm": 1.7763568394002505e-13,
+      "refreshes": 0,
+      "tip_vs_trace_mm": 4.6171410285360986e-06,
+      "width_mm": 1.7763568394002505e-13,
+      "jaw_center_mm": 1.464821375527116e-13,
+      "trigger_origin_mm": 2.7342059661130017e-12,
+      "trigger_rotation_matrix": 1.211530875622202e-14
+    },
+    "table_190": {
+      "frames": 2761,
+      "max_streamed_width_mm": 1.7763568394002505e-13,
+      "refreshes": 0,
+      "tip_vs_trace_mm": 4.64220250829062e-06,
+      "width_mm": 1.7763568394002505e-13,
+      "jaw_center_mm": 1.464821375527116e-13,
+      "trigger_origin_mm": 2.834230266764633e-12,
+      "trigger_rotation_matrix": 1.211530875622202e-14
+    },
+    "side_300": {
+      "frames": 3441,
+      "max_streamed_width_mm": 2.0605739337042905e-13,
+      "refreshes": 0,
+      "tip_vs_trace_mm": 5.542364233510195e-06,
+      "width_mm": 2.0605739337042905e-13,
+      "jaw_center_mm": 1.7346558842822478e-13,
+      "trigger_origin_mm": 2.911161645680568e-12,
+      "trigger_rotation_matrix": 1.777744618181032e-14
+    },
+    "level_300": {
+      "frames": 3441,
+      "max_streamed_width_mm": 1.9895196601282805e-13,
+      "refreshes": 0,
+      "tip_vs_trace_mm": 6.381715590200507e-06,
+      "width_mm": 1.9895196601282805e-13,
+      "jaw_center_mm": 1.4281732235759946e-13,
+      "trigger_origin_mm": 2.944454853772119e-12,
+      "trigger_rotation_matrix": 1.7541523789077473e-14
+    },
+    "edge_314": {
+      "frames": 3441,
+      "max_streamed_width_mm": 1.9895196601282805e-13,
+      "refreshes": 0,
+      "tip_vs_trace_mm": 6.329508644964982e-06,
+      "width_mm": 1.9895196601282805e-13,
+      "jaw_center_mm": 1.8198773652309366e-13,
+      "trigger_origin_mm": 2.944454853772119e-12,
+      "trigger_rotation_matrix": 1.7541523789077473e-14
+    },
+    "cube_232": {
+      "frames": 3441,
+      "max_streamed_width_mm": 9.000000261494279e-06,
+      "refreshes": 4,
+      "tip_vs_trace_mm": 4.830482046172851e-06,
+      "width_mm": 3.268496584496461e-13,
+      "jaw_center_mm": 1.2224639458285405e-13,
+      "trigger_origin_mm": 3.199371909715701e-12,
+      "trigger_rotation_matrix": 1.3752887717544127e-14
+    },
+    "tilt_285": {
+      "frames": 3441,
+      "max_streamed_width_mm": 1.9184653865522705e-13,
+      "refreshes": 0,
+      "tip_vs_trace_mm": 5.59485015539153e-06,
+      "width_mm": 1.9184653865522705e-13,
+      "jaw_center_mm": 1.7408297026122455e-13,
+      "trigger_origin_mm": 2.839898631133863e-12,
+      "trigger_rotation_matrix": 1.7541523789077473e-14
+    },
+    "cube_292": {
+      "frames": 3441,
+      "max_streamed_width_mm": 9.000000247283424e-06,
+      "refreshes": 4,
+      "tip_vs_trace_mm": 6.179457314393515e-06,
+      "width_mm": 3.126388037344441e-13,
+      "jaw_center_mm": 1.8852829216231156e-13,
+      "trigger_origin_mm": 2.839898631133863e-12,
+      "trigger_rotation_matrix": 1.930920701109784e-14
+    },
+    "flat_160": {
+      "frames": 2761,
+      "max_streamed_width_mm": 1.7053025658242404e-13,
+      "refreshes": 0,
+      "tip_vs_trace_mm": 4.540112222167605e-06,
+      "width_mm": 1.7053025658242404e-13,
+      "jaw_center_mm": 1.450969325607484e-13,
+      "trigger_origin_mm": 2.6967580653445057e-12,
+      "trigger_rotation_matrix": 1.211530875622202e-14
+    }
+  },
+  "total_pose_pairs": 31690,
+  "interpretation": "Kinematic replay of ten 100-Hz traces (both arms). Streamed scene graph retains translations below 1e-8 m. For changes under this threshold we also re-evaluate from a different pose and report both errors. Wires and contact constraints omitted. Kinematic agreement does not imply dynamic feasibility or a hardware calibration."
+}

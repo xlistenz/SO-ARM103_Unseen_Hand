@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data:;connect-src 'none';base-uri 'none';form-action 'none'">
+<title>配合與驗收紀錄 · 不可視之手 UH02H</title>
+<style>
+*{box-sizing:border-box}
+:root{--text:#152d35;--mut:#517079;--green:#006b5c;--teal:#108276;--line:#d8e4e2;--orange:#a4461b;--bg:#f1f5f4;--white:#fff;color:var(--text);background:var(--bg);font:15px/1.65 system-ui,'Microsoft JhengHei','PingFang TC',sans-serif}
+body{margin:0}h1,h2,h3,p{margin:0}a{color:var(--green);text-decoration-thickness:1px;text-underline-offset:3px}
+button,.btn,input,select,textarea{font:inherit}button,.btn{border:1px solid var(--line);border-radius:9px;cursor:pointer;padding:8px 14px;margin:0;background:white;color:var(--text);font-weight:650;font-size:14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}button:hover,.btn:hover{border-color:#628e86;background:#eef8f5}button.primary{color:white;border-color:var(--green);background:var(--green)}button.primary:hover{background:#044c44}
+input,select,textarea{border:1px solid #b8ccca;border-radius:6px;background:#fbfdfd;padding:7px 10px;min-width:0;width:100%;color:var(--text);font-variant-numeric:tabular-nums}input::placeholder,textarea::placeholder{color:#74888c;font-size:.94em}input[type=number]{min-width:76px;font-family:Consolas,monospace}input[type=checkbox]{width:19px;height:19px;cursor:pointer;accent-color:var(--teal);margin:0 7px 0 0;flex-shrink:0}input:focus,button:focus-visible,select:focus,textarea:focus,a:focus-visible{outline:3px solid #82d5c2;outline-offset:2px}input:invalid{border-color:#bb4312;background:#fff4ec}textarea{resize:vertical}
+header{background:#112f36;color:#f1f7f5}.wrap{max-width:1220px;padding:0 26px;margin:auto}header .wrap{display:flex;gap:26px;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:24px}.eyebrow{letter-spacing:.16em;font-size:12px;color:#9be0cc;font-weight:670}h1{font-size:29px;line-height:1.48;margin:4px 0}header p{color:#c2dbd8;font-size:14px}header .actions{display:flex;flex-wrap:wrap;gap:8px}header .primary{background:#8ee3c9;color:#0c3635}header .primary:hover{background:#60c9b3}
+#status{color:#c2dbd8;text-align:right;font-size:13px;margin-top:7px}
+.bar{position:sticky;top:0;z-index:3;background:#fff;box-shadow:0 2px 8px #1c4c4b10;border-bottom:1px solid var(--line)}nav{display:flex;gap:6px;overflow-x:auto;padding:9px 0}nav button{white-space:nowrap;border-color:transparent;color:var(--mut)}nav button[aria-selected=true]{background:#def3ed;color:var(--green)}nav b{font-size:11px;letter-spacing:.05em;margin-right:6px}
+main{padding-top:22px!important;padding-bottom:50px!important}.card{border-radius:15px;border:1px solid var(--line);background:var(--white);padding:24px 26px;margin-bottom:18px;box-shadow:0 4px 12px #123f3803}h2{font-size:22px;letter-spacing:.02em;line-height:1.44}h3{font-size:17px;margin:21px 0 8px}p{color:var(--mut);margin:5px 0 0}p strong{color:var(--text)}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 20px}.metric{background:#fff;border:1px solid var(--line);padding:13px 18px;border-radius:13px;color:var(--mut);font-size:13px}.metric b{display:block;color:var(--green);font-size:23px;line-height:1.5;font-weight:650;letter-spacing:.02em;font-variant-numeric:tabular-nums}.metric.alert b{color:var(--orange)}
+section[hidden]{display:none}.tip,.warn{padding:12px 17px;color:#27584f;background:#edf7f4;font-size:14px;border-left:3px solid #69bba6;border-radius:0 8px 8px 0;margin-top:15px}.warn{background:#fff2e6;color:#834523;border-color:#e2975e}.tiny,small{font-size:13px;color:var(--mut);display:block;line-height:1.58}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px 20px;margin-top:16px}.grid.duo{grid-template-columns:repeat(2,minmax(0,1fr))}.grid label,.block{display:block;font-weight:600;font-size:14px}label input,label select,label textarea{margin-top:4px;font-weight:400;font-size:15px}.block{margin:12px 0}.scroll{overflow:auto;margin-top:16px}table{width:100%;border-spacing:0;border-collapse:separate;font-size:14px;text-align:left}th,td{padding:10px 11px;border-bottom:1px solid #e3eceb;vertical-align:middle}th{font-weight:650;white-space:nowrap;color:#406060;font-size:13px;background:#f0f6f5}th:first-child{border-top-left-radius:7px}th:last-child{border-top-right-radius:7px}td:first-child{font-weight:650}td select{min-width:120px}td input{max-width:145px}tr:hover td{background:#f8fbfa}code,.code,.num{font:600 14px/1.4 Consolas,monospace;color:#264d56;white-space:nowrap}.tag{display:inline-block;border-radius:6px;white-space:nowrap;background:#eff2f3;color:#526975;font-weight:600;font-size:13px;padding:3px 8px}.ok{color:#06624c;background:#e1f5e9}.bad{color:#9b4615;background:#fff1df}.ck{display:flex;align-items:flex-start;gap:4px;font-size:14px;border-bottom:1px solid #e8eeee;padding:10px 0;break-inside:avoid}.ck input{margin-top:2px}.foot{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:12px 0}.labels{background:#edf5f4;font-size:13px;margin-top:12px;padding:7px 12px;color:#47696a;border-radius:8px}.labels b{color:var(--green)}.wrap small{overflow-wrap:anywhere}#map .ck{font-size:13px;padding:8px 0}#map .ck code{min-width:66px;display:inline-block}#map .grid{margin-top:5px;gap:0 22px}.test{margin:18px 0 5px;border-top:1px solid var(--line);padding-top:17px}.test .head{display:flex;justify-content:space-between;align-items:center;gap:12px}.test .head h3{margin:0}.test .tries{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:7px;margin-top:10px}.tries select{padding:5px 4px;font-size:14px}.tries label{font-size:12px;color:var(--mut)}.test .grid{margin-top:10px}.light{font-size:13px;color:var(--mut)}.note{font-size:13px;color:#456b67}.inline{display:flex;gap:9px;flex-wrap:wrap}main .btn{font-size:13px}
+@media(max-width:880px){.wrap{padding:0 15px}header .wrap{display:block}.actions{margin-top:13px}#status{text-align:left}.card{padding:18px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cards{grid-template-columns:repeat(2,1fr)}.test .tries{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:540px){:root{font-size:14px}.grid,.grid.duo{grid-template-columns:1fr;gap:11px}.wrap{padding:0 10px}.card{padding:16px 13px}.cards{gap:8px}.metric{padding:10px 11px}.metric b{font-size:20px}h1{font-size:24px}h2{font-size:19px}header .wrap{padding:18px 13px}table{font-size:13px}td,th{padding:8px 7px}button,.btn{padding:7px 11px}.foot{flex-wrap:wrap}}
+.wt-n{font-variant-numeric:tabular-nums}.wt-n strong{color:#006455}.wt-n strong.risk{color:#a14116}.wt-n meter{display:block;margin-top:2px;width:100%;max-width:96px;height:9px}.wt-n .dim{color:var(--mut)}
+#weigh .labels{font-variant-numeric:tabular-nums}#weigh .lbl{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;margin-top:14px}
+#weigh .shape{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:12px 0 0;font-size:14px;font-weight:600}
+#weigh .shape select{width:310px;max-width:100%;margin:0}#weigh tr[hidden]{display:none!important}
+#weigh .lbl button{padding:6px 12px}#weigh .lbl span{display:flex;flex-wrap:wrap;gap:8px}
+@page{size:A4 landscape;margin:11mm}
+@media print{body,:root{background:white;font-size:10pt;color:#000}.wrap{max-width:none;padding:0}header,.bar,.foot,#buttons,#more,.cards{display:none}section[hidden]{display:block}section{break-before:page}section:first-of-type{break-before:auto}main{padding-top:0!important}.card{box-shadow:none;border:none;padding:0;margin:0 0 5mm}.test,tr,label,.warn,.tip{break-inside:avoid}table{font-size:9pt}th,td{padding:4px 6px}input,select,textarea,label input,label select{padding:3px 6px;font-size:10pt!important}h2,h3{break-after:avoid}.grid{gap:5px 12px}.scroll{overflow:visible}input[type=number]{min-width:40px}.ck{padding:4px 0}.tag{font-size:9pt}.test .tries{grid-template-columns:repeat(10,1fr)}.btn{display:none}}
+@media screen and (max-width:710px){
+ .scroll table,.scroll tbody,.scroll tr,.scroll td{display:block;width:100%}
+ .scroll thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+ .scroll tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:9px 0 13px;border-bottom:1px solid var(--line);gap:7px 12px}
+ .scroll td{padding:0;border:0;min-width:0}.scroll td::before{content:attr(data-label);display:block;font-size:12px;color:var(--mut);font-weight:500}
+ .scroll td:first-child,#sec0 td:nth-child(2),#sec2 .scroll:nth-of-type(4) td:nth-child(2){grid-column:1/-1}
+ .scroll td:first-child{background:#ebf5f2;color:#155955;border-radius:4px;padding:5px 8px}
+ .scroll td:first-child::before,#sec0 td:nth-child(2)::before{display:none}
+ .scroll td select,.scroll td input{min-width:0;width:100%;max-width:100%}
+ .scroll{overflow:visible}
+}
+@media print{
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:8px}
+ .grid.duo{grid-template-columns:repeat(2,minmax(0,1fr))}
+ h2{font-size:16pt}h3{font-size:12pt;margin-top:12px;margin-bottom:4px}
+ .grid label,.block,.ck,#map .ck{font-size:9.2pt}
+ p,.warn,.tip,.labels{margin-top:7px;font-size:9.5pt}.tip,.warn{padding:7px 12px}
+ .scroll{margin-top:10px}.test{margin-top:10px;padding-top:9px}
+ #map .ck{padding:4px 0}#map .ck code{min-width:49px}
+ #sec3>.card:nth-child(2){break-before:page}#sec5 .tip{display:none}
+ #sec1 .scroll+.tip{break-before:page}#sec2 .grid+.scroll{break-before:page}
+ #sec0 tr,#sec1 tr,#sec2 tr{break-inside:avoid}
+ #weigh{break-before:page}#weigh .lbl,#weigh meter{display:none}#weigh .grid{gap:4px 12px}
+ #weigh .card{margin-bottom:0}#weigh .scroll{margin-top:6px}#weigh .labels{margin-top:5px;padding:3px 6px}
+ #weigh .shape,#weigh .grid{margin-top:4px}#weigh .shape{font-size:9pt}#weigh .shape select{width:249px}
+ #weigh h2{font-size:14pt}#weigh .tip,#weigh .warn{padding:4px 8px;font-size:8.6pt}
+ #weigh td,#weigh th{padding:1.8px 6px;font-size:8.3pt}#weigh p{font-size:9pt}#weigh .grid label{font-size:8.8pt}
+}
+.pguide{display:grid;grid-template-columns:32% 1fr;gap:22px;align-items:center}.pguide img{display:block;width:100%;max-height:225px;object-fit:contain;border-radius:10px}.pguide p{margin:10px 0}
+@media(max-width:740px){.pguide{grid-template-columns:1fr;gap:2px}}
+@media print{#proof{break-before:page}.pguide{grid-template-columns:32% 1fr;gap:12px}.pguide img{max-height:135px}}
+#pinCompare .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#pinCompare .pinResults{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:17px}
+.pinCard{position:relative;min-width:0;padding:17px;border:1px solid #d6e1e6;border-radius:12px;line-height:1.52}
+.pinCard h3{margin:0;color:#263f50;font-size:17px}
+.pinCard .pinN{font-size:12px;color:#566977;float:right;font-weight:500;margin-top:3px}
+.pinCard .ratio{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;line-height:1.3;margin:9px 0 4px}
+.pinCard .ratio b{font-size:25px;color:#195b5b;font-variant-numeric:tabular-nums}
+.pinCard small{font-size:13px;line-height:1.55;color:#526a76;display:block}
+.pinCard .ratio strong{font-size:13px;font-weight:600;color:#356b62}
+.pinCard.critical{background:#fff9f6;border-color:#eed9cb}
+.pinCard.critical .ratio b,.pinCard.critical .ratio strong{color:#a13b12}
+.pinCard.focused{border-top:3px solid #317f7a;padding-top:15px}
+.pinCard .loadSplit{display:flex;gap:5px;margin:9px 0 7px}
+.loadSplit div{width:25%;color:#536b78;font-size:11.8px;text-align:center}
+.loadSplit span{display:block;height:10px;background:#e5ecee;border-radius:2px;overflow:hidden;margin:2px 0}
+.loadSplit i{height:100%;background:#1a7180;display:block}
+.loadSplit b{font-size:13px;font-variant-numeric:tabular-nums;color:#073d52}
+#pinCompare .subheading{color:#284455;font-size:14px;margin:12px 0 0}
+#pinCompare .changes{font-weight:600;font-size:14px;color:#305766}
+@media(max-width:870px){#pinCompare .pinResults{grid-template-columns:1fr}.pinCard .loadSplit{max-width:405px}}
+@media(max-width:750px){#pinCompare .grid{grid-template-columns:1fr}}
+@media print{#pinCompare{break-before:page}#pinCompare .pinResults{display:block}.pinCard{padding:7px 12px!important;break-inside:avoid;margin-bottom:7px}.pinCard .ratio{margin:4px 0}.pinCard .ratio b{font-size:17px}.pinCard .loadSplit{margin:3px auto}.loadSplit div{flex:1;display:flex;gap:6px;align-items:center}.loadSplit span{flex:1;height:7px}#pinCompare .grid select{font-size:9pt}}
+@media print{
+ #sec1 .tip,#sec1 .warn,#sec1 .labels{padding:4px 8px;margin-top:4px;line-height:1.23}
+ #sec1 .ck{padding:2px 0} #sec1 .block{margin:5px 0}
+ #sec1 h3{margin:6px 0 2px} #sec1 .grid{margin-top:5px}
+ #pinCompare .pinResults{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+ #pinCompare .pinCard{padding:12px!important;print-color-adjust:exact}
+ #pinCompare .loadSplit{margin:8px 0}#pinCompare .loadSplit div{display:block}
+ #pinCompare .pinCard .ratio b{font-size:18pt}
+ #sec2 #proof .grid+.scroll{break-before:auto}
+ #proof .card{margin:0} #proof .scroll th,#proof .scroll td{padding:3px 6px}
+ #proof p{margin:4px 0} #proof .block{margin:6px 0} #proof .labels,#proof .warn{margin-top:5px;padding:4px 8px}
+ #map h3:nth-of-type(5),#sec3>.card:nth-child(3){break-before:page}
+ #sec3>.card:nth-child(3) .block{margin:5px 0}
+ #sec3>.card:nth-child(3) td{padding:3px 6px}
+ #sec1 .ck, #map .ck,#sec3 .ck{break-inside:avoid}
+}
+</style>
+<header><div class="wrap"><div><div class="eyebrow">UNSEEN HAND　/　UH 01　·　PETG</div><h1>配合與驗收紀錄</h1><p>主動臂 L ＋ 從動臂 F　｜　離線使用，所有實測欄位從空白開始</p></div>
+<div><div class="actions"><button id="load">匯入紀錄</button><input hidden id="pick" type="file" accept=".json,application/json"><button id="print">列印全表</button><button class="primary" id="save">下載紀錄 ↓</button></div><div id="status" role="status">離開前請下載 JSON 保留紀錄</div></div></div></header>
+<div class="bar"><div class="wrap"><nav id="nav" aria-label="檢查階段"></nav></div></div>
+<main class="wrap"><div id="cards" class="cards"></div><div id="panels"></div>
+<div class="foot"><button id="prev">← 上一步</button><small id="idfoot"></small><button class="primary" id="next">下一步 →</button></div></main>
+<script>
+'use strict'
+const data=/*DATA*/{},D=document,$=id=>D.getElementById(id)
+let page=0,changed=false,extra=0
+const titles=['硬體清點','線材與端子','配合試片','列印與組裝','取放試驗','溫升與追蹤']
+const tag=(s,c='')=>'<span class="tag '+c+'">'+s+'</span>'
+const metric=(l,v,r=false)=>'<div class="metric '+(r?'alert':'')+'">'+l+'<b>'+v+'</b></div>'
+const inp=(id,ph='',num=false,step='any',min='0')=>'<input data-k="'+id+'" id="'+id+'" aria-label="'+id+'" type="'+(num?'number':'text')+'" '+(num?'step="'+step+'" min="'+min+'"':'maxlength="180"')+' placeholder="'+ph+'">'
+const drop=(id,opts)=>'<select data-k="'+id+'" id="'+id+'" aria-label="'+id+'"><option value="">待確認</option>'+opts.map(z=>'<option>'+z+'</option>').join('')+'</select>'
+const yn=id=>drop(id,['通過','異常','未執行'])
+const tick=(id,name)=>'<label class="ck"><input type="checkbox" id="'+id+'" data-k="'+id+'"><span>'+name+'</span></label>'
+const grid=(items,duo=false)=>'<div class="grid'+(duo?' duo':'')+'">'+items.map(([label,i])=>'<label>'+label+i+'</label>').join('')+'</div>'
+const txt=(id,lab,ph='')=>'<label class="block">'+lab+'<textarea rows="3" id="'+id+'" data-k="'+id+'" maxlength="6000" placeholder="'+ph+'"></textarea></label>'
+const table=(hdr,rows)=>'<div class="scroll"><table><thead><tr>'+hdr.map(k=>'<th scope="col">'+k+'</th>').join('')+'</tr></thead><tbody>'+rows.map(z=>'<tr>'+z.map(t=>'<td>'+t+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+const card=(title,intro,body)=>'<div class="card"><h2>'+title+'</h2><p>'+intro+'</p>'+body+'</div>'
+const warn=v=>'<div class="warn">'+v+'</div>',tip=v=>'<div class="tip">'+v+'</div>'
+const summary=id=>'<div class="labels" id="'+id+'"></div>'
+const swapModes=['僅五段馬達間可互換','六段均可互換','不可互換']
+function rankLeads(rows,lengths,lockFirst){
+ const keys=rows.map((_,i)=>i)
+ function score(order){
+  let min=Infinity,low=0,under=0,moves=0,worst=0
+  for(let i=0;i<rows.length;i++){
+   let n=lengths[order[i]],delta=n-rows[i][9]
+   if(n<rows[i][8])low++
+   if(delta<0)under++
+   min=Math.min(min,delta)
+   worst=Math.max(worst,rows[i][8]-n)
+   if(order[i]!==i)moves++
+  }
+  return [low,Math.round(worst*1e5),under,Math.round(Math.max(0,-min)*1e5),moves,Math.round(-min*1e5)]
+ }
+ let ref=score(keys),best=ref,order=keys,num=0
+ function visit(seq,free){
+  if(free.length){
+   for(let k of free)visit(seq.concat(k),free.filter(i=>i!==k))
+   return
+  }
+  num++
+  let cand=score(seq)
+  for(let i=0;i<cand.length;i++){
+   if(cand[i]<best[i]){order=seq;best=cand;break}
+   if(cand[i]>best[i])break
+  }
+ }
+ if(lockFirst)visit([0],keys.slice(1))
+ else visit([],keys)
+ return {ref,best,order,num}
+}
+function assignLeads(arm){
+ const area=$('swapResult_'+arm),mode=swapModes.indexOf(val('swap_'+arm)),arr=data.leads.filter(r=>r[0][0]===arm)
+ const len=arr.map(r=>nn('len_'+r[0])),dia=arr.map(r=>nn('od_'+r[0]))
+ let invalid=arr.filter((r,i)=>!(len[i]>0&&dia[i]>0))
+ const tell=t=>area.textContent=(arm==='L'?'主動臂 L　':'從動臂 F　')+t
+ if(mode<0||mode===2)return tell(mode===2?'保留原線號，逐段核對。':'先核對可互換範圍。')
+ if(invalid.length)return tell('尚有 '+invalid.length+' 段需填正值線長和外徑。')
+ if(dia.some(d=>d>3.2))return tell('線徑超出模型，請先核對線槽與扣蓋。')
+ if([['plugw',9.6],['plugd',5.7],['busr',6.5]].some(([key,mx])=>nn(key)!==null&&(!(nn(key)>0)||nn(key)>mx)))return tell('接頭或彎曲條件超出模型，先核對實物與路徑。')
+ let {ref,best,order,num}=rankLeads(arr,len,mode===0)
+ let start='比較 '+num+' 種排法。'
+ if(best[0])return tell(start+'至少 '+best[0]+' 段短於弦長下限，換位不能解決，請停下重查。')
+ if(best[2])return tell(start+'至少 '+best[2]+' 段未達分段縮短情境，僅靠換位無法滿足，請重查路徑。')
+ if(!best[4])return tell(start+'保留原位置即可達分段縮短情境。仍須檢查全行程。')
+ const changes=[]
+ for(let i=0;i<order.length;i++)if(order[i]!==i){
+  const j=order[i]
+  changes.push('原 '+arr[j][0]+'（'+len[j]+' mm）移至 '+arr[i][0])
+ }
+ tell(start+'未達分段縮短情境的線段由 '+ref[2]+' 降至 0。可先試排　'+changes.join('，')+'。排線後逐軸手查，不能據此直接通電。')
+}
+const stages=[]
+stages.push(card('01　清點兩臂所需的全部硬體','實際可用欄只計正常且相容的零件。若沿用舊臂，要把已裝在臂上的舵盤和中心螺絲計入一次。表中「—」表示商品頁未細列數量。',
+ grid([['紀錄名稱',inp('name','例如 首批 PETG')],['量測日期',inp('date','YYYY-MM-DD')],['材料與批次',inp('filament','品牌、顏色、批號')]])+
+ warn('斷電清點。Seeed Pro 指南為主臂 5 V、從臂 12 V。主臂使用 7.4 V 級馬達，其中 C001 公開規格為 6 至 7.4 V。請按實物向套件供應方核實版本與供電相容性，切勿自行改壓或混用。')+
+ table(['代碼','品項與安裝位置','主臂','從臂','需求','標示','實際可用','差額'],data.bom.map(([k,n,l,f,who,s,q,info])=>['<code>'+k+'</code>',n+'<small>'+who+' · '+info+'</small>',l,f,'<strong>'+(l+f)+'</strong>',q??'—',inp('b_'+k,'顆／件',true,1),'<span id="balance_'+k+'"></span>']))+
+ tip('光軸與軸承是使用者指定的四件五金。其餘均來自同一套 Pro Kit。列印件另計。套件舊列印件、未安裝的相機和預留路徑都不算新增五金。')+
+ txt('kitnotes','實物與商品頁、規格書差異','控制板版本、舵盤和螺絲頭型、舊零件可否重用等')))
+stages.push(card('02　量出每段線的可用長度','單位 mm，從插頭出線口量到另一端出線口，接頭外殼不計。A 為前段自由彎，B 為後段自由彎。直槽欄包括兩端過渡，F56 另留尾段 2.7。先排好線，再扣蓋。',
+ table(['段','線蓋','A','直槽','B','弦長下限','模型','實測軟線','外徑','判讀'],data.leads.map(([k,who,cover,ref,a,s,b,end,chord,r])=>[who,cover,a.toFixed(1),s.toFixed(1),b.toFixed(1),chord.toFixed(2),ref,inp('len_'+k,'mm',true),inp('od_'+k,'mm',true),'<span id="line_'+k+'"></span>']))+
+ tip('弦長下限只按相同導槽與姿態計算，沒有計入彎曲半徑和避障。低於它需要重排。比 150 mm 長的多餘線圈也要重查。軟線直徑與彎曲要求需以實物為準。')+
+ '<h3>線材長度不同時，可以怎麼分配</h3>'+tip('只在同一臂內試排。先確認可互換線的公母端、接腳順序、極性、線規、額定值、護套與出線方向都相同。表中原位置也是暫用線號。建議不改動量測欄，請先記下方案，再斷電檢查。')+
+ grid([['主動臂 L　實物核對結果',drop('swap_L',swapModes)],['從動臂 F　實物核對結果',drop('swap_F',swapModes)]],true)+
+ summary('swapResult_L')+summary('swapResult_F')+
+ '<small>先排除低於弦長的組合，再檢查各段縮短模型，最後優先少移線。縮短情境只作比較。偏離 150 mm 的線須重新查活動彎與餘長，請勿裁線或繞緊接頭。</small>'+
+ grid([['最大的伺服插頭寬度',inp('plugw','階梯外形最寬 9.6',true)],['最大突出長度',inp('plugd','模型約 5.7',true)],['線束要求最小彎曲半徑',inp('busr','查線材資料',true)],['相機預留用的等效線徑',inp('camd','模型 4.0',true)],['相機線最小彎曲半徑',inp('camr','查線材資料',true)],['腕端接頭長 × 寬 × 厚',inp('camplug','模型 16 × 8 × 12')]])+summary('cableNotes')+
+ warn('先接 J5 的兩條線，再把腕座滑上 J4。所有固定槽皆由側面放線。不要把大插頭硬穿進線槽，活動端保留可滑動餘量。')+
+ ['接頭極性與順序、兩端護套均已核對','從臂相機線獨立，F13 自由滑移，沒有越過齒輪或齒條','拆裝線蓋 10 次後無裂紋、無鬆動，並完成側向換線','全程托住手臂，斷電逐軸確認不拉扯、夾線、碰桌'].map((t,i)=>tick('wire'+i,t)).join('')+txt('wiring_notes','最緊的姿勢與調整記錄','寫下各段端點、接頭型號、換線情況與剩餘餘量')))
+
+const selects=[
+ ['rod','Q01–04　雙光軸滑座','雙軸同穿最順、側向晃動最小的孔徑',['6.0','6.1','6.2','6.3','均不合'],['VA · 換一對 F62','VB · 換一對 F62','主檔 F62','VC · 換一對 F62','停下重校']],
+ ['lip','Q05　光軸扣座','卡入無白化，兩端定位且軸未偏移',['通過','過緊','鬆動'],['主檔 F60','重校後重印試片','重校後重印試片']],
+ ['pilot','Q06、Q07、Q10　內圈柱','內圈定位，外圈轉動，兩件同徑',['5.70','5.80','5.90','均不合'],['VG1 ＋ VG2','主檔 F60 ＋ F65','VH1 ＋ VH2','重校後重印試片']],
+ ['thread','Q07　M3、PA2 與螺絲頭','中列預孔 2.66、1.68，通孔 3.32，沉孔 6.20',['中列合用','僅其他列合用','均不合'],['主檔預孔','調整孔參數再切片','停下重校']],
+ ['peg','Q08　四柱驅動','實測四柱皆入座、底面貼平且不晃動',['2.25 合用','2.25 過緊','2.25 過鬆','其他問題'],['主檔 F61','核對孔圓後試 VE 2.10','確認四孔同心後試 VF 2.35','檢查孔圓與軸心']],
+ ['mesh','Q08、Q09　齒輪與短齒條','以導向限制檢查順暢度和回差',['通過','過緊','過鬆'],['主檔 F63','先排除齒形和毛邊，僅背托過緊才試 VD','校正流量與齒形']],
+ ['lock','Q11、Q15、Q16　止退','由後向前單側裝入，可定位、不可自由滑落',['通過','過緊','過鬆'],['主檔 F64','排除毛刺再試','重校後重印試片']],
+ ['hood','Q12、Q13　藏線蓋','扣合 10 次，仍能徒手拆裝且不鬆脫',['通過','過緊','過鬆'],['主檔','VJ · 短蓋試扣 0.16，通過才用 J 系列延伸蓋','VI · 短蓋試扣 0.31，先重校標準蓋']],
+ ['bend','Q14　線徑與彎曲樣板','R7、R15 僅供比較，另查原線材的最小彎曲半徑',['通過','不合'],['保留手動巡檢','重排活動彎']]]
+const dims=[1,2].map(i=>['第 '+i+' 組',inp('bar_d'+i,'6',true),inp('bar_l'+i,'125',true),inp('bearing_d'+i,'10',true),inp('bearing_h'+i,'3',true),inp('flange_d'+i,'11.2 假設',true),inp('flange_h'+i,'0.6 假設',true),yn('turn'+i)])
+stages.push(card('03　先試配，後印正式件','先印主專案的 00A、00B、00C。試片冷卻後量測，所有尺寸用 mm。凸緣尺寸採參考假設，內徑 6、外徑 10、總寬 3 依使用者指定。'+
+' 若有偏差，先核對干涉和外圈轉動，再決定能否沿用主檔。',
+ table(['組別','光軸外徑','光軸全長','軸承外徑','軸承寬','法蘭外徑','法蘭厚','外圈轉動'],dims)+summary('flangeStatus')+
+ grid([['流量比',inp('flow','預設 0.95',true)],['動態流量 K 值',inp('flowK','依線材實測',true)],['可用最大流量 mm³/s',inp('vmax','本案上限 10',true)],['頭部直徑 × 厚 mm',inp('head','M3、PA2 分別記錄')],['驅動盤到背盤的外距 mm',inp('fork','模型 36.4',true)],['馬達兩安裝面間距 mm',inp('bracket','模型 31.8',true)]])+
+ table(['試片與位置','檢查方法','實物結果','建議複核'],selects.map(([k,l,t,opts])=>[l,t,drop(k,opts),'<span id="rec_'+k+'"></span>']))+
+ warn('所有 V 代碼都在 Fit Options 替換專案。選定一種尺寸再重驗，勿將不同孔徑、軸承柱或齒隙混裝。若需要更改螺絲預孔，不能只換柱徑。')+
+ txt('notesQ','試片結果與替換紀錄','註明版本、盤、孔位、量測方法、是否有裂紋或毛邊')))
+const pmap={'3':'01　主臂','4':'02　從臂','5':'03L　主臂底座','6':'03F　從臂底座','7':'04　夾爪','8':'05　傳動','9':'06L　主臂線蓋','10':'06F　從臂線蓋'}
+const iso=['舵盤、軸承、螺絲、線材、控制板與電源已核對，沒有套件外五金','桌板及夾口均能可靠定位，兩臂與桌緣、接頭、線路及工作物相容','每一顆螺絲均依 Fasteners 表核對，未穿到馬達或夾住軸承','握把先鎖 L50 再裝 L51、M6 和 L60，扳機無卡點','T74 讓位後兩條齒條都已向外就位，F64 齊平，兩光軸未竄動','開度全程順暢，兩面平行，兩個外圈能轉，齒輪四柱皆入座','取下 T74、T82，移去試片、工具與支撐，線蓋已扣緊','控制板極性、各電源、ID 與角度方向已獨立複查，未沿用未驗的新舊零點','已安排斷電與停機方式，清空掃掠、落物及夾點區域，測試物低位支承']
+stages.push(card('04　正式件逐件對表','請勾選已完成去支撐、尺寸核對和外觀檢查的零件。使用替換件時勾原位置，並在上一頁註記實際版本。淨件估重不含支撐。'+
+' 主專案有 56 個正式安裝位置。',summary('pcount')+'<div id="map">'+Object.entries(pmap).map(([i,l])=>'<h3>'+l+'</h3><div class="grid">'+data.parts.filter(p=>p[1]==i).map(([s,idx,g])=>tick('p_'+s.split(' ')[0],'<code>'+s.split(' ')[0]+'</code>'+s.split(' - ').slice(1).join(' ')+' · '+Number(g).toFixed(2)+' g')).join('')+'</div>').join('')+'</div>')+
+ card('組裝後檢查','如有卡住、白化、鬆動或線材受力，保留記錄並停止，先排除原因。',iso.map((s,i)=>tick('asm'+i,s)).join('')+
+ grid([['實測夾爪最小／最大開口 mm',inp('open','記錄兩端餘量')],['夾面前後距離差 mm',inp('parallel','至少量兩個高度',true)],['往返同角開口差 mm',inp('backlash','同姿勢量測',true)],['扳機實際角度範圍',inp('trigger','兩端先留餘量')],['回差與示教阻力',inp('feel','記錄測點與單位')],['最緊關節與姿勢',inp('posture','J1–J6 角或照片編號')]])+txt('notesA','裝配與校正','舵盤零點、夾爪相位、實測扳機映射、調整與責任人')))
+const ticks=k=>inp(k,'0 到 4095',true,1).replace('type="number"','type="number" max="4095"')
+stages[3]+=card('04B　扳機與開口的量測換算','離線比對單圈位置讀值。先記下 L6 對應夾爪小、中、大開口的三個刻度。F6 分五點做開、合兩次量測，在相同開口下分別記下兩個方向的讀值。可縮小測試範圍。',
+ warn('先拆量規，確認零位、齒相及單圈餘量。輸入已量得的值，不能用試算結果直接驅動。若讀值跨過 0 或 4095，先重設中位及行程再量。')+
+ grid([['L6 小開口讀值',ticks('cal_l0')],['L6 中間讀值',ticks('cal_l1')],['L6 大開口讀值',ticks('cal_l2')]])+
+ table(['位置','實測開口 mm','F6 逐漸張開','F6 逐漸閉合','方向差折算 mm'],[2,22,42,62,82].map((w,i)=>['點 '+(i+1),inp('cal_w'+i,'例 '+w,true),ticks('cal_o'+i),ticks('cal_c'+i),'<span id="cal_d'+i+'">待量</span>']))+
+ grid([['要比對的 L6 讀值',ticks('cal_probe')],['L6 來回抖動範圍，刻度',inp('cal_jitter','可留空',true,1)],['實測承重及夾力限制',inp('cal_force','測法、數值、失效情形')]])+
+ '<div class="tip" role="status" id="cal_guide"></div>'+
+ txt('cal_notes','記錄實物限制','兩端餘量、鬆動量、開合方向、軟限位與停止條件。上述數值只供比對，未寫入電機。'))
+function calCheck(){
+ const guide=$('cal_guide'),list=(k,n)=>Array.from({length:n},(_,i)=>nn('cal_'+k+i))
+ const l=list('l',3),w=list('w',5),o=list('o',5),c=list('c',5),pr=nn('cal_probe'),j=nn('cal_jitter')
+ const pitch=2*18*2.512/4096
+ const complete=a=>a.every(v=>v!==null&&Number.isFinite(v))
+ const sign=a=>Math.sign(a.at(-1)-a[0])
+ const mono=a=>a.slice(1).every((v,i)=>(v-a[i])*sign(a)>0)
+ const bad=a=>a.some(v=>v!==null&&(!Number.isInteger(v)||v<0||v>4095))
+ const line=s=>{guide.textContent=s}
+ for(let i=0;i<5;i++)$('cal_d'+i).textContent=complete([o[i],c[i]])&&!bad([o[i],c[i]])?(Math.abs(o[i]-c[i])*pitch).toFixed(2):'待量'
+ if(bad([...l,...o,...c,pr,j]))return line('輸入 0 到 4095 的整數讀值。')
+ if(w.some(v=>v!==null&&(v<2||v>82)))return line('比對範圍限於 2 到 82 mm，請核對安全端點。')
+ if(!complete([...l,...w,...o,...c]))return line('待填三個扳機讀值及五組開口。刻度差按 18 齒、2.512 mm 節距和 4096 刻度換算，每刻約 0.0221 mm。')
+ if(![l,w,o,c].every(mono)||sign(w)<0||sign(o)!==sign(c))return line('讀值未保持單調或開合方向不符。請檢查順序、零位、跳齒或是否跨圈。')
+ const slope=(t,i)=>Math.abs((t[i+1]-t[i])*pitch/(w[i+1]-w[i]))
+ if([o,c].some(t=>t.slice(1).some((_,i)=>Math.abs(slope(t,i)-1)>.15)))return line('局部節距換算偏差超過 15%。請檢查齒相、單圈位置、量測或輸入。這是異常篩查門檻。')
+ const margin=Math.min(...[...o,...c].map(v=>Math.min(v,4095-v)))
+ const dif=Math.max(...o.map((v,i)=>Math.abs(v-c[i])))*pitch
+ const lift=(a,b,x)=>{
+  const j=a.findIndex((v,i)=>i>0&&(v-x)*sign(a)>=0)
+  if(j<1)throw Error('out of range')
+  return b[j-1]+(b[j]-b[j-1])*(x-a[j-1])/(a[j]-a[j-1])
+ }
+ let s='F6 離單圈邊界最近 '+margin+' 刻度，約 '+(margin*360/4096).toFixed(1)+'°。最大方向差折算 '+dif.toFixed(2)+' mm。'
+ if(margin<146)return line(s+' 單圈餘量低於本案 12.8° 設計值，請重新核對行程。')
+ if(pr===null)return line(s+' 輸入 L6 實測讀值以比對兩條曲線。')
+ if(pr<Math.min(...l)||pr>Math.max(...l))return line(s+' L6 超出量測範圍，停止外推。')
+ const u=lift(l,[w[0],w[2],w[4]],pr)
+ s+=' L6 = '+pr+' 對應 '+u.toFixed(2)+' mm，F6 張開曲線約 '+Math.round(lift(w,o,u))+'，閉合曲線約 '+Math.round(lift(w,c,u))+'。'
+ if(j!==null)s+=' 輸入抖動對開口影響最多約 '+(j*Math.max(Math.abs((w[2]-w[0])/(l[1]-l[0])),Math.abs((w[4]-w[2])/(l[2]-l[1])))).toFixed(2)+' mm。'
+ line(s+' 這是量測內插，請另行驗證夾力、死區及端點。')
+}
+function series(i){
+ let sel=Array.from({length:10},(_,j)=>'<label>第 '+(j+1)+' 回'+drop('try_'+i+'_'+j,['成功','夾空','滑落','放錯','跳齒','鬆動','中止']).replace('待確認','—')+'</label>').join('')
+ return '<div class="test" id="testgroup'+i+'"><div class="head"><h3>第 '+(i+1)+' 組</h3><span id="grade'+i+'"></span></div>'+grid([['物件與方向',inp('obj'+i,'範例 紙盒／垂直')],['淨重 g',inp('mass'+i,i===0?'先 50':'再 100',true)],['物體中心半徑 mm',inp('range'+i,'自底座 J1 量起',true)],['物件寬 × 深 × 高 mm',inp('size'+i,'不含夾爪')],['高度、速度與保持時間',inp('speed'+i,'mm、mm/s、s')],['指尖半徑 mm',inp('tcp'+i,'與物件中心分列',true)]])+'<div class="tries">'+sel+'</div>'+grid([['是否全程無滑移、跳齒、鬆動及異常',yn('stable'+i)],['失敗模式與調整',inp('trynotes'+i,'試驗編號、滑移距離或觀察')]],true)+'</div>'
+}
+stages.push(card('05　空載與淨載試驗','本頁只記錄，沒有馬達控制功能。搭建完成且安全條件經確認後，才做實機試驗。先用低位近距離。正面抓取、側向抓取和不同物體各自記錄。',
+ warn('不要在手上方或有人進入掃掠區時試載。從空載、50 g 再到 100 g。若異音、打滑、發熱、夾線、裂紋或斷訊，立即停機並安全卸載。')+
+ grid([['低速空載完成回數',inp('cycles','100',true,1)],['空載全程正常',yn('empty')],['示教映射與急停確認',yn('halt')]])+summary('cycleState')+
+ tip('每組完整記 10 回。只有淨重 ≥100 g、十次連續成功且無異常的該組姿態符合第一輪取放門檻。這項記錄不代表其他姿勢、長時間或整機通過。')+
+ '<div id="sets">'+series(0)+series(1)+'</div><div class="foot"><button id="more">＋ 新增一組姿勢</button></div>'))
+stages.push(card('06　保持、復位與溫升','測試期間只在已核對的範圍內工作。每個時間點有異常就中止，請勿為填完表格繼續負載。卸載後記錄是否能復位。',
+ grid([['試驗組別與姿勢',inp('thermalID','對應上一頁')],['室溫 °C',inp('room','',true,'any','-40')],['實際電源與額定輸出',inp('supply','標示 V、A')]])+
+ table(['時間','尖端偏移 mm','總電流 A','末端電壓 V','J2 溫度 °C','J6 溫度 °C','備註'],['0 秒','10 秒','60 秒','卸載後'].map((v,i)=>[v,...['def','amp','volt','t2','t6'].map(k=>inp(k+i,'',true,'any',k==='def'||k.startsWith('t')?'-999':'0')),inp('not'+i)]))+
+ grid([['卸載後復位',yn('return')],['零件無白化、滑牙、永久變形',yn('white')],['供電、線束與接頭狀態',yn('reset')]])+
+ txt('after','後續追蹤','一小時／次日再量，記錄更換零件、列印批次與未解風險')+
+ tip('按「下載紀錄」存成 JSON。可用同版表格從檔案繼續。列印全表會包含所有階段。檔案只留在本機，表格不會連線、不會改寫 3MF。')))
+
+const sw=data.scale, routeLabels=['越障 160','越障 180','越障 190','側取 300','仰腕 300','平移 314','方塊 232','斜取 285 †','方塊 292 †','空桌 160']
+const groups=['從動臂 36 件 PETG 淨重','每顆 F 馬達均重含舵盤','每條 F 匯流排線均重','兩根光軸總重','兩顆軸承總重','F 側 75 顆螺絲總重','未來腕部相機含座','相機隨臂線段總重','試算物件淨重']
+const wtSelect=(k,arr,def)=>'<select id="wt_'+k+'" data-k="wt_'+k+'"><option value="">預設 '+def+'</option>'+arr.map(x=>'<option value="'+x+'">'+x+'</option>').join('')+'</select>'
+const wtKeys=Object.keys(sw.scenarios)
+const wtCell=(i,j)=>'<span class="wt-n" id="wtres_'+i+'_'+j+'">—</span>'
+stages[4]+='<div id="weigh">'+card('05 B　用實際重量重算取放負荷','重量用 g。空白沿用灰字模型值，換物件時請核對淨重。去除支撐與裙邊再秤，同類零件依原比例縮放。線重含接頭。試算不影響實測成績。',
+ '<div class="lbl"><span><button id="wtBase">清空試算欄</button><button id="wtCam">帶入相機 30 g 和線 15 g</button></span><span><a href="UnseenHand.html" target="_blank" rel="noopener" class="btn">對照示範動作</a></span></div>'+
+ '<label class="shape">物件與路徑<select id="wt_shape" data-k="wt_shape"><option value="">標準方件與方盒　／　十條路徑</option><option value="B1">B1　單槽輕塊　／　桌面四條路徑</option><option value="B2">B2　雙槽重塊　／　桌面四條路徑</option></select><span class="light" id="wtHint"></span></label>'+
+ grid(sw.keys.map((k,i)=>[groups[i],inp('wt_'+k,'預設 '+Number(sw.nominal[i].toFixed(3)),true)]).concat([
+ ['物件與指面摩擦係數 μ',wtSelect('face',[0.2,0.3,0.4,0.45,0.5,0.6],0.45)],
+ ['滑座等效摩擦係數 μ',wtSelect('rail',[0.08,0.12,0.18,0.25],0.12)],
+ ['夾持重心偏差 X／Y／Z（mm）',wtSelect('cg',['0/0/0','5/0/0','0/3/0','0/0/3','5/3/3'],'0/0/0')]]))+
+ '<div class="labels" id="wtState" aria-live="polite"></div>'+
+ table(['動作 · 指尖 mm','最高負荷軸','峰值 N·m','額定占比','每指所需 N','F6 估計 N·m','四柱／兩柱','單柱／齒根'],wtKeys.map((k,i)=>[routeLabels[i],...Array.from({length:7},(_,j)=>wtCell(i,j))]))+
+ tip('J1–J5 以 100 Hz 比較靜態與動態，取較大值，再加 10%、0.040 N·m 和載物時偏心 15 mm 預留。額定參考 0.9807 N·m。空桌 160 須清空桌面，持物轉移時僅抬高 12 mm。')+
+ warn('末兩欄為 F61 局部應力餘量倍數。低於 1 代表超過模型限值。摩擦係數及實際分力仍待量測，四柱未必均分。夾持偏差只改變接觸計算。結果不涵蓋實物滑移、碰撞或溫升，也不能作為馬達指令。'))+'</div>'
+function weigh(){
+ const shape=val('wt_shape'),block=sw.blocks[shape],model=block||sw
+ const active=Object.keys(model.scenarios),n=active.length
+ const initial=block?block.g:sw.nominal[8]
+ $('wt_load').placeholder='預設 '+Number(initial.toFixed(3))
+ $('wtHint').textContent=block?'40 × 64 × 34 mm，依 P08–P10 定位。':'† 須調整主動臂肩角，尺寸依各路徑。'
+ D.querySelectorAll('#weigh tbody tr').forEach((r,i)=>r.hidden=!active.includes(wtKeys[i]))
+ let a=sw.keys.map((k,i)=>nn('wt_'+k)??(i===8?initial:sw.nominal[i]))
+ let bad=sw.keys.findIndex((k,i)=>!$('wt_'+k).validity.valid||a[i]<sw.lo[i]||a[i]>sw.hi[i])
+ const state=$('wtState')
+ if(bad!==-1){
+  state.textContent=groups[bad]+'的試算範圍為 '+sw.lo[bad]+'–'+sw.hi[bad]+' g。已暫停計算，請核對數值。'
+  D.querySelectorAll('#weigh .wt-n').forEach(el=>el.textContent='—')
+  return
+ }
+ let mu=val('wt_face')||'0.45',r=val('wt_rail')||'0.12',cg=val('wt_cg')||'0/0/0'
+ let s=0,b=0,c=0
+ let hot=(v,limit)=>'<strong class="'+(v<limit?'risk':'')+'">'+v.toFixed(2)+'</strong>'
+ active.forEach(k=>{
+  const i=wtKeys.indexOf(k)
+  const joints=model.scenarios[k].map(rows=>sw.drag+Math.max(...rows.map(row=>row.reduce((acc,v,j)=>acc+v*a[j],0))))
+  const peak=Math.max(...joints),idx=joints.indexOf(peak)+1,fraction=peak/sw.limit
+  let [norm,force,tau,u,v,w,t]=(block?block.grip:sw.grip.scenarios)[k][[mu,r,cg].join('/')]
+  const off=sw.grip.offset[r],ratio=((force-off)*a[8]/100+off)/force
+  s+=fraction>1;b+=u/ratio<1;c+=v/ratio<1
+  let entries=['J'+idx,peak.toFixed(4),'<strong class="'+(fraction>1?'risk':'')+'">'+(fraction*100).toFixed(1)+'%</strong><meter value="'+fraction+'" min="0" low=".90" high="1" optimum=".7" max="1.25"></meter>',(norm*a[8]/100).toFixed(2),(tau*ratio).toFixed(3),hot(u/ratio,1)+' ／ '+hot(v/ratio,1),hot(w/ratio,1)+' ／ '+hot(t/ratio,1)]
+  entries.forEach((v,j)=>{$('wtres_'+i+'_'+j).innerHTML=v})
+ })
+ state.textContent=(shape||'物件')+' '+Number(a[8].toFixed(2))+' g　｜　J1–J5 超額定 '+s+'／'+n+'　｜　四柱模型餘量不足 '+b+'／'+n+'　｜　兩柱模型餘量不足 '+c+'／'+n
+}
+const wdata=data.witness.grav
+const pins=data.pins,gearNames=Object.keys(pins.gears)
+const casesPin={ref:'100 g 參照方件',B1:'B1　約 49.5 g',B2:'B2　約 104.3 g'}
+const modesPin={'close_0.27':'閉合　0.27 mm','close_0.34':'閉合　0.34 mm','open_0.27':'反向同力矩　0.27 mm'}
+const locPin={equal:'同時接觸',one_early:'一柱先接觸',two_opposite:'對向兩柱先接觸',two_adjacent:'相鄰兩柱先接觸',one_late:'一柱較晚接觸',ramp:'依序接觸'}
+const pinSelect=(id,map,start)=>'<select id="'+id+'">'+Object.entries(map).map(([v,s])=>'<option value="'+v+'" '+(v===start?'selected':'')+'>'+s+'</option>').join('')+'</select>'
+stages[2]+='<div id="pinCompare">'+card('03 A　四柱都入座，受力還是可能不均','比較三個柱徑在平桌 R160 的假設情境。資料來自有限元素計算，並非實測。先依 Q08 的實際配合決定是否需試替換柱。'+
+' 每組都先檢查孔位、四柱入座、貼合及裂損。以下只供查閱，不更改上方紀錄。',grid([
+ ['物件與名義重量',pinSelect('pcCase',casesPin,'ref')],
+ ['方向及模型網格',pinSelect('pcDir',modesPin,'close_0.27')],
+ ['最先與最後接觸的相對間隙',pinSelect('pcGap',Object.fromEntries(pins.steps.map(x=>[x,x+' µm'+(x===0?'　同時接觸':'')])), '0')]])+
+ '<p id="pcIntro" class="subheading"></p><div class="pinResults" id="pcRows" aria-live="polite"></div><p class="changes" id="pcStatus"></p>'+
+ tip('相對間隙是半徑 7 mm 處沿轉動方向的假設差距。1 µm 等於 0.001 mm。請比較 0 和 8 µm 的結果。這個值不能拿來當孔徑補償、列印公差或實機設定。')+
+ warn('數值為本組最小柱根倍率。低於 1 代表局部超過材料篩選值，大於 1 仍需實物驗證。四條比例顯示該組最小倍率時的扭矩分攤。各柱使用同一個 0–100% 尺度。計算未加入中心螺絲預壓、端面摩擦、塑性及疲勞。03 B 的 S90 僅對應標準柱徑。')+
+ '<p><a href="Guide_zh-TW.pdf#page=41">手冊第 41 頁</a>　·　<a href="Parts_1to1_zh-TW.pdf#page=17">替換件圖 K17</a>　·　<a href="03_analysis/grip/sharing/pin_comparison.json">計算資料</a></p>')+'</div>'
+function comparePins(){
+ const kind=$('pcCase').value,mode=$('pcDir').value,ix=pins.steps.indexOf(Number($('pcGap').value))
+ const item=$('peg').value
+ const selected=({'2.25 合用':'F61','2.25 過緊':'VE','2.25 過鬆':'VF'})[item]
+ const rows=gearNames.map(key=>pins.variants[key][mode][kind][ix])
+ $('pcIntro').textContent='指面摩擦 0.45，滑座摩擦 0.12。F6 力矩取 '+pins.cases[kind].toFixed(4)+' N·m。每個柱徑比較 '+rows[0].states+' 組齒位與接觸順序。'
+ $('pcRows').innerHTML=gearNames.map((key,i)=>{
+  const n=rows[i],low=n.factor<1,dia=pins.gears[key]
+  return '<article id="pin_'+key+'" class="pinCard'+(low?' critical':'')+(selected===key?' focused':'')+'">'+
+   '<h3><span class="pinN">'+(key==='F61'?'主檔':'替換件')+'</span>'+key+'　Ø'+dia.toFixed(2)+' mm</h3>'+
+   '<div class="ratio"><b>'+n.factor.toFixed(3)+' ×</b><strong>'+(low?'低於 1':'待實測')+'</strong></div>'+
+   '<small>'+locPin[n.worst_pattern]+'，負載齒位 '+n.phase_deg+'°</small>'+
+   '<div class="loadSplit">'+n.worst_shares.map((u,j)=>{let v=Math.max(0,Math.min(100,100*u));return '<div>'+90*j+'°<span><i style="width:'+v+'%"></i></span><b>'+v.toFixed(1)+'%</b></div>'}).join('')+'</div>'+
+   '<small>最吃力的一柱占 '+(Math.max(...n.worst_shares)*100).toFixed(1)+'%</small></article>'
+ }).join('')
+ const msg=selected==='F61'?'Q08 紀錄為標準柱合用。':selected?'依 Q08 紀錄可核對 '+selected+'。請重做試配。S90 無法驗證這個柱徑。':item?'Q08 紀錄有其他問題。請先排查孔圓與軸心。':'尚無 Q08 試配紀錄。'
+ $('pcStatus').textContent=msg+' 只用倍率不能選柱徑。請勿增加馬達電流補償。'
+}
+const wcases=['empty','B1','B2'],plainw={empty:'只裝 T92',B1:'T92 ＋ B1',B2:'T92 ＋ B2'}
+stages[2]+='<div id="proof">'+card('03 B　舵盤與齒輪的斷電試驗（選用）','請先讀手冊中的 S90 試驗。這是桌面上的獨立試件，不連馬達。只用已拆下的舵盤。先完成 Q08，試配不良就停止。灰字為預設值。'+
+ '', '<div class="pguide"><img alt="T90 上固定舵盤，紫色試臂內放試重塊" src="'+data.witness.image+'"><div>'+
+ '<p>木工夾固定端在下，夾緊兩片 T91 和鬆置舵盤。試件 S90 的四柱朝向舵盤。從正面套入 T92，確認中心導柱可自由轉動。試塊從後方放入，始終托住試臂，逐步移去支撐。</p>'+
+ '<p>先試空框，再分別放入 B1、B2。每次卸載後都取下 S90 查根部。若有滑移、頂到下方托台、歪斜、白化、裂紋或底座移動，立即卸載，請勿繼續。試過的 S90 和暫用工具一律移出。</p></div></div>'+
+ grid([['T92 淨重 g',inp('pr_lever',wdata.empty.lever_g.toFixed(2),true)],['B1 淨重 g',inp('pr_B1',wdata.B1.mass_g.toFixed(2),true)],['B2 淨重 g',inp('pr_B2',wdata.B2.mass_g.toFixed(2),true)]])+
+ table(['組合','近水平外力矩 N·m','右下間隙 mm','試件與夾持觀察','卸載後四柱'],wcases.map(k=>[plainw[k],'<b id="prnm_'+k+'">—</b>',inp('pr_gap_'+k,'實量',true),drop('pr_note_'+k,['未見滑動','舵盤滑動','傳動打滑','斜脫或架體不穩','接觸托台','停止或無法判讀']),drop('pr_pins_'+k,['未見損傷','白化','裂損','其他異常'])]))+
+ summary('prState')+
+ warn('只計算試臂和試塊在水平位置的外力矩。軸心到試塊重心約 60 mm。摩擦、偏心與支撐會改變實際傳到齒輪的力矩。不可當作馬達設定或實機負載能力。')+
+ txt('pr_log','試件批次和影像備註','記下試件和舵盤編號、試前間隙、試後回復及壓痕。如果外形或配合不符，請停用這個工具。'))+'</div>'
+function witness(){
+ let issue=false,bad=false
+ let m=nn('pr_lever')??wdata.empty.lever_g
+ for(let k of wcases){
+  let test=wdata[k],b=k==='empty'?0:nn('pr_'+k)??test.mass_g
+  let sane=m>0&&m<=80&&(k==='empty'||(b>0&&b<=150))
+  let z=(m*test.lever_com_mm[0]+(k==='empty'?0:b*test.mass_center_mm[0]))*9.80665e-6
+  $('prnm_'+k).textContent=sane?z.toFixed(4):'—'
+  let gap=nn('pr_gap_'+k)
+  if(!sane)bad=true
+  if((gap!==null&&(!(gap>0)||gap>6.8))||$('pr_note_'+k).selectedIndex>1||$('pr_pins_'+k).selectedIndex>1)issue=true
+ }
+ $('prState').textContent=issue?'停止試驗並卸載。先查滑動位置、初始姿勢與試件狀態。':bad?'重量超出試算範圍，請核對單位和試件。':'右下間隙量 T92 最右下端到 T90 托台的垂直距離。正常就位仍應有空隙。不要把手指或量具放入下落路徑。'
+}
+$('panels').innerHTML=stages.map((s,i)=>'<section id="sec'+i+'" aria-label="'+titles[i]+'" hidden>'+s+'</section>').join('')
+$('nav').innerHTML=titles.map((s,i)=>'<button id="tab'+i+'" aria-controls="sec'+i+'"><b>0'+(i+1)+'</b>'+s+'</button>').join('')
+$('idfoot').textContent='UH02H   ·   3MF   '+data.project.slice(0,12)+'   ·   所有狀態僅供核對'
+const val=k=>$(k).value,nn=k=>val(k)===''?null:$(k).valueAsNumber
+function show(i,scroll=true){
+ page=i
+ titles.forEach((t,j)=>{$('sec'+j).hidden=i!==j;$('tab'+j).setAttribute('aria-selected',i===j?'true':'false')})
+ $('prev').style.visibility=i?'visible':'hidden'
+ $('next').innerText=i===5?'下載紀錄 ↓':'下一步 →'
+ $('tab'+i).scrollIntoView({block:'nearest',inline:'nearest'})
+ if(scroll)window.scrollTo({top:0,behavior:'instant'})
+}
+titles.forEach((t,i)=>$('tab'+i).onclick=()=>show(i))
+$('prev').onclick=()=>show(Math.max(0,page-1))
+$('next').onclick=()=>page===5?saveFile():show(page+1)
+function append(){
+ if(extra>=48)return
+ $('sets').insertAdjacentHTML('beforeend',series(2+extra));extra++
+ $('more').disabled=extra>=48
+}
+$('more').onclick=()=>{append();dirty();$('testgroup'+(1+extra)).scrollIntoView({block:'center'})}
+for(const key of ['pcCase','pcDir','pcGap'])$(key).onchange=comparePins
+function update(){
+ calCheck();weigh();witness();comparePins();assignLeads('L');assignLeads('F')
+ let count=0,short=0,len=0,granted=0
+ data.bom.forEach(([k,n,l,f])=>{
+  let v=nn('b_'+k),q=v-l-f,s=v===null?tag('未清點'):!Number.isInteger(v)||v<0?tag('修正','bad'):q<0?tag('缺 '+(-q),'bad'):tag(q===0?'足額':'餘 '+q,'ok')
+  if(v!==null&&Number.isInteger(v)&&v>=0){count++;if(q<0)short++}
+  $('balance_'+k).innerHTML=s
+ })
+ data.leads.forEach(([k,,cover,ref,a,s,b,end,chord,probe])=>{
+  let v=nn('len_'+k),d=nn('od_'+k),state
+  if(v===null)state=tag('待量測')
+  else if(v<chord)state=tag('短於下限','bad')
+  else if(d!==null&&(d>3.2||d<=0))state=tag('核對外徑','bad')
+  else if(v<probe)state=tag('需重排','bad')
+  else if(Math.abs(v-ref)>.01)state=tag(v<ref?'偏短重查':'餘長重查','bad')
+  else if(d===null)state=tag('待量外徑')
+  else state=tag('尺寸對應','ok')
+  if(v>0&&d>0)len++
+  $('line_'+k).innerHTML=state
+ })
+ let caveats=[]
+ for(let [id,max,msg] of [['plugw',9.6,'插頭寬度'],['plugd',5.7,'插頭突出長度'],['busr',6.5,'伺服線彎曲要求'],['camd',4,'相機線徑'],['camr',14.5,'相機線彎曲要求']]){
+  if(nn(id)!==null&&(nn(id)<=0||nn(id)>max))caveats.push(msg)
+ }
+ $('cableNotes').textContent=caveats.length?'需另外核對或重排　'+caveats.join('、'):'請同時比對插頭的階梯形狀、出線方向及有效長度。等效線檢查無法代替未來相機的實測。'
+ let fg=[]
+ for(let i of [1,2])for(let [k,nom,label] of [['bar_d',6,'軸徑'],['bar_l',125,'軸長'],['bearing_d',10,'軸承外徑'],['bearing_h',3,'軸承寬'],['flange_d',11.2,'法蘭外徑'],['flange_h',.6,'法蘭厚']])if(nn(k+i)!==null&&Math.abs(nn(k+i)-nom)>.0001)fg.push('第 '+i+' 組'+label)
+ for(let [k,nom,label] of [['fork',36.4,'舵盤外距'],['bracket',31.8,'安裝面間距']])if(nn(k)!==null&&Math.abs(nn(k)-nom)>.0001)fg.push(label)
+ $('flangeStatus').textContent=fg.length?'與名義值有差異，請量配合或更新模型　'+fg.join('、'):'量完後核對夾指全行程外圈可轉，軸承座與墊片只靠在內圈上。'
+ selects.forEach(([k,l,t,opts,advice])=>{let i=opts.indexOf(val(k)),msg=advice[i]||'待試配'
+ $('rec_'+k).innerHTML=tag(msg,i<0?'':/主檔|保留/.test(msg)?'ok':'bad')})
+ let printed=data.parts.filter(([s])=>$('p_'+s.split(' ')[0]).checked).length
+ $('pcount').textContent='已確認 '+printed+' / 56 個位置。未勾選 '+(56-printed)+' 個。'
+ let run=nn('cycles')
+ let started=Number.isInteger(run)&&run>=100&&val('empty')==='通過'&&val('halt')==='通過'
+ $('cycleState').innerHTML=started?tag('已記錄空載 100 回與確認事項','ok'):tag('空載檢查尚未齊全','bad')
+ for(let i=0;i<2+extra;i++){
+  let n=0,m=0
+  for(let j=0;j<10;j++){let k=val('try_'+i+'_'+j);if(k!=='')m++;if(k==='成功')n++}
+  let ok=m===10&&n===10&&nn('mass'+i)>=100&&nn('range'+i)>0&&val('obj'+i).trim()&&val('stable'+i)==='通過'&&started
+  let head=ok?tag('本組達門檻','ok'):m>n||val('stable'+i)==='異常'?tag('有異常','bad'):m===10?tag('檢查重量與條件'):tag('待記錄')
+  if(ok)granted++
+  $('grade'+i).innerHTML='<strong>'+n+'／10</strong>　'+head
+ }
+ $('cards').innerHTML=metric('已清點規格',count+' / 17')+metric('短缺規格',short?short+' 項':count===17?'無短缺':'待核對',short>0)+metric('已量線長與外徑',len+' / 12')+metric('達 100 g 首輪門檻',granted+' 組')
+}
+function dirty(){changed=true;$('status').textContent='有未下載的紀錄，離開前請下載';update()}
+function fields(){return Array.from(D.querySelectorAll('[data-k]'))}
+function saveFile(){
+ if(fields().some(el=>!el.validity.valid)){alert('請檢查數值格式。數量應為非負整數。');return}
+ let values=Object.fromEntries(fields().map(el=>[el.id,el.type==='checkbox'?el.checked:el.value]))
+ let state={type:'UnseenHand-fit',version:data.version,project:data.project,extra,localTime:new Date().toLocaleString(),iso:new Date().toISOString(),values}
+ let file=new Blob([JSON.stringify(state,null,2)],{type:'application/json'})
+ let a=D.createElement('a');a.href=URL.createObjectURL(file);a.download='UH02H_Fit_'+state.iso.slice(0,19).replace(/[-:]/g,'')+'.json';D.body.append(a);a.click()
+ setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},2000)
+ changed=false;$('status').textContent='已請瀏覽器下載，請確認檔案已儲存'
+}
+$('wtBase').onclick=()=>{D.querySelectorAll('#weigh [data-k]').forEach(el=>el.value='');dirty()}
+$('wtCam').onclick=()=>{$('wt_cam').value='30';$('wt_lead').value='15';dirty()}
+$('save').onclick=saveFile
+$('print').onclick=()=>window.print()
+$('load').onclick=()=>$('pick').click()
+$('pick').onchange=async()=>{
+ try{
+  let file=$('pick').files[0];if(!file)return
+  if(file.size>1500000)throw Error('檔案過大')
+  let obj=JSON.parse(await file.text())
+  if(obj.type!=='UnseenHand-fit'||obj.version!==data.version||obj.project!==data.project||!Number.isInteger(obj.extra)||obj.extra<0||obj.extra>48||!obj.values||typeof obj.values!=='object')throw Error('紀錄版本或主專案不符')
+  if(changed&&!confirm('匯入會覆蓋畫面上尚未下載的紀錄。繼續嗎？'))return
+  let template=D.createElement('div')
+  template.innerHTML=Array.from({length:obj.extra+2},(_,i)=>series(i)).join('')
+  let targets=fields().filter(e=>!$('sets').contains(e)).concat(Array.from(template.querySelectorAll('[data-k]')))
+  for(let el of targets){
+   if((el.id.startsWith('cal_')||el.id.startsWith('wt_')||el.id.startsWith('swap_')||el.id.startsWith('pr_'))&&!(el.id in obj.values))obj.values[el.id]=''
+   let v=obj.values[el.id]
+   if(el.type==='checkbox'?typeof v!=='boolean':typeof v!=='string'||v.length>6000)throw Error('欄位格式不符')
+   if(el.type!=='checkbox'){let test=el.cloneNode(true);test.value=v;if(test.value!==v||!test.validity.valid)throw Error('欄位資料無效')}
+  }
+  $('sets').replaceChildren(...Array.from(template.children));extra=obj.extra;$('more').disabled=extra>=48
+  fields().forEach(el=>{let v=obj.values[el.id];if(el.type==='checkbox')el.checked=v;else el.value=v})
+  changed=false;update();$('status').textContent='已讀入 '+file.name
+ }catch(e){$('status').textContent='無法讀取，'+e.message}
+ finally{$('pick').value=''}
+}
+D.addEventListener('input',e=>{if(e.target.hasAttribute('data-k'))dirty()})
+D.addEventListener('change',e=>{if(e.target.hasAttribute('data-k'))dirty()})
+window.addEventListener('beforeunload',e=>{if(changed){e.preventDefault();e.returnValue=''}})
+window.addEventListener('beforeprint',()=>D.querySelectorAll('textarea').forEach(el=>{el.style.height='auto';el.style.height=Math.max(80,el.scrollHeight+8)+'px'}))
+window.addEventListener('afterprint',()=>D.querySelectorAll('textarea').forEach(el=>el.style.height=''))
+D.querySelectorAll('.scroll table').forEach(el=>{
+ let hh=Array.from(el.querySelectorAll('th')).map(th=>th.textContent)
+ el.querySelectorAll('tbody tr').forEach(tr=>Array.from(tr.cells).forEach((td,i)=>td.dataset.label=hh[i]))
+})
+show(0,false);update()
+</script></html>

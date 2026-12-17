@@ -1,0 +1,247 @@
+﻿arm,id,node,kind,g,X_mm,Y_mm,Z_mm,basis
+F,F00,0,PETG,85.0971,8.4092,-0.0759,19.9756,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F01,0,PETG,23.8607,5.4867,-0.9748,49.2881,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F02,0,PETG,9.9659,-29.3022,1.8958,45.9012,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F10,1,PETG,47.1635,-29.4535,-0.1343,5.0745,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F11,1,PETG,14.6627,-31.691,-1.4243,-23.8999,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F20,2,PETG,78.3909,-61.3355,-1.4024,16.8491,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F30,3,PETG,62.5556,-54.3042,1.7633,16.2074,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F31,3,PETG,13.5142,-105.8828,4.0557,18.2667,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F40,4,PETG,33.4982,-0.3175,-29.2124,21.0214,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F50,5,PETG,11.9364,5.9069,-1.2874,-15.7631,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F60,5,PETG,29.3528,1.6824,-0.0142,-59.4451,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F61,5,PETG,1.3858,0.0011,-0.0008,-60.94,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F62R,5,PETG,13.6899,-0.5434,27.3144,-88.48,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F63R,5,PETG,1.6467,-9.5571,7.3021,-63.0006,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F64R,5,PETG,0.1516,-8.5061,29.8098,-64.9953,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F65R,5,PETG,0.0458,-17.9903,0.0001,-64.5197,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F62L,5,PETG,13.6899,0.5434,-27.3144,-88.48,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F63L,5,PETG,1.6467,9.5571,-7.3021,-63.0006,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F64L,5,PETG,0.1516,8.5061,-29.8098,-64.9954,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F65L,5,PETG,0.0458,17.9903,-0.0001,-64.5197,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,FM1,0,motor,55.0,26.3353,0.0,43.7,"55 g nominal assembly incl. operating disks, case-centred approximation"
+F,FM2,1,motor,55.0,-30.3992,0.4222,-41.7,"55 g nominal assembly incl. operating disks, case-centred approximation"
+F,FM3,2,motor,55.0,-112.57,-15.5,18.7,"55 g nominal assembly incl. operating disks, case-centred approximation"
+F,FM4,3,motor,55.0,-122.4,5.2,18.7,"55 g nominal assembly incl. operating disks, case-centred approximation"
+F,FM5,4,motor,55.0,0.0,-42.4,30.6,"55 g nominal assembly incl. operating disks, case-centred approximation"
+F,rail1,5,shaft,27.7183,16.0,-0.0,-72.8,"solid rod, steel at 7.85 g/cm3"
+F,rail2,5,shaft,27.7183,-16.0,-0.0,-72.8,"solid rod, steel at 7.85 g/cm3"
+F,bearing1,5,bearing,1.0727,-18.0,0.0,-62.9028,"envelope treated as steel, 7.85 g/cm3, upper estimate"
+F,bearing2,5,bearing,1.0727,18.0,0.0,-62.9028,"envelope treated as steel, 7.85 g/cm3, upper estimate"
+F,F6screw,5,screw,0.5396,0.0,0.0,-57.47,fastener envelope at 7.85 g/cm3
+F,"F5bolt-4.95,-4.95",5,screw,0.5396,-4.95,-4.95,-1.74,fastener envelope at 7.85 g/cm3
+F,"F5bolt-4.95,4.95",5,screw,0.5396,4.95,-4.95,-1.74,fastener envelope at 7.85 g/cm3
+F,"F5bolt4.95,-4.95",5,screw,0.5396,-4.95,4.95,-1.74,fastener envelope at 7.85 g/cm3
+F,"F5bolt4.95,4.95",5,screw,0.5396,4.95,4.95,-1.74,fastener envelope at 7.85 g/cm3
+F,bearing_bolt-18,5,screw,0.5396,-18.0,0.0,-63.68,fastener envelope at 7.85 g/cm3
+F,bearing_bolt18,5,screw,0.5396,18.0,0.0,-63.68,fastener envelope at 7.85 g/cm3
+F,F6casebolt41,5,screw,0.3061,32.8021,10.2479,-22.7331,fastener envelope at 7.85 g/cm3
+F,F6casebolt42,5,screw,0.3061,29.0,-10.25,-55.8669,fastener envelope at 7.85 g/cm3
+F,F6casebolt46,5,screw,0.3061,8.3021,10.2479,-22.7331,fastener envelope at 7.85 g/cm3
+F,F6casebolt47,5,screw,0.3061,8.3021,-10.2521,-22.7331,fastener envelope at 7.85 g/cm3
+F,F6casebolt48,5,screw,0.3061,32.8021,-10.2521,-22.7331,fastener envelope at 7.85 g/cm3
+F,F6casebolt49,5,screw,0.3061,29.0,10.25,-55.8669,fastener envelope at 7.85 g/cm3
+F,F6casebolt50,5,screw,0.3061,8.3,10.25,-55.8669,fastener envelope at 7.85 g/cm3
+F,F03,0,PETG,3.6321,-58.9185,5.5985,32.8305,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F04,0,PETG,1.1172,28.2509,26.1826,44.4387,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F42,4,PETG,2.1851,23.4145,-42.3815,42.2311,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F43,4,PETG,2.0084,-25.7539,-44.0585,33.8068,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F05,0,PETG,1.713,-1.8652,-30.3939,56.9056,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F13,1,PETG,1.5842,-30.3811,-33.7876,-21.5598,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F41,4,PETG,1.9336,0.6404,-24.3198,-16.9865,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F52,5,PETG,1.7198,12.0022,-22.1622,-23.4402,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F22,2,PETG,2.0773,-79.7795,-1.5829,55.3141,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F23,2,PETG,2.4095,-18.3096,0.0018,58.4741,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F24,2,PETG,2.3449,-82.7873,0.1331,-19.2548,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F25,2,PETG,2.0585,-23.1024,0.0102,-19.9587,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F32,3,PETG,2.5172,-85.5994,0.0386,54.3692,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F33,3,PETG,2.3421,-19.0044,0.0137,55.7767,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F34,3,PETG,1.8596,-76.1549,0.1048,-18.3323,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F35,3,PETG,1.8989,-24.5201,0.0318,-18.3752,"Studio extrusion midpoint quadrature, excluding supports and brim"
+F,F00A2,0,screw,0.3061,9.8353,-10.25,60.8669,fastener envelope at 7.85 g/cm3
+F,F00B2,0,screw,0.3061,6.0353,-10.25,26.7331,fastener envelope at 7.85 g/cm3
+F,F00A1,0,screw,0.3061,9.8353,10.25,60.8669,fastener envelope at 7.85 g/cm3
+F,F00B1,0,screw,0.3061,6.0353,10.25,26.7331,fastener envelope at 7.85 g/cm3
+F,F01C2,0,screw,0.3061,-10.8625,-19.4169,45.7,fastener envelope at 7.85 g/cm3
+F,F01C1,0,screw,0.3061,-10.8625,19.4169,45.7,fastener envelope at 7.85 g/cm3
+F,F10A2,1,screw,0.3061,-40.6492,-16.7447,-25.2,fastener envelope at 7.85 g/cm3
+F,F10B2,1,screw,0.3061,-40.6492,17.5891,-21.4,fastener envelope at 7.85 g/cm3
+F,F11A1,1,screw,0.3061,-20.1492,-16.8447,-25.2,fastener envelope at 7.85 g/cm3
+F,F11B1,1,screw,0.3061,-20.1492,17.4891,-21.4,fastener envelope at 7.85 g/cm3
+F,F20A2,2,screw,0.3061,-102.32,1.0,1.5331,fastener envelope at 7.85 g/cm3
+F,F20B2,2,screw,0.3061,-102.32,4.8,35.8669,fastener envelope at 7.85 g/cm3
+F,F20A1,2,screw,0.3061,-122.82,1.0,1.5331,fastener envelope at 7.85 g/cm3
+F,F20B1,2,screw,0.3061,-122.82,4.8,35.8669,fastener envelope at 7.85 g/cm3
+F,F30A2,3,screw,0.3061,-105.9,-5.05,1.5331,fastener envelope at 7.85 g/cm3
+F,F30B2,3,screw,0.3061,-102.1,-5.05,35.8669,fastener envelope at 7.85 g/cm3
+F,F31A1,3,screw,0.3061,-105.9,15.45,1.3331,fastener envelope at 7.85 g/cm3
+F,F31B1,3,screw,0.3061,-102.1,15.45,35.6669,fastener envelope at 7.85 g/cm3
+F,F40A2,4,screw,0.3061,-10.25,-59.8669,47.1,fastener envelope at 7.85 g/cm3
+F,F40A1,4,screw,0.3061,10.25,-59.8669,47.1,fastener envelope at 7.85 g/cm3
+F,F02P1,0,screw,0.3061,-35.2996,6.5167,57.85,fastener envelope at 7.85 g/cm3
+F,F02P2,0,screw,0.3061,-35.2996,6.5167,36.85,fastener envelope at 7.85 g/cm3
+F,F02P3,0,screw,0.3061,-35.2996,23.0167,57.85,fastener envelope at 7.85 g/cm3
+F,F02P4,0,screw,0.3061,-35.2996,23.0167,36.85,fastener envelope at 7.85 g/cm3
+F,FJ1Z,1,screw,0.5396,0.0,-0.0,1.58,fastener envelope at 7.85 g/cm3
+F,F10H1,1,screw,0.5396,4.9497,4.9497,-1.92,fastener envelope at 7.85 g/cm3
+F,F10I1,1,screw,0.5396,4.9497,4.9497,38.32,fastener envelope at 7.85 g/cm3
+F,F10H2,1,screw,0.5396,-4.9497,4.9497,-1.92,fastener envelope at 7.85 g/cm3
+F,F10I2,1,screw,0.5396,-4.9497,4.9497,38.32,fastener envelope at 7.85 g/cm3
+F,F10H3,1,screw,0.5396,-4.9497,-4.9497,-1.92,fastener envelope at 7.85 g/cm3
+F,F10I3,1,screw,0.5396,-4.9497,-4.9497,38.32,fastener envelope at 7.85 g/cm3
+F,F10H4,1,screw,0.5396,4.9497,-4.9497,-1.92,fastener envelope at 7.85 g/cm3
+F,F10I4,1,screw,0.5396,4.9497,-4.9497,38.32,fastener envelope at 7.85 g/cm3
+F,FJ2Z,2,screw,0.5396,0.0,-0.0,1.58,fastener envelope at 7.85 g/cm3
+F,F20H1,2,screw,0.5396,4.9497,4.9497,-1.92,fastener envelope at 7.85 g/cm3
+F,F20I1,2,screw,0.5396,4.9497,4.9497,38.32,fastener envelope at 7.85 g/cm3
+F,F20H2,2,screw,0.5396,-4.9497,4.9497,-1.92,fastener envelope at 7.85 g/cm3
+F,F20I2,2,screw,0.5396,-4.9497,4.9497,38.32,fastener envelope at 7.85 g/cm3
+F,F20H3,2,screw,0.5396,-4.9497,-4.9497,-1.92,fastener envelope at 7.85 g/cm3
+F,F20I3,2,screw,0.5396,-4.9497,-4.9497,38.32,fastener envelope at 7.85 g/cm3
+F,F20H4,2,screw,0.5396,4.9497,-4.9497,-1.92,fastener envelope at 7.85 g/cm3
+F,F20I4,2,screw,0.5396,4.9497,-4.9497,38.32,fastener envelope at 7.85 g/cm3
+F,FJ3Z,3,screw,0.5396,0.0,-0.0,1.58,fastener envelope at 7.85 g/cm3
+F,F30H1,3,screw,0.5396,4.9497,4.9497,-1.92,fastener envelope at 7.85 g/cm3
+F,F30I1,3,screw,0.5396,4.9497,4.9497,38.32,fastener envelope at 7.85 g/cm3
+F,F30H2,3,screw,0.5396,-4.9497,4.9497,-1.92,fastener envelope at 7.85 g/cm3
+F,F30I2,3,screw,0.5396,-4.9497,4.9497,38.32,fastener envelope at 7.85 g/cm3
+F,F30H3,3,screw,0.5396,-4.9497,-4.9497,-1.92,fastener envelope at 7.85 g/cm3
+F,F30I3,3,screw,0.5396,-4.9497,-4.9497,38.32,fastener envelope at 7.85 g/cm3
+F,F30H4,3,screw,0.5396,4.9497,-4.9497,-1.92,fastener envelope at 7.85 g/cm3
+F,F30I4,3,screw,0.5396,4.9497,-4.9497,38.32,fastener envelope at 7.85 g/cm3
+F,FJ4Z,4,screw,0.5396,0.0,-0.0,1.58,fastener envelope at 7.85 g/cm3
+F,F40H1,4,screw,0.5396,4.9497,4.9497,-1.42,fastener envelope at 7.85 g/cm3
+F,F40I1,4,screw,0.5396,4.9497,4.9497,38.18,fastener envelope at 7.85 g/cm3
+F,F40H2,4,screw,0.5396,-4.9497,4.9497,-1.42,fastener envelope at 7.85 g/cm3
+F,F40I2,4,screw,0.5396,-4.9497,4.9497,38.18,fastener envelope at 7.85 g/cm3
+F,F40H3,4,screw,0.5396,-4.9497,-4.9497,-1.42,fastener envelope at 7.85 g/cm3
+F,F40I3,4,screw,0.5396,-4.9497,-4.9497,38.18,fastener envelope at 7.85 g/cm3
+F,F40H4,4,screw,0.5396,4.9497,-4.9497,-1.42,fastener envelope at 7.85 g/cm3
+F,F40I4,4,screw,0.5396,4.9497,-4.9497,38.18,fastener envelope at 7.85 g/cm3
+F,FJ5Z,5,screw,0.5396,0.0,-0.0,1.58,fastener envelope at 7.85 g/cm3
+F,FM6,5,motor,55.0,12.5,0.0,-38.9,"55 g nominal assembly incl. operating disks, case-centred approximation"
+F,FPCB,0,PCB,15.0,-38.4327,4.15,47.35,"XIAO board estimate, fasteners separate"
+F,Fwire01_0,0,wire,5.0,-34.3658,2.7716,26.6604,static lumped equivalent of flexible lead at reference posture
+F,Fwire12_0,0,wire,2.6,27.2243,21.2432,38.0223,static lumped equivalent of flexible lead at reference posture
+F,Fwire12_1,1,wire,2.4,-11.0589,41.8718,-29.317,static lumped equivalent of flexible lead at reference posture
+F,Fwire23_1,1,wire,1.3,-32.9309,36.3162,-47.4759,static lumped equivalent of flexible lead at reference posture
+F,Fwire23_2,2,wire,3.7,-62.8328,-2.1175,52.5033,static lumped equivalent of flexible lead at reference posture
+F,Fwire34_2,2,wire,1.1,-115.2905,-23.8921,50.6126,static lumped equivalent of flexible lead at reference posture
+F,Fwire34_3,3,wire,3.9,-69.1599,0.0481,51.4567,static lumped equivalent of flexible lead at reference posture
+F,Fwire45_3,3,wire,2.6,-150.6105,-1.3492,54.3703,static lumped equivalent of flexible lead at reference posture
+F,Fwire45_4,4,wire,2.4,18.0108,-29.8692,35.1173,static lumped equivalent of flexible lead at reference posture
+F,Fwire56_4,4,wire,1.9,-17.5295,-28.7588,33.6626,static lumped equivalent of flexible lead at reference posture
+F,Fwire56_5,5,wire,3.1,29.7402,1.6613,-0.3697,static lumped equivalent of flexible lead at reference posture
+L,L00,0,PETG,85.0971,8.4092,-0.0759,19.9756,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L01,0,PETG,23.1042,5.9461,-0.114,49.0077,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L02,0,PETG,9.9654,-29.3039,1.8956,45.9075,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L10,1,PETG,47.1635,-29.4535,-0.1343,5.0745,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L11,1,PETG,14.0836,-31.9283,-0.5439,-23.9402,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L20,2,PETG,72.9269,-62.0287,-1.4456,18.5212,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L30,3,PETG,60.09,-56.101,1.7803,18.1486,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L31,3,PETG,13.1431,-105.8891,3.7121,18.3634,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L40,4,PETG,31.7681,-0.2746,-29.3442,21.563,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L50,5,PETG,29.7764,-8.0634,0.6269,-16.9921,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L51,5,PETG,35.2255,-47.7192,0.0017,-66.4604,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L60,6,PETG,11.9012,-5.7547,-25.4656,10.6595,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,LM1,0,motor,55.0,26.3353,0.0,43.7,"55 g nominal assembly incl. operating disks, case-centred approximation"
+L,LM2,1,motor,55.0,-30.3992,0.4222,-41.7,"55 g nominal assembly incl. operating disks, case-centred approximation"
+L,LM3,2,motor,55.0,-112.57,-15.5,18.7,"55 g nominal assembly incl. operating disks, case-centred approximation"
+L,LM4,3,motor,55.0,-122.4,5.2,18.7,"55 g nominal assembly incl. operating disks, case-centred approximation"
+L,LM5,4,motor,55.0,0.0,-42.4,30.6,"55 g nominal assembly incl. operating disks, case-centred approximation"
+L,LM6,5,motor,55.0,7.7,0.1,-23.4,"55 g nominal assembly incl. operating disks, case-centred approximation"
+L,L03,0,PETG,3.6321,-58.9185,5.5985,32.8305,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L04,0,PETG,1.1172,28.2509,26.1826,44.4387,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L42,4,PETG,2.1851,23.4145,-42.3815,42.2311,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L43,4,PETG,1.6388,-23.5737,-37.1807,30.6889,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L22,2,PETG,2.0773,-79.7795,-1.5829,55.3141,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L23,2,PETG,2.4095,-18.3096,0.0018,58.4741,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L32,3,PETG,2.5172,-85.5993,0.0386,54.3692,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L33,3,PETG,2.3421,-19.0044,0.0137,55.7767,"Studio extrusion midpoint quadrature, excluding supports and brim"
+L,L00A2,0,screw,0.3061,9.8353,-10.25,60.8669,fastener envelope at 7.85 g/cm3
+L,L00B2,0,screw,0.3061,6.0353,-10.25,26.7331,fastener envelope at 7.85 g/cm3
+L,L00A1,0,screw,0.3061,9.8353,10.25,60.8669,fastener envelope at 7.85 g/cm3
+L,L00B1,0,screw,0.3061,6.0353,10.25,26.7331,fastener envelope at 7.85 g/cm3
+L,L01C2,0,screw,0.3061,-10.8625,-19.4169,45.7,fastener envelope at 7.85 g/cm3
+L,L01C1,0,screw,0.3061,-10.8625,19.4169,45.7,fastener envelope at 7.85 g/cm3
+L,L10A2,1,screw,0.3061,-40.6492,-16.7447,-25.2,fastener envelope at 7.85 g/cm3
+L,L10B2,1,screw,0.3061,-40.6492,17.5891,-21.4,fastener envelope at 7.85 g/cm3
+L,L11A1,1,screw,0.3061,-20.1492,-16.8447,-25.2,fastener envelope at 7.85 g/cm3
+L,L11B1,1,screw,0.3061,-20.1492,17.4891,-21.4,fastener envelope at 7.85 g/cm3
+L,L20A2,2,screw,0.3061,-102.32,1.0,1.5331,fastener envelope at 7.85 g/cm3
+L,L20B2,2,screw,0.3061,-102.32,4.8,35.8669,fastener envelope at 7.85 g/cm3
+L,L20A1,2,screw,0.3061,-122.82,1.0,1.5331,fastener envelope at 7.85 g/cm3
+L,L20B1,2,screw,0.3061,-122.82,4.8,35.8669,fastener envelope at 7.85 g/cm3
+L,L30A2,3,screw,0.3061,-105.9,-5.05,1.5331,fastener envelope at 7.85 g/cm3
+L,L30B2,3,screw,0.3061,-102.1,-5.05,35.8669,fastener envelope at 7.85 g/cm3
+L,L31A1,3,screw,0.3061,-105.9,15.45,1.3331,fastener envelope at 7.85 g/cm3
+L,L31B1,3,screw,0.3061,-102.1,15.45,35.6669,fastener envelope at 7.85 g/cm3
+L,L40A2,4,screw,0.3061,-10.25,-59.8669,47.1,fastener envelope at 7.85 g/cm3
+L,L40A1,4,screw,0.3061,10.25,-59.8669,47.1,fastener envelope at 7.85 g/cm3
+L,L50A2,5,screw,0.3061,-8.8,17.2669,-13.15,fastener envelope at 7.85 g/cm3
+L,L50B2,5,screw,0.3061,-12.6,-17.2669,-13.15,fastener envelope at 7.85 g/cm3
+L,L50A1,5,screw,0.3061,-8.8,17.2669,-33.65,fastener envelope at 7.85 g/cm3
+L,L50B1,5,screw,0.3061,-12.6,-17.2669,-33.65,fastener envelope at 7.85 g/cm3
+L,L51D1,5,screw,0.3061,-26.3727,0.0,-39.7073,fastener envelope at 7.85 g/cm3
+L,L02P1,0,screw,0.3061,-35.2996,6.5167,57.85,fastener envelope at 7.85 g/cm3
+L,L02P2,0,screw,0.3061,-35.2996,6.5167,36.85,fastener envelope at 7.85 g/cm3
+L,L02P3,0,screw,0.3061,-35.2996,23.0167,57.85,fastener envelope at 7.85 g/cm3
+L,L02P4,0,screw,0.3061,-35.2996,23.0167,36.85,fastener envelope at 7.85 g/cm3
+L,LJ1Z,1,screw,0.5396,0.0,-0.0,1.58,fastener envelope at 7.85 g/cm3
+L,L10H1,1,screw,0.5396,4.9497,4.9497,-1.92,fastener envelope at 7.85 g/cm3
+L,L10I1,1,screw,0.5396,4.9497,4.9497,38.32,fastener envelope at 7.85 g/cm3
+L,L10H2,1,screw,0.5396,-4.9497,4.9497,-1.92,fastener envelope at 7.85 g/cm3
+L,L10I2,1,screw,0.5396,-4.9497,4.9497,38.32,fastener envelope at 7.85 g/cm3
+L,L10H3,1,screw,0.5396,-4.9497,-4.9497,-1.92,fastener envelope at 7.85 g/cm3
+L,L10I3,1,screw,0.5396,-4.9497,-4.9497,38.32,fastener envelope at 7.85 g/cm3
+L,L10H4,1,screw,0.5396,4.9497,-4.9497,-1.92,fastener envelope at 7.85 g/cm3
+L,L10I4,1,screw,0.5396,4.9497,-4.9497,38.32,fastener envelope at 7.85 g/cm3
+L,LJ2Z,2,screw,0.5396,0.0,-0.0,1.58,fastener envelope at 7.85 g/cm3
+L,L20H1,2,screw,0.5396,4.9497,4.9497,-1.92,fastener envelope at 7.85 g/cm3
+L,L20I1,2,screw,0.5396,4.9497,4.9497,38.32,fastener envelope at 7.85 g/cm3
+L,L20H2,2,screw,0.5396,-4.9497,4.9497,-1.92,fastener envelope at 7.85 g/cm3
+L,L20I2,2,screw,0.5396,-4.9497,4.9497,38.32,fastener envelope at 7.85 g/cm3
+L,L20H3,2,screw,0.5396,-4.9497,-4.9497,-1.92,fastener envelope at 7.85 g/cm3
+L,L20I3,2,screw,0.5396,-4.9497,-4.9497,38.32,fastener envelope at 7.85 g/cm3
+L,L20H4,2,screw,0.5396,4.9497,-4.9497,-1.92,fastener envelope at 7.85 g/cm3
+L,L20I4,2,screw,0.5396,4.9497,-4.9497,38.32,fastener envelope at 7.85 g/cm3
+L,LJ3Z,3,screw,0.5396,0.0,-0.0,1.58,fastener envelope at 7.85 g/cm3
+L,L30H1,3,screw,0.5396,4.9497,4.9497,-1.92,fastener envelope at 7.85 g/cm3
+L,L30I1,3,screw,0.5396,4.9497,4.9497,38.32,fastener envelope at 7.85 g/cm3
+L,L30H2,3,screw,0.5396,-4.9497,4.9497,-1.92,fastener envelope at 7.85 g/cm3
+L,L30I2,3,screw,0.5396,-4.9497,4.9497,38.32,fastener envelope at 7.85 g/cm3
+L,L30H3,3,screw,0.5396,-4.9497,-4.9497,-1.92,fastener envelope at 7.85 g/cm3
+L,L30I3,3,screw,0.5396,-4.9497,-4.9497,38.32,fastener envelope at 7.85 g/cm3
+L,L30H4,3,screw,0.5396,4.9497,-4.9497,-1.92,fastener envelope at 7.85 g/cm3
+L,L30I4,3,screw,0.5396,4.9497,-4.9497,38.32,fastener envelope at 7.85 g/cm3
+L,LJ4Z,4,screw,0.5396,0.0,-0.0,1.58,fastener envelope at 7.85 g/cm3
+L,L40H1,4,screw,0.5396,4.9497,4.9497,-1.42,fastener envelope at 7.85 g/cm3
+L,L40I1,4,screw,0.5396,4.9497,4.9497,38.18,fastener envelope at 7.85 g/cm3
+L,L40H2,4,screw,0.5396,-4.9497,4.9497,-1.42,fastener envelope at 7.85 g/cm3
+L,L40I2,4,screw,0.5396,-4.9497,4.9497,38.18,fastener envelope at 7.85 g/cm3
+L,L40H3,4,screw,0.5396,-4.9497,-4.9497,-1.42,fastener envelope at 7.85 g/cm3
+L,L40I3,4,screw,0.5396,-4.9497,-4.9497,38.18,fastener envelope at 7.85 g/cm3
+L,L40H4,4,screw,0.5396,4.9497,-4.9497,-1.42,fastener envelope at 7.85 g/cm3
+L,L40I4,4,screw,0.5396,4.9497,-4.9497,38.18,fastener envelope at 7.85 g/cm3
+L,LJ5Z,5,screw,0.5396,0.0,-0.0,1.58,fastener envelope at 7.85 g/cm3
+L,L50H1,5,screw,0.5396,4.9497,4.9497,-1.42,fastener envelope at 7.85 g/cm3
+L,L50H2,5,screw,0.5396,-4.9497,4.9497,-1.42,fastener envelope at 7.85 g/cm3
+L,L50H3,5,screw,0.5396,-4.9497,-4.9497,-1.42,fastener envelope at 7.85 g/cm3
+L,L50H4,5,screw,0.5396,4.9497,-4.9497,-1.42,fastener envelope at 7.85 g/cm3
+L,LJ6Z,6,screw,0.5396,0.0,-0.0,1.58,fastener envelope at 7.85 g/cm3
+L,L60H1,6,screw,0.5396,1.0588,6.9195,-1.92,fastener envelope at 7.85 g/cm3
+L,L60H2,6,screw,0.5396,-6.9195,1.0588,-1.92,fastener envelope at 7.85 g/cm3
+L,L60H3,6,screw,0.5396,-1.0588,-6.9195,-1.92,fastener envelope at 7.85 g/cm3
+L,L60H4,6,screw,0.5396,6.9195,-1.0588,-1.92,fastener envelope at 7.85 g/cm3
+L,LPCB,0,PCB,15.0,-38.4327,4.15,47.35,"XIAO board estimate, fasteners separate"
+L,Lwire01_0,0,wire,5.0,-34.3658,2.7716,26.6604,static lumped equivalent of flexible lead at reference posture
+L,Lwire12_0,0,wire,2.6,27.2243,21.2432,38.0223,static lumped equivalent of flexible lead at reference posture
+L,Lwire12_1,1,wire,2.4,-11.0589,41.8718,-29.317,static lumped equivalent of flexible lead at reference posture
+L,Lwire23_1,1,wire,1.3,-32.9309,36.3162,-47.4759,static lumped equivalent of flexible lead at reference posture
+L,Lwire23_2,2,wire,3.7,-62.8328,-2.1175,52.5033,static lumped equivalent of flexible lead at reference posture
+L,Lwire34_2,2,wire,1.1,-115.2905,-23.8921,50.6126,static lumped equivalent of flexible lead at reference posture
+L,Lwire34_3,3,wire,3.9,-69.1599,0.0481,51.4567,static lumped equivalent of flexible lead at reference posture
+L,Lwire45_3,3,wire,2.6,-150.61,-1.3494,54.3703,static lumped equivalent of flexible lead at reference posture
+L,Lwire45_4,4,wire,2.4,18.0108,-29.8692,35.1171,static lumped equivalent of flexible lead at reference posture
+L,Lwire56_4,4,wire,1.9,-17.5911,-28.6919,31.0407,static lumped equivalent of flexible lead at reference posture
+L,Lwire56_5,5,wire,3.1,26.5036,-19.3687,-11.3118,static lumped equivalent of flexible lead at reference posture

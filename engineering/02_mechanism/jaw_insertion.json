@@ -1,0 +1,152 @@
+{
+  "F63R[-20.  -0.  -0.]": {
+    "F63R / F62R": {
+      "minimum": 0.0,
+      "where": 0.0,
+      "last_contact": 7.5,
+      "contacts": 61,
+      "steps": 161
+    }
+  },
+  "F63R[20.  0.  0.]": {
+    "F63R / F62R": {
+      "minimum": 0.0,
+      "where": 0.0,
+      "last_contact": 20.0,
+      "contacts": 161,
+      "steps": 161
+    }
+  },
+  "F63R[ -0. -20.  -0.]": {
+    "F63R / F62R": {
+      "minimum": 0.0,
+      "where": 0.0,
+      "last_contact": 20.0,
+      "contacts": 161,
+      "steps": 161
+    }
+  },
+  "F63R[ 0. 20.  0.]": {
+    "F63R / F62R": {
+      "minimum": 0.0,
+      "where": 0.0,
+      "last_contact": 17.0,
+      "contacts": 137,
+      "steps": 161
+    }
+  },
+  "F63R[ -0.  -0. -20.]": {
+    "F63R / F62R": {
+      "minimum": 0.0,
+      "where": 0.0,
+      "last_contact": 5.0,
+      "contacts": 40,
+      "steps": 161
+    }
+  },
+  "F63R[ 0.  0. 20.]": {
+    "F63R / F62R": {
+      "minimum": 0.0,
+      "where": 0.0,
+      "last_contact": 19.75,
+      "contacts": 159,
+      "steps": 161
+    }
+  },
+  "F64R[-12.  -0.  -0.]": {
+    "F64R / F62R": {
+      "minimum": 0.0,
+      "where": 0.0,
+      "last_contact": 11.25,
+      "contacts": 91,
+      "steps": 97
+    },
+    "F64R / F63R": {
+      "minimum": 0.0,
+      "where": 0.125,
+      "last_contact": 12.0,
+      "contacts": 96,
+      "steps": 97
+    }
+  },
+  "F64R[12.  0.  0.]": {
+    "F64R / F62R": {
+      "minimum": 0.0,
+      "where": 0.0,
+      "last_contact": 8.0,
+      "contacts": 65,
+      "steps": 97
+    },
+    "F64R / F63R": {
+      "minimum": 0.0,
+      "where": 0.375,
+      "last_contact": 8.0,
+      "contacts": 63,
+      "steps": 97
+    }
+  },
+  "F64R[ -0. -12.  -0.]": {
+    "F64R / F62R": {
+      "minimum": 0.0,
+      "where": 0.0,
+      "last_contact": 12.0,
+      "contacts": 97,
+      "steps": 97
+    },
+    "F64R / F63R": {
+      "minimum": 0.0,
+      "where": 0.25,
+      "last_contact": 6.5,
+      "contacts": 51,
+      "steps": 97
+    }
+  },
+  "F64R[ 0. 12.  0.]": {
+    "F64R / F62R": {
+      "minimum": 0.0,
+      "where": 0.0,
+      "last_contact": 12.0,
+      "contacts": 97,
+      "steps": 97
+    },
+    "F64R / F63R": {
+      "minimum": 0.0,
+      "where": 0.25,
+      "last_contact": 6.5,
+      "contacts": 51,
+      "steps": 97
+    }
+  },
+  "F64R[ -0.  -0. -12.]": {
+    "F64R / F62R": {
+      "minimum": 0.0,
+      "where": 0.0,
+      "last_contact": 3.0,
+      "contacts": 25,
+      "steps": 97
+    },
+    "F64R / F63R": {
+      "minimum": 0.04999999999999005,
+      "where": 0.0,
+      "last_contact": null,
+      "contacts": 0,
+      "steps": 97
+    }
+  },
+  "F64R[ 0.  0. 12.]": {
+    "F64R / F62R": {
+      "minimum": 0.0,
+      "where": 0.0,
+      "last_contact": 12.0,
+      "contacts": 97,
+      "steps": 97
+    },
+    "F64R / F63R": {
+      "minimum": 0.0,
+      "where": 0.25,
+      "last_contact": 4.5,
+      "contacts": 35,
+      "steps": 97
+    }
+  }
+}

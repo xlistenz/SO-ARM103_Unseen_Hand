@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';img-src 'self' file: data:;connect-src 'none'">
+<title>J　雙色分盤 ｜ 不可視之手</title>
+<style>
+:root{--bg:#f3f4f0;--ink:#193036;--dim:#596d73;--line:#dbe2df;--teal:#12685e;--dark:#102d32;--card:white}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--bg);font:15px/1.65 system-ui,"Microsoft JhengHei",sans-serif;font-variant-numeric:tabular-nums}a{color:var(--teal);font-weight:700;text-underline-offset:4px;text-decoration:none}a:hover{text-decoration:underline}header,main,footer{width:min(1370px,92vw);margin:auto}header,.bar,.row,nav,.controls{display:flex;align-items:center;flex-wrap:wrap;gap:12px}.bar,header{justify-content:space-between}header{min-height:76px;padding:12px 0}header strong{letter-spacing:2px}nav{gap:22px}h1,h2,h3,p,figure,dl,dd{margin:0}h1{font-size:clamp(29px,2.5vw,42px);line-height:1.25;letter-spacing:.03em;margin:8px 0 13px}h2{font-size:23px;line-height:1.35}h3{font-size:17px}b{font-weight:700}.small,small,dt{color:var(--dim);font-size:13px}code,.mono,.eyebrow{font:600 13px/1.5 Consolas,monospace;letter-spacing:.06em}.eyebrow{font-size:12px;color:var(--teal);letter-spacing:.13em}button,input,select{font:inherit;border:1px solid #cfdad7;border-radius:8px;background:white;color:inherit;padding:7px 12px;min-width:0}button,select{font-weight:600;cursor:pointer}button:hover,select:hover{box-shadow:0 0 0 1px #56827e}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #558bda;outline-offset:3px}button.active,button[aria-pressed=true]{background:var(--dark);border-color:var(--dark);color:white}.hero{border-radius:20px;overflow:hidden;background:var(--dark);color:white;display:grid;grid-template-columns:32% 68%}.lead{padding:29px;display:flex;flex-direction:column;justify-content:center}.lead .eyebrow{color:#9dded1}.lead p{color:#dbebe8;font-size:14px;line-height:1.78}.lead a{color:white;text-decoration:underline;text-decoration-color:#649d96}.total{display:grid;grid-template-columns:auto 1fr;gap:10px 22px;margin:19px 0 13px}.total dt{color:#a7cfc6;font-size:13px}.total dd{font-size:20px;font-weight:700}.hero figure{position:relative;background:#d0d9e0;min-width:0}.hero figure>button{display:block;width:100%;height:100%;padding:0;border:none;background:none;cursor:zoom-in;position:absolute;inset:0}.hero figure img{display:block;width:100%;height:100%;object-fit:contain}.hero figcaption{display:flex;position:absolute;bottom:12px;left:50%;transform:translateX(-50%);gap:3px;background:#fffefaf0;padding:4px;border-radius:10px;color:#16383e;white-space:nowrap;box-shadow:0 3px 14px #142e380d}.hero figcaption button{border:0;font-size:13px;background:transparent;padding:4px 12px;font-weight:700}.hero figcaption button.active{background:var(--dark)}
+.note{padding:14px 18px;color:#80501f;background:#fff7e6;border-radius:12px;font-size:14px;margin:14px 0}.note a{margin:0 4px}.area{margin-top:28px}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:16px 0}.card{background:white;border-radius:14px;overflow:hidden;position:relative;min-width:0;border:1px solid transparent;display:flex;flex-direction:column}.card.focused{border-color:var(--dark);box-shadow:0 0 0 1px var(--dark)}.card .sheet{padding:13px 16px 8px;text-align:left;display:block;width:100%;border:none;border-radius:0;flex:1;background:white;color:var(--ink);font-weight:400;border-top:7px solid var(--tone)}.card .sheet:hover{box-shadow:none;background:#fcfcfb}.chip{height:20px;width:20px;border-radius:30px;background:var(--tone);display:inline-block;margin-right:9px;vertical-align:-2px}.card strong{font-size:20px}.card .line{font-size:14px;min-height:35px;margin:6px 0 7px}.card .bar strong{font-size:18px}.card .sheet p{color:var(--dim);font-size:13px}.card .open{padding:0 16px 15px}.btn,.dark{display:block;background:var(--dark);color:white;text-align:center;padding:9px 11px;border-radius:9px;font-size:14px;font-weight:700}.btn:after{content:" ↗";float:right}.card .file{display:block;overflow-wrap:anywhere;font:12px/1.45 Consolas,monospace;color:var(--dim);padding:7px 0}.ctrl{font-size:14px}.ctrl input{width:66px;padding:3px 5px;text-align:center}.box{background:white;padding:22px 24px;border-radius:16px}.tabs{margin:12px 0 17px;gap:8px}.tabs button{font-size:14px;padding:6px 13px}.display{display:grid;grid-template-columns:29% 1fr;gap:24px}.plate{min-width:0}#preview{background:#f0f3f0;border-radius:12px;padding:12px;display:block;width:100%;border:none;cursor:zoom-in}#preview img{width:100%;max-height:300px;object-fit:contain;display:block}.plate p{margin:10px 0}.plate #actual{word-break:break-all;font:13px/1.7 Consolas,monospace;color:var(--dim)}.panel{min-width:0}.panel .table{overflow:auto}.panel h3{padding-bottom:3px}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap;text-align:left}td,th{padding:7px 9px;border-bottom:1px solid var(--line);font-weight:500}th{font-size:13px;font-weight:700;color:var(--dim)}td small{display:block}td a{font-size:13px}tr.hit{background:#fff3d9}.card.focused .hint{color:#165953}.card:not(.focused) .hint{color:var(--dim)}.box .small{margin-top:9px}#query{width:112px;text-transform:uppercase}#note{color:#84490c}.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:15px}.tile{background:white;border-radius:13px;overflow:hidden;min-width:0}.tile img{width:100%;height:208px;display:block;object-fit:contain;background:#e8eef1}.tile>div{padding:14px 20px}.tile p{font-size:14px;color:var(--dim);margin:6px 0 9px}.tile button{font-size:14px}footer{border-top:1px solid var(--line);margin-top:30px;padding:19px 0 40px;color:#4b6869;font-size:13px}dialog{padding:0;border:0;border-radius:14px;max-width:96vw;max-height:95vh;background:white}dialog::backdrop{background:#122a35cb}dialog img{display:block;max-width:95vw;max-height:82vh;min-width:min(600px,91vw);object-fit:contain}dialog .bar{margin:8px 13px}.printOnly{display:none}
+@media(max-width:1110px){.hero{grid-template-columns:36% 64%}.lead{padding:20px}.card .sheet{padding:10px}.card .open{padding:0 11px 12px}.card .bar strong{font-size:16px}.card .line{font-size:13px}.card .file{min-height:48px}.total dd{font-size:17px}.box{padding:18px}}
+@media(max-width:860px){.hero{display:flex;flex-direction:column}.hero figure{height:clamp(255px,46vw,400px)}.lead{padding:19px 22px}.lead p{max-width:620px}.total{display:flex;flex-wrap:wrap;gap:22px;margin:10px 0}.total dd{font-size:18px}.cards{grid-template-columns:1fr 1fr}.display{grid-template-columns:1fr}.plate{display:grid;grid-template-columns:42% auto;gap:14px;align-items:center}.more{grid-template-columns:1fr 1fr}.hero figcaption{bottom:6px}.card .line{min-height:24px}.card .file{min-height:0}}
+@media(max-width:520px){header{padding:13px 0;gap:6px}nav{gap:13px;font-size:14px}.hero figure{height:53vw}.hero figcaption{bottom:4px;gap:1px}.hero figcaption button{padding:4px 8px;font-size:12px}.lead p{font-size:13px}.lead{padding:16px}.lead h1{font-size:25px}.total{gap:11px}.total dd{font-size:15px}.total dt{font-size:12px}.cards{gap:9px}.card .bar{gap:4px}.card .bar strong{font-size:15px}.card .hint{font-size:11px}.card .line{min-height:45px}.card .file{font-size:11px;min-height:49px}.card .sheet p{font-size:12px}.card .btn{font-size:13px}.more{grid-template-columns:1fr}.box{padding:13px}.plate{display:block}#preview img{max-height:205px}.tabs{gap:5px}.tabs button{font-size:12px;padding:6px 8px}h2{font-size:21px}.ctrl{font-size:13px}#query{width:102px}.controls{gap:7px}}
+@media print{header,footer,.tabs,.hero figcaption,.hint,.card .btn,.ctrl,.more,.box,.note,.area:last-child{display:none !important}main{width:100%}body{background:white}*{print-color-adjust:exact}.hero{grid-template-columns:36% 64%;display:grid}.cards{grid-template-columns:1fr 1fr}.card{border:1px solid #ddd}.printOnly{display:block;break-before:page}th,td{font-size:12px;white-space:normal}.hero figure button{position:static}.card .sheet{padding:6px 10px}.card .open{padding:6px}tr{break-inside:avoid}}
+</style></head>
+<body>
+<header><strong>不可視之手　 /　 UH02H</strong><nav><a href="START.html">總覽</a><a href="UnseenHand.html">3D 裝配</a><a href="Supports.html">拆支撐</a><a href="Guide_zh-TW.pdf">製作手冊</a></nav></header>
+<main><div class="hero"><div class="lead"><span class="eyebrow">EDITION　J　 /　 X1C　0.4　PETG</span><h1>分色列印</h1>
+<p>紫色與橘色保留連續的鏤空骨架。綠色從主動臂的線蓋延伸至握把，紅色呼應從動臂的線蓋和左右指爪。</p>
+<dl class="total"><div><dt>正式件</dt><dd id="qty">56 件</dd></div><div><dt>含支撐與邊緣</dt><dd id="grams"></dd></div><div><dt>分色專案</dt><dd id="plates"></dd></div><div><dt>切片預估</dt><dd id="hours"></dd></div></dl>
+<div class="row"><a href="#choose">選色與開檔 ↓</a><a href="#test">試配順序 ↓</a></div></div>
+<figure><button id="zoom" aria-label="放大渲染圖"><img id="hero" src="06_design/colors/J_high.png" alt="J 版雙臂模型"></button>
+<figcaption id="views"></figcaption></figure></div>
+<div class="note">先用實際線材試印 <a href="05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf" download>00 試片 3MF</a>。以下四色共組成一套完整雙臂。每檔只用一種線材，無須 AMS。請勿重複印基準版的正式件。</div>
+<section id="choose" class="area"><div class="bar"><div><div class="eyebrow">01　 /　 MATERIAL</div><h2>四個正式色檔</h2></div><div class="row ctrl"><label>備料多留 <input type="number" id="extra" value="10" min="0" max="100" step="1"> %</label><button id="print">列印清單</button></div></div>
+<div class="cards" id="cards"></div></section>
+<section class="box" id="plan"><div class="bar"><h2 id="pname">逐盤清點</h2><form class="controls" id="search"><label for="query">零件編號</label><input id="query" list="choices" placeholder="F52" maxlength="8" autocomplete="off"><datalist id="choices"></datalist><button type="submit">查詢</button></form></div>
+<div role="status" id="note"></div><nav class="tabs" id="tabs"></nav>
+<div class="display"><div class="plate"><button id="preview" aria-label="放大 Bambu Studio 盤圖"><img id="image" alt=""></button><div><p id="actual"></p><a id="go" class="btn" download>開啟色檔</a><p class="small" id="sha"></p></div></div>
+<div class="panel"><h3 id="pdesc"></h3><div id="timing"></div><div class="table"><table><thead><tr><th>編號及零件</th><th>層高</th><th>壁圈</th><th>填充</th><th>支撐</th><th>外緣</th><th>檢視</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="small">層高與外緣設定單位為 mm。首層 0.20 mm，列印板紋理 PEI，噴嘴 255 °C，熱床 70 °C。支撐欄按此盤的切片結果。點選「剖面」查看此色檔第一次重開切片的支撐路徑。</p></div></div></section>
+<section class="area" id="test"><div class="bar"><div><div class="eyebrow">02　 /　 FIT</div><h2>先試配，必要時才換蓋</h2></div><a href="05_bambu/colors/inventory.csv">完整盤表 CSV ↗</a></div>
+<div class="more" id="extras"></div></section>
+<section class="area"><div class="bar"><div><div class="eyebrow">03　 /　 DETAILS</div><h2>確認色帶與藏線</h2></div><div class="row"><a href="Service.html">逐蓋拆裝 ↗</a><a href="06_design/conceal/paths.html">露線投影 ↗</a></div></div>
+<div class="more">
+<div class="tile"><a href="06_design/colors/J_L1.png"><img src="06_design/colors/J_L1.png" alt="主動臂走線側"></a><div><h3>主動臂背面</h3><p>8 片綠蓋沿線路分段。握把 L51 為綠色，扳機 L60、腕部和握把根座維持紫色。</p></div></div>
+<div class="tile"><a href="06_design/colors/J_F1.png"><img src="06_design/colors/J_F1.png" alt="從動臂走線側"></a><div><h3>從動臂相機線槽</h3><p>16 片紅蓋分為兩路，分別遮住伺服和預留相機線。F52 在紅色檔第 1 盤。</p></div></div>
+<div class="tile"><a href="06_design/colors/J_J1.png"><img src="06_design/colors/J_J1.png" alt="平行夾爪"></a><div><h3>平行夾爪</h3><p>兩片指爪為紅色，框體、齒輪、齒條及固定件為橘色。光軸、軸承與伺服維持原色。</p></div></div></div></section>
+<div class="printOnly"><h2>J 版正式件逐盤核對</h2><table><thead><tr><th>色檔</th><th>盤</th><th>零件</th><th>用料</th><th>時長</th></tr></thead><tbody id="printout"></tbody></table></div>
+</main><footer><div class="bar"><span>色彩為模擬。實際顏色、配合及承載請用手邊的 PETG 實測。夾取 100 g 仍需裝機驗收。</span><a href="05_bambu/colors/index.json">切片驗證資料 ↗</a></div></footer>
+<dialog id="pop"><div class="bar"><span id="popCaption"></span><button id="close">關閉 ✕</button></div><img alt="放大檢視" id="popup"></dialog>
+<script>
+'use strict'
+const release=/*SPLITS*/{},D=release.data,S=D.standard,R=release.records;
+
+const $=i=>document.getElementById(i),put=(k,t)=>$(k).textContent=t,hours=n=>{const m=Math.round(n/60);return Math.floor(m/60)+' 時 '+String(m%60).padStart(2,'0')+' 分'},g=n=>n.toFixed(2)+' g';
+const pr=Object.fromEntries(Object.values(D).flatMap(x=>x.items).map(e=>[e.code,e])),paths=e=>'05_bambu/colors/'+e.project;
+const descs={LP:'底座、上臂及前臂、腕組與扳機',LG:'握把與 8 片伺服線蓋',FO:'底座、上臂及前臂、腕組、夾爪框與傳動',FR:'左右指爪與 16 片線蓋'};
+const views={high:'俯視',cover:'正面',back:'背面',duo7:'斜視',G1:'握把',J2:'夾爪'};
+const notes={Q:['00　試片','00A 先看滑配、法蘭、線槽與蓋扣，00B 試齒輪與齒條，00C 看分枝。灰色為示意，依將要列印的部位換用實際料卷。'],JLG:['綠色備用蓋　/　0.16 mm','8 片主動臂線蓋。標準 0.21 mm 太緊時，先試 VJ 短樣。只換過緊的編號，請勿同時裝兩種蓋。'],JFR:['紅色備用蓋　/　0.16 mm','16 片從動臂線蓋。JF52 在備用紅檔的相機出口盤。先測 VJ，再依編號單獨選印。']};
+const option='05_bambu/options/UnseenHand_Fit_Options_X1C_PETG_v02.3mf';
+put('grams',g(S.mass_g));put('hours',hours(S.seconds));put('plates','4 檔　'+S.plates+' 盤');
+function popup(src,name){$('popup').src=src;put('popCaption',name);$('pop').showModal()}
+$('close').onclick=()=>$('pop').close();$('pop').onclick=e=>{if(e.target===$('pop'))$('pop').close()};
+$('zoom').onclick=()=>popup($('hero').src,$('hero').alt);$('preview').onclick=()=>popup($('image').src,$('image').alt);
+Object.entries(views).forEach(([k,name])=>{const b=document.createElement('button');b.textContent=name;b.dataset.view=k;
+ b.onclick=()=>{$('hero').src='06_design/colors/J_'+k+'.png';$('hero').alt='J 版　/　'+name;Array.from($('views').children).forEach(x=>x.classList.toggle('active',x===b))};
+ $('views').append(b);if(k==='high')b.classList.add('active')});
+const pcount=e=>e.plates.reduce((a,b)=>a+b.codes.length,0);
+for(const e of S.items){
+ const card=document.createElement('div');card.className='card';card.id='card'+e.code;card.style.setProperty('--tone',e.hue);
+ card.innerHTML='<button class="sheet" data-job="'+e.code+'"><div class="bar"><strong><i class="chip"></i>'+e.chinese+'色　'+e.arm+'</strong><span class="hint small">看盤 ↓</span></div><div class="line">'+descs[e.code]+'</div><div class="bar"><b>'+g(e.mass_g)+'</b><span class="small">'+hours(e.seconds)+'</span></div><p>'+e.plates.length+' 盤 ／ '+pcount(e)+' 件　備料 <b id="more'+e.code+'"></b></p></button><div class="open"><span class="file">'+e.filename+'</span><a class="btn" download href="'+paths(e)+'">'+e.filename.slice(0,2)+'　'+e.chinese+'色 3MF</a></div>';
+ card.firstChild.onclick=()=>jump(e.code);$('cards').append(card);
+ for(const p of e.plates)$('printout').insertAdjacentHTML('beforeend','<tr><td>'+e.chinese+' '+e.code+'</td><td>'+p.index+'</td><td>'+p.codes.join('　')+'</td><td>'+g(p.mass_g)+'</td><td>'+hours(p.seconds)+'</td></tr>')
+}
+for(const e of [pr.Q,pr.JLG,pr.JFR]){
+ const card=document.createElement('div');card.className='tile';const [title,desc]=notes[e.code];
+ card.innerHTML='<div style="border-top:6px solid '+e.hue+'"><h3>'+title+'</h3><p>'+desc+'</p><p>'+e.plates.length+' 盤　'+pcount(e)+' 件　'+g(e.mass_g)+'　'+hours(e.seconds)+'</p><div class="row"><button data-job="'+e.code+'">盤表</button><a download href="'+paths(e)+'">3MF ↗</a>'+(e.code==='Q'?'':'<a href="'+option+'">VJ 短樣 ↗</a>')+'</div></div>';
+ card.querySelector('button').onclick=()=>jump(e.code);$('extras').append(card)
+}
+$('choices').replaceChildren(...Object.keys(R).sort().map(k=>new Option(R[k].name,k)));
+function update(){
+ const f=1+Math.min(100,Math.max(0,Number($('extra').value)))/100;
+ for(const e of S.items)put('more'+e.code,Math.ceil(e.mass_g*f)+' g')
+}
+$('extra').oninput=update;update();$('print').onclick=()=>window.print();
+function jump(code,k=1,hit=false,scroll=true){
+ const e=pr[code],p=e.plates[k-1];
+ for(const c of S.items)$('card'+c.code).classList.toggle('focused',c.code===code);
+ put('note','');put('pname',notes[code]?.[0]||e.arm+'　/　'+e.chinese+'色');
+ $('tabs').replaceChildren(...e.plates.map(t=>{const b=document.createElement('button');b.textContent='第 '+t.index+' 盤　'+t.codes.length+' 件';b.classList.toggle('active',t.index===k);b.onclick=()=>jump(code,t.index,false,false);return b}));
+ $('image').src=p.image;$('image').alt='Bambu Studio 盤面　/　'+p.name;
+ put('actual',e.filename);$('go').href=paths(e);put('go','下載 '+(notes[code]?.[0]||e.chinese+'色')+' 3MF');
+ put('sha','SHA-256　'+e.sha256.slice(0,20)+'…');$('sha').title=e.sha256;
+ put('pdesc',p.name+'　/　'+g(p.mass_g)+'　'+hours(p.seconds));
+ put('timing','共 '+p.layers+' 層　'+p.components.toLocaleString('en-US')+' 個層內區域已檢查　'+p.changes+' 次換料');
+ $('rows').innerHTML=p.codes.map(key=>{const i=R[key];return '<tr class="'+(key===hit?'hit':'')+'"><td><b>'+key+'</b><small>'+i.name.split(' - ').slice(1).join(' ')+'</small></td><td>'+i.layer+'</td><td>'+i.walls+'</td><td>'+i.fill+'</td><td>'+(i.support?'有':'無')+'</td><td>'+i.brim+'</td><td><a href="Supports.html#'+key+'">剖面 ↗</a></td></tr>'}).join('');
+ if(hit)put('note',hit+'　→　'+e.filename.slice(0,-4)+'　/　第 '+k+' 盤');
+ if(scroll)$('plan').scrollIntoView({block:'start',behavior:'instant'});
+ if(hit&&scroll&&$('rows').querySelector('tr.hit').getBoundingClientRect().bottom>innerHeight)$('rows').querySelector('tr.hit').scrollIntoView({block:'center'})
+}
+function find(key){const k=key.trim().toUpperCase(),r=R[k];if(!r||!Object.hasOwn(R,k)){put('note','找不到這個編號。請輸入正式件、Q 試片或 J 備用蓋的零件編號。');return}jump(r.project,r.plate,k)}
+$('search').onsubmit=event=>{event.preventDefault();find($('query').value)};
+function route(){const k=location.hash.slice(1).toUpperCase();if(R[k]){$('query').value=k;find(k)}else if(pr[k])jump(k)}
+jump('LP',1,false,false);onhashchange=route;window.addEventListener('load',route);document.body.dataset.ready='yes';
+</script></body></html>

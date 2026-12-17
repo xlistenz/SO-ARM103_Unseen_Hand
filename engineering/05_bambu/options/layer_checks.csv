@@ -1,0 +1,25 @@
+﻿plate,part,first_components,first_area_mm2,layer_components,touch_below_or_support,disconnected,disconnected_above_0.2mm2,contact_less_than_0.07mm2,support_generated,longest_feature,open_segment_mm,open_wall_mm
+1,VAL,4,781.78,382,382,0,0,0,True,Sparse infill,0.79,0.5
+1,VAR,4,781.78,382,382,0,0,0,True,Sparse infill,0.79,0.5
+2,VBL,4,781.09,382,382,0,0,0,True,Sparse infill,0.79,0.5
+2,VBR,4,781.09,382,382,0,0,0,True,Sparse infill,0.79,0.5
+3,VCL,4,780.01,382,382,0,0,0,True,Sparse infill,0.79,0.5
+3,VCR,4,780.01,382,382,0,0,0,True,Sparse infill,0.79,0.5
+4,VDL,1,264.47,36,36,0,0,0,False,Outer wall,0.13,0.13
+4,VDR,1,264.47,36,36,0,0,0,False,Outer wall,0.13,0.13
+5,VE,1,100.84,130,130,0,0,0,False,Inner wall,0.13,0.13
+6,VF,1,100.84,130,130,0,0,0,False,Inner wall,0.17,0.17
+7,VG1,1,2895.45,621,621,0,0,0,True,Bridge,3.37,0.0
+8,VG2L,1,24.64,13,13,0,0,0,False,Inner wall,0.0,0.0
+8,VG2R,1,24.64,13,13,0,0,0,False,Inner wall,0.0,0.0
+9,VH1,1,2895.45,621,621,0,0,0,True,Bridge,3.37,0.0
+10,VH2L,1,24.64,13,13,0,0,0,False,Inner wall,0.0,0.0
+10,VH2R,1,24.64,13,13,0,0,0,False,Inner wall,0.0,0.0
+11,VI1,1,325.19,384,384,0,0,0,False,Inner wall,0.0,0.0
+11,VI2,1,135.0,236,236,0,0,0,False,Inner wall,0.0,0.0
+11,VI3,2,326.44,386,386,0,0,0,False,Inner wall,0.0,0.0
+11,VI4,2,136.37,238,238,0,0,0,False,Inner wall,0.0,0.0
+12,VJ1,1,325.19,384,384,0,0,0,False,Inner wall,0.0,0.0
+12,VJ2,1,135.0,236,236,0,0,0,False,Inner wall,0.0,0.0
+12,VJ3,2,326.44,386,386,0,0,0,False,Inner wall,0.0,0.0
+12,VJ4,2,136.37,238,238,0,0,0,False,Inner wall,0.0,0.0

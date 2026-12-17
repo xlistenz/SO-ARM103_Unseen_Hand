@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="zh-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>不可視之手 · UH02H 製作工作台</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{--ink:#142f40;--dark:#102c39;--sub:#4d6676;--green:#006d62;--rule:#cad9dc;--gold:#f5b964;background:#f6f8f8;color:var(--ink);margin:0;font:15px/1.6 "Microsoft JhengHei UI","Microsoft JhengHei","Noto Sans TC",sans-serif;font-variant-numeric:tabular-nums}a{text-decoration:none;color:var(--green);font-weight:650}a:hover{text-decoration:underline;text-underline-offset:4px}button,input{font:inherit;color:inherit}button,.btn{background:#fff;cursor:pointer;border:1px solid var(--rule);padding:8px 14px;border-radius:8px;font-weight:650}button:hover,.btn:hover{background:#ecf8f6;border-color:#87b9b5;text-decoration:none;transition:.14s}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #ed9c21;outline-offset:3px}button:disabled{cursor:default;opacity:.54}h1,h2,h3,p,figure{margin:0}p{color:var(--sub)}.frame{width:min(1240px,92vw);margin:auto}.flex,.head,.nav,.actions,nav,.identity{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.head,.nav{justify-content:space-between}header{background:white;border-bottom:1px solid var(--rule)}.nav{height:70px}.identity{font-size:17px;font-weight:800;letter-spacing:.04em;color:var(--ink)}.identity svg{color:var(--green);width:42px;height:40px}.identity small{font-size:12px;color:#607883;font-weight:600;margin-left:4px;letter-spacing:.12em}nav{gap:28px}nav a{color:var(--ink);font-size:14px}
+main{padding:26px 0 50px}.hero{display:grid;grid-template-columns:39% 61%;border-radius:18px;overflow:hidden;background:var(--dark);box-shadow:0 5px 22px #344e5b08}.intro{padding:32px;color:white;display:flex;flex-direction:column;justify-content:center}.kicker{font:700 13px/1.5 Consolas,monospace;color:var(--green);letter-spacing:.10em}.intro .kicker{color:#8be3cc}.intro h1{font-size:clamp(33px,3.25vw,48px);letter-spacing:.075em;line-height:1.32;margin:12px 0 8px}.intro p{font-size:15px;color:#d9e8ee;line-height:1.85}.actions{margin:22px 0 18px}.intro .actions a{padding:10px 17px;color:white;border:1px solid #6d8893;border-radius:8px;font-weight:600}.intro .actions .main{background:#97e6cf;color:#0b393b;border-color:transparent}.status{font-size:13px;color:#f8d8a9}.status:before{content:"";display:inline-block;background:#f5bb67;width:7px;height:7px;border-radius:50%;margin:0 7px 1px 1px}.hero .openAlbum{position:absolute;top:12px;right:14px;background:#fffffff0;box-shadow:0 2px 10px #192e4611;padding:6px 12px;border-radius:8px;font-size:13px}.hero figure{position:relative;background:#dce5ec;min-height:340px}.hero img{width:100%;height:100%;display:block;position:absolute;object-fit:cover;object-position:53% 50%}.hero figcaption{position:absolute;bottom:12px;left:14px;background:#fffffff0;border-radius:7px;color:#284455;padding:6px 11px;font-size:12px;display:flex;flex-wrap:wrap;gap:12px}.dot:before{content:"";display:inline-block;background:var(--c);width:9px;height:9px;border-radius:50%;margin-right:5px}
+.quick{margin:18px 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}.quick a{background:white;border:1px solid #d9e3e5;border-radius:12px;padding:16px 18px;color:var(--ink);display:flex;flex-direction:column;gap:6px}.quick a:hover{border-color:#75b8ac;text-decoration:none}.quick b{font-size:17px;display:flex;justify-content:space-between;line-height:1.4}.quick span{color:var(--green)}.quick small{color:var(--sub);font-weight:500;font-size:13px}.caution{border-left:4px solid #d78a38;background:#fff3df;border-radius:2px 8px 8px 2px;color:#744418;padding:13px 18px;line-height:1.75;font-size:14px}.caution a{color:#744418;text-decoration:underline;text-underline-offset:3px}
+h2{font-size:27px;letter-spacing:.045em}section{margin-top:36px}.head p{font-size:14px}.controls,.tabs{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:14px}.controls button{padding:7px 12px}.controls [aria-pressed=true],.tabs [aria-selected=true],.dark{background:var(--green);border-color:var(--green);color:white}.dark:hover{background:#07594f}.layout{display:grid;grid-template-columns:minmax(0,1fr) 315px;gap:20px;margin-top:17px;align-items:start}.sheet,aside,.guidebox{border:1px solid #d9e3e5;border-radius:14px;overflow:hidden;background:white}.tabs{border-bottom:1px solid var(--rule);gap:3px;padding:12px}.tabs button{border:none;background:none;font-size:14px;padding:7px 13px}.tabs button:first-child,.tabs button[aria-selected=true]{font-weight:800}.tabdesc{padding:17px 20px;background:#f4f9fa;gap:14px;flex-wrap:nowrap}.tabdesc p{font-size:13px}.tabdesc h3{font-size:17px}.tabdesc .btn{white-space:nowrap;font-size:14px}.pt{display:grid;align-items:center;grid-template-columns:33px 80px minmax(140px,auto) 76px 110px 67px;gap:10px;padding:7px 17px 7px 20px;border-top:1px solid #e0e8ea}.pt.marked{background:#ecf9f5;box-shadow:inset 4px 0 var(--green)}.pt img{background:radial-gradient(ellipse at center,#eaf0ef,#e4eeed);border-radius:8px;width:72px;height:63px;object-fit:contain}.pt input{width:19px;height:19px;margin:0;accent-color:var(--green);cursor:pointer}.pt label{cursor:pointer;display:block}.pt b{display:block;font-size:15px}.pt small{font-size:12px;display:block;color:var(--sub);margin-top:1px}.pt small em{font:700 13px Consolas,monospace;color:var(--green);padding-right:7px}.pt .qty,.pt .duration{text-align:right;font-size:14px}.pt button{font-size:13px;padding:5px 8px}.slink{padding:12px 20px;background:#f9fbfb;border-top:1px solid var(--rule);font-size:13px}.slink small{display:block;color:var(--sub);font-family:Consolas,monospace;overflow-wrap:anywhere}
+aside{padding:19px 20px;position:sticky;top:12px}aside h3{display:flex;align-items:center;justify-content:space-between;font-size:18px;margin-bottom:10px}#amount{font-size:13px;color:var(--green)}.sum{border-radius:10px;padding:13px 16px;color:#d9f0ee;background:var(--dark)}.sum strong{font-size:27px;color:#9ce9d4;line-height:1.3;display:block}.sum span{font-size:15px}.math{display:flex;gap:12px;align-items:center;margin:14px 0}.math label{font-size:13px;flex:1;color:var(--sub)}.math input{display:block;margin-top:4px;padding:5px 8px;border-radius:6px;font-size:15px;width:100%;border:1px solid var(--rule);color:var(--ink)}.help,details p{font-size:13px;line-height:1.6}.blocklist{display:flex;gap:6px;flex-wrap:wrap;margin:13px 0}.blocklist button{color:var(--green);font:700 13px Consolas,monospace;padding:5px 6px;background:#eef8f5;border:none}.blocklist b{width:100%;font-size:13px}.bar{border-top:1px solid var(--rule);margin:14px 0 12px;padding-top:14px}.bar button,details button{width:100%;font-size:14px;margin-bottom:6px}aside details{border-top:1px solid var(--rule);padding-top:10px}summary{cursor:pointer;color:var(--ink);font-weight:650;font-size:14px}details p{margin:9px 0}.alerts{color:#874817;font-size:13px}.alerts:empty{display:none}.summarywarn{font-size:13px;color:#8c4311}#need{font-size:14px;font-weight:700}.guidebox{display:grid;grid-template-columns:repeat(3,1fr);margin-top:15px}.guidebox>div{padding:22px}.guidebox>div+div{border-left:1px solid var(--rule)}.guidebox p{margin:9px 0 10px;font-size:14px}.guidebox a{font-size:14px}.guidebox b{font-size:18px}.guidebox>div:last-child {background:#eef6f4}.links{display:flex;flex-wrap:wrap;gap:18px;margin-top:18px;font-size:14px}footer{border-top:1px solid var(--rule);padding:19px 0 40px;font-size:13px;color:var(--sub)}footer a{font-size:13px}
+dialog{max-height:88vh;max-width:min(810px,96vw);width:800px;color:var(--ink);border:1px solid var(--rule);border-radius:13px;padding:18px 23px 23px}dialog::backdrop{background:#102a3dbb}#popTitle{font-size:21px}dialog .head{flex-wrap:nowrap}dialog .head button{padding:3px 12px;font-size:18px}#popFigure{display:grid;grid-template-columns:173px 1fr;gap:20px;align-items:center;margin:15px 0}#popFigure img{width:100%;border-radius:8px;background:#ebf2f2}#popFigure p{font-size:14px;margin-bottom:8px}.wide{max-width:100%;overflow:auto}table{width:100%;border-collapse:collapse;font-size:13px;text-align:left}th{background:#e7efef;white-space:nowrap}td,th{padding:8px 9px;border-bottom:1px solid #d0dddd}td:first-child{font-family:Consolas,monospace}.minor{font-size:12px;margin-top:10px}.hand{color:#8d4e1a;font-weight:700}
+@media(max-width:1100px){.hero{grid-template-columns:44% 56%}.hero img{object-fit:contain}.intro{padding:22px}.hero figure{min-height:300px}.quick a{padding:14px}.layout{grid-template-columns:minmax(0,1fr) 267px;gap:14px}.pt{grid-template-columns:26px 62px 1fr 74px 65px;gap:7px;padding:8px 12px}.pt img{width:58px;height:58px}.pt .qty{grid-column:4;align-self:end}.pt .duration{font-size:12px;grid-column:4;grid-row:2;align-self:start}.pt>*:nth-child(-n+3),.pt button{grid-row:1/3}.pt button{grid-column:5}.tabs button{padding:6px 8px}.quick b{font-size:16px}aside{padding:15px}}
+@media(max-width:845px){.layout{grid-template-columns:minmax(0,1fr)}aside{position:static}.hero{grid-template-columns:1fr}.hero figure{min-height:0;aspect-ratio:1.78}.hero img{object-fit:cover}.intro h1{font-size:32px}.quick{grid-template-columns:repeat(2,minmax(0,1fr))}.guidebox{grid-template-columns:1fr}.guidebox>div+div{border-left:none;border-top:1px solid var(--rule)}.nav{height:auto;padding:12px 0;gap:8px}nav{gap:16px}.identity small{font-size:11px}.controls{margin-top:3px}.frame{width:min(94vw,740px)}.hero figcaption{font-size:11px;bottom:6px;left:7px;padding:4px 7px;gap:7px}.qalt{display:none}}
+@media(max-width:540px){.frame{width:92vw}body{font-size:14px}.identity small{display:none}.intro{padding:20px 17px}.intro .actions a{padding:8px 10px}.actions{gap:7px;margin:15px 0}.hero{border-radius:12px}.quick{gap:9px;margin:11px 0}.quick a{padding:12px}.quick b{font-size:15px}.quick small{font-size:12px}.pt{grid-template-columns:22px minmax(0,1fr) 64px 47px;padding:9px 8px;gap:5px}.pt img{display:none}.pt button{grid-column:4;font-size:12px;padding:6px}.pt .qty,.pt .duration{grid-column:3}.pt .duration{font-size:11px}.pt .qty{font-size:13px}.pt b{font-size:14px}.pt small{font-size:12px}.pt small em{display:block}.tabdesc,.head{flex-wrap:wrap}.tabdesc{padding:12px}.tabs{padding:9px}.tabs button{font-size:13px}.hero figcaption{font-size:10px}#popFigure{grid-template-columns:1fr}#popFigure img{max-width:165px;margin:auto}dialog{padding:14px;max-width:94vw}.intro p{font-size:14px}.identity{font-size:16px}nav{font-size:13px;gap:13px}nav a{font-size:13px}h2{font-size:23px}.help{font-size:13px}.status{font-size:12px}}
+@media(max-width:845px){}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#spools{border-radius:9px;background:#edf7f3;color:#185247;font-size:13px;padding:12px 13px;margin:9px 0;line-height:1.6;overflow-wrap:anywhere}
+#spools b{font-size:14px}#spools div{border-top:1px solid #d3e5dd;padding-top:5px;margin-top:6px}
+#spools strong{color:#154b41}#spools.problem{background:#fff4e5;color:#753906}#spools.problem div{border-color:#f1d4ae}
+#spools p{font-size:12.5px;line-height:1.65;margin:8px 0 0}
+.math{gap:9px}.math label,.math input{min-width:0}.math label{white-space:nowrap}
+@media(max-width:360px){.math label{font-size:12px}.math input{padding:6px 4px}.math{gap:6px}}
+#supplies{padding:12px 0;color:var(--sub);font-size:13px}#supplies div{display:flex;align-items:center;justify-content:space-between;padding:4px 0}#supplies b{color:var(--ink)}#supplies small{font-size:12px}#need{margin-top:10px}.hero img{object-fit:contain}.hero figure{background:#edf1f3}aside{max-height:calc(100vh - 24px);overflow:auto}@media(max-width:845px){aside{max-height:none}}
+.jcolors{margin:18px 0 16px;padding:19px 21px 17px;border:1px solid #d6e3e0;background:#fff;border-radius:14px}.jcolors .head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.jcolors .head h2{font-size:20px;margin:0}.jcolors p{margin:5px 0;color:var(--sub);font-size:14px}.jfiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:13px 0}.jfiles a{display:block;border-left:6px solid var(--tone);border-radius:7px;padding:10px 14px;background:#f4f6f6;outline-offset:3px;color:var(--ink)}.jfiles a:hover{background:#edf3f4}.jfiles b{display:block;font-size:15px}.jfiles small{font-size:13px;color:var(--sub)}.jfiles b i{font-style:normal;float:right;font-size:13px}.jtools{display:flex;flex-wrap:wrap;align-items:center;gap:8px 17px;font-weight:bold;font-size:14px}.jtools a{color:#107065}@media(max-width:910px){.jfiles{grid-template-columns:1fr 1fr}.jcolors{padding:14px}}@media(max-width:540px){.jfiles{gap:7px}.jfiles b i{display:none}.jfiles a{padding:8px;border-width:4px}.jfiles b{font-size:13px}.jfiles small{font-size:12px}.jtools{font-size:13px}}
+</style>
+</head><body>
+<header><div class="frame nav"><a href="#top" class="identity"><svg viewBox="0 0 52 46" fill="none" stroke="currentColor" stroke-width="3.2" aria-hidden="true"><path d="M3 41h30M9 40l4-9m15 9-6-9M14 24l-5-11m13 11-5-11m0-7 17 7m-17 1 15 6m8 1 4 6 6-2m-15-1 4 8 6 1"/><circle cx="13" cy="9" r="6"/><circle cx="18" cy="28" r="6"/><circle cx="37" cy="18" r="5"/></svg>不可視之手 <small>UNSEEN HAND　/　UH02H</small></a><nav><a href="Colors.html">J 版分色列印</a><a href="#plan">工具與基準</a><a href="#test">驗收順序</a><a href="Guide_zh-TW.pdf">製作手冊 ↗</a></nav></div></header>
+<main id="top" class="frame">
+<div class="hero"><div class="intro"><span class="kicker">SO–101 × SO–102　/　PETG</span><h1>樹枝骨架雙臂</h1><p>沿用一套 Pro Kit，另加兩根 Ø6 × 125 mm 光軸、兩顆 6 × 10 × 3 mm 法蘭軸承。由主動臂的扳機控制從動臂平行夾爪，24 片延伸護蓋遮住直線段，腕部另留相機線槽。</p><div class="actions"><a href="UnseenHand.html" class="main">開啟 3D 裝配 ↗</a><a href="06_design/conceal/index.html">比較藏線 ↗</a><a href="Colors.html">四色 3MF ↗</a></div><div class="status">UH02H　/　J 雙色隱線版　裝配及負載尚待實測</div></div>
+<figure><a href="Colors.html" aria-label="查看 J 版配色與逐盤預覽"><img alt="J 版雙臂，主動臂紫綠，從動臂橘紅" src="06_design/colors/J_high.png"></a><a class="openAlbum" href="Colors.html">看 J 版配色與盤圖 ↗</a><figcaption><span class="dot" style="--c:#8664cc">主動臂</span><span class="dot" style="--c:#49bf8e">握把與蓋</span><span class="dot" style="--c:#fc913a">從動臂</span><span class="dot" style="--c:#dc3942">指爪與蓋</span></figcaption></figure></div>
+<section class="jcolors"><div class="head"><h2>J 版正式件　/　四個色檔</h2><a href="Colors.html">按件號找盤與備料 ↗</a></div><p>一套 56 件，10 盤。含支撐約 1,044.10 g，112 小時 10 分。各檔僅一種 PETG，試片、工具和備用件另計。</p>
+<div class="jfiles"><a style="--tone:#8664CC" href="05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf" download><b>01　主動臂 · 紫 <i>3MF ↗</i></b><small>11 件　442.28 g</small></a><a style="--tone:#49BF8E" href="05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf" download><b>02　主動臂 · 綠 <i>3MF ↗</i></b><small>9 件　61.52 g</small></a><a style="--tone:#FC913A" href="05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf" download><b>03　從動臂 · 橘 <i>3MF ↗</i></b><small>18 件　465.58 g</small></a><a style="--tone:#DC3942" href="05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf" download><b>04　從動臂 · 紅 <i>3MF ↗</i></b><small>18 件　74.72 g</small></a></div><div class="jtools"><a href="05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf" download>00 先印試片 ↗</a><a href="Guide_zh-TW.pdf#page=7">列印順序</a><a href="Colors.html#test">選配 J016 較淺扣蓋</a><a href="Supports.html">拆支撐剖面</a><a href="05_bambu/colors/inventory.csv">盤表 CSV</a></div></section>
+<div class="quick">
+<a href="Service.html"><b>拆蓋藏線<span>↗</span></b><small>逐片取出、看線槽與活動彎</small></a>
+<a href="Guide_zh-TW.pdf"><b>製作手冊<span>↗</span></b><small id="ql1">分解圖、鎖點、線路與驗收</small></a>
+<a href="Parts_1to1_zh-TW.pdf"><b>分件清點<span>↗</span></b><small id="ql3">螺絲配額、實寸分件圖</small></a>
+<a href="Templates_1to1_zh-TW.pdf"><b>定位圖<span>↗</span></b><small id="ql2">A4 橫式，用 100% 實際尺寸</small></a>
+<a href="Fit_Check.html"><b>試裝紀錄<span>↗</span></b><small>線材試排、實測與重算</small></a>
+<a href="Engineering.html"><b>結構分析<span>↗</span></b><small>拓樸、有限元素與帶載工作區</small></a>
+</div>
+<div class="caution"><b>列印前先清點</b>　依<a href="01_inputs/BOM.csv">硬體表</a>核對 M3 × 6 共 90 顆、PA2 × 6 共 60 顆、驅動盤 12 個、背盤 8 個與伺服線 12 段。主臂 5 V 供電請先向套件商核實，勿自行改壓。</div>
+<section id="plan">
+<div class="head"><div><h2>工具、選件與基準版</h2><p>下方的三色基準版用於對照圖紙。已選上方 J 版時，請勿重印基準版正式件。</p></div><div class="controls"><button data-set="start">先印試片</button><button data-set="build">基準正式件</button><button data-set="main">基準全選</button><button data-set="none">清空</button></div></div>
+<div class="layout">
+<div class="sheet"><div id="tabs" class="tabs" role="tablist" aria-label="選擇專案"></div><div role="tabpanel" id="panel"></div></div>
+<aside>
+<h3>本次清單 <span id="amount"></span></h3>
+<div class="sum" aria-live="polite"><strong id="total"></strong><span id="elapsed"></span></div>
+<div id="need"></div><div id="supplies"></div><details><summary>同色兩卷分配試算</summary><p>以下忽略配色，依單一材料劃分整盤用量。</p><div class="math"><label>餘量 %<input id="reserve" type="number" min="0" max="100" step="1" value="10"></label><label>A 卷淨料 g<input id="stock" type="number" min="0" max="100000" step="any" placeholder="可留白"></label><label>B 卷淨料 g<input id="stockB" type="number" min="0" max="100000" step="any" placeholder="選填"></label></div>
+<div id="stockNote" class="summarywarn"></div><p class="help">用量含支撐、邊緣與切片額外耗料。備料預設多留 10%，可自行調整。時間未含冷卻和換盤。</p>
+<div id="spools" hidden aria-live="polite"></div>
+</details><div id="chosen" class="blocklist"></div><div id="alerts" class="alerts"></div>
+<div class="bar"><button class="dark" id="csv">下載本次清單 CSV ↓</button><p class="help">勾選只供備料。請在 Bambu Studio 開啟完整專案，依盤名選盤並重新切片。網頁不會發送列印。</p></div>
+<details id="autofit"><summary>帶入試裝表的替換建議</summary><p>選擇 Fit_Check 匯出的 JSON，僅在本機讀取。先檢視建議，再決定要不要改選。</p><button id="load">讀取試裝紀錄</button><input type="file" id="pick" accept=".json,application/json" hidden><p id="result" role="status"></p><button id="apply" hidden>只選建議的替換盤</button></details>
+</aside>
+</div></section>
+<section id="test"><h2>從試配到 100 g 驗收</h2>
+<div class="guidebox">
+<div><b>01　先冷卻，再量配合</b><p>用 00A、00B 核對雙軸、法蘭、螺絲頭、四柱與線蓋，再用 00C 檢查細枝。法蘭外徑約 11.2、厚 0.6 mm 為建模假設。若四柱未同時貼合，先查孔位和毛邊。</p><a href="Guide_zh-TW.pdf#page=13">查看試片與替換件 →</a></div>
+<div><b>02　留出關節活動彎</b><p>24 片可拆蓋固定直段。從動臂另留 Ø4 mm 相機線路。斷電試裝，確認不夾線、不撞桌，取下工具後再依實機限位校正。起始限位應比模型的 2–82 mm 更保守。</p><a href="Guide_zh-TW.pdf#page=45">查看走線與維修 →</a></div>
+<div><b>03　從平桌 R160 起步</b><p>從底座 J1 軸量起。低速空載 100 回後，逐步試 50 g、100 g，逐姿勢記錄 10 回。482.8 mm 是幾何半徑，全伸空載已超額定。先保留相機線槽，暫不掛相機。</p><a href="Guide_zh-TW.pdf#page=102">查看平桌取放 →</a></div>
+</div>
+<div class="links"><a href="Colors.html">J 版四色列印</a><a href="Supports.html">拆支撐剖面</a><a href="06_design/Studio.html">雙臂設計圖集</a><a href="06_design/Topology.html">三維拓樸切面</a><a href="06_design/conceal/index.html">延伸護蓋比較</a><a href="06_design/conceal/paths.html">取放時的藏線效果</a><a href="04_cad/comparison/index.html">代表件造型對照</a><a href="04_cad/UH02H_Leader.step">主動臂 STEP</a><a href="04_cad/UH02H_Follower.step">從動臂 STEP</a><a href="04_cad/UH02H_ParallelTool.step">平行夾爪 STEP</a><a href="04_cad/wiring/UH02_Leader_wiring.step">主臂走線 STEP</a><a href="04_cad/wiring/UH02_Follower_wiring.step">從臂走線 STEP</a><a href="04_cad/kinematics/UH02_Leader.urdf">主臂 URDF</a><a href="04_cad/kinematics/UH02_Follower.urdf">從臂 URDF</a><a href="04_cad/kinematics/README.md">運動模型說明</a><a href="01_inputs/Fasteners.csv">螺絲對照表</a><a href="01_inputs/BUS_lengths.csv">線長表</a></div>
+</section>
+</main>
+<footer><div class="frame head"><span>UH02H　/　2026.12　·　離線版　·　請保留完整資料夾</span><span class="flex"><a href="STATUS.md">版本說明</a><a href="src/README.md">重建說明</a><a href="NOTICE.md">來源與授權</a><a href="SHA256SUMS.txt">檔案校驗</a></span></div></footer>
+<dialog id="pop"><div class="head"><h2 id="popTitle"></h2><button id="close" aria-label="關閉">×</button></div><div id="popFigure"></div><div class="wide"><table><thead><tr><th>零件</th><th>淨重 g</th><th>層高</th><th>壁圈</th><th>填充</th><th>支撐</th><th>邊緣</th><th>剖面</th></tr></thead><tbody id="popRows"></tbody></table></div><p class="minor">層高單位為 mm，首層為 0.20 mm。淨重用於裝機估重，備料請按整盤用量。</p></dialog>
+<script>
+'use strict'
+const catalog={"groups":[{"id":"main","title":"三色基準對照","note":"本表為原始盤位與工程分析。紫綠、橘紅分色請用上方 J 版四檔。","file":"05_bambu/UnseenHand_SO101x102_PETG_X1C_04_v02H.3mf","process":"05_bambu/process_by_part.csv","signature":"0aaaa63c51cfe8047490d4c1a2c8cd0d4db0fd880dde6b8aef000764b8c48068","plates":[{"id":"00A","title":"孔徑、軸座與線蓋","hint":"先讓試片完全冷卻。用兩支實軸同時試孔。","plate":"00A Orange - fits, rails, clips","index":1,"g":62.937767028808594,"net":61.18597658153503,"sec":34352.0546875,"src":"05_bambu/previews/plate_01.png","items":[["Q01 - Slide 6.0","5.829","0.16","5","30%","0","no_brim","16.04"],["Q02 - Slide 6.1","5.816","0.16","5","30%","0","no_brim","16.04"],["Q03 - Slide 6.2","5.79","0.16","5","30%","0","no_brim","16.04"],["Q04 - Slide 6.3","5.764","0.16","5","30%","0","no_brim","16.04"],["Q05 - Shaft clip","5.989","0.16","5","30%","0","no_brim","24.04"],["Q06 - MF106 trial","9.044","0.16","5","30%","1","no_brim","9.48"],["Q07 - Pilots","10.422","0.16","5","30%","0","no_brim","9.16"],["Q12 - Rail sample","5.765","0.2","5","30%","1","outer_only","20.2"],["Q13 - Cover","1.171","0.16","3","20%","0","no_brim","7.72"],["Q14 - Bend gauge","1.655","0.16","3","20%","0","no_brim","2.92"],["Q15 - Jaw socket","3.942","0.16","5","30%","1","no_brim","16.04"]],"sheets":[4]},{"id":"00B","title":"齒輪、齒條與止退","hint":"先試 Q08 的四柱和齒形，逐件檢查自由滑動。","plate":"00B Orange - motion tests","index":2,"g":4.0629682540893555,"net":3.7278322829413213,"sec":4958.73681640625,"src":"05_bambu/previews/plate_02.png","items":[["Q08 - 18T and horn","1.386","0.12","4","100%","0","no_brim","9.92"],["Q09A - Test rack A","0.729","0.12","4","100%","0","no_brim","4.4"],["Q09B - Test rack B","0.729","0.12","4","100%","0","no_brim","4.4"],["Q10A - Test washer A","0.046","0.12","4","100%","0","no_brim","1.64"],["Q10B - Test washer B","0.046","0.12","4","100%","0","no_brim","1.64"],["Q11A - Test nail A","0.152","0.12","4","100%","0","no_brim","4.16"],["Q11B - Test nail B","0.152","0.12","4","100%","0","no_brim","4.16"],["Q16 - Rack key","0.49","0.12","4","100%","0","no_brim","4.4"]],"sheets":[5]},{"id":"01","title":"主動臂與握把","hint":"L20、L30 為最佳化連桿，L60 是扳機。","plate":"01 Violet - leader","index":3,"g":301.171630859375,"net":268.9149220018335,"sec":112868.546875,"src":"05_bambu/previews/plate_03.png","items":[["L11 - Shoulder saddle","14.084","0.2","4","20%","1","no_brim","28.0"],["L20 - Upper arm","72.927","0.2","5","27%","1","no_brim","34.8"],["L30 - Forearm","60.09","0.2","5","27%","1","no_brim","34.8"],["L31 - Wrist saddle","13.143","0.2","4","20%","1","no_brim","25.6"],["L40 - Pitch and roll mount","31.768","0.2","4","20%","1","outer_only","62.2"],["L50 - Handle root","29.776","0.2","4","20%","1","outer_only","65.2"],["L51 - Teaching grip","35.225","0.2","5","20%","1","no_brim","25.0"],["L60 - Trigger","11.901","0.2","6","32%","1","no_brim","32.0"]],"sheets":[6,7]},{"id":"02","title":"從動臂連桿與腕座","hint":"先檢查兩端安裝面，再檢查可拆線蓋。","plate":"02 Mint - follower","index":4,"g":233.85928344726562,"net":202.62164140880435,"sec":88466.4375,"src":"05_bambu/previews/plate_04.png","items":[["F11 - Shoulder saddle","14.663","0.2","5","30%","1","no_brim","28.0"],["F20 - Upper arm","78.391","0.2","5","27%","1","no_brim","34.2"],["F30 - Forearm","62.556","0.2","5","27%","1","no_brim","34.8"],["F31 - Wrist saddle","13.514","0.2","5","30%","1","no_brim","25.6"],["F40 - Pitch and roll mount","33.498","0.2","5","30%","1","outer_only","65.8"]],"sheets":[8]},{"id":"03L","title":"主動臂底座","hint":"核對桌緣、夾口、控制板外形與孔距。","plate":"03L Violet - leader base","index":5,"g":177.96041870117188,"net":165.33016027202433,"sec":55395.61328125,"src":"05_bambu/previews/plate_05.png","items":[["L00 - Table base","85.097","0.2","4","20%","1","outer_only","87.0"],["L01 - Yaw support","23.104","0.2","4","20%","1","outer_only","31.6"],["L02 - XIAO plate","9.965","0.2","4","20%","1","outer_only","51.0"],["L10 - Turret","47.164","0.2","5","30%","1","no_brim","59.8"]],"sheets":[9]},{"id":"03F","title":"從動臂底座","hint":"保留從動臂獨立的相機線路。","plate":"03F Mint - follower base","index":6,"g":179.0990447998047,"net":166.08721114764666,"sec":55767.1328125,"src":"05_bambu/previews/plate_06.png","items":[["F00 - Table base","85.097","0.2","4","20%","1","outer_only","87.0"],["F01 - Yaw support","23.861","0.2","4","20%","1","outer_only","31.6"],["F02 - XIAO plate","9.966","0.2","4","20%","1","outer_only","51.0"],["F10 - Turret","47.163","0.2","5","30%","1","no_brim","59.8"]],"sheets":[10]},{"id":"04","title":"平行夾爪主架與滑指","hint":"F62 以 Ø6.2 為起點。先依 Q01–Q04 選配。","plate":"04 Orange - parallel gripper","index":7,"g":78.90599822998047,"net":70.38871936701554,"sec":41952.50390625,"src":"05_bambu/previews/plate_07.png","items":[["F50 - Gripper carrier","11.936","0.16","5","30%","1","outer_only","28.84"],["F52 - Camera cover","1.72","0.16","3","20%","1","outer_only","11.24"],["F60 - Guide frame","29.353","0.16","4","24%","1","outer_only","24.04"],["F62L - Jaw L D6.2","13.69","0.16","6","30%","1","no_brim","16.04"],["F62R - Jaw R D6.2","13.69","0.16","6","30%","1","no_brim","16.04"]],"sheets":[11,15]},{"id":"05","title":"齒輪、齒條、銷與墊片","hint":"精細傳動件。先分好左右標記再取下。","plate":"05 Orange - drive, solid","index":8,"g":5.409247875213623,"net":5.074111951676237,"sec":5162.2919921875,"src":"05_bambu/previews/plate_08.png","items":[["F61 - Pinion 18T","1.386","0.12","4","100%","0","no_brim","9.92"],["F63L - Rack L","1.647","0.12","4","100%","0","no_brim","4.4"],["F63R - Rack R","1.647","0.12","4","100%","0","no_brim","4.4"],["F64L - Rack pin L","0.152","0.12","4","100%","0","no_brim","4.16"],["F64R - Rack pin R","0.152","0.12","4","100%","0","no_brim","4.16"],["F65L - Thrust pad L","0.046","0.12","4","100%","0","no_brim","1.64"],["F65R - Thrust pad R","0.046","0.12","4","100%","0","no_brim","1.64"]],"sheets":[12]},{"id":"06L","title":"紫色主臂線蓋","hint":"L 標號。先將 BUS 線從側面放入，再依序扣合。","plate":"06L Violet - bus lids","index":9,"g":24.3192081451416,"net":17.919254627353478,"sec":16095.5498046875,"src":"05_bambu/previews/plate_09.png","items":[["L03 - Bus cover S","3.632","0.16","3","20%","1","outer_only","46.6"],["L04 - Bus cover S","1.117","0.16","3","20%","1","outer_only","9.0"],["L22 - Bus cover","2.077","0.16","3","20%","1","outer_only","9.32"],["L23 - Bus cover","2.41","0.16","3","20%","1","outer_only","15.88"],["L32 - Bus cover","2.517","0.16","3","20%","1","outer_only","11.24"],["L33 - Bus cover","2.342","0.16","3","20%","1","outer_only","11.88"],["L42 - Bus cover S","2.185","0.16","3","20%","1","outer_only","9.8"],["L43 - Bus cover S","1.639","0.16","3","20%","1","outer_only","12.52"]],"sheets":[13]},{"id":"06F","title":"薄荷綠從臂線蓋","hint":"F 標號。相機與 BUS 分槽。橘色 F52 在第 04 盤。","plate":"06F Mint - bus and camera lids","index":10,"g":42.529441833496094,"net":31.681667154090384,"sec":26894.65625,"src":"05_bambu/previews/plate_10.png","items":[["F03 - Bus cover S","3.632","0.16","3","20%","1","outer_only","46.6"],["F04 - Bus cover S","1.117","0.16","3","20%","1","outer_only","9.0"],["F05 - Camera cover","1.713","0.16","3","20%","1","outer_only","11.72"],["F13 - Camera cover S","1.584","0.16","3","20%","1","outer_only","10.92"],["F22 - Bus cover","2.077","0.16","3","20%","1","outer_only","9.32"],["F23 - Bus cover","2.41","0.16","3","20%","1","outer_only","15.88"],["F24 - Camera cover","2.345","0.16","3","20%","1","outer_only","11.88"],["F25 - Camera cover","2.058","0.16","3","20%","1","outer_only","9.96"],["F32 - Bus cover","2.517","0.16","3","20%","1","outer_only","11.24"],["F33 - Bus cover","2.342","0.16","3","20%","1","outer_only","11.88"],["F34 - Camera cover","1.86","0.16","3","20%","1","outer_only","14.6"],["F35 - Camera cover","1.899","0.16","3","20%","1","outer_only","9.64"],["F41 - Camera cover S","1.934","0.16","3","20%","1","outer_only","15.24"],["F42 - Bus cover S","2.185","0.16","3","20%","1","outer_only","9.8"],["F43 - Bus cover S","2.008","0.16","3","20%","1","outer_only","36.68"]],"sheets":[14,15]},{"id":"00C","title":"樹枝結構與組裝試片","hint":"檢查細枝連續性、接合及層間黏合，確認後再印長連桿。","plate":"00C Mint - branch tests","index":11,"g":30.7833309173584,"net":28.34195653662309,"sec":14261.7294921875,"src":"05_bambu/previews/plate_11.png","items":[["Q17A - Flat Y 2.4","0.868","0.2","5","30%","0","no_brim","4.4"],["Q17B - Flat Y 3.2","1.099","0.2","5","30%","0","no_brim","4.4"],["Q17C - Flat Y 4.0","1.395","0.2","5","30%","0","no_brim","4.4"],["Q18A - Slope Y 2.4","0.887","0.2","5","30%","1","no_brim","11.0"],["Q18B - Slope Y 3.2","1.103","0.2","5","30%","1","no_brim","11.8"],["Q18C - Slope Y 4.0","1.433","0.2","5","30%","1","no_brim","12.6"],["Q19 - Finger branch 1x","4.683","0.16","6","30%","1","no_brim","15.4"],["Q20 - Upper root 1x","5.901","0.2","5","27%","1","no_brim","13.8"],["Q21 - Forearm fork 1x","10.973","0.2","5","27%","1","no_brim","13.0"]],"sheets":[21]}]},{"id":"tools","title":"暫用工具與試叉","note":"工具會在裝機前取下，依實際需要選擇。","file":"05_bambu/tools/UnseenHand_Assembly_Tools_X1C_PETG_v02.3mf","process":"05_bambu/tools/process_by_part.csv","signature":"44ee01435d465f4fbde4e65b94b81965bede56b058087cc9688dfaf805f654ad","plates":[{"id":"T74+82","title":"齒條間隔與開口量規","hint":"T74 協助雙齒條合裝，T82 校對開口。完成後移除。","plate":"T  74 assembly and 82 gauge","index":1,"g":13.715194702148438,"net":13.38005851649741,"sec":5857.01416015625,"src":"05_bambu/tools/previews/plate_01.png","items":[["T74 - Rack spacer","11.003","0.16","5","30%","0","no_brim","9.8"],["T82 - Opening gauge","2.377","0.16","5","30%","0","no_brim","2.6"]],"sheets":[16]},{"id":"T20+40","title":"肩肘與腕部試叉","hint":"先用實機核對兩側盤距、孔距和轉動。","plate":"T  Unpowered fork trials","index":2,"g":41.24003601074219,"net":31.8462321542146,"sec":14522.2119140625,"src":"05_bambu/tools/previews/plate_02.png","items":[["T20 - Lift fork trial","17.662","0.2","5","30%","1","no_brim","30.4"],["T40 - Wrist fork trial","14.185","0.2","5","30%","1","outer_only","65.8"]],"sheets":[16]}]},{"id":"blocks","title":"試重塊","note":"各印一塊即可。秤淨重後才知道是否符合試驗重量。","file":"05_bambu/blocks/UnseenHand_Test_Blocks_X1C_PETG_v02.3mf","process":"05_bambu/blocks/process_by_part.csv","signature":"34f21748e2cf4ad4f13de7fc8f56043385d6e5de23b7c645220dcaa84d3fbd34","plates":[{"id":"B1","title":"輕試重塊","hint":"單凹槽，40 × 64 × 34 mm。淨件切片估重約 49.5 g。","plate":"B1   Light test block","index":1,"g":49.85826873779297,"net":49.523129854850346,"sec":12913.1025390625,"src":"05_bambu/blocks/previews/plate_01.png","items":[["B1 - Light check block","49.523","0.2","4","36.5%","0","no_brim","34.0"]],"sheets":[16]},{"id":"B2","title":"重試重塊","hint":"雙凹槽，40 × 64 × 34 mm。淨件切片估重約 104.3 g。","plate":"B2   Heavy test block","index":2,"g":104.6786880493164,"net":104.34354865707168,"sec":20777.4765625,"src":"05_bambu/blocks/previews/plate_02.png","items":[["B2 - Heavy check block","104.344","0.2","4","100%","0","no_brim","34.0"]],"sheets":[16]}]},{"id":"bench","title":"斷電齒輪試驗","note":"選用。借用一個舵盤與木工夾，不需連接馬達。","file":"05_bambu/bench/UnseenHand_F61_Bench_X1C_PETG_v02.3mf","process":"05_bambu/bench/process_by_part.csv","signature":"5f5dddfd2a9d00a6cf1266db04a7dcb6b819be6de5043c1e667395cd72940d84","plates":[{"id":"T90–92","title":"托台、上下夾座與試臂","hint":"由左方套入木工夾。先用 P11 比對，試臂的右下端應有間隙。","plate":"T90   Unpowered witness fixture","index":1,"g":86.33560180664062,"net":86.00046591319241,"sec":23328.771484375,"src":"05_bambu/bench/previews/plate_01.png","items":[["T90 - Stand with catch","32.487","0.2","4","20%","0","no_brim","22.2"],["T91A - Top saddle","10.298","0.2","5","30%","0","no_brim","14.6"],["T91B - Lower saddle","10.298","0.2","5","30%","0","no_brim","14.6"],["T92 - Gravity arm","32.918","0.16","5","30%","0","no_brim","32.36"]],"sheets":[17]},{"id":"S90","title":"獨立齒輪試件","hint":"只適用 Q08 標準柱合用時。試後分開收存，禁止裝進正式夾爪。","plate":"S90   F61 witness only","index":2,"g":1.7209794521331787,"net":1.3858434217435676,"sec":2306.77880859375,"src":"05_bambu/bench/previews/plate_02.png","items":[["S90 - Witness only","1.386","0.12","4","100%","0","no_brim","9.92"]],"sheets":[17]}]},{"id":"options","title":"試配後的替換件","note":"逐項選用。會替換主檔相同位置，成對的軸承座與墊片會一起勾選。","file":"05_bambu/options/UnseenHand_Fit_Options_X1C_PETG_v02.3mf","process":"05_bambu/options/process_by_part.csv","signature":"935e2ee9867697e1ff7f2857b5cba8c70673ce16fdb515487da745cdb145ef76","plates":[{"id":"VA","title":"滑指 Ø6.00","hint":"替換 F62 一對，導引孔改為 Ø6.00。","plate":"VA  F62 pair D6.0","index":1,"g":30.02909278869629,"net":27.47307439023652,"sec":19033.48828125,"src":"05_bambu/options/previews/plate_01.png","items":[["VAL - F62L D6.0","13.737","0.16","6","30%","1","no_brim","16.04"],["VAR - F62R D6.0","13.737","0.16","6","30%","1","no_brim","16.04"]],"sheets":[18]},{"id":"VB","title":"滑指 Ø6.10","hint":"替換 F62 一對，導引孔改為 Ø6.10。","plate":"VB  F62 pair D6.1","index":2,"g":29.986900329589844,"net":27.430838714703295,"sec":18994.79296875,"src":"05_bambu/options/previews/plate_02.png","items":[["VBL - F62L D6.1","13.715","0.16","6","30%","1","no_brim","16.04"],["VBR - F62R D6.1","13.715","0.16","6","30%","1","no_brim","16.04"]],"sheets":[18]},{"id":"VC","title":"滑指 Ø6.30","hint":"替換 F62 一對，導引孔改為 Ø6.30。","plate":"VC  F62 pair D6.3","index":3,"g":29.902570724487305,"net":27.34696214582798,"sec":19024.703125,"src":"05_bambu/options/previews/plate_03.png","items":[["VCL - F62L D6.3","13.673","0.16","6","30%","1","no_brim","16.04"],["VCR - F62R D6.3","13.673","0.16","6","30%","1","no_brim","16.04"]],"sheets":[18]},{"id":"VD","title":"齒條背隙 0.15","hint":"只在排除毛邊與彎曲後，確認是背托過緊才更換。","plate":"VD  F63 gap 0.15","index":4,"g":3.606522560119629,"net":3.2713864222453797,"sec":2818.95263671875,"src":"05_bambu/options/previews/plate_04.png","items":[["VDL - F63L relief 0.085","1.636","0.12","4","100%","0","no_brim","4.4"],["VDR - F63R relief 0.085","1.636","0.12","4","100%","0","no_brim","4.4"]],"sheets":[19]},{"id":"VE","title":"驅動柱 Ø2.10","hint":"標準四柱過緊時，先確認孔圓與相位。","plate":"VE  F61 pin 2.10","index":5,"g":1.717098593711853,"net":1.3819626901764546,"sec":2308.01806640625,"src":"05_bambu/options/previews/plate_05.png","items":[["VE - F61 key 2.10","1.382","0.12","4","100%","0","no_brim","9.92"]],"sheets":[19]},{"id":"VF","title":"驅動柱 Ø2.35","hint":"標準四柱過鬆時，確認四柱可同時進入。","plate":"VF  F61 pin 2.35","index":6,"g":1.7234286069869995,"net":1.3882925949621063,"sec":2312.14404296875,"src":"05_bambu/options/previews/plate_06.png","items":[["VF - F61 key 2.35","1.388","0.12","4","100%","0","no_brim","9.92"]],"sheets":[19]},{"id":"VG1","title":"主架定位 Ø5.70","hint":"替換 F60，須搭配 VG2。","plate":"VG1 F60 boss 5.70","index":7,"g":30.4442138671875,"net":29.349366513086355,"sec":13448.66015625,"src":"05_bambu/options/previews/plate_07.png","items":[["VG1 - F60 boss 5.70","29.349","0.16","4","24%","1","outer_only","24.04"]],"sheets":[19]},{"id":"VG2","title":"內圈墊片 Ø5.70","hint":"替換 F65 一對，須搭配 VG1。","plate":"VG2 F65 pair 5.70","index":8,"g":0.4251417815685272,"net":0.090005932081961,"sec":682.6419677734375,"src":"05_bambu/options/previews/plate_08.png","items":[["VG2L - F65L boss 5.70","0.045","0.12","4","100%","0","no_brim","1.64"],["VG2R - F65R boss 5.70","0.045","0.12","4","100%","0","no_brim","1.64"]],"sheets":[19]},{"id":"VH1","title":"主架定位 Ø5.90","hint":"替換 F60，須搭配 VH2。","plate":"VH1 F60 boss 5.90","index":9,"g":30.452573776245117,"net":29.357725782572608,"sec":13440.7880859375,"src":"05_bambu/options/previews/plate_09.png","items":[["VH1 - F60 boss 5.90","29.358","0.16","4","24%","1","outer_only","24.04"]],"sheets":[19]},{"id":"VH2","title":"內圈墊片 Ø5.90","hint":"替換 F65 一對，須搭配 VH1。","plate":"VH2 F65 pair 5.90","index":10,"g":0.4282829165458679,"net":0.09314702720544923,"sec":691.3739013671875,"src":"05_bambu/options/previews/plate_10.png","items":[["VH2L - F65L boss 5.90","0.047","0.12","4","100%","0","no_brim","1.64"],["VH2R - F65R boss 5.90","0.047","0.12","4","100%","0","no_brim","1.64"]],"sheets":[19]},{"id":"VI","title":"線蓋扣量 0.31","hint":"標準太鬆時試扣。這是短版蓋，對應卡扣介面。","plate":"VI  Covers 0.31 overlap","index":11,"g":3.71821928024292,"net":3.3830830414817705,"sec":2694.26318359375,"src":"05_bambu/options/previews/plate_11.png","items":[["VI1 - Bus long 0.31","1.172","0.16","3","20%","0","no_brim","7.72"],["VI2 - Bus short 0.31","0.518","0.16","3","20%","0","no_brim","7.72"],["VI3 - Cam long 0.31","1.174","0.16","3","20%","0","no_brim","7.72"],["VI4 - Cam short 0.31","0.519","0.16","3","20%","0","no_brim","7.72"]],"sheets":[20]},{"id":"VJ","title":"線蓋扣量 0.16","hint":"標準太緊時試扣。這是短版蓋，確認能固定與拆卸。","plate":"VJ  Covers 0.16 overlap","index":12,"g":3.7104079723358154,"net":3.3752718782486824,"sec":2664.0107421875,"src":"05_bambu/options/previews/plate_12.png","items":[["VJ1 - Bus long 0.16","1.17","0.16","3","20%","0","no_brim","7.72"],["VJ2 - Bus short 0.16","0.517","0.16","3","20%","0","no_brim","7.72"],["VJ3 - Cam long 0.16","1.171","0.16","3","20%","0","no_brim","7.72"],["VJ4 - Cam short 0.16","0.517","0.16","3","20%","0","no_brim","7.72"]],"sheets":[20]}]},{"id":"lids","title":"完整延伸蓋　扣量 0.16 mm","note":"僅在標準 0.21 過緊，且 VJ 試扣通過時，單件替換。扣舌內縮 0.05 mm，外形與原蓋相同。","file":"05_bambu/lids/UnseenHand_Hidden_Lids_J016_X1C_PETG_v02H.3mf","process":"05_bambu/lids/process_by_part.csv","signature":"366d900f476a5e064d5e6a1baf3332f5fcd3b82806120fc509d3c80eded72659","plates":[{"id":"J-L","title":"主動臂備用線蓋","hint":"8 個紫色蓋。JL 加尾碼對應 L 蓋。若整組更換，略過 06L。","plate":"J-L Violet - gentle locks","index":1,"g":24.369359970092773,"net":17.912650318149822,"sec":16137.189453125,"src":"05_bambu/lids/previews/plate_01.png","items":[["JL03 - Bus cover S 0.16","3.632","0.16","3","20%","1","outer_only","46.6"],["JL04 - Bus cover S 0.16","1.117","0.16","3","20%","1","outer_only","9.0"],["JL22 - Bus cover 0.16","2.076","0.16","3","20%","1","outer_only","9.32"],["JL23 - Bus cover 0.16","2.408","0.16","3","20%","1","outer_only","15.88"],["JL32 - Bus cover 0.16","2.516","0.16","3","20%","1","outer_only","11.24"],["JL33 - Bus cover 0.16","2.341","0.16","3","20%","1","outer_only","11.88"],["JL42 - Bus cover S 0.16","2.184","0.16","3","20%","1","outer_only","9.8"],["JL43 - Bus cover S 0.16","1.638","0.16","3","20%","1","outer_only","12.52"]],"sheets":[22]},{"id":"J-F","title":"從動臂備用線蓋","hint":"15 個薄荷綠蓋。JF 加尾碼對應 F 蓋。若整組更換，略過 06F。","plate":"J-F Mint - gentle locks","index":2,"g":42.63517761230469,"net":31.669313823370892,"sec":26942.212890625,"src":"05_bambu/lids/previews/plate_02.png","items":[["JF03 - Bus cover S 0.16","3.632","0.16","3","20%","1","outer_only","46.6"],["JF04 - Bus cover S 0.16","1.117","0.16","3","20%","1","outer_only","9.0"],["JF05 - Camera cover 0.16","1.712","0.16","3","20%","1","outer_only","11.72"],["JF13 - Camera cover S 0.16","1.584","0.16","3","20%","1","outer_only","10.92"],["JF22 - Bus cover 0.16","2.076","0.16","3","20%","1","outer_only","9.32"],["JF23 - Bus cover 0.16","2.408","0.16","3","20%","1","outer_only","15.88"],["JF24 - Camera cover 0.16","2.344","0.16","3","20%","1","outer_only","11.88"],["JF25 - Camera cover 0.16","2.057","0.16","3","20%","1","outer_only","9.96"],["JF32 - Bus cover 0.16","2.516","0.16","3","20%","1","outer_only","11.24"],["JF33 - Bus cover 0.16","2.341","0.16","3","20%","1","outer_only","11.88"],["JF34 - Camera cover 0.16","1.859","0.16","3","20%","1","outer_only","14.6"],["JF35 - Camera cover 0.16","1.898","0.16","3","20%","1","outer_only","9.64"],["JF41 - Camera cover S 0.16","1.933","0.16","3","20%","1","outer_only","15.24"],["JF42 - Bus cover S 0.16","2.184","0.16","3","20%","1","outer_only","9.8"],["JF43 - Bus cover S 0.16","2.008","0.16","3","20%","1","outer_only","36.68"]],"sheets":[23,24]},{"id":"J-C","title":"腕端線蓋 JF52","hint":"替換橘色 F52。保留 04 盤其他夾爪件，取消重複的 F52 並重新切片。","plate":"J-C Orange - camera outlet","index":3,"g":2.4955668449401855,"net":1.7188052171372463,"sec":2062.48046875,"src":"05_bambu/lids/previews/plate_03.png","items":[["JF52 - Camera cover 0.16","1.719","0.16","3","20%","1","outer_only","11.24"]],"sheets":[24]}]}],"guide":109,"scale":11,"sorting":24}
+const $=id=>document.getElementById(id)
+const groups=catalog.groups,plates=groups.flatMap(g=>g.plates.map(p=>({...p,group:g})))
+const names=['基準版','工具','試重塊','齒輪試驗','替換件','延伸蓋']
+const lookup=Object.fromEntries(plates.map(p=>[p.id,p]))
+const byId=id=>lookup[id],current=()=>plates.filter(p=>chosen.has(p.id))
+let group=0,chosen=new Set(['00A','00B','00C']),reco=[]
+const preset={start:['00A','00B','00C'],build:groups[0].plates.slice(2,10).map(p=>p.id),main:groups[0].plates.map(p=>p.id),none:[]}
+const gram=v=>v.toLocaleString('zh-TW',{minimumFractionDigits:1,maximumFractionDigits:1})+' g'
+const duration=(s,mini=false)=>{const m=Math.round(s/60),h=Math.floor(m/60);return mini?(h?h+' 時 ':'')+(m%60)+' 分':h+' 小時 '+String(m%60).padStart(2,'0')+' 分'}
+const code=arr=>arr.map(id=>'<button data-jump="'+id+'" title="查看 '+id+'">'+id+' ×</button>').join('')
+const icons=['基準版','工具','試重塊','齒輪試驗','替換件','延伸蓋']
+const pal=['#9274CD','#51C7A6','#FA974F','#80939e'],labels=['紫色','薄荷綠','橘色','另選色']
+const colorIndex=p=>p.group.id==='main'?[2,2,0,1,0,1,2,2,0,1,1][p.index-1]:p.group.id==='lids'?p.index-1:3
+function inspect(id){
+ const p=byId(id)
+ $('popTitle').textContent=id+'　'+p.title
+ $('popFigure').innerHTML='<img alt="第 '+p.index+' 盤切片預覽" src="'+p.src+'"><div><p>'+p.plate+'</p><b>'+gram(p.g)+'　·　'+duration(p.sec)+'　·　'+p.items.length+' 件</b><p>淨件 '+gram(p.net)+'，其餘 '+gram(p.g-p.net)+'</p><p>'+p.hint+'</p><a href="'+p.group.file+'">開啟這份 3MF ↗</a><p class="psl">'+p.sheets.map(n=>'<a href="Parts_1to1_zh-TW.pdf#page='+n+'">'+'實寸分件 K'+String(n).padStart(2,'0')+' ↗</a>').join('　')+'</p></div>'
+ $('popRows').innerHTML=p.items.map(a=>'<tr>'+[...a.slice(0,5),a[5]==='1'?'有':'無',a[6]==='no_brim'?'無':'有'].map(v=>'<td>'+v+'</td>').join('')+'<td><a target="_blank" rel="noopener" href="Supports.html#'+a[0].split(' ')[0]+'">看支撐</a></td></tr>').join('')
+ $('pop').showModal()
+ $('pop').scrollTop=0
+}
+$('close').onclick=()=>$('pop').close()
+function tab(i){
+ group=i
+ const g=groups[i],dest=$('panel')
+ groups.forEach((q,n)=>{const t=$('tab'+n);t.setAttribute('aria-selected',n===i?'true':'false');t.tabIndex=n===i?0:-1})
+ dest.setAttribute('aria-labelledby','tab'+i)
+ dest.innerHTML='<div class="head tabdesc"><div><h3>'+g.title+'</h3><p>'+g.note+'</p></div><a class="btn" id="project" href="'+g.file+'">開啟 3MF ↗</a></div>'+
+ g.plates.map(p=>'<div class="pt" id="row_'+p.id+'"><input type="checkbox" id="use_'+p.id+'" value="'+p.id+'"><img src="'+p.src+'" alt="'+p.id+' 盤預覽"><label for="use_'+p.id+'"><b>'+p.title+'</b><small><em>'+p.id+'</em>第 '+p.index+' 盤　'+p.items.length+' 件</small></label><span class="qty">'+gram(p.g)+'</span><span class="duration">'+duration(p.sec,true)+'</span><button data-p="'+p.id+'" aria-label="'+p.id+' 明細">明細</button></div>').join('')+
+ '<div class="slink"><a href="'+g.process+'">逐件列印參數 CSV ↗</a><small>'+g.file.split('/').at(-1)+'</small></div>'
+ dest.querySelectorAll('.pt input').forEach(el=>el.onchange=()=>choose(el.value,el.checked))
+ dest.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>inspect(b.dataset.p))
+ update()
+}
+function choose(id,yes){
+ const linked=['VG1','VG2','VH1','VH2']
+ if(yes){
+  for(const family of [['VA','VB','VC'],['VE','VF'],['VI','VJ'],['06L','J-L'],['06F','J-F']])if(family.includes(id))family.forEach(k=>chosen.delete(k))
+  chosen.add(id)
+ }else chosen.delete(id)
+ if(linked.includes(id)){
+  linked.forEach(k=>chosen.delete(k))
+  if(yes)linked.filter(k=>k.slice(0,2)===id.slice(0,2)).forEach(k=>chosen.add(k))
+ }
+ update()
+}
+function plan(){
+ const s=current()
+ const kg=s.reduce((q,p)=>q+p.g,0),sec=s.reduce((q,p)=>q+p.sec,0),n=s.reduce((q,p)=>q+p.items.length,0)
+ const reserve=$('reserve'),stock=$('stock')
+ const validR=reserve.value!==''&&reserve.validity.valid
+ const target=validR?Math.ceil(kg*(1+reserve.valueAsNumber/100)):null
+ return {s,kg,sec,n,target,reserve:reserve.value,stock:stock.value}
+}
+// Whole-plate assignment. Integer milligrams, estimates rounded up individually,
+// spool input rounded down to 0.1 g. Meet in the middle to minimize required B.
+function allocation(parts,reserve,a,b){
+ const mg=parts.map(q=>Math.ceil(q.g*(1+reserve/100)*1000))
+ const cap=Math.floor(a*10+1e-7)*100, bc=b===null?null:Math.floor(b*10+1e-7)*100
+ function sums(start,end){
+  const list=[[0,0]]
+  for(let i=start;i<end;i++){
+   const n=list.length
+   for(let j=0;j<n;j++){
+    const v=list[j][0]+mg[i]
+    if(v<=cap)list.push([v,list[j][1]|(1<<i)])
+   }
+  }
+  return list
+ }
+ const m=parts.length>>1
+ const right=sums(m,parts.length).sort((x,y)=>x[0]-y[0]||y[1]-x[1])
+ let used=0,mask=0
+ for(const [cost,bits] of sums(0,m)){
+  let lo=0,hi=right.length
+  while(lo<hi){
+   const k=(lo+hi)>>1
+   if(right[k][0]+cost<=cap)lo=k+1
+   else hi=k
+  }
+  const combined=cost+right[lo-1][0],candidate=bits|right[lo-1][1]
+  if(combined>used||(combined===used&&candidate<mask)){used=combined;mask=candidate}
+ }
+ const left=[],other=[]
+ parts.forEach((p,j)=>(mask&(1<<j)?left:other).push(p.id))
+ const rest=mg.reduce((x,y)=>x+y,0)-used
+ const up=x=>Math.ceil(x/100)/10
+ return {left,other,first:up(used),second:up(rest),shortage:bc===null||rest<=bc?0:up(rest-bc)}
+}
+function spoolPanel(parts,target,reserve){
+ const a=$('stock'),b=$('stockB'),box=$('spools')
+ const validA=a.value!==''&&a.validity.valid,validB=b.value!==''&&b.validity.valid
+ const bad=!a.validity.valid||!b.validity.valid||(validB&&!validA)
+ box.hidden=true;box.replaceChildren()
+ $('csv').disabled=!parts.length||target===null||bad
+ if(bad){$('stockNote').textContent=validB&&a.value===''?'請先填 A 卷淨料。若只有 B 卷，A 填 0。':'請確認兩卷餘料數字。';return}
+ if(!validA||!parts.length||target===null)return
+ const split=allocation(parts,Number(reserve),a.valueAsNumber,validB?b.valueAsNumber:null)
+ if(validB)$('stockNote').textContent=''
+ if(!split.other.length&&!validB)return
+ const line=(k,amt,ids)=>'<div><strong>'+k+' 卷　'+amt.toFixed(1)+' g</strong><br>'+(ids.length?ids.join('、'):'無需使用')+'</div>'
+ const lead=!validB?'整盤分配，B 卷至少需 '+split.second.toFixed(1)+' g':split.shortage?'整盤無法分完，B 卷仍缺 '+split.shortage.toFixed(1)+' g':'可分完，同一盤用單卷'
+ box.classList.toggle('problem',split.shortage>0)
+ box.innerHTML='<b>'+lead+'</b>'+line('A',split.first,split.left)+line('B',split.second,split.other)+
+ '<p>分配目標是減少 B 卷用量。各盤已含餘量，庫存向下取至 0.1 g。實際先印 00A、00B、00C。換卷請再校正，校正與重印另備料。</p>'
+ box.hidden=false
+ return split
+}
+function update(){
+ const {s,kg,sec,n,target,reserve,stock}=plan()
+ $('total').textContent=gram(kg)
+ const piles=[0,0,0,0]
+ for(const p of s)piles[colorIndex(p)]+=p.g
+ $('supplies').innerHTML=piles.map((v,i)=>v>0?'<div><span class="dot" style="--c:'+pal[i]+'">'+labels[i]+'</span><b>'+gram(v)+(target!==null?' → '+Math.ceil(v*(1+Number(reserve)/100))+' g':'')+'</b></div>':'').join('')+(s.length?'<small>各色整盤耗料 → 分別向上取整後的備料量</small>':'')
+ $('elapsed').textContent=duration(sec)
+ $('need').textContent=target===null?'請填 0–100 的整數百分比':'含餘量建議備料 '+target.toLocaleString('zh-TW')+' g'
+ $('stockNote').textContent=target===null||stock===''?'':!$('stock').validity.valid?'請核對庫存重量':+stock<target?'按目前餘量還差 '+Math.ceil(target-stock)+' g':'填入的總重足夠，另查單盤用量。'
+ $('amount').textContent=s.length+' 盤　'+n+' 件'
+ spoolPanel(s,target,reserve)
+ $('chosen').innerHTML=groups.map((g,i)=>{
+  const ids=g.plates.map(p=>p.id).filter(k=>chosen.has(k))
+  $('tab'+i).textContent=names[i]+(ids.length?' · '+ids.length:'')
+  return ids.length?'<b>'+names[i]+'</b>'+code(ids):''
+ }).join('')
+ $('chosen').querySelectorAll('button').forEach(b=>{b.title='移除 '+b.dataset.jump;b.setAttribute('aria-label',b.title);b.onclick=()=>choose(b.dataset.jump,false)})
+ for(const b of document.querySelectorAll('[data-set]')){
+  const arr=preset[b.dataset.set];b.setAttribute('aria-pressed',chosen.size===arr.length&&arr.every(a=>chosen.has(a))?'true':'false')
+ }
+ groups[group].plates.forEach(p=>{
+  const selected=chosen.has(p.id)
+  $('row_'+p.id).classList.toggle('marked',selected)
+  $('use_'+p.id).checked=selected
+ })
+ let a=[]
+ const has=(...k)=>k.some(x=>chosen.has(x))
+ if(has('04')&&has('VA','VB','VC','VG1','VH1')||has('05')&&has('VE','VF','VD','VG2','VH2')||has('06L','06F','04')&&has('VI','VJ'))a.push('清單同時有原件盤和替換盤，合計按整盤列印。若在 Studio 取消重複件，需重新切片確認。')
+ if(has('VI','VJ'))a.push('VI、VJ 只有短版試扣件。要保留延伸遮罩，請勿直接替換 06L、06F 或 F52。')
+ if(has('J-L','J-F','J-C'))a.push('J 蓋僅供標準蓋扣得太緊時選印。每組外形與原蓋一致，同位置只需一個。')
+ if(has('04')&&has('J-C'))a.push('J-C 已有 JF52。請在 04 盤取消 F52，再重新切片。整盤用量暫時含兩片。')
+ if(has('T90–92','S90'))a.push('齒輪試驗需 T90–92、標準 S90 和合用的舵盤。B1 與 B2 另計，試件不裝機。')
+ if(has('S90')&&has('VE','VF'))a.push('標準柱與實物不合時請停用 S90。')
+ if(has('VD'))a.push('先排除毛邊與齒形問題。VD 只用於背托過緊。')
+ if(!s.length)a.push('請從左側或上方選擇要印的盤。')
+ $('alerts').innerHTML=a.join('<br>')
+}
+document.querySelectorAll('[data-set]').forEach(el=>el.onclick=()=>{chosen=new Set(preset[el.dataset.set]);tab(0)})
+$('reserve').oninput=$('stock').oninput=$('stockB').oninput=update
+$('csv').onclick=()=>{
+ const {s,kg,sec,n,target,reserve,stock}=plan()
+ if(!s.length||target===null)return
+ const body=[['專案','實體盤','代碼','中文盤名','Studio 名稱','件數','整盤 g','淨件 g','秒','檔案路徑','專案 SHA-256']]
+ for(const p of s)body.push([p.group.title,p.index,p.id,p.title,p.plate,p.items.length,p.g.toFixed(3),p.net.toFixed(3),p.sec.toFixed(2),p.group.file,p.group.signature])
+ body.push(['本次合計',s.length,'','備料前',duration(sec),n,kg.toFixed(3),'',sec.toFixed(2),'',''],['含餘量',reserve+'%','','建議準備','','',target],['A 卷淨料 g','','','','','',stock])
+ const split=spoolPanel(s,target,reserve)
+ if(split){
+  body[0].push('整盤分卷')
+  for(let i=0;i<s.length;i++)body[i+1].push(split.left.includes(s[i].id)?'A':'B')
+  body.push(['B 卷淨料 g','','','','','',$('stockB').value],
+    ['A 卷需求 g','','','已含餘量','','',split.first],['B 卷需求 g','','','已含餘量','','',split.second],
+    ['分卷結果','','',!$('stockB').value?'B 卷餘量待確認':split.shortage?'B 卷仍缺 '+split.shortage+' g':'整盤可分配'])
+ }
+ for(const row of body)while(row.length<body[0].length)row.push('')
+ const text='\ufeff'+body.map(r=>r.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n')+'\r\n'
+ const url=URL.createObjectURL(new Blob([text],{type:'text/csv;charset=utf-8'})),a=document.createElement('a')
+ a.href=url;a.download='UH02H_plates_'+s.length+'.csv';document.body.append(a);a.click();a.remove()
+ setTimeout(()=>URL.revokeObjectURL(url),1500)
+}
+function propose(z){
+ if(z?.type!=='UnseenHand-fit'||z?.version!=='UH02H.1'||z.project!==groups[0].signature||!z.values||typeof z.values!=='object')throw Error()
+ const m=z.values
+ const mapping=[
+ ['rod',{'6.0':['VA'],'6.1':['VB'],'6.2':[],'6.3':['VC'],'均不合':'重校滑孔'}],
+ ['lip',{'通過':[],'過緊':'重驗軸座','鬆動':'重驗軸座'}],
+ ['pilot',{'5.70':['VG1','VG2'],'5.80':[],'5.90':['VH1','VH2'],'均不合':'重校軸承定位'}],
+ ['thread',{'中列合用':[],'僅其他列合用':'重做預孔','均不合':'重驗預孔'}],
+ ['peg',{'2.25 合用':[],'2.25 過緊':['VE'],'2.25 過鬆':['VF'],'其他問題':'檢查孔圓與偏心'}],
+ ['mesh',{'通過':[],'過緊':'釐清是否背托過緊後再手選 VD','過鬆':'檢查齒形'}],
+ ['lock',{'通過':[],'過緊':'檢查定位銷','過鬆':'檢查定位銷'}],
+ ['hood',{'通過':[],'過緊':['VJ'],'過鬆':['VI']}],
+ ['bend',{'通過':[],'不合':'重排線路'}]]
+ let out=[],log=[],missing=0
+ for(const [key,ref] of mapping){
+  if(m[key]===''){missing++;continue}
+  if(typeof m[key]!=='string'||!Object.hasOwn(ref,m[key]))throw Error()
+  if(Array.isArray(ref[m[key]]))out.push(...ref[m[key]]);else log.push(ref[m[key]])
+ }
+ return [out,(out.length?'可另試 '+out.join('、')+'。':'沒有直接對應的替換建議。')+(missing?'尚有 '+missing+' 項未判定。':'')+(log.length?log.join('、')+'。':'')+'請對照手冊核實，未觸發列印。']
+}
+$('load').onclick=()=>$('pick').click()
+$('pick').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return
+ $('apply').hidden=true;reco=[]
+ try{
+  if(file.size>1500000)throw Error()
+  const result=propose(JSON.parse(await file.text()))
+  reco=result[0];$('result').textContent=result[1];$('apply').hidden=!reco.length
+ }catch{$('result').textContent='無法辨識紀錄。請使用本版本 Fit_Check 匯出的 JSON，原清單已保留。'}
+ e.target.value=''
+}
+$('apply').onclick=()=>{if(!reco.length)return;chosen=new Set(reco);tab(4);$('tabs').scrollIntoView({block:'start'})}
+$('tabs').innerHTML=names.map((n,i)=>'<button id="tab'+i+'" role="tab" aria-controls="panel">'+n+'</button>').join('')
+groups.forEach((g,i)=>{
+ const t=$('tab'+i)
+ t.onclick=()=>tab(i)
+ t.onkeydown=e=>{
+  const d={ArrowLeft:i+groups.length-1,ArrowRight:i+1,Home:0,End:groups.length-1}[e.key]
+  if(d==null)return
+  e.preventDefault();const j=d%groups.length;tab(j);$('tab'+j).focus()
+ }
+})
+$('ql1').textContent=catalog.guide+' 頁　組裝、藏線與驗收'
+$('ql2').textContent=catalog.scale+' 張　A4 實寸定位圖'
+$('ql3').textContent=catalog.sorting+' 張　螺絲與分件圖'
+tab(0)
+
+</script></body></html>

@@ -1,0 +1,409 @@
+{
+  "hz": 100,
+  "model": "F_upper_R2",
+  "mesh_mm": 1.5,
+  "cases": {
+    "flat_160": {
+      "count": 2761,
+      "retained": 96,
+      "elements": 161955,
+      "cell": 148071,
+      "minimum_factor": 3.19847880200002,
+      "max_utilization": 0.3126486251447709,
+      "local_at_peak_factor": 79.46887944747616,
+      "local_at_peak_point": [
+        -33.82801944652699,
+        4.879998978697258,
+        8.224933092649927
+      ],
+      "max_frame": 1654,
+      "largest_unused_bound": 0.15504340788187648,
+      "over_mass_fraction_peak": 0.0,
+      "risk_tolerance": 1e-10,
+      "peak_time_s": 16.54,
+      "peak_angles": [
+        -28.0,
+        -15.885477796924857,
+        26.525624663597245,
+        79.3598531333276,
+        2.789,
+        41.475
+      ],
+      "peak_loaded": true,
+      "max_combined_fine_deflection_mm": 1.8711298698673502,
+      "peak_load": [
+        5.9331759777284585,
+        -1.6884839036598187,
+        4.602473330271797e-16,
+        -3.077740318956657,
+        -10.814894288621758,
+        -652.1187889083039,
+        0.9618107164306613,
+        -0.2737154466944441,
+        7.460941977380069e-17
+      ]
+    },
+    "near_160": {
+      "count": 2761,
+      "retained": 96,
+      "elements": 161955,
+      "cell": 148071,
+      "minimum_factor": 3.183488280116814,
+      "max_utilization": 0.3141208360168068,
+      "local_at_peak_factor": 79.63817510243409,
+      "local_at_peak_point": [
+        -33.82801944652699,
+        4.879998978697258,
+        8.224933092649927
+      ],
+      "max_frame": 821,
+      "largest_unused_bound": 0.17693229763934754,
+      "over_mass_fraction_peak": 0.0,
+      "risk_tolerance": 1e-10,
+      "peak_time_s": 8.21,
+      "peak_angles": [
+        28.0,
+        -21.197672385897,
+        24.767337391056262,
+        80.49941580642371,
+        2.789,
+        41.475
+      ],
+      "peak_loaded": true,
+      "max_combined_fine_deflection_mm": 2.0991153766274206,
+      "peak_load": [
+        5.751369001240585,
+        -2.2305402231704354,
+        3.938645793625526e-16,
+        -4.065791544133873,
+        -10.483499561913561,
+        -707.4282205210301,
+        0.9323384912743057,
+        -0.3615866945676408,
+        6.384829552930129e-17
+      ]
+    },
+    "table_180": {
+      "count": 2761,
+      "retained": 96,
+      "elements": 161955,
+      "cell": 148071,
+      "minimum_factor": 2.8020129755981187,
+      "max_utilization": 0.35688628450642335,
+      "local_at_peak_factor": 68.59627495456574,
+      "local_at_peak_point": [
+        -33.82801944652699,
+        4.879998978697258,
+        8.224933092649927
+      ],
+      "max_frame": 667,
+      "largest_unused_bound": 0.1901043644525445,
+      "over_mass_fraction_peak": 0.0,
+      "risk_tolerance": 1e-10,
+      "peak_time_s": 6.67,
+      "peak_angles": [
+        28.0,
+        -6.065556356430175,
+        16.208546002093478,
+        79.8570103543367,
+        2.789,
+        41.475
+      ],
+      "peak_loaded": true,
+      "max_combined_fine_deflection_mm": 2.0991153766274206,
+      "peak_load": [
+        6.134221479660227,
+        -0.6518296664677254,
+        5.872008623671636e-16,
+        -1.188144252504454,
+        -11.181356678875431,
+        -650.4441307143721,
+        0.9944016456351897,
+        -0.10566630095743552,
+        9.518950461642816e-17
+      ]
+    },
+    "table_190": {
+      "count": 2761,
+      "retained": 96,
+      "elements": 161955,
+      "cell": 148071,
+      "minimum_factor": 2.6390950135296882,
+      "max_utilization": 0.3789177710061065,
+      "local_at_peak_factor": 64.19157373161491,
+      "local_at_peak_point": [
+        -33.82801944652699,
+        4.879998978697258,
+        8.224933092649927
+      ],
+      "max_frame": 666,
+      "largest_unused_bound": 0.1994354885604957,
+      "over_mass_fraction_peak": 0.0,
+      "risk_tolerance": 1e-10,
+      "peak_time_s": 6.66,
+      "peak_angles": [
+        28.0,
+        -1.1544071601447605,
+        10.58423230748246,
+        80.5701748526623,
+        2.789,
+        41.475
+      ],
+      "peak_loaded": true,
+      "max_combined_fine_deflection_mm": 2.0991153766274206,
+      "peak_load": [
+        6.167504302194864,
+        -0.12428096402982737,
+        6.518069453506548e-16,
+        -0.22653726994033363,
+        -11.242024053093019,
+        -650.3938139455746,
+        0.9997970317668394,
+        -0.02014684268609641,
+        1.0566261770010927e-16
+      ]
+    },
+    "side_300": {
+      "count": 3441,
+      "retained": 96,
+      "elements": 161955,
+      "cell": 148071,
+      "minimum_factor": 2.645727734641054,
+      "max_utilization": 0.3779678410997456,
+      "local_at_peak_factor": 65.34808172791199,
+      "local_at_peak_point": [
+        -33.82801944652699,
+        4.879998978697258,
+        8.224933092649927
+      ],
+      "max_frame": 1444,
+      "largest_unused_bound": 0.20957665487974542,
+      "over_mass_fraction_peak": 0.0,
+      "risk_tolerance": 1e-10,
+      "peak_time_s": 14.44,
+      "peak_angles": [
+        -22.0,
+        -13.78736944868418,
+        75.77482903265262,
+        -61.987459583968445,
+        2.789,
+        41.475
+      ],
+      "peak_loaded": true,
+      "max_combined_fine_deflection_mm": 3.064034736479956,
+      "peak_load": [
+        5.991014998126931,
+        -1.4701341325982862,
+        5.204059629214125e-16,
+        -2.679735995329729,
+        -10.920322291046602,
+        -770.6082196085833,
+        0.9711868397507724,
+        -0.2383193703728435,
+        8.436156856144064e-17
+      ]
+    },
+    "level_300": {
+      "count": 3441,
+      "retained": 96,
+      "elements": 161955,
+      "cell": 148071,
+      "minimum_factor": 2.6359916240528256,
+      "max_utilization": 0.3793638761501466,
+      "local_at_peak_factor": 65.0197132757569,
+      "local_at_peak_point": [
+        -33.82801944652699,
+        4.879998978697258,
+        8.224933092649927
+      ],
+      "max_frame": 1432,
+      "largest_unused_bound": 0.17923194060321118,
+      "over_mass_fraction_peak": 0.0,
+      "risk_tolerance": 1e-10,
+      "peak_time_s": 14.32,
+      "peak_angles": [
+        -22.0,
+        -12.67005801469424,
+        74.94734802511809,
+        -69.56001468471955,
+        2.789,
+        41.475
+      ],
+      "peak_loaded": true,
+      "max_combined_fine_deflection_mm": 3.0185370475933855,
+      "peak_load": [
+        6.018542824065924,
+        -1.3530326494571057,
+        5.34746758571838e-16,
+        -2.466285363498386,
+        -10.970499553383547,
+        -762.6195548061633,
+        0.9756492993318715,
+        -0.21933637343867327,
+        8.668631520480621e-17
+      ]
+    },
+    "edge_314": {
+      "count": 3441,
+      "retained": 96,
+      "elements": 161955,
+      "cell": 148071,
+      "minimum_factor": 2.4414084577843327,
+      "max_utilization": 0.40959962959558865,
+      "local_at_peak_factor": 60.163770649806175,
+      "local_at_peak_point": [
+        -33.82801944652699,
+        4.879998978697258,
+        8.224933092649927
+      ],
+      "max_frame": 1600,
+      "largest_unused_bound": 0.19254570755378425,
+      "over_mass_fraction_peak": 0.0,
+      "risk_tolerance": 1e-10,
+      "peak_time_s": 16.0,
+      "peak_angles": [
+        -22.0,
+        -12.72611940125348,
+        68.75732011308392,
+        -56.03120071183044,
+        2.789,
+        41.475
+      ],
+      "peak_loaded": true,
+      "max_combined_fine_deflection_mm": 3.325548953572654,
+      "peak_load": [
+        6.017216060659418,
+        -1.358920878842728,
+        5.340256584448632e-16,
+        -2.477018329887997,
+        -10.96808115115823,
+        -827.5472452306072,
+        0.9754342213926135,
+        -0.22029089798760834,
+        8.656941966145011e-17
+      ]
+    },
+    "cube_232": {
+      "count": 3441,
+      "retained": 96,
+      "elements": 161955,
+      "cell": 148071,
+      "minimum_factor": 2.535542146848968,
+      "max_utilization": 0.39439297084560193,
+      "local_at_peak_factor": 62.534150355949194,
+      "local_at_peak_point": [
+        -33.82801944652699,
+        4.879998978697258,
+        8.224933092649927
+      ],
+      "max_frame": 1655,
+      "largest_unused_bound": 0.1832497660954823,
+      "over_mass_fraction_peak": 0.0,
+      "risk_tolerance": 1e-10,
+      "peak_time_s": 16.55,
+      "peak_angles": [
+        -25.0,
+        -13.01558775025749,
+        21.61364351685635,
+        62.40194423340114,
+        2.789,
+        76.9125
+      ],
+      "peak_loaded": true,
+      "max_combined_fine_deflection_mm": 2.7361767063030644,
+      "peak_load": [
+        6.010273789735573,
+        -1.3893034398683195,
+        5.145339429650361e-16,
+        -2.532400157221076,
+        -10.955431227832548,
+        -798.0083155623968,
+        0.9743088290907528,
+        -0.22521613076289004,
+        8.340967167816299e-17
+      ]
+    },
+    "tilt_285": {
+      "count": 3441,
+      "retained": 96,
+      "elements": 161955,
+      "cell": 148071,
+      "minimum_factor": 2.744748647696097,
+      "max_utilization": 0.36433208586854965,
+      "local_at_peak_factor": 66.86128530102184,
+      "local_at_peak_point": [
+        -33.82801944652699,
+        4.879998978697258,
+        8.224933092649927
+      ],
+      "max_frame": 540,
+      "largest_unused_bound": 0.19545074020286374,
+      "over_mass_fraction_peak": 0.0,
+      "risk_tolerance": 1e-10,
+      "peak_time_s": 5.4,
+      "peak_angles": [
+        22.0,
+        -2.304014830408812,
+        73.40289505594014,
+        -46.09888022553133,
+        2.789,
+        41.475
+      ],
+      "peak_loaded": true,
+      "max_combined_fine_deflection_mm": 2.9138844560809867,
+      "peak_load": [
+        6.163769421123565,
+        -0.24799515889310136,
+        6.700748211475411e-16,
+        -0.45204144248984157,
+        -11.235216174122712,
+        -630.245655578976,
+        0.999191580546034,
+        -0.04020180799316685,
+        1.0862397242375536e-16
+      ]
+    },
+    "cube_292": {
+      "count": 3441,
+      "retained": 96,
+      "elements": 161955,
+      "cell": 148071,
+      "minimum_factor": 2.735680210295587,
+      "max_utilization": 0.36553980112023077,
+      "local_at_peak_factor": 66.51621860957745,
+      "local_at_peak_point": [
+        -33.82801944652699,
+        4.879998978697258,
+        8.224933092649927
+      ],
+      "max_frame": 1485,
+      "largest_unused_bound": 0.23711466032322442,
+      "over_mass_fraction_peak": 0.0,
+      "risk_tolerance": 1e-10,
+      "peak_time_s": 14.85,
+      "peak_angles": [
+        -22.0,
+        -0.8734503068777055,
+        76.28683040351864,
+        -66.21126493057939,
+        2.789,
+        76.9125
+      ],
+      "peak_loaded": true,
+      "max_combined_fine_deflection_mm": 2.9249818889497607,
+      "peak_load": [
+        6.1680395763949685,
+        -0.09403648035588874,
+        6.889293214346966e-16,
+        -0.17140812916052095,
+        -11.24299974198405,
+        -619.2592888645079,
+        0.9998838035841294,
+        -0.015243993247667419,
+        1.1168042321793422e-16
+      ]
+    }
+  },
+  "palm": [],
+  "scope": "Gravity, payload and equilibrium palm only, no dynamics/servo compliance. Worst recovered element over all frames. Local material factor = inverse of weighted mean at 1.75 mm around that element in same frame, not independently maximised. Sag uses 1.15 mm matrix. SVD is not truncated. Full material MPa screening values 20 / 8 / 5.5. Secondary artificial forces in world coordinates."
+}

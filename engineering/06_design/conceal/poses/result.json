@@ -1,0 +1,120 @@
+{
+ "pitch_mm": 0.24,
+ "views": [
+  [
+   0,
+   16
+  ],
+  [
+   30,
+   16
+  ],
+  [
+   60,
+   16
+  ],
+  [
+   90,
+   16
+  ],
+  [
+   120,
+   16
+  ],
+  [
+   150,
+   16
+  ],
+  [
+   180,
+   16
+  ],
+  [
+   210,
+   16
+  ],
+  [
+   240,
+   16
+  ],
+  [
+   270,
+   16
+  ],
+  [
+   300,
+   16
+  ],
+  [
+   330,
+   16
+  ]
+ ],
+ "BUS": {
+  "open": 2579.966605714284,
+  "short": 2046.7841142857155,
+  "H": 1144.1463085714263,
+  "pct": 44.100293695570855,
+  "simple_percent_mean": 41.986629167673755,
+  "minimum": 15.068163592622286,
+  "maximum": 59.06492445896284,
+  "min_case": [
+   8,
+   5,
+   11
+  ],
+  "max_case": [
+   3,
+   4,
+   5
+  ],
+  "improved": 840,
+  "pairs": 840
+ },
+ "BUS_CAM": {
+  "open": 3886.087062857144,
+  "short": 2955.8679771428597,
+  "H": 1747.7405485714303,
+  "pct": 40.872171487821475,
+  "simple_percent_mean": 40.49683457668067,
+  "minimum": 23.827269236849848,
+  "maximum": 51.19066759561963,
+  "min_case": [
+   7,
+   6,
+   11
+  ],
+  "max_case": [
+   9,
+   5,
+   3
+  ],
+  "improved": 840,
+  "pairs": 840
+ },
+ "paths": [
+  "flat_160",
+  "near_160",
+  "table_180",
+  "table_190",
+  "side_300",
+  "level_300",
+  "edge_314",
+  "cube_232",
+  "tilt_285",
+  "cube_292"
+ ],
+ "method": "10 trajectories; 7 matched samples per trajectory, 12 orthographic azimuths at +16 degrees. Sum of the two arm images in isolation, not mutual occlusion. Equal weighting by sample. Visibility computed by z-buffer on wire mesh only, excluding connectors and shadows. CAM physical presence only in second scenario.",
+ "json_sha256": {
+  "flat_160": "f82ee2e65d0212d5b73ff169670eb3e919a9406c75dc6c0041b8f2b821cdac30",
+  "near_160": "04a13b3d833ac3f35a4fc8ecd6445eb551ab744459f9b87563831a2593ec925b",
+  "table_180": "77fa0ba3d58d0601a702688ac2115d236b4f0a79de771fb461f7f69ac8a5b709",
+  "table_190": "af9d5870e9e806fbb1b0387826f77968c37eccedf3760a2b73e553a9e117098e",
+  "side_300": "14d77a0181274930443dab8308a88e435d4b4a988ea319088f24fffc8b0f54c5",
+  "level_300": "90cc2365e0d9e43712bc68c90891420893e510ce035c56e9825d466f68a087e6",
+  "edge_314": "ed392936409dc5f69d910890e820293775d83adf674daf35e9d943301d0d13b4",
+  "cube_232": "e1e6f77e63e6bb92e868288bd04e44dd3e38038b6d13770a53c31695644aaf50",
+  "tilt_285": "ae4e635a058474baa8b9a5732e942be4dd872b2ff13a52f041efed904ede0a65",
+  "cube_292": "c63dd34a01aeaa98c7520214e835cab70adf5cb197bbe2270d8ff706a6b1cb53"
+ }
+}

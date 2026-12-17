@@ -1,0 +1,212 @@
+[
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/LICENSE",
+    "filename": "01_inputs/101/LICENSE",
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO100/STS3215_03a.step",
+    "filename": "01_inputs/101/STS3215_03a.step",
+    "sha256": "cacd717c2f22bec856fdace2c3bc9fa58084d54b6e70378eae90562f34df93ef"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Base_SO101.step",
+    "filename": "01_inputs/101/Base_SO101.step",
+    "sha256": "95209ec6a3ca06b1ec084f72d9c73324bdcf9d0e17213ef293f45f95a3993288"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Base_motor_holder_SO101.step",
+    "filename": "01_inputs/101/Base_motor_holder_SO101.step",
+    "sha256": "f13462eea875727ae7cec7d190c59642444b9076c76cf2423bbe3c5b6c469587"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Follower_Specific/Moving_Jaw_SO101.step",
+    "filename": "01_inputs/101/Moving_Jaw_SO101.step",
+    "sha256": "dff53ace072470c9a6c84dbb68dd84f9fd0959429f181905d9d05fe3007549b5"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Follower_Specific/Wrist_Roll_Follower_SO101.step",
+    "filename": "01_inputs/101/Wrist_Roll_Follower_SO101.step",
+    "sha256": "b7f9d59f7991f425fff784eab07f0bf65471903dd6d6177e7cb109bebcd02b35"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Leader_Specific/Handle_SO101.step",
+    "filename": "01_inputs/101/Handle_SO101.step",
+    "sha256": "c90c3a9ff0cf0f1d322835324cd1519ffa835a5da14044d0f945f2e682220919"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Leader_Specific/Trigger_SO101.step",
+    "filename": "01_inputs/101/Trigger_SO101.step",
+    "sha256": "e5f63da605172762306773cc447e1e83a8fcd77ae399bc83c8aa49d64899a055"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Leader_Specific/Wrist_Roll_SO101.step",
+    "filename": "01_inputs/101/Wrist_Roll_SO101.step",
+    "sha256": "6456ef0daa2506c1ffe6a0b3848c79b521a4e0545fb7191e83e627a4acbc4fe5"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Motor_holder_SO101_Base.step",
+    "filename": "01_inputs/101/Motor_holder_SO101_Base.step",
+    "sha256": "fb2ef4603324ddea53ab655f6ecd48c7f5a72dd7603e57e92c60c0a8e67a9083"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Motor_holder_SO101_Wrist.step",
+    "filename": "01_inputs/101/Motor_holder_SO101_Wrist.step",
+    "sha256": "e58d86502535a5a4936677e9d934f1bda9417e83f7480f475061728c146739c4"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Rotation_Pitch_SO101.step",
+    "filename": "01_inputs/101/Rotation_Pitch_SO101.step",
+    "sha256": "a392681efb05bf4009c17115a9b3e37bbee9d2fcfe25e2066b11b95aaa380915"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/SO101%20Assembly.step",
+    "filename": "01_inputs/101/SO101 Assembly.step",
+    "sha256": "f754be35708382b05ce65768ae33c612f91dca11ad19d14807dc637eb944ba3d"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Seeedstudio_Mounting_Plate_SO101.step",
+    "filename": "01_inputs/101/Seeedstudio_Mounting_Plate_SO101.step",
+    "sha256": "7410dc0e5f53c89c14f0679f10c566e66ba06f6d9993f9ea65055874d0914a26"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Under_arm_SO101.step",
+    "filename": "01_inputs/101/Under_arm_SO101.step",
+    "sha256": "677a1a57efeddc439d97ebdc309b1c2853cfcb83f14c7d695c312fcf13a89713"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Upper_arm_SO101.step",
+    "filename": "01_inputs/101/Upper_arm_SO101.step",
+    "sha256": "efa19a6dd2ccb459248500c76629cfa840630e7e15d9e146394d31da1525dd61"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/WaveShare_Mounting_Plate_SO101.step",
+    "filename": "01_inputs/101/WaveShare_Mounting_Plate_SO101.step",
+    "sha256": "16510f5aedf04186d34aa279207d0d354d4b08c1d179a46a9974b1430d0702f8"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/STEP/SO101/Wrist_Roll_Pitch_SO101.step",
+    "filename": "01_inputs/101/Wrist_Roll_Pitch_SO101.step",
+    "sha256": "39c5e78647d471ab4e4328ec6d00f06ad90dc48a0b1ffe4baf1a951c1304f74b"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/Simulation/SO101/assets/sts3215_03a_no_horn_v1.stl",
+    "filename": "01_inputs/101/sts3215_03a_no_horn_v1.stl",
+    "sha256": "75ef3781b752e4065891aea855e34dc161a38a549549cd0970cedd07eae6f887"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/Simulation/SO101/assets/sts3215_03a_v1.stl",
+    "filename": "01_inputs/101/sts3215_03a_v1.stl",
+    "sha256": "a37c871fb502483ab96c256baf457d36f2e97afc9205313d9c5ab275ef941cd0"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/Simulation/SO101/so101_leader_new_calib.urdf",
+    "filename": "01_inputs/101/so101_leader_new_calib.urdf",
+    "sha256": "bc947e2fea65dfc91b0fc40e4cff0c01c6bf426687995937e62e2b0f41122db5"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/TheRobotStudio/SO-ARM100/141aea7bcac2744d92998e30268c413202a56f96/Simulation/SO101/so101_new_calib.urdf",
+    "filename": "01_inputs/101/so101_new_calib.urdf",
+    "sha256": "3a65d2d35e68a8d2f0c2cc176d19b884506543c93ba72980145b80abe276022c"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/DOCS-LICENSE.txt",
+    "filename": "01_inputs/102/DOCS-LICENSE.txt",
+    "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/HARDWARE-LICENSE.txt",
+    "filename": "01_inputs/102/HARDWARE-LICENSE.txt",
+    "sha256": "6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/LICENSES/CERN-OHL-P-2.0.txt",
+    "filename": "01_inputs/102/CERN-OHL-P-2.0.txt",
+    "sha256": "6e471d647db50527d0c75ee5f1a55a74012ab177c73282bef0bdc7f6562b7ded"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/LICENSING.md",
+    "filename": "01_inputs/102/LICENSING.md",
+    "sha256": "444e297fd3a4a378bca784dce94bdce9a778d2eed4b4a9643817f193b3ce4a1b"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/NOTICE",
+    "filename": "01_inputs/102/NOTICE",
+    "sha256": "4a561f6a36c0207141f6ddb34523f20419063746c295a288d8e830c9113b70b5"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/SOFTWARE-LICENSE.txt",
+    "filename": "01_inputs/102/SOFTWARE-LICENSE.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/models/step/SO-ARM102_Follower.STEP",
+    "filename": "01_inputs/102/SO-ARM102_Follower.STEP",
+    "sha256": "99f97532d2e0bfca9ec8494733410f5fb3588b214d429671e74e800445bfdadf"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/models/step/follower/RB9.01.062.012%20Main%20frame%20%28D6.1%29.STEP",
+    "filename": "01_inputs/102/RB9.01.062.012 Main frame (D6.1).STEP",
+    "sha256": "7246f70663eb3febb9f9288a4da9e186cf9a52b370fbd33a66071618cf630090"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/models/step/follower/RB9.01.062.025%20Clamp%20%28D6.0%29.STEP",
+    "filename": "01_inputs/102/RB9.01.062.025 Clamp (D6.0).STEP",
+    "sha256": "b09587c8843c5ed084766dd0c3ab1d301d9ee9f143930e4cab0ec12f310bd944"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/models/step/follower/RB9.01.062.025%20Clamp%20%28D6.1%29.STEP",
+    "filename": "01_inputs/102/RB9.01.062.025 Clamp (D6.1).STEP",
+    "sha256": "4f1f445b7447746f5987ba1a8266137646dcb0b9a3217d813e080c7ce39caaea"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/models/step/follower/RB9.01.062.025%20Clamp%20%28D6.2%29.STEP",
+    "filename": "01_inputs/102/RB9.01.062.025 Clamp (D6.2).STEP",
+    "sha256": "f67de91ded2e70d31afd8434505088add77b5386657fab55b460328462ce7ba3"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/models/step/follower/RB9.01.062.030%20Gear%20rack.STEP",
+    "filename": "01_inputs/102/RB9.01.062.030 Gear rack.STEP",
+    "sha256": "2b7ef492d818140eff673d3b6b652be32ca5a6415cfc7916384ce8460aa6f4a4"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/models/step/follower/RB9.01.062.040%20Gear%20for%20gripper.STEP",
+    "filename": "01_inputs/102/RB9.01.062.040 Gear for gripper.STEP",
+    "sha256": "a6c18a63ec509afd4deb05bb8f5f64c935d46ec99d0f76a78ac3bed6b6a8a13c"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/models/step/follower/RB9.01.062.050%20Washer.STEP",
+    "filename": "01_inputs/102/RB9.01.062.050 Washer.STEP",
+    "sha256": "e305a8da90433a159fd26d5f80dfc4142dcd7fd529012b538b2f3889f5b29fcd"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/models/step/follower/RB9.01.062.075%20Camera%20holder.STEP",
+    "filename": "01_inputs/102/RB9.01.062.075 Camera holder.STEP",
+    "sha256": "a3a9410ce92fc3b476afdc1d696f175ca731b92349c5286ce83b0bc3ad1b06ed"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/models/step/follower/RB9.01.062.090%20Camera%20spacer.STEP",
+    "filename": "01_inputs/102/RB9.01.062.090 Camera spacer.STEP",
+    "sha256": "9086a92938960490fd8e318333f0624a71455d53a57f22061f6bbfc48124f9d3"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/models/step/follower/RB9.01.062.100%20Nail.STEP",
+    "filename": "01_inputs/102/RB9.01.062.100 Nail.STEP",
+    "sha256": "fd883191768d9432272ccf44566e0456444c5f20b91680ff3b8f27f538ab8144"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/models/step/follower/SO102.02.090%20Wrist%20holder.STEP",
+    "filename": "01_inputs/102/SO102.02.090 Wrist holder.STEP",
+    "sha256": "774a16009f6ec34667f9462ca8d679cb8fd1fe6b485ff6b7f350bc43873ed9db"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/models/step/follower/SO102.02.130%20Cable%20snap.STEP",
+    "filename": "01_inputs/102/SO102.02.130 Cable snap.STEP",
+    "sha256": "7d39cc2a8f0fc8305507b181fb02580f776ad744ccc68906ed784dba44b6f55e"
+  },
+  {
+    "source": "https://raw.githubusercontent.com/roboninecom/SO-ARM102/ca29fb446ec1b61cd77f335f83d1ee6abdc58a71/simulation/urdf/so_arm_102.urdf",
+    "filename": "01_inputs/102/so_arm_102.urdf",
+    "sha256": "f38e6d41cee3e9c5adfaa474a7cec990125e79bf18319fb05ac6c62ed81bff78"
+  }
+]

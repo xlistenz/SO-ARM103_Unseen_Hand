@@ -1,0 +1,419 @@
+{
+  "scope": "Optional loose sample, no motor. Gravity loads only, no authority to infer installed torque. Operator, friction, clamp stability, spline shape and actual slip unverified.",
+  "sha256": "5f5dddfd2a9d00a6cf1266db04a7dcb6b819be6de5043c1e667395cd72940d84",
+  "blocks_sha256": "34f21748e2cf4ad4f13de7fc8f56043385d6e5de23b7c645220dcaa84d3fbd34",
+  "geometry": {
+    "reference_sha256": "21004aaba664f0e913408f9b692372d4cf9b0301570b32bed9c47a144ee23bb9",
+    "assembly_solids": 7,
+    "items": {
+      "T90": {
+        "step_sha256": "59f23fa778f644cadabdcf0376045c785af6ea3252b332602744de6b3549bbd7",
+        "stl_sha256": "41abdc394c3278f406deae30f07cadd1cad453b14606aabfdbcabe47fb843887",
+        "volume_mm3": 33560.584261406424,
+        "relative_stl_error": 3.075390349271956e-06
+      },
+      "T91A": {
+        "step_sha256": "a5d083ba6b5e33205c0ac70917a709cefb4b0c8e6466bf31bccfb865cbea26c1",
+        "stl_sha256": "d122f851eccd1ceec189fe32f523f0224e5d85691a27a2c16e56e73964a6b06c",
+        "volume_mm3": 13297.931422813357,
+        "relative_stl_error": 0.0002301866428915389
+      },
+      "T91B": {
+        "step_sha256": "af78f2c7c714d74cad2b4f9da14242b289713c60ea7eb6551d9129edf11ded9e",
+        "stl_sha256": "673fa02e958898248d34d08038d273b2d58ee2aaeeda5f90dcb47a74d35148a3",
+        "volume_mm3": 13297.931422813357,
+        "relative_stl_error": 0.00023018664289131685
+      },
+      "T92": {
+        "step_sha256": "0cf86aa62831535d2dfef4867b3ec3f2c46ffcfd3e01060f36330d6648bace4c",
+        "stl_sha256": "94526c9a1beb26b7c77aa35725dbf23357e9eec4b62f683a692008aed91ad792",
+        "volume_mm3": 31532.031030370385,
+        "relative_stl_error": 0.00020377321572517815
+      },
+      "S90": {
+        "step_sha256": "29990179fbb51b48d4c4f7fda947bbb157732bd28f9f700216563c7e1eb8d955",
+        "stl_sha256": "cde5225d2258299b457ec38e45fee8ca1c50fefb0e126513c18d66b5966a0096",
+        "volume_mm3": 1168.5249002923283,
+        "relative_stl_error": 0.0011482693626250207
+      }
+    },
+    "S90_to_F61_nearest_vertex_max_mm": 0.0,
+    "identical_overrides": true
+  },
+  "fit": {
+    "initial": {
+      "T91A / T90": {
+        "gap_mm": 11.605584862470307,
+        "interference_mm3": 0.0
+      },
+      "T91B / T90": {
+        "gap_mm": 1.7763568394002505e-15,
+        "interference_mm3": 0
+      },
+      "T91B / T91A": {
+        "gap_mm": 1.9721522630525295e-31,
+        "interference_mm3": 0
+      },
+      "T92 / T90": {
+        "gap_mm": 0.8500000000000001,
+        "interference_mm3": 0.0
+      },
+      "T92 / T91A": {
+        "gap_mm": 2.5,
+        "interference_mm3": 0.0
+      },
+      "T92 / T91B": {
+        "gap_mm": 2.5,
+        "interference_mm3": 0.0
+      },
+      "S90 / T90": {
+        "gap_mm": 3.579039675667206,
+        "interference_mm3": 0.0
+      },
+      "S90 / T91A": {
+        "gap_mm": 0.5708108268069202,
+        "interference_mm3": 0.0
+      },
+      "S90 / T91B": {
+        "gap_mm": 0.5708108268069202,
+        "interference_mm3": 0.0
+      },
+      "S90 / T92": {
+        "gap_mm": 0.11612036076955587,
+        "interference_mm3": 0.0
+      },
+      "disc / T90": {
+        "gap_mm": 2.7487451682540547,
+        "interference_mm3": 0.0
+      },
+      "disc / T91A": {
+        "gap_mm": 0.0,
+        "interference_mm3": 0
+      },
+      "disc / T91B": {
+        "gap_mm": 0.0,
+        "interference_mm3": 0
+      },
+      "disc / T92": {
+        "gap_mm": 0.18500000000000005,
+        "interference_mm3": 0.0
+      },
+      "disc / S90": {
+        "gap_mm": 0.0,
+        "interference_mm3": 0
+      },
+      "load / T90": {
+        "gap_mm": 7.600000000000001,
+        "interference_mm3": 0.0
+      },
+      "load / T91A": {
+        "gap_mm": 10.0,
+        "interference_mm3": 0.0
+      },
+      "load / T91B": {
+        "gap_mm": 10.0,
+        "interference_mm3": 0.0
+      },
+      "load / T92": {
+        "gap_mm": 0.0,
+        "interference_mm3": 0
+      },
+      "load / S90": {
+        "gap_mm": 19.175,
+        "interference_mm3": 0.0
+      },
+      "load / disc": {
+        "gap_mm": 18.0,
+        "interference_mm3": 0.0
+      },
+      "Cbase / T90": {
+        "gap_mm": 2.95,
+        "interference_mm3": 0.0
+      },
+      "Cbase / T91A": {
+        "gap_mm": 15.15,
+        "interference_mm3": 0.0
+      },
+      "Cbase / T91B": {
+        "gap_mm": 0.0,
+        "interference_mm3": 0
+      },
+      "Cbase / T92": {
+        "gap_mm": 11.146299834474219,
+        "interference_mm3": 0.0
+      },
+      "Cbase / S90": {
+        "gap_mm": 8.605453212934227,
+        "interference_mm3": 0.0
+      },
+      "Cbase / disc": {
+        "gap_mm": 6.726812023536855,
+        "interference_mm3": 0.0
+      },
+      "Cbase / load": {
+        "gap_mm": 19.0,
+        "interference_mm3": 0.0
+      },
+      "Clower / T90": {
+        "gap_mm": 3.000000000000007,
+        "interference_mm3": 0.0
+      },
+      "Clower / T91A": {
+        "gap_mm": 18.15,
+        "interference_mm3": 0.0
+      },
+      "Clower / T91B": {
+        "gap_mm": 3.0,
+        "interference_mm3": 0.0
+      },
+      "Clower / T92": {
+        "gap_mm": 14.327944723511465,
+        "interference_mm3": 0.0
+      },
+      "Clower / S90": {
+        "gap_mm": 12.510548549124454,
+        "interference_mm3": 0.0
+      },
+      "Clower / disc": {
+        "gap_mm": 10.606601717798213,
+        "interference_mm3": 0.0
+      },
+      "Clower / load": {
+        "gap_mm": 23.000217390276987,
+        "interference_mm3": 0.0
+      },
+      "Cside / T90": {
+        "gap_mm": 11.661903789690601,
+        "interference_mm3": 0.0
+      },
+      "Cside / T91A": {
+        "gap_mm": 12.0,
+        "interference_mm3": 0.0
+      },
+      "Cside / T91B": {
+        "gap_mm": 12.0,
+        "interference_mm3": 0.0
+      },
+      "Cside / T92": {
+        "gap_mm": 21.944019686465833,
+        "interference_mm3": 0.0
+      },
+      "Cside / S90": {
+        "gap_mm": 23.39670115635963,
+        "interference_mm3": 0.0
+      },
+      "Cside / disc": {
+        "gap_mm": 21.360009363293827,
+        "interference_mm3": 0.0
+      },
+      "Cside / load": {
+        "gap_mm": 58.0,
+        "interference_mm3": 0.0
+      },
+      "Cupper / T90": {
+        "gap_mm": 41.106959264825214,
+        "interference_mm3": 0.0
+      },
+      "Cupper / T91A": {
+        "gap_mm": 13.0,
+        "interference_mm3": 0.0
+      },
+      "Cupper / T91B": {
+        "gap_mm": 28.15,
+        "interference_mm3": 0.0
+      },
+      "Cupper / T92": {
+        "gap_mm": 19.818029108475972,
+        "interference_mm3": 0.0
+      },
+      "Cupper / S90": {
+        "gap_mm": 21.077965390426087,
+        "interference_mm3": 0.0
+      },
+      "Cupper / disc": {
+        "gap_mm": 19.03943276465977,
+        "interference_mm3": 0.0
+      },
+      "Cupper / load": {
+        "gap_mm": 23.660304309116565,
+        "interference_mm3": 0.0
+      },
+      "Cfoot / T90": {
+        "gap_mm": 27.862126623788072,
+        "interference_mm3": 0.0
+      },
+      "Cfoot / T91A": {
+        "gap_mm": 0.0,
+        "interference_mm3": 0
+      },
+      "Cfoot / T91B": {
+        "gap_mm": 15.1501801277859,
+        "interference_mm3": 0.0
+      },
+      "Cfoot / T92": {
+        "gap_mm": 10.653168542738822,
+        "interference_mm3": 0.0
+      },
+      "Cfoot / S90": {
+        "gap_mm": 8.289561691363117,
+        "interference_mm3": 0.0
+      },
+      "Cfoot / disc": {
+        "gap_mm": 6.363961030678928,
+        "interference_mm3": 0.0
+      },
+      "Cfoot / load": {
+        "gap_mm": 20.0,
+        "interference_mm3": 0.0
+      },
+      "Cthread / T90": {
+        "gap_mm": 32.14837631980813,
+        "interference_mm3": 0.0
+      },
+      "Cthread / T91A": {
+        "gap_mm": 3.0,
+        "interference_mm3": 0.0
+      },
+      "Cthread / T91B": {
+        "gap_mm": 18.60158538813774,
+        "interference_mm3": 0.0
+      },
+      "Cthread / T92": {
+        "gap_mm": 15.273833834371775,
+        "interference_mm3": 0.0
+      },
+      "Cthread / S90": {
+        "gap_mm": 13.175500939243259,
+        "interference_mm3": 0.0
+      },
+      "Cthread / disc": {
+        "gap_mm": 11.335784048754634,
+        "interference_mm3": 0.0
+      },
+      "Cthread / load": {
+        "gap_mm": 24.01686907155052,
+        "interference_mm3": 0.0
+      },
+      "Cknob / T90": {
+        "gap_mm": 76.88230030377603,
+        "interference_mm3": 0.0
+      },
+      "Cknob / T91A": {
+        "gap_mm": 50.0,
+        "interference_mm3": 0.0
+      },
+      "Cknob / T91B": {
+        "gap_mm": 64.8763538339182,
+        "interference_mm3": 0.0
+      },
+      "Cknob / T92": {
+        "gap_mm": 48.338859445958455,
+        "interference_mm3": 0.0
+      },
+      "Cknob / S90": {
+        "gap_mm": 56.17789267140589,
+        "interference_mm3": 0.0
+      },
+      "Cknob / disc": {
+        "gap_mm": 54.72887720390397,
+        "interference_mm3": 0.0
+      },
+      "Cknob / load": {
+        "gap_mm": 52.102399177005275,
+        "interference_mm3": 0.0
+      }
+    },
+    "radial_insertion_clearances": {
+      "witness": {
+        "positions": 49,
+        "min_gap_mm": 0.5686964444181601,
+        "nearest": "T91A"
+      },
+      "lever": {
+        "positions": 89,
+        "min_gap_mm": 0.11613937389326329,
+        "nearest": "S90"
+      },
+      "mass": {
+        "positions": 213,
+        "min_gap_mm": 7.600000000000001,
+        "nearest": "T90"
+      }
+    },
+    "free_rotation_deg": 0.9878869950771332,
+    "horn_half_play_deg": 1.0231525143655407,
+    "combined_free_nominal_deg": 2.011039509442674,
+    "catch_contact_deg": 4.026746302843094,
+    "remaining_deg": 2.01570679340042,
+    "min_during_rotation_mm": 0.18389862084321235,
+    "closest": "T92/disc",
+    "exclusions": "T90 and T92 catch measured separately. Nominal centre, no wobble. S90 entry excludes disc seating face. Mass entry 0.40 above lower seat, ignoring final 0.4 mm axial stop. Check real dimensions and free travel before use."
+  },
+  "gravity": {
+    "empty": {
+      "lever_g": 32.91767950145358,
+      "lever_com_mm": [
+        44.704820184813975,
+        -0.0028286964925515164,
+        8.447120129488042
+      ],
+      "mass_g": 0.0,
+      "mass_center_mm": null,
+      "external_gravity_Nm": {
+        "level": 0.01443125964150647,
+        "after_play": 0.014422339156521828,
+        "stop": 0.014395570200881256
+      },
+      "external_vertical_N": 0.3228121616829297,
+      "out_of_plane_moment_Nm": 0.0027268331089954244,
+      "compare_only_model_100g_Nm": 0.07270582987540342,
+      "compare_only_model_block_Nm": null
+    },
+    "B1": {
+      "lever_g": 32.91767950145358,
+      "lever_com_mm": [
+        44.704820184813975,
+        -0.0028286964925515164,
+        8.447120129488042
+      ],
+      "mass_g": 49.52312985485034,
+      "mass_center_mm": [
+        60.0218562763179,
+        -0.29505506354868416,
+        0.40203808072484654
+      ],
+      "external_gravity_Nm": {
+        "level": 0.04358123435673241,
+        "after_play": 0.0435493314160297,
+        "stop": 0.043463522161166196
+      },
+      "external_vertical_N": 0.8084681630739978,
+      "out_of_plane_moment_Nm": 0.0029220853156871926,
+      "compare_only_model_100g_Nm": 0.07270582987540342,
+      "compare_only_model_block_Nm": 0.03778330129322498
+    },
+    "B2": {
+      "lever_g": 32.91767950145358,
+      "lever_com_mm": [
+        44.704820184813975,
+        -0.0028286964925515164,
+        8.447120129488042
+      ],
+      "mass_g": 104.34354865707168,
+      "mass_center_mm": [
+        60.00030754550844,
+        -0.45774409305548147,
+        0.3973940872855896
+      ],
+      "external_gravity_Nm": {
+        "level": 0.07582721402699918,
+        "after_play": 0.07576404198159964,
+        "stop": 0.07560706975683362
+      },
+      "external_vertical_N": 1.3460728231208017,
+      "out_of_plane_moment_Nm": 0.003133470845602776,
+      "compare_only_model_100g_Nm": 0.07270582987540342,
+      "compare_only_model_block_Nm": 0.0757358666344679
+    }
+  }
+}

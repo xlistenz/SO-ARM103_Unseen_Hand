@@ -1,0 +1,29 @@
+﻿plate,part,first_components,first_area_mm2,layer_components,touch_below_or_support,disconnected,disconnected_above_0.2mm2,contact_less_than_0.07mm2,support_generated,longest_feature,open_segment_mm,open_wall_mm
+1,Q01,1,285.22,100,100,0,0,0,False,Sparse infill,0.88,0.0
+1,Q02,1,284.67,100,100,0,0,0,False,Sparse infill,0.13,0.0
+1,Q03,1,283.8,100,100,0,0,0,False,Sparse infill,0.13,0.0
+1,Q04,1,283.36,100,100,0,0,0,False,Sparse infill,0.13,0.0
+1,Q05,1,177.42,287,287,0,0,0,False,Sparse infill,1.35,0.52
+1,Q06,1,897.5,81,81,0,0,0,True,Bridge,2.42,0.0
+1,Q07,1,1634.34,81,81,0,0,0,False,Bridge,2.43,0.0
+1,Q12,1,137.3,101,101,0,0,0,True,Sparse infill,0.89,0.0
+1,Q13,1,325.19,384,384,0,0,0,False,Inner wall,0.02,0.02
+1,Q14,1,508.9,18,18,0,0,0,False,Bridge,0.67,0.0
+1,Q15,2,146.32,142,142,0,0,0,True,Floating vertical shell,0.93,0.0
+2,Q08,1,100.84,130,130,0,0,0,False,Inner wall,0.15,0.15
+2,Q09A,1,133.63,36,36,0,0,0,False,Inner wall,0.0,0.0
+2,Q09B,1,133.63,36,36,0,0,0,False,Inner wall,0.0,0.0
+2,Q10A,1,24.64,13,13,0,0,0,False,Inner wall,0.0,0.0
+2,Q10B,1,24.64,13,13,0,0,0,False,Inner wall,0.0,0.0
+2,Q11A,1,32.08,34,34,0,0,0,False,Inner wall,0.0,0.0
+2,Q11B,1,32.08,34,34,0,0,0,False,Inner wall,0.0,0.0
+2,Q16,1,52.82,36,36,0,0,0,False,Outer wall,0.13,0.13
+3,Q17A,1,202.66,23,23,0,0,0,False,Bridge,0.67,0.0
+3,Q17B,1,221.73,24,24,0,0,0,False,Sparse infill,0.8,0.0
+3,Q17C,1,236.49,24,24,0,0,0,False,Bridge,0.67,0.0
+3,Q18A,1,172.15,67,67,0,0,0,True,Bridge,0.67,0.0
+3,Q18B,1,184.71,66,66,0,0,0,True,Sparse infill,0.8,0.0
+3,Q18C,1,193.78,67,67,0,0,0,True,Bridge,0.67,0.0
+3,Q19,1,501.62,342,342,0,0,0,True,Overhang wall,1.03,1.03
+3,Q20,2,260.19,167,167,0,0,0,True,Sparse infill,1.25,0.37
+3,Q21,8,437.02,281,281,0,0,0,True,Bridge,1.21,0.7

@@ -1,0 +1,5 @@
+﻿plate,part,height,walls,base,top,infill,pattern,enable_support,seam,slot,filament_colour,outer_wall_speed,inner_wall_speed,top_surface_speed,outer_wall_acceleration,small_perimeter_speed,initial_layer_speed,initial_layer_line_width,wall_generator,brim_type,brim_width,brim_object_gap,support_top_z_distance,support_bottom_z_distance,support_object_xy_distance,support_on_build_plate_only,elefant_foot_compensation,xy_hole_compensation,xy_contour_compensation
+1,T74 - Rack spacer,0.16,5,6,6,30%,gyroid,0,aligned,1,#278D85,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,T82 - Opening gauge,0.16,5,6,6,30%,gyroid,0,aligned,1,#278D85,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,T20 - Lift fork trial,0.2,5,6,6,30%,gyroid,1,aligned,1,#278D85,44,73,36,1300,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,T40 - Wrist fork trial,0.2,5,6,6,30%,gyroid,1,aligned,1,#278D85,44,73,36,1300,50%,25,0.46,arachne,outer_only,3.5,0.16,0.24,0.24,0.38,0,0.14,0,0

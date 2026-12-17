@@ -1,0 +1,174 @@
+{
+  "code": "FO",
+  "region": "FO",
+  "arm": "從動臂",
+  "chinese": "橘",
+  "hue": "#FC913A",
+  "project": "03_Follower_Orange_X1C_PETG_04_UH02H.3mf",
+  "filename": "03_Follower_Orange_X1C_PETG_04_UH02H.3mf",
+  "sha256": "a2ea9a75c376929723bacdaf12a40c25cf0a75f47635a6a3427e72b753846afb",
+  "stamp": [
+    "08f021fadbee14cdca13aab5fff86cb9717e93939b31476ad138dafc24058135",
+    "2c67d4b2785e42e9787c4e0187821c8ec7362a6ecd3e90ad34811789a805b40d",
+    "FO",
+    "FO",
+    "#FC913A",
+    [
+      "F00 - Table base",
+      "F01 - Yaw support",
+      "F02 - XIAO plate",
+      "F10 - Turret",
+      "F11 - Shoulder saddle",
+      "F20 - Upper arm",
+      "F30 - Forearm",
+      "F31 - Wrist saddle",
+      "F40 - Pitch and roll mount",
+      "F50 - Gripper carrier",
+      "F60 - Guide frame",
+      "F61 - Pinion 18T",
+      "F63L - Rack L",
+      "F63R - Rack R",
+      "F64L - Rack pin L",
+      "F64R - Rack pin R",
+      "F65L - Thrust pad L",
+      "F65R - Thrust pad R"
+    ]
+  ],
+  "reference_sha256": "0aaaa63c51cfe8047490d4c1a2c8cd0d4db0fd880dde6b8aef000764b8c48068",
+  "check": {
+    "file": "03_Follower_Orange_X1C_PETG_04_UH02H.3mf",
+    "sha256": "a2ea9a75c376929723bacdaf12a40c25cf0a75f47635a6a3427e72b753846afb",
+    "application": "BambuStudio-02.08.02.61",
+    "project_settings_checked": 580,
+    "process_overrides_checked": 288,
+    "objects": 18,
+    "parts": 18,
+    "coupons": 0,
+    "plates": 4,
+    "max_assembly_vertex_deviation_mm": 3.8645412132609636e-06,
+    "max_bed_vertex_deviation_mm": 3.800000001774606e-06,
+    "all_watertight": true,
+    "no_print_jobs": true,
+    "modifier_volumes": 5,
+    "colors": [
+      "#FC913A"
+    ]
+  },
+  "plates": [
+    {
+      "index": 1,
+      "source_index": 4,
+      "name": "FO Orange - 02 Follower",
+      "codes": [
+        "F11",
+        "F20",
+        "F30",
+        "F31",
+        "F40"
+      ],
+      "layers": 740,
+      "max_z": 65.8,
+      "mass_g": 233.85968017578125,
+      "seconds": 88466.859375,
+      "warnings": "",
+      "cached": 0,
+      "changes": 0,
+      "digest": "90a53c6671f1155d55ab3224210614877bcde0225a418d28313094dffccbce11",
+      "components": 5041,
+      "supports": [
+        "F11",
+        "F20",
+        "F30",
+        "F40"
+      ],
+      "net_g": 202.62164088950402,
+      "extra_g": 30.902904299998973,
+      "plate_residual_g": 0.33513498627825555
+    },
+    {
+      "index": 2,
+      "source_index": 6,
+      "name": "FO Orange - 03F Base",
+      "codes": [
+        "F00",
+        "F01",
+        "F02",
+        "F10"
+      ],
+      "layers": 1188,
+      "max_z": 87.0,
+      "mass_g": 179.0952911376953,
+      "seconds": 55757.58203125,
+      "warnings": "",
+      "cached": 0,
+      "changes": 0,
+      "digest": "9fa0574d88713067d426068acf3cf8ec896d8ebe23877dd7525b232b4ee58ee9",
+      "components": 4284,
+      "supports": [
+        "F00",
+        "F01",
+        "F02",
+        "F10"
+      ],
+      "net_g": 166.08721279718898,
+      "extra_g": 12.672931527645112,
+      "plate_residual_g": 0.3351468128612183
+    },
+    {
+      "index": 3,
+      "source_index": 7,
+      "name": "FO Orange - 04 Gripper",
+      "codes": [
+        "F50",
+        "F60"
+      ],
+      "layers": 282,
+      "max_z": 28.84,
+      "mass_g": 47.218013763427734,
+      "seconds": 21999.146484375,
+      "warnings": "",
+      "cached": 0,
+      "changes": 0,
+      "digest": "278825e48fe19ede71479aafc765051c1d6c379bc04c1b3be3510a775b00b0f1",
+      "components": 814,
+      "supports": [
+        "F50",
+        "F60"
+      ],
+      "net_g": 41.289201085407235,
+      "extra_g": 5.5936772128522865,
+      "plate_residual_g": 0.3351354651682126
+    },
+    {
+      "index": 4,
+      "source_index": 8,
+      "name": "FO Orange - 05 Drive",
+      "codes": [
+        "F61",
+        "F63L",
+        "F63R",
+        "F64L",
+        "F64R",
+        "F65L",
+        "F65R"
+      ],
+      "layers": 82,
+      "max_z": 9.92,
+      "mass_g": 5.409247875213623,
+      "seconds": 5162.3505859375,
+      "warnings": "",
+      "cached": 0,
+      "changes": 0,
+      "digest": "27bdd73b2a4e7813272c5ff3778f5125e6cd5f2cc1f29230a64ff533a72f6fa6",
+      "components": 296,
+      "supports": [],
+      "net_g": 5.074111951676237,
+      "extra_g": 0,
+      "plate_residual_g": 0.3351359235373863
+    }
+  ],
+  "physical_print": false,
+  "mass_g": 465.5822329521179,
+  "seconds": 171385.9384765625,
+  "components": 10435
+}

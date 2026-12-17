@@ -1,0 +1,436 @@
+{
+  "summary": {
+    "file": "01_Leader_Purple_X1C_PETG_04_UH02H.3mf",
+    "sha256": "a76f8dee000068f5eb1e1ea0958167cd54d11394e6ea09194590704692dc003a",
+    "application": "BambuStudio-02.08.02.61",
+    "project_settings_checked": 580,
+    "process_overrides_checked": 130,
+    "objects": 11,
+    "parts": 11,
+    "coupons": 0,
+    "plates": 2,
+    "max_assembly_vertex_deviation_mm": 3.863425234840179e-06,
+    "max_bed_vertex_deviation_mm": 3.800000001774606e-06,
+    "all_watertight": true,
+    "no_print_jobs": true,
+    "modifier_volumes": 4,
+    "colors": [
+      "#8664CC"
+    ]
+  },
+  "objects": [
+    {
+      "part": "L20 - Upper arm",
+      "plate": 1,
+      "triangles": 276722,
+      "vertices": 138217,
+      "volume_mm3": 68688.91671850468,
+      "watertight": true,
+      "bed_vertex_deviation_mm": 3.800000001774606e-06,
+      "assembly_vertex_deviation_mm": 3.863425234840179e-06,
+      "settings": {
+        "name": "L20 - Upper arm",
+        "bottom_shell_layers": "5",
+        "bottom_shell_thickness": "1",
+        "brim_type": "no_brim",
+        "brim_width": "4",
+        "enable_support": "1",
+        "extruder": "1",
+        "inner_wall_speed": "56,56",
+        "layer_height": "0.2",
+        "outer_wall_acceleration": "900,900",
+        "outer_wall_speed": "35,35",
+        "sparse_infill_density": "27%",
+        "sparse_infill_pattern": "gyroid",
+        "top_shell_layers": "5",
+        "top_shell_thickness": "1",
+        "wall_loops": "5"
+      },
+      "min_z_mm": -5.999999999062311e-07
+    },
+    {
+      "part": "L30 - Forearm",
+      "plate": 1,
+      "triangles": 386718,
+      "vertices": 193225,
+      "volume_mm3": 54744.603346113996,
+      "watertight": true,
+      "bed_vertex_deviation_mm": 3.800000001774606e-06,
+      "assembly_vertex_deviation_mm": 3.818820573542325e-06,
+      "settings": {
+        "name": "L30 - Forearm",
+        "bottom_shell_layers": "5",
+        "bottom_shell_thickness": "1",
+        "brim_type": "no_brim",
+        "brim_width": "4",
+        "enable_support": "1",
+        "extruder": "1",
+        "inner_wall_speed": "56,56",
+        "layer_height": "0.2",
+        "outer_wall_acceleration": "900,900",
+        "outer_wall_speed": "35,35",
+        "sparse_infill_density": "27%",
+        "sparse_infill_pattern": "gyroid",
+        "top_shell_layers": "5",
+        "top_shell_thickness": "1",
+        "wall_loops": "5"
+      },
+      "min_z_mm": 2.9999999995311555e-07
+    },
+    {
+      "part": "L60 - Trigger",
+      "plate": 1,
+      "triangles": 61214,
+      "vertices": 30591,
+      "volume_mm3": 10370.544222926672,
+      "watertight": true,
+      "bed_vertex_deviation_mm": 1.0000000258969521e-06,
+      "assembly_vertex_deviation_mm": 1.3379633969634597e-06,
+      "settings": {
+        "name": "L60 - Trigger",
+        "bottom_shell_layers": "6",
+        "bottom_shell_thickness": "1.2",
+        "brim_type": "no_brim",
+        "brim_width": "4",
+        "enable_support": "1",
+        "extruder": "1",
+        "inner_wall_speed": "52,52",
+        "layer_height": "0.2",
+        "outer_wall_speed": "33,33",
+        "sparse_infill_density": "32%",
+        "sparse_infill_pattern": "gyroid",
+        "top_shell_layers": "6",
+        "top_shell_thickness": "1.2",
+        "wall_loops": "6"
+      },
+      "min_z_mm": 0.0
+    },
+    {
+      "part": "L40 - Pitch and roll mount",
+      "plate": 1,
+      "triangles": 98386,
+      "vertices": 49155,
+      "volume_mm3": 29617.61573965142,
+      "watertight": true,
+      "bed_vertex_deviation_mm": 1.900000000887303e-06,
+      "assembly_vertex_deviation_mm": 1.864786327132606e-06,
+      "settings": {
+        "name": "L40 - Pitch and roll mount",
+        "bottom_shell_layers": "6",
+        "bottom_shell_thickness": "1.2",
+        "brim_type": "outer_only",
+        "brim_width": "3.5",
+        "enable_support": "1",
+        "extruder": "1",
+        "layer_height": "0.2",
+        "sparse_infill_density": "20%",
+        "sparse_infill_pattern": "gyroid",
+        "top_shell_layers": "6",
+        "top_shell_thickness": "1.2",
+        "wall_loops": "4"
+      },
+      "min_z_mm": 3.999999975690116e-07
+    },
+    {
+      "part": "L11 - Shoulder saddle",
+      "plate": 1,
+      "triangles": 149788,
+      "vertices": 74862,
+      "volume_mm3": 12310.337214546193,
+      "watertight": true,
+      "bed_vertex_deviation_mm": 1.0000000258969521e-06,
+      "assembly_vertex_deviation_mm": 1.0000000258969521e-06,
+      "settings": {
+        "name": "L11 - Shoulder saddle",
+        "bottom_shell_layers": "5",
+        "bottom_shell_thickness": "1",
+        "brim_type": "no_brim",
+        "brim_width": "4",
+        "enable_support": "1",
+        "extruder": "1",
+        "layer_height": "0.2",
+        "sparse_infill_density": "20%",
+        "sparse_infill_pattern": "gyroid",
+        "top_shell_layers": "5",
+        "top_shell_thickness": "1",
+        "wall_loops": "4"
+      },
+      "min_z_mm": 0.0
+    },
+    {
+      "part": "L31 - Wrist saddle",
+      "plate": 1,
+      "triangles": 142158,
+      "vertices": 71047,
+      "volume_mm3": 11716.61995978393,
+      "watertight": true,
+      "bed_vertex_deviation_mm": 9.999999974752427e-07,
+      "assembly_vertex_deviation_mm": 1.0000000258969521e-06,
+      "settings": {
+        "name": "L31 - Wrist saddle",
+        "bottom_shell_layers": "5",
+        "bottom_shell_thickness": "1",
+        "brim_type": "no_brim",
+        "brim_width": "4",
+        "enable_support": "1",
+        "extruder": "1",
+        "layer_height": "0.2",
+        "sparse_infill_density": "20%",
+        "sparse_infill_pattern": "gyroid",
+        "support_on_build_plate_only": "1",
+        "top_shell_layers": "5",
+        "top_shell_thickness": "1",
+        "wall_loops": "4"
+      },
+      "min_z_mm": 2.9999999995311555e-07
+    },
+    {
+      "part": "L50 - Handle root",
+      "plate": 1,
+      "triangles": 53448,
+      "vertices": 26696,
+      "volume_mm3": 38357.094745218776,
+      "watertight": true,
+      "bed_vertex_deviation_mm": 1.9399999970914905e-06,
+      "assembly_vertex_deviation_mm": 1.7810683630159474e-06,
+      "settings": {
+        "name": "L50 - Handle root",
+        "bottom_shell_layers": "5",
+        "bottom_shell_thickness": "1",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "enable_support": "1",
+        "extruder": "1",
+        "layer_height": "0.2",
+        "sparse_infill_density": "20%",
+        "sparse_infill_pattern": "gyroid",
+        "top_shell_layers": "5",
+        "top_shell_thickness": "1",
+        "wall_loops": "4"
+      },
+      "min_z_mm": 1.1999999998124622e-06
+    },
+    {
+      "part": "L00 - Table base",
+      "plate": 2,
+      "triangles": 170968,
+      "vertices": 85362,
+      "volume_mm3": 111100.93296263712,
+      "watertight": true,
+      "bed_vertex_deviation_mm": 1.9000000293090125e-06,
+      "assembly_vertex_deviation_mm": 1.9000000293090125e-06,
+      "settings": {
+        "name": "L00 - Table base",
+        "bottom_shell_layers": "6",
+        "bottom_shell_thickness": "1.2",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "enable_support": "1",
+        "extruder": "1",
+        "layer_height": "0.2",
+        "sparse_infill_density": "20%",
+        "sparse_infill_pattern": "gyroid",
+        "top_shell_layers": "6",
+        "top_shell_thickness": "1.2",
+        "wall_loops": "4"
+      },
+      "min_z_mm": 1.9999999523179213e-07
+    },
+    {
+      "part": "L01 - Yaw support",
+      "plate": 2,
+      "triangles": 36184,
+      "vertices": 18082,
+      "volume_mm3": 23059.83256382919,
+      "watertight": true,
+      "bed_vertex_deviation_mm": 1.900000000887303e-06,
+      "assembly_vertex_deviation_mm": 1.9000000150981577e-06,
+      "settings": {
+        "name": "L01 - Yaw support",
+        "bottom_shell_layers": "6",
+        "bottom_shell_thickness": "1.2",
+        "brim_type": "outer_only",
+        "brim_width": "3",
+        "enable_support": "1",
+        "extruder": "1",
+        "layer_height": "0.2",
+        "sparse_infill_density": "20%",
+        "sparse_infill_pattern": "gyroid",
+        "top_shell_layers": "6",
+        "top_shell_thickness": "1.2",
+        "wall_loops": "4"
+      },
+      "min_z_mm": 4.000000011217253e-07
+    },
+    {
+      "part": "L10 - Turret",
+      "plate": 2,
+      "triangles": 129848,
+      "vertices": 64858,
+      "volume_mm3": 53536.43909523935,
+      "watertight": true,
+      "bed_vertex_deviation_mm": 1.900000000887303e-06,
+      "assembly_vertex_deviation_mm": 1.900000000887303e-06,
+      "settings": {
+        "name": "L10 - Turret",
+        "bottom_shell_layers": "6",
+        "bottom_shell_thickness": "1.2",
+        "brim_type": "no_brim",
+        "brim_width": "4",
+        "enable_support": "1",
+        "extruder": "1",
+        "layer_height": "0.2",
+        "sparse_infill_density": "30%",
+        "sparse_infill_pattern": "gyroid",
+        "top_shell_layers": "6",
+        "top_shell_thickness": "1.2",
+        "wall_loops": "5"
+      },
+      "min_z_mm": 3.999999975690116e-07
+    },
+    {
+      "part": "L02 - XIAO plate",
+      "plate": 2,
+      "triangles": 43472,
+      "vertices": 21728,
+      "volume_mm3": 9329.41001180884,
+      "watertight": true,
+      "bed_vertex_deviation_mm": 1.0000000258969521e-06,
+      "assembly_vertex_deviation_mm": 1.0000000116860974e-06,
+      "settings": {
+        "name": "L02 - XIAO plate",
+        "bottom_shell_layers": "5",
+        "bottom_shell_thickness": "1",
+        "brim_type": "outer_only",
+        "brim_width": "4.5",
+        "enable_support": "1",
+        "extruder": "1",
+        "layer_height": "0.2",
+        "sparse_infill_density": "20%",
+        "sparse_infill_pattern": "gyroid",
+        "top_shell_layers": "5",
+        "top_shell_thickness": "1",
+        "wall_loops": "4"
+      },
+      "min_z_mm": 0.0
+    }
+  ],
+  "modifiers": [
+    {
+      "part": "L20 - Upper arm",
+      "label": "Driven fork and outer chord",
+      "code": "modifier_part",
+      "settings": {
+        "wall_loops": "7",
+        "sparse_infill_density": "58%",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "box": [
+        [
+          12.8,
+          -30.200000000000006,
+          0.0
+        ],
+        [
+          76.60000000000001,
+          -13.100000000000001,
+          33.45000000000001
+        ]
+      ],
+      "offset": [
+        38.7,
+        -22.72500000000001,
+        -0.7212903830092436
+      ],
+      "face_count": 12,
+      "max_deviation_mm": 4.0000923817729017e-07
+    },
+    {
+      "part": "L20 - Upper arm",
+      "label": "Case to lattice transition",
+      "code": "modifier_part",
+      "settings": {
+        "wall_loops": "7",
+        "sparse_infill_density": "54%",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "box": [
+        [
+          -30.900000000000006,
+          -29.820000000000007,
+          0.0
+        ],
+        [
+          -11.48,
+          29.820000000000007,
+          30.250000000000007
+        ]
+      ],
+      "offset": [
+        -27.190000000000005,
+        -1.075000000000001,
+        -2.321290383009245
+      ],
+      "face_count": 12,
+      "max_deviation_mm": 3.000000106112566e-07
+    },
+    {
+      "part": "L30 - Forearm",
+      "label": "Driven fork and outer chord",
+      "code": "modifier_part",
+      "settings": {
+        "wall_loops": "7",
+        "sparse_infill_density": "58%",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "box": [
+        [
+          12.8,
+          13.100000000000001,
+          20.000000000000004
+        ],
+        [
+          76.60000000000001,
+          30.200000000000006,
+          53.45000000000002
+        ]
+      ],
+      "offset": [
+        33.20252855943663,
+        22.72500000000001,
+        -0.7191417419809909
+      ],
+      "face_count": 12,
+      "max_deviation_mm": 4.4056337245024224e-07
+    },
+    {
+      "part": "L30 - Forearm",
+      "label": "Case to lattice transition",
+      "code": "modifier_part",
+      "settings": {
+        "wall_loops": "7",
+        "sparse_infill_density": "54%",
+        "sparse_infill_pattern": "gyroid"
+      },
+      "box": [
+        [
+          -30.900000000000006,
+          -29.820000000000007,
+          20.000000000000004
+        ],
+        [
+          -11.48,
+          29.820000000000007,
+          50.250000000000014
+        ]
+      ],
+      "offset": [
+        -32.68747144056338,
+        1.075000000000001,
+        -2.3191417419809923
+      ],
+      "face_count": 12,
+      "max_deviation_mm": 3.000000106112566e-07
+    }
+  ]
+}

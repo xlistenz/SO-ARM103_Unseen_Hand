@@ -1,0 +1,5393 @@
+{
+ "cases": {
+  "ref": 0.07270582987540342,
+  "B1": 0.03778330129322498,
+  "B2": 0.0757358666344679
+ },
+ "gears": {
+  "F61": 2.25,
+  "VE": 2.1,
+  "VF": 2.35
+ },
+ "steps": [
+  0,
+  1,
+  2,
+  3,
+  5,
+  8,
+  10,
+  15,
+  20,
+  30,
+  50,
+  100
+ ],
+ "variants": {
+  "F61": {
+   "close_0.27": {
+    "ref": [
+     {
+      "gap_um": 0.0,
+      "factor": 1.5716666045553058,
+      "active": 4,
+      "worst_shares": [
+       0.24090923262272335,
+       0.2447050616964218,
+       0.25449208217376607,
+       0.2598936235070888
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 80,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.26168970941525543
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.3510741551891374,
+      "active": 4,
+      "worst_shares": [
+       0.22483691056488395,
+       0.23527984913171412,
+       0.23753738173683936,
+       0.3023458585665626
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.30420633714053547
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.1847828208644213,
+      "active": 4,
+      "worst_shares": [
+       0.2087645885070447,
+       0.2258546365670065,
+       0.22058268129991238,
+       0.3447980936260364
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.3467229648658154
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.054939817116094,
+      "active": 4,
+      "worst_shares": [
+       0.19269226644920537,
+       0.21642942400229878,
+       0.20362798086298572,
+       0.3872503286855102
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.3892395925910955
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 0.8652830232837018,
+      "active": 4,
+      "worst_shares": [
+       0.16054762233352693,
+       0.1975789988728832,
+       0.16971857998913228,
+       0.4721547988044576
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.47427284804165565
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.6815023827749476,
+      "active": 2,
+      "worst_shares": [
+       0.11233065616000888,
+       0.16930336117875994,
+       0.11885447867835258,
+       0.5995115039828786
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.6018227312174959
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.5969734197203311,
+      "active": 2,
+      "worst_shares": [
+       0.08018601204433023,
+       0.15045293604934462,
+       0.084945077804499,
+       0.6844159741018262
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.6868559866680556
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.4557120577201459,
+      "active": 2,
+      "worst_shares": [
+       0.0,
+       0.10326179536325614,
+       0.00013025076383428908,
+       0.8966079538729096
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.8978222697521243
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.40831196605366143,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.40831196605366143,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.40831196605366143,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.40831196605366143,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B1": [
+     {
+      "gap_um": 0.0,
+      "factor": 3.02433405394729,
+      "active": 4,
+      "worst_shares": [
+       0.2409092326227236,
+       0.2447050616964217,
+       0.25449208217376584,
+       0.2598936235070889
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 80,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.2616897094152554
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 2.3013055992088938,
+      "active": 4,
+      "worst_shares": [
+       0.20998150864828355,
+       0.22656826904426586,
+       0.22186641095491297,
+       0.3415838113525376
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.3435038070844908
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.8572833769547368,
+      "active": 4,
+      "worst_shares": [
+       0.1790537846738438,
+       0.20843147639210993,
+       0.18924073973606012,
+       0.4232739991979862
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.42531790475372677
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.556890896581682,
+      "active": 4,
+      "worst_shares": [
+       0.14812606069940398,
+       0.1902946837399541,
+       0.156615068517207,
+       0.5049641870434349
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.5071320024229624
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.176365586129211,
+      "active": 2,
+      "worst_shares": [
+       0.08627061275052411,
+       0.1540210984356424,
+       0.09136372607950101,
+       0.6683445627343325
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.6707601977614338
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.8664656934809379,
+      "active": 2,
+      "worst_shares": [
+       0.0,
+       0.0932931267009347,
+       0.0,
+       0.9067068732990653
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.9079215054761552
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.7857084829512287,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.7857084829512287,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.7857084829512287,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.7857084829512287,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.7857084829512287,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.7857084829512287,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B2": [
+     {
+      "gap_um": 0.0,
+      "factor": 1.5087874457575199,
+      "active": 4,
+      "worst_shares": [
+       0.24090923262272368,
+       0.24470506169642156,
+       0.2544920821737659,
+       0.25989362350708883
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 80,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.26168970941525516
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.304344801377172,
+      "active": 4,
+      "worst_shares": [
+       0.2254799312207887,
+       0.23565693256393888,
+       0.23821570454273994,
+       0.30064743167253255
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.30250533402795693
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.1486949294388662,
+      "active": 4,
+      "worst_shares": [
+       0.21005062981885358,
+       0.22660880343145617,
+       0.22193932691171392,
+       0.3414012398379763
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.34332095864065854
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.026232580114942,
+      "active": 4,
+      "worst_shares": [
+       0.19462132841691868,
+       0.2175606742989735,
+       0.2056629492806878,
+       0.38215504800342004
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.38413658325336003
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 0.8458749696106121,
+      "active": 4,
+      "worst_shares": [
+       0.16376272561304867,
+       0.19946441603400808,
+       0.1731101940186358,
+       0.4636626643343075
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.46576783247876313
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.6694054877410428,
+      "active": 2,
+      "worst_shares": [
+       0.11747482140724355,
+       0.17232002863655993,
+       0.12428106112555794,
+       0.5859240888306385
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.5882147063168679
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.5876707808450367,
+      "active": 2,
+      "worst_shares": [
+       0.0866162186033734,
+       0.15422377037159463,
+       0.09172830586350587,
+       0.6674317051615261
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.6698459555422711
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.45023576061658455,
+      "active": 2,
+      "worst_shares": [
+       0.009469711593698521,
+       0.10898312470918096,
+       0.010346417708376085,
+       0.8712007459887444
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.8739240786057784
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.3919762413661799,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.3919762413661799,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.3919762413661799,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.3919762413661799,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ]
+   },
+   "open_0.27": {
+    "ref": [
+     {
+      "gap_um": 0.0,
+      "factor": 1.7261798154939936,
+      "active": 4,
+      "worst_shares": [
+       0.26131383533778607,
+       0.2484228327932874,
+       0.24489518612288977,
+       0.24536814574603674
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.2626628698980868
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.4849614727961151,
+      "active": 4,
+      "worst_shares": [
+       0.3039666192489354,
+       0.23178482143178722,
+       0.2353228863421181,
+       0.2289256729771592
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.30531565380923587
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.3028935542970472,
+      "active": 4,
+      "worst_shares": [
+       0.34661940316008427,
+       0.21514681007028724,
+       0.2257505865613466,
+       0.21248320020828187
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.3479684377203851
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.1605954143095927,
+      "active": 4,
+      "worst_shares": [
+       0.3892721870712339,
+       0.198508798708787,
+       0.21617828678057488,
+       0.19604072743940423
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.39062122163153423
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 0.9525303233587235,
+      "active": 4,
+      "worst_shares": [
+       0.4745777548935319,
+       0.16523277598578692,
+       0.1970336872190317,
+       0.16315578190164945
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.4759267894538321
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.7506671257347131,
+      "active": 2,
+      "worst_shares": [
+       0.6025361066269791,
+       0.11531874190128681,
+       0.16831678787671703,
+       0.11382836359501708
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.6038851411872798
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.6577402066342641,
+      "active": 2,
+      "worst_shares": [
+       0.6878416744492772,
+       0.08204271917828668,
+       0.14917218831517384,
+       0.0809434180572622
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.6891907090095774
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.5029868269834181,
+      "active": 2,
+      "worst_shares": [
+       0.8998579308630319,
+       0.0,
+       0.10014206913696802,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.8998579308630319
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.4504280101981581,
+      "active": 1,
+      "worst_shares": [
+       0.004801374311703293,
+       0.0,
+       0.9951986256882968,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.4482681927002492,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.4482681927002492,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.4482681927002492,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B1": [
+     {
+      "gap_um": 0.0,
+      "factor": 3.3216614669445423,
+      "active": 4,
+      "worst_shares": [
+       0.26131383533778657,
+       0.2484228327932871,
+       0.24489518612288974,
+       0.24536814574603666
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.26266286989808696
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 2.530630747204117,
+      "active": 4,
+      "worst_shares": [
+       0.3433899362769178,
+       0.21640656152767487,
+       0.22647535578630837,
+       0.21372814640909904
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.34473897083721833
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 2.0438917485238557,
+      "active": 4,
+      "worst_shares": [
+       0.42546603721604914,
+       0.18439029026206255,
+       0.20805552544972697,
+       0.1820881470721614
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.4268150717763498
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.7141866817566622,
+      "active": 4,
+      "worst_shares": [
+       0.5075421381551807,
+       0.1523740189964502,
+       0.18963569511314557,
+       0.15044814773522355
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.5088911727154812
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.2960490371873938,
+      "active": 2,
+      "worst_shares": [
+       0.6716943400334436,
+       0.08834147646522553,
+       0.15279603443998277,
+       0.08716814906134805
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.6730433745937449
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.9571812827088169,
+      "active": 2,
+      "worst_shares": [
+       0.9099402343102875,
+       0.0,
+       0.09005976568971247,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.9099710843073665
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.871093383422161,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.8625956399120416,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.8625956399120416,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.8625956399120416,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.8625956399120416,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.8625956399120416,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B2": [
+     {
+      "gap_um": 0.0,
+      "factor": 1.6571188998918,
+      "active": 4,
+      "worst_shares": [
+       0.26131383533778607,
+       0.24842283279328728,
+       0.24489518612288988,
+       0.2453681457460368
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.26266286989808635
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.4335659288858702,
+      "active": 4,
+      "worst_shares": [
+       0.30226016880649165,
+       0.23245047415701978,
+       0.2357058544323167,
+       0.22958350260417182
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.3036092033667925
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.2631597820407208,
+      "active": 4,
+      "worst_shares": [
+       0.3432065022751977,
+       0.21647811552075213,
+       0.22651652274174347,
+       0.21379885946230673
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.3445555368354983
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.128961529880756,
+      "active": 4,
+      "worst_shares": [
+       0.3841528357439036,
+       0.20050575688448452,
+       0.21732719105117027,
+       0.19801421632044175
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.38550187030420396
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 0.9311174127937571,
+      "active": 4,
+      "worst_shares": [
+       0.466045502681315,
+       0.1685610396119494,
+       0.19894852767002388,
+       0.16644493003671168
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.4673945372416155
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.7373046567788126,
+      "active": 2,
+      "worst_shares": [
+       0.5888845030874327,
+       0.12064396370314664,
+       0.17138053259830427,
+       0.1190910006111166
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.5902335376477328
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.6474586539159706,
+      "active": 2,
+      "worst_shares": [
+       0.6707771700248439,
+       0.0886992464306115,
+       0.15300186921715792,
+       0.08752171432738658
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.6721262045851443
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.49627249023516856,
+      "active": 2,
+      "worst_shares": [
+       0.8755088373683733,
+       0.008837453249273507,
+       0.10705521076429184,
+       0.008598498618061341
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.8768578719286737
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.4345732771399414,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.43033390129830723,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.43033390129830723,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.43033390129830723,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ]
+   },
+   "close_0.34": {
+    "ref": [
+     {
+      "gap_um": 0.0,
+      "factor": 1.978656734798214,
+      "active": 4,
+      "worst_shares": [
+       0.25871574738458536,
+       0.24272238283745062,
+       0.25149637806565445,
+       0.24706549171230965
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.25936797000573186
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.70054673976264,
+      "active": 4,
+      "worst_shares": [
+       0.3011339176244825,
+       0.22655133088978888,
+       0.24169852993635257,
+       0.23061622154937608
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.30178614024562933
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.4909815815198137,
+      "active": 4,
+      "worst_shares": [
+       0.3435520878643799,
+       0.2103802789421271,
+       0.23190068180705053,
+       0.2141669513864425
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.3442043104855265
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.327400549642364,
+      "active": 4,
+      "worst_shares": [
+       0.38597025810427743,
+       0.1942092269944653,
+       0.22210283367774852,
+       0.1977176812235088
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.3866224807254242
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.0885440358903262,
+      "active": 4,
+      "worst_shares": [
+       0.47080659858407176,
+       0.16186712309914192,
+       0.2025071374191446,
+       0.16481914089764177
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.4714588212052184
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.8571787661069045,
+      "active": 2,
+      "worst_shares": [
+       0.5980611093037641,
+       0.11335396725615655,
+       0.1731135930312386,
+       0.11547133040884089
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.5987133319249112
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.7507934663977075,
+      "active": 2,
+      "worst_shares": [
+       0.6828974497835583,
+       0.08101186336083317,
+       0.1535178967726347,
+       0.0825727900829739
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.6835496724047054
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.5730033678778415,
+      "active": 2,
+      "worst_shares": [
+       0.8949883009830456,
+       0.00015660362252420694,
+       0.10452865612612468,
+       0.00032643926830562813
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.8949883009830456
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.5125720741652963,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.5125720741652963,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.5125720741652963,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.5125720741652963,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B1": [
+     {
+      "gap_um": 0.0,
+      "factor": 3.807498948427149,
+      "active": 4,
+      "worst_shares": [
+       0.25871574738458514,
+       0.24272238283745065,
+       0.25149637806565445,
+       0.24706549171230968
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.2593679700057321
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 2.8960956938238263,
+      "active": 4,
+      "worst_shares": [
+       0.34034038481775947,
+       0.21160467444324454,
+       0.23264252848523667,
+       0.21541241225375932
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.3409926074389063
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 2.3367462039888176,
+      "active": 4,
+      "worst_shares": [
+       0.4219650222509336,
+       0.18048696604903855,
+       0.21378867890481873,
+       0.18375933279520915
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.42261724487208085
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.958485540623713,
+      "active": 4,
+      "worst_shares": [
+       0.5035896596841077,
+       0.14936925765483236,
+       0.19493482932440107,
+       0.15210625333665867
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.5042418823052548
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.4794978692379142,
+      "active": 2,
+      "worst_shares": [
+       0.6668389345504564,
+       0.08713384086642013,
+       0.15722713016356546,
+       0.08880009441955801
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.6674911571716033
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 1.089193853965933,
+      "active": 2,
+      "worst_shares": [
+       0.9054310203518872,
+       0.0,
+       0.09456897964811284,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.9054993005274076
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.986334617346609,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.986334617346609,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.986334617346609,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.986334617346609,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.986334617346609,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.986334617346609,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B2": [
+     {
+      "gap_um": 0.0,
+      "factor": 1.899494735253861,
+      "active": 4,
+      "worst_shares": [
+       0.258715747384585,
+       0.24272238283745057,
+       0.25149637806565456,
+       0.24706549171230976
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.25936797000573214
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.6417433995399802,
+      "active": 4,
+      "worst_shares": [
+       0.299436853594048,
+       0.2271983015261802,
+       0.24209052175358228,
+       0.23127432312618953
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.30008907621519504
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.445584920860666,
+      "active": 4,
+      "worst_shares": [
+       0.3401579598035108,
+       0.21167422021490984,
+       0.23268466544151006,
+       0.21548315454006928
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.3408101824246577
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.2912981235423349,
+      "active": 4,
+      "worst_shares": [
+       0.3808790660129738,
+       0.19615013890363941,
+       0.2232788091294378,
+       0.19969198595394896
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.38153128863412017
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.0641460033125594,
+      "active": 4,
+      "worst_shares": [
+       0.4623212784318995,
+       0.16510197628109866,
+       0.2044670965052933,
+       0.16810964878170853
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.4629735010530458
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.8419775224488808,
+      "active": 2,
+      "worst_shares": [
+       0.5844845970602878,
+       0.11852973234728768,
+       0.17624952756907672,
+       0.12073614302334795
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.5851368196814342
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.7391056328824765,
+      "active": 2,
+      "worst_shares": [
+       0.6659268094792133,
+       0.08748156972474692,
+       0.15743781494493223,
+       0.08915380585110748
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.6665790321003595
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.5661703750894892,
+      "active": 2,
+      "worst_shares": [
+       0.869532340526527,
+       0.009861163168395293,
+       0.11040853338457121,
+       0.010197962920506475
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 0.8701845631476731
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.49206511629437466,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.49206511629437466,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.49206511629437466,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.49206511629437466,
+      "active": 1,
+      "worst_shares": [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ]
+   }
+  },
+  "VE": {
+   "close_0.27": {
+    "ref": [
+     {
+      "gap_um": 0.0,
+      "factor": 1.3558945944959093,
+      "active": 4,
+      "worst_shares": [
+       0.24181616295112734,
+       0.25027357940950196,
+       0.2563441361715893,
+       0.2515661214677814
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 80,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.2625916938967775
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.1853906226317277,
+      "active": 4,
+      "worst_shares": [
+       0.22844886446202156,
+       0.2416067104849431,
+       0.24218037935865452,
+       0.28776404569438085
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.29977923913854854
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.0529782493053645,
+      "active": 4,
+      "worst_shares": [
+       0.21508156597291575,
+       0.2329398415603842,
+       0.22801662254571972,
+       0.32396196992098036
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.3369667843803191
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 0.9471752800990152,
+      "active": 4,
+      "worst_shares": [
+       0.20171426748381002,
+       0.22427297263582535,
+       0.21385286573278475,
+       0.3601598941475799
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.37415432962209033
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 0.7886820170244431,
+      "active": 4,
+      "worst_shares": [
+       0.1749796705055985,
+       0.20693923478670787,
+       0.1855253521069148,
+       0.43255574260077884
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.44852942010563157
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.6304417249604704,
+      "active": 3,
+      "worst_shares": [
+       0.13487777503828144,
+       0.18093862801303118,
+       0.14303408166810994,
+       0.5411495152805774
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.5600920558309436
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.5560630918406194,
+      "active": 2,
+      "worst_shares": [
+       0.10814317806006993,
+       0.16360489016391366,
+       0.1147065680422399,
+       0.6135453637337764
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.6344671463144851
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.42941004570351343,
+      "active": 2,
+      "worst_shares": [
+       0.04130668561454127,
+       0.12027054554111964,
+       0.04388778397756515,
+       0.794534984866774
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.820404872523339
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.3592583923704156,
+      "active": 2,
+      "worst_shares": [
+       0.0,
+       0.050780702853040864,
+       0.0,
+       0.9492192971469592
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.9676195898961026
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.3410259289078976,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.3410259289078976,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.3410259289078976,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B1": [
+     {
+      "gap_um": 0.0,
+      "factor": 2.6091272689841847,
+      "active": 4,
+      "worst_shares": [
+       0.2418161629511274,
+       0.2502735794095018,
+       0.2563441361715896,
+       0.25156612146778135
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 80,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.26259169389677783
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 2.043513332330801,
+      "active": 4,
+      "worst_shares": [
+       0.21609367453487735,
+       0.2335960558471448,
+       0.22908903516159682,
+       0.32122123445638096
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.3341511194972313
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.6794390924744445,
+      "active": 4,
+      "worst_shares": [
+       0.19037118611862758,
+       0.21691853228478777,
+       0.20183393415160425,
+       0.3908763474449805
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.4057105450976846
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.425474885141443,
+      "active": 4,
+      "worst_shares": [
+       0.16464869770237786,
+       0.20024100872243053,
+       0.1745788331416115,
+       0.4605314604335801
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.4772699706981385
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.0944652689256356,
+      "active": 2,
+      "worst_shares": [
+       0.11320372086987812,
+       0.16688596159771638,
+       0.12006863112162608,
+       0.5998416864107794
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.6203888218990457
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.8117279660204569,
+      "active": 2,
+      "worst_shares": [
+       0.036036255621128326,
+       0.11685339091064552,
+       0.03830332809164796,
+       0.8088070253765782
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.8350670987004061
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.7038799458012917,
+      "active": 2,
+      "worst_shares": [
+       0.0,
+       0.06773530422138482,
+       0.0,
+       0.9322646957786151
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.9504675568816614
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.6562309888661052,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.6562309888661052,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.6562309888661052,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.6562309888661052,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.6562309888661052,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B2": [
+     {
+      "gap_um": 0.0,
+      "factor": 1.301648031469592,
+      "active": 4,
+      "worst_shares": [
+       0.24181616295112726,
+       0.25027357940950185,
+       0.2563441361715895,
+       0.2515661214677814
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 80,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.2625916938967777
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.1437196390895108,
+      "active": 4,
+      "worst_shares": [
+       0.22898366267046966,
+       0.24195345414279468,
+       0.24274704223183172,
+       0.286315840954904
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.29829144169106214
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.0199672838721356,
+      "active": 4,
+      "worst_shares": [
+       0.21615116238981197,
+       0.23363332887608756,
+       0.2291499482920739,
+       0.3210655604420265
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.33399118948534634
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 0.9203804983231405,
+      "active": 4,
+      "worst_shares": [
+       0.20331866210915442,
+       0.22531320360938054,
+       0.21555285435231586,
+       0.3558152799291493
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.3696909372796307
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 0.7700159060627154,
+      "active": 4,
+      "worst_shares": [
+       0.17765366154783915,
+       0.2086729530759662,
+       0.18835866647280025,
+       0.4253147189033944
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.4410904328681991
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.6184575885787472,
+      "active": 3,
+      "worst_shares": [
+       0.139156160705866,
+       0.18371257727584525,
+       0.14756738465352653,
+       0.5295638773647622
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.5481896762510519
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.5467189402957447,
+      "active": 2,
+      "worst_shares": [
+       0.11349116014455099,
+       0.1670723267424308,
+       0.12037319677401094,
+       0.5990633163390073
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.6195891718396204
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.42381631962122535,
+      "active": 2,
+      "worst_shares": [
+       0.04932865874126285,
+       0.12547170040889521,
+       0.052387727075221664,
+       0.7728119137746203
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.7980879108110418
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.35151629363877746,
+      "active": 2,
+      "worst_shares": [
+       0.0,
+       0.0686983270635672,
+       0.0,
+       0.9313016729364328
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.9494933199046947
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.327382180624508,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.327382180624508,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.327382180624508,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ]
+   },
+   "open_0.27": {
+    "ref": [
+     {
+      "gap_um": 0.0,
+      "factor": 1.5534106097373768,
+      "active": 4,
+      "worst_shares": [
+       0.24619746522556613,
+       0.2564597741252944,
+       0.24363163778905408,
+       0.25371112286008535
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.2564597741252944
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.3610420226934146,
+      "active": 4,
+      "worst_shares": [
+       0.23262667158395983,
+       0.2475381690681536,
+       0.23020639925958672,
+       0.28962876008829985
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.2926619371410222
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.2110677589092878,
+      "active": 4,
+      "worst_shares": [
+       0.2190558779423535,
+       0.23861656401101267,
+       0.21678116073011933,
+       0.32554639731651447
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.32886410015674966
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.0908644856982659,
+      "active": 4,
+      "worst_shares": [
+       0.20548508430074716,
+       0.2296949589538718,
+       0.20335592220065227,
+       0.36146403454472875
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.36506626317247726
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 0.9101853599833554,
+      "active": 4,
+      "worst_shares": [
+       0.17834349701753457,
+       0.21185174883959013,
+       0.17650544514171762,
+       0.43329930900115765
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.4374705892039328
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.7290557458385655,
+      "active": 3,
+      "worst_shares": [
+       0.13763111609271592,
+       0.1850869336681675,
+       0.1362297295533157,
+       0.5410522206858009
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.5460770782511153
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.6436619421569252,
+      "active": 2,
+      "worst_shares": [
+       0.11048952880950337,
+       0.16724372355388564,
+       0.10937925249438124,
+       0.6128874951422297
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.6184814042825709
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.4978730647257683,
+      "active": 2,
+      "worst_shares": [
+       0.04263556060147197,
+       0.12263569826818126,
+       0.04225305984704474,
+       0.792475681283302
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.7994922193612087
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.416604241726404,
+      "active": 2,
+      "worst_shares": [
+       0.0,
+       0.05285783586700266,
+       0.0,
+       0.9471421641329973
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.9524970351870428
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.3939997968706731,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.3939997968706731,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.3939997968706731,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B1": [
+     {
+      "gap_um": 0.0,
+      "factor": 2.9892043218167443,
+      "active": 4,
+      "worst_shares": [
+       0.24619746522556576,
+       0.25645977412529447,
+       0.24363163778905414,
+       0.25371112286008557
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.25645977412529447
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 2.350045929637682,
+      "active": 4,
+      "worst_shares": [
+       0.22008339419393397,
+       0.23929206571183345,
+       0.21779765623765426,
+       0.3228268838565783
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.32612304375110357
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.936070435838197,
+      "active": 4,
+      "worst_shares": [
+       0.19396932316230178,
+       0.22212435729837282,
+       0.19196367468625425,
+       0.3919426448530712
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.39578631337691267
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.6460993763466534,
+      "active": 4,
+      "worst_shares": [
+       0.16785525213066982,
+       0.20495664888491227,
+       0.16612969313485423,
+       0.46105840584956365
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.46544958300272193
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.2666724933320455,
+      "active": 2,
+      "worst_shares": [
+       0.11562711006740578,
+       0.1706212320579902,
+       0.11446173003205422,
+       0.5992899278425498
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.6047761222543402
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.941238340915766,
+      "active": 2,
+      "worst_shares": [
+       0.03728489697250948,
+       0.1191181068176083,
+       0.03695978537785428,
+       0.8066372108320279
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.8137659311317675
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.8163339052336277,
+      "active": 2,
+      "worst_shares": [
+       0.0,
+       0.06988648670597106,
+       0.0,
+       0.9301135132940289
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.9354683843480741
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.7581677942832186,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.7581677942832186,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.7581677942832186,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.7581677942832186,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.7581677942832186,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B2": [
+     {
+      "gap_um": 0.0,
+      "factor": 1.4912618358659098,
+      "active": 4,
+      "worst_shares": [
+       0.24619746522556588,
+       0.2564597741252947,
+       0.243631637789054,
+       0.2537111228600855
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.2564597741252947
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.3130951703645546,
+      "active": 4,
+      "worst_shares": [
+       0.23316961121627686,
+       0.2478951041964392,
+       0.2307435155302679,
+       0.28819176905701605
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.2912135628162822
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.1729574052715521,
+      "active": 4,
+      "worst_shares": [
+       0.2201417572069877,
+       0.23933043426758402,
+       0.21785539327148135,
+       0.32267241525394685
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.3259673515072699
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.0598470277980807,
+      "active": 4,
+      "worst_shares": [
+       0.20711390319769868,
+       0.23076576433872856,
+       0.2049672710126951,
+       0.3571530614508776
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.36072114019825763
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 0.8884896308606307,
+      "active": 4,
+      "worst_shares": [
+       0.1810581951791207,
+       0.2136364244810178,
+       0.17919102649512253,
+       0.426114353844739
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.43022871758023273
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.7150695112384123,
+      "active": 3,
+      "worst_shares": [
+       0.14197463315125358,
+       0.18794241469445214,
+       0.1405266597187635,
+       0.5295562924355308
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.5344900836531954
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.6327356745229388,
+      "active": 2,
+      "worst_shares": [
+       0.11591892513267538,
+       0.17081307483674132,
+       0.11475041520119077,
+       0.5985175848293925
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.6039976610351706
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.49131061171304274,
+      "active": 2,
+      "worst_shares": [
+       0.050779655086230197,
+       0.12798972519246518,
+       0.05030980390725924,
+       0.7709208158140454
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.7777666044901086
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.4076784371094599,
+      "active": 2,
+      "worst_shares": [
+       0.0,
+       0.07085371556456854,
+       0.0,
+       0.9291462844354315
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.9345011554894765
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.3782366727310365,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.3782366727310365,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.3782366727310365,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ]
+   },
+   "close_0.34": {
+    "ref": [
+     {
+      "gap_um": 0.0,
+      "factor": 1.7588257562696403,
+      "active": 4,
+      "worst_shares": [
+       0.2549211199840243,
+       0.25022766055392437,
+       0.24920935340116163,
+       0.24564186606088964
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.2560481646511112
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.5330919366177422,
+      "active": 4,
+      "worst_shares": [
+       0.24593966403585274,
+       0.23619117208652715,
+       0.2860042363116919,
+       0.23186492756592822
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.29350120524243056
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.3587103015085764,
+      "active": 4,
+      "worst_shares": [
+       0.2369582080876811,
+       0.2221546836191299,
+       0.3227991192222222,
+       0.21808798907096688
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.33095424583375016
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.2199473070862374,
+      "active": 4,
+      "worst_shares": [
+       0.22797675213950921,
+       0.20811819515173272,
+       0.3595940021327526,
+       0.2043110505760055
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.36840728642506987
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.0130290806975626,
+      "active": 4,
+      "worst_shares": [
+       0.21001384024316586,
+       0.18004521821693828,
+       0.43318376795381314,
+       0.17675717358608273
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.4433133676077089
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.8075685617371298,
+      "active": 3,
+      "worst_shares": [
+       0.18306947239865062,
+       0.1379357528147467,
+       0.543568416685404,
+       0.13542635810119863
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.555672489381668
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.7113812770368683,
+      "active": 2,
+      "worst_shares": [
+       0.16510656050230726,
+       0.10986277587995225,
+       0.6171581825064647,
+       0.10787248111127583
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.6305785705643069
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.5481574344014903,
+      "active": 2,
+      "worst_shares": [
+       0.12019928076144877,
+       0.03968033354296622,
+       0.8011325970591161,
+       0.03898778863646898
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.8178437735209043
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.45950929169914945,
+      "active": 2,
+      "worst_shares": [
+       0.04471431554382123,
+       0.0,
+       0.9552856844561788,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.966806276009425
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.4389904014327742,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.4389904014327742,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.4389904014327742,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B1": [
+     {
+      "gap_um": 0.0,
+      "factor": 3.3844815524033676,
+      "active": 4,
+      "worst_shares": [
+       0.25492111998402434,
+       0.2502276605539244,
+       0.2492093534011616,
+       0.2456418660608897
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.25604816465111097
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 2.63725818611485,
+      "active": 4,
+      "worst_shares": [
+       0.23763824141464193,
+       0.22321746007836032,
+       0.32001318487202624,
+       0.21913111363497156
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.3281184788996261
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 2.1603070689145074,
+      "active": 4,
+      "worst_shares": [
+       0.2203553628452592,
+       0.19620725960279645,
+       0.39081701634289084,
+       0.19262036120905357
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.4001887931481418
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.8294490988112342,
+      "active": 4,
+      "worst_shares": [
+       0.2030724842758764,
+       0.16919705912723249,
+       0.46162084781375556,
+       0.1661096087831356
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.4722591073966571
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.4004746680763713,
+      "active": 2,
+      "worst_shares": [
+       0.16850672713711126,
+       0.11517665817610442,
+       0.6032285107554849,
+       0.11308810393129937
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.6163997358936881
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 1.0360653237266475,
+      "active": 2,
+      "worst_shares": [
+       0.11665809142896366,
+       0.034146056749412484,
+       0.8156400051680787,
+       0.0335558466535452
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.8326106786392333
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.9006583774860519,
+      "active": 2,
+      "worst_shares": [
+       0.062167278304022154,
+       0.0,
+       0.9378327216959779,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.949353313249224
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.8447425278116043,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.8447425278116043,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.8447425278116043,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.8447425278116043,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.8447425278116043,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B2": [
+     {
+      "gap_um": 0.0,
+      "factor": 1.6884587435039742,
+      "active": 4,
+      "worst_shares": [
+       0.2549211199840243,
+       0.25022766055392437,
+       0.24920935340116163,
+       0.24564186606088975
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 0,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.256048164651111
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.479352189595682,
+      "active": 4,
+      "worst_shares": [
+       0.24629899367558888,
+       0.23675274321411016,
+       0.28453214847908714,
+       0.2324161146312138
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.2920027858702967
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.3163315661623445,
+      "active": 4,
+      "worst_shares": [
+       0.23767686736715343,
+       0.223277825874296,
+       0.3198549435570126,
+       0.21919036320153798
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.3279574070894825
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.1856735265927385,
+      "active": 4,
+      "worst_shares": [
+       0.2290547410587179,
+       0.20980290853448189,
+       0.3551777386349381,
+       0.20596461177186207
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.3639120283086681
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 0.9892826632077101,
+      "active": 4,
+      "worst_shares": [
+       0.21181048844184686,
+       0.1828530738548537,
+       0.4258233287907891,
+       0.17951310891251035
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.43582127074703964
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.792405646152776,
+      "active": 3,
+      "worst_shares": [
+       0.18594410951654072,
+       0.14242832183541118,
+       0.5317917140245656,
+       0.13983585462348255
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.543685134404597
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.6995889075662289,
+      "active": 2,
+      "worst_shares": [
+       0.16869985689967007,
+       0.11547848715578284,
+       0.6024373041804165,
+       0.11338435176413059
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.6155943768429689
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.5411289486235533,
+      "active": 2,
+      "worst_shares": [
+       0.12558922535749265,
+       0.04810390045671218,
+       0.779051279570044,
+       0.047255594615751136
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.7953674829388969
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.4497975070955894,
+      "active": 2,
+      "worst_shares": [
+       0.06315860811689616,
+       0.0,
+       0.9368413918831039,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.94836198343635
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.4214272954391812,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.4214272954391812,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.4214272954391812,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ]
+   }
+  },
+  "VF": {
+   "close_0.27": {
+    "ref": [
+     {
+      "gap_um": 0.0,
+      "factor": 1.966550447932093,
+      "active": 4,
+      "worst_shares": [
+       0.24737242295768727,
+       0.2556626631457076,
+       0.2507955016328566,
+       0.2461694122637486
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 80,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.25852164102802627
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.6655119511789134,
+      "active": 4,
+      "worst_shares": [
+       0.2300968623854587,
+       0.24595636639398571,
+       0.23326582859706294,
+       0.29068094262349264
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.3044522497095975
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.444402852745644,
+      "active": 4,
+      "worst_shares": [
+       0.2128213018132301,
+       0.23625006964226364,
+       0.21573615556126965,
+       0.33519247298323657
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.35038285839116884
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.2751207528394217,
+      "active": 4,
+      "worst_shares": [
+       0.19554574124100166,
+       0.2265437728905417,
+       0.19820648252547599,
+       0.3797040033429806
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.3963134670727398
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.0329901517608462,
+      "active": 4,
+      "worst_shares": [
+       0.16099462009654478,
+       0.2071311793870977,
+       0.163147136453889,
+       0.4687270640624685
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.4881746844358823
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.803987846561564,
+      "active": 2,
+      "worst_shares": [
+       0.10916793837985937,
+       0.1780122891319318,
+       0.11055811734650867,
+       0.6022616551417002
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.625966510480596
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.7004643649541611,
+      "active": 2,
+      "worst_shares": [
+       0.07461681723540241,
+       0.15859969562848816,
+       0.07549877127492122,
+       0.6912847158611882
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.7178277278437383
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.5363306763129394,
+      "active": 2,
+      "worst_shares": [
+       0.0,
+       0.09790508617494383,
+       0.0,
+       0.9020949138250561
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.9224750475000751
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.48387760121442785,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.48387760121442785,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.48387760121442785,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.48387760121442785,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B1": [
+     {
+      "gap_um": 0.0,
+      "factor": 3.7842030054262907,
+      "active": 4,
+      "worst_shares": [
+       0.24737242295768722,
+       0.2556626631457078,
+       0.2507955016328563,
+       0.24616941226374878
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 80,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.2585216410280262
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 2.807664370407021,
+      "active": 4,
+      "worst_shares": [
+       0.2141293254787515,
+       0.23698498448353583,
+       0.21706341941958582,
+       0.3318222706181269
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.3469052101333241
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 2.231745326077241,
+      "active": 4,
+      "worst_shares": [
+       0.18088622799981605,
+       0.21830730582136387,
+       0.1833313372063148,
+       0.4174751289725052
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.4352887792386221
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.8518797682558186,
+      "active": 3,
+      "worst_shares": [
+       0.14764313052088054,
+       0.199629627159192,
+       0.1495992549930439,
+       0.5031279873268836
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.5236723483439196
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.3815661010478297,
+      "active": 2,
+      "worst_shares": [
+       0.08115693556300926,
+       0.16227426983484858,
+       0.08213509056650187,
+       0.6744337040356403
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.7004394865545159
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 1.0198378378727513,
+      "active": 2,
+      "worst_shares": [
+       0.0,
+       0.0870873708033896,
+       0.0,
+       0.9129126291966104
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.933484917710315
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.9311182810995615,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.9311182810995615,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.9311182810995615,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.9311182810995615,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.9311182810995615,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.9311182810995615,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B2": [
+     {
+      "gap_um": 0.0,
+      "factor": 1.8878727961063313,
+      "active": 4,
+      "worst_shares": [
+       0.24737242295768694,
+       0.2556626631457078,
+       0.2507955016328565,
+       0.2461694122637487
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 80,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.2585216410280262
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.608730752975315,
+      "active": 4,
+      "worst_shares": [
+       0.2307880221475818,
+       0.2463446954282869,
+       0.23396715487790162,
+       0.28890012754622957
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.30261466021790945
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.4015030256686012,
+      "active": 4,
+      "worst_shares": [
+       0.21420362133747695,
+       0.2370267277108657,
+       0.21713880812294664,
+       0.33163084282871064
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.3467076794077929
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.241570518168191,
+      "active": 4,
+      "worst_shares": [
+       0.1976192205273721,
+       0.2277087599934445,
+       0.20031046136799188,
+       0.3743615581111915
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.39080069859767624
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.010861243379943,
+      "active": 4,
+      "worst_shares": [
+       0.1644504189071622,
+       0.20907282455860243,
+       0.16665376785808195,
+       0.4598229886761534
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.4789867369774435
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.7905189107805397,
+      "active": 2,
+      "worst_shares": [
+       0.11469721647684727,
+       0.18111892140633945,
+       0.11616872759321702,
+       0.5880151345235962
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.611265794547093
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.6902186123871876,
+      "active": 2,
+      "worst_shares": [
+       0.08152841485663737,
+       0.1624829859714974,
+       0.08251203408330693,
+       0.6734765650885584
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.6994518329268602
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.5248821122915609,
+      "active": 2,
+      "worst_shares": [
+       0.0,
+       0.11435300522837254,
+       0.0,
+       0.8856469947716274
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 0.9057172339885362
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.46451865038015555,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.46451865038015555,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.46451865038015555,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.46451865038015555,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 270,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ]
+   },
+   "open_0.27": {
+    "ref": [
+     {
+      "gap_um": 0.0,
+      "factor": 2.010038167453772,
+      "active": 4,
+      "worst_shares": [
+       0.24613289456226511,
+       0.24861201905516228,
+       0.24607691977291077,
+       0.2591781666096618
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.2591781666096618
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.7071594603661098,
+      "active": 4,
+      "worst_shares": [
+       0.2290233469318731,
+       0.2927632739672705,
+       0.22893571903180762,
+       0.24927766006904875
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.30481451998541886
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.4836048478831974,
+      "active": 4,
+      "worst_shares": [
+       0.21191379930148102,
+       0.336914528879379,
+       0.21179451829070484,
+       0.2393771535284352
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.3504508733611761
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.3118201536901417,
+      "active": 4,
+      "worst_shares": [
+       0.19480425167108892,
+       0.3810657837914872,
+       0.19465331754960172,
+       0.22947664698782216
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.3960872267369329
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.0651541657803787,
+      "active": 4,
+      "worst_shares": [
+       0.16058515641030482,
+       0.4693682936157037,
+       0.16037091606739573,
+       0.2096756339065957
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.48735993348844686
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.8308207985043485,
+      "active": 2,
+      "worst_shares": [
+       0.10925651351912864,
+       0.6018220583520286,
+       0.10894731384408683,
+       0.17997411428475596
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.6242689936157179
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.7245531751557169,
+      "active": 2,
+      "worst_shares": [
+       0.07503741825834412,
+       0.6901245681762455,
+       0.07466491236188093,
+       0.16017310120352948
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.7155417003672319
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.5550227440400604,
+      "active": 2,
+      "worst_shares": [
+       0.0,
+       0.9003309714603235,
+       0.0,
+       0.09966902853967648
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.9214129267943906
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.49977019354610963,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.49977019354610963,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.49977019354610963,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.49977019354610963,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B1": [
+     {
+      "gap_um": 0.0,
+      "factor": 3.8678857602145684,
+      "active": 4,
+      "worst_shares": [
+       0.24613289456226545,
+       0.24861201905516223,
+       0.2460769197729107,
+       0.2591781666096617
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.2591781666096617
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 2.883467783054859,
+      "active": 4,
+      "worst_shares": [
+       0.21320925325293755,
+       0.33357160486565146,
+       0.21309236886586108,
+       0.24012677301554985
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.34699550472210855
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 2.298478791518911,
+      "active": 4,
+      "worst_shares": [
+       0.18028561194361006,
+       0.4185311906761406,
+       0.18010781795881164,
+       0.22107537942143776
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.4348128428345551
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.9108174987495374,
+      "active": 3,
+      "worst_shares": [
+       0.14736197063428233,
+       0.5034907764866298,
+       0.14712326705176196,
+       0.20202398582732592
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.522630180947002
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.4288406254828574,
+      "active": 2,
+      "worst_shares": [
+       0.08151468801562663,
+       0.6734099481076083,
+       0.08115416523766271,
+       0.16392119863910237
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.6982648571718952
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 1.0553798597133075,
+      "active": 2,
+      "worst_shares": [
+       0.0,
+       0.9111299572848417,
+       0.0,
+       0.08887004271515839
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.9322119126189086
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.961700153905726,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.961700153905726,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.961700153905726,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.961700153905726,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.961700153905726,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.961700153905726,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B2": [
+     {
+      "gap_um": 0.0,
+      "factor": 1.9296206611234805,
+      "active": 4,
+      "worst_shares": [
+       0.24613289456226556,
+       0.24861201905516203,
+       0.24607691977291077,
+       0.25917816660966164
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 100,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.25917816660966164
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 1.6487993428034542,
+      "active": 4,
+      "worst_shares": [
+       0.22970786485653452,
+       0.290996872772072,
+       0.2296215033325371,
+       0.24967375903885633
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.30298870304526826
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.4393304336110428,
+      "active": 4,
+      "worst_shares": [
+       0.21328283515080385,
+       0.33338172648898173,
+       0.21316608689216332,
+       0.2401693514680511
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.34679923948087465
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.2770850987203204,
+      "active": 4,
+      "worst_shares": [
+       0.19685780544507314,
+       0.3757665802058916,
+       0.19671067045178958,
+       0.2306649438972457
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.39060977591648105
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.0421391325765652,
+      "active": 4,
+      "worst_shares": [
+       0.1640077460336118,
+       0.4605362876397112,
+       0.16379983757104222,
+       0.21165612875563475
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.47823084878769395
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 0.8167515711712459,
+      "active": 2,
+      "worst_shares": [
+       0.11473265691641937,
+       0.5876908487904409,
+       0.1144335882499213,
+       0.1831429060432185
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.6096624580945132
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.7138296523342462,
+      "active": 2,
+      "worst_shares": [
+       0.08188259750495808,
+       0.6724605562242605,
+       0.08152275536917375,
+       0.16413409090160772
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.6972835309657258
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.5431190540095397,
+      "active": 2,
+      "worst_shares": [
+       0.0,
+       0.8838969591586687,
+       0.0,
+       0.1161030408413313
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.9049760944698179
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.47977541267381535,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.47977541267381535,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.47977541267381535,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.47977541267381535,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ]
+   },
+   "close_0.34": {
+    "ref": [
+     {
+      "gap_um": 0.0,
+      "factor": 2.5224715957898707,
+      "active": 4,
+      "worst_shares": [
+       0.2466821190570712,
+       0.2553375454391095,
+       0.24043785910596308,
+       0.25754247639785627
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 80,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.258014373633865
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 2.1514704264032343,
+      "active": 4,
+      "worst_shares": [
+       0.22947536600166332,
+       0.2994074379817379,
+       0.22369029685253808,
+       0.24742689916406066
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.3023732792698372
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.87560818661749,
+      "active": 4,
+      "worst_shares": [
+       0.21226861294625554,
+       0.3434773305243664,
+       0.20694273459911333,
+       0.23731132193026472
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.34673218490580926
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.6624481698686766,
+      "active": 4,
+      "worst_shares": [
+       0.19506185989084737,
+       0.38754722306699485,
+       0.19019517234568825,
+       0.22719574469646941
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.3910910905417813
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.3545602433879833,
+      "active": 4,
+      "worst_shares": [
+       0.16064835378003176,
+       0.4756870081522516,
+       0.15670004783883834,
+       0.20696459022887828
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.47980890181372554
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 1.0600699427834357,
+      "active": 2,
+      "worst_shares": [
+       0.10902809461380811,
+       0.6078966857801371,
+       0.10645736107856371,
+       0.17661785852749112
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.6128856187216417
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.9258755415636742,
+      "active": 2,
+      "worst_shares": [
+       0.07461458850299246,
+       0.6960364708653934,
+       0.0729622365717139,
+       0.15638670405990016
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.7016034299935854
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.7081263297946643,
+      "active": 2,
+      "worst_shares": [
+       0.10794659293868454,
+       0.0,
+       0.8920534070613154,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 0,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.9099849078216835
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.63064957068611,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.63064957068611,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.63064957068611,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.63064957068611,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B1": [
+     {
+      "gap_um": 0.0,
+      "factor": 4.853953583508631,
+      "active": 4,
+      "worst_shares": [
+       0.2466821190570712,
+       0.2553375454391095,
+       0.2404378591059632,
+       0.257542476397856
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 80,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.2580143736338648
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 3.644586741281226,
+      "active": 4,
+      "worst_shares": [
+       0.21357142683233205,
+       0.3401405668840935,
+       0.2082107807314332,
+       0.2380772255521412
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.3433735385622711
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 2.9176492248783346,
+      "active": 4,
+      "worst_shares": [
+       0.18046073460759282,
+       0.4249435883290775,
+       0.17598370235690336,
+       0.21861197470642627
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.42873270349067744
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 2.432474774523849,
+      "active": 3,
+      "worst_shares": [
+       0.14735004238285374,
+       0.5097466097740615,
+       0.14375662398237327,
+       0.19914672386071144
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.5140918684190839
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.8253881572928807,
+      "active": 2,
+      "worst_shares": [
+       0.08112865793337527,
+       0.6793526526640294,
+       0.07930246723331363,
+       0.1602162221692817
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.6848101982758963
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 1.3443867031260193,
+      "active": 2,
+      "worst_shares": [
+       0.09746359347047127,
+       0.0,
+       0.9025364065295287,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 0.9206953407841402
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 1.213549341320324,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 1.213549341320324,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 1.213549341320324,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 1.213549341320324,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 1.213549341320324,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 1.213549341320324,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ],
+    "B2": [
+     {
+      "gap_um": 0.0,
+      "factor": 2.421552678524044,
+      "active": 4,
+      "worst_shares": [
+       0.2466821190570709,
+       0.25533754543910975,
+       0.24043785910596313,
+       0.2575424763978562
+      ],
+      "worst_pattern": "equal",
+      "phase_deg": 80,
+      "rotation_deg": 0,
+      "states": 9,
+      "peak_share": 0.2580143736338649
+     },
+     {
+      "gap_um": 1.0,
+      "factor": 2.0776198754823816,
+      "active": 4,
+      "worst_shares": [
+       0.23016377291609985,
+       0.2976442919281427,
+       0.22436033248436812,
+       0.2478316026713893
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.3005985703948787
+     },
+     {
+      "gap_um": 2.0,
+      "factor": 1.819233693060205,
+      "active": 4,
+      "worst_shares": [
+       0.21364542677512882,
+       0.3399510384171758,
+       0.208282805862773,
+       0.2381207289449224
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.34318276715589224
+     },
+     {
+      "gap_um": 3.0,
+      "factor": 1.618007516657142,
+      "active": 4,
+      "worst_shares": [
+       0.1971270806341577,
+       0.3822577849062089,
+       0.19220527924117767,
+       0.2284098552184557
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.3857669639169056
+     },
+     {
+      "gap_um": 5.0,
+      "factor": 1.3249094844850688,
+      "active": 4,
+      "worst_shares": [
+       0.16409038835221582,
+       0.4668712778842749,
+       0.16005022599798746,
+       0.20898810776552185
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.4709353574389326
+     },
+     {
+      "gap_um": 8.0,
+      "factor": 1.041823454213257,
+      "active": 2,
+      "worst_shares": [
+       0.11453534992930248,
+       0.5937915173513741,
+       0.11181764613320162,
+       0.17985548658612183
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.5986879477219736
+     },
+     {
+      "gap_um": 10.0,
+      "factor": 0.9119259181675692,
+      "active": 2,
+      "worst_shares": [
+       0.08149865764735996,
+       0.6784050103294402,
+       0.07966259289001128,
+       0.1604337391331885
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.6838563412440002
+     },
+     {
+      "gap_um": 15.0,
+      "factor": 0.6959265963002498,
+      "active": 2,
+      "worst_shares": [
+       0.0,
+       0.8890335453019946,
+       0.0,
+       0.1109664546980053
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 80,
+      "rotation_deg": 90,
+      "states": 162,
+      "peak_share": 0.8934287520948218
+     },
+     {
+      "gap_um": 20.0,
+      "factor": 0.6054185742483208,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 30.0,
+      "factor": 0.6054185742483208,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 50.0,
+      "factor": 0.6054185742483208,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     },
+     {
+      "gap_um": 100.0,
+      "factor": 0.6054185742483208,
+      "active": 1,
+      "worst_shares": [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      "worst_pattern": "one_early",
+      "phase_deg": 100,
+      "rotation_deg": 180,
+      "states": 162,
+      "peak_share": 1.0
+     }
+    ]
+   }
+  }
+ },
+ "checks": [
+  {
+   "key": "close_0.27",
+   "csv_sha256": "e43e3a7df31b0caa2f654359eee2223b4a15707f066d6128ae9344b866995a6c",
+   "json_sha256": "f6459a861e8940fbf4deed7a53a6aae6f75f7c8db64d71efd786f996810914c0",
+   "step_sha256": "f7bb63b5ff98d2053eef76b459a991af253f0014c7c895df33bf40b85eab9db1",
+   "rows": 5373,
+   "nodes": 64211,
+   "tetrahedra": 309658,
+   "residual": 1.4470385941902298e-12,
+   "smallest_patch": 49
+  },
+  {
+   "key": "open_0.27",
+   "csv_sha256": "f3eae114c421ac94c8ec91fb9f6c5c6f1dd3d32488a292cef5f590d317763a05",
+   "json_sha256": "621f1556aee37827f066699eae91eaf48ab758f025924f416b2eb52b5b5ffc69",
+   "step_sha256": "f7bb63b5ff98d2053eef76b459a991af253f0014c7c895df33bf40b85eab9db1",
+   "rows": 5373,
+   "nodes": 64211,
+   "tetrahedra": 309658,
+   "residual": 1.448546407344619e-12,
+   "smallest_patch": 50
+  },
+  {
+   "key": "close_0.34",
+   "csv_sha256": "68dcaa23b1a0e076920ba0921c752e19640da9877a4423c5898553fef028b1c1",
+   "json_sha256": "4b54613a17741f5b6818ba4a252d3d3e891c6a9fe39ca5e193c5d4a06d6b612e",
+   "step_sha256": "f7bb63b5ff98d2053eef76b459a991af253f0014c7c895df33bf40b85eab9db1",
+   "rows": 5373,
+   "nodes": 39818,
+   "tetrahedra": 177874,
+   "residual": 1.2192265995459107e-12,
+   "smallest_patch": 43
+  },
+  {
+   "key": "VE_close_0.27",
+   "csv_sha256": "5d68ce4e7ef31be2447bd7f6b90b8b308c151edef72f63578103127c4ecc86fb",
+   "json_sha256": "5b780b68af8093caad81bb9e7321b2d009b6fffac6c7d9a9a70886e076c272bc",
+   "step_sha256": "0c27935d689a4c2ba5570846a153819df4101a9cdec2a2b0534876acf160462f",
+   "rows": 5373,
+   "nodes": 63902,
+   "tetrahedra": 308052,
+   "residual": 1.4560757621180154e-12,
+   "smallest_patch": 49
+  },
+  {
+   "key": "VE_open_0.27",
+   "csv_sha256": "0bfd537a8304134ca4a8d36ed8e8356abd3a802917af1f2093fc3f3e181b944e",
+   "json_sha256": "6fec81bda96c952e0daebfae3933ebc6cee99bc57e0f274be97dc4bfeb36b76a",
+   "step_sha256": "0c27935d689a4c2ba5570846a153819df4101a9cdec2a2b0534876acf160462f",
+   "rows": 5373,
+   "nodes": 63902,
+   "tetrahedra": 308052,
+   "residual": 1.4582845961304274e-12,
+   "smallest_patch": 50
+  },
+  {
+   "key": "VE_close_0.34",
+   "csv_sha256": "817c37026fb867e4a8c59c82ead733ac7960b5ed37d2d97a4ac843898a718cd9",
+   "json_sha256": "e4cf2991f51d264d22ec66f33296cbf085ce1ef4f88ee399fb3a809e23a6d5aa",
+   "step_sha256": "0c27935d689a4c2ba5570846a153819df4101a9cdec2a2b0534876acf160462f",
+   "rows": 5373,
+   "nodes": 39662,
+   "tetrahedra": 177126,
+   "residual": 1.2265991380643292e-12,
+   "smallest_patch": 39
+  },
+  {
+   "key": "VF_close_0.27",
+   "csv_sha256": "31a1f9181bd8a090669764c69856c0538b3000eac2af3ab6941d2cb79016f559",
+   "json_sha256": "8558d599563b896ebea8adbeac7d7d3dc2954cd7aedea53b09ddfe5d11283c71",
+   "step_sha256": "935e9c4dac6d17ea28475d4d75815c4703e284940ae508ebeb665983a16229c8",
+   "rows": 5373,
+   "nodes": 64226,
+   "tetrahedra": 309741,
+   "residual": 1.4618080511485919e-12,
+   "smallest_patch": 49
+  },
+  {
+   "key": "VF_open_0.27",
+   "csv_sha256": "b18a5957c184e6d40ca6fe6f51ce10d8204f8cda0cea7cbf14e578f7761dce7a",
+   "json_sha256": "15bef52c4bbe2c1f64e07abd00ff13f5b911bd64fce9c2d049ddbe5833244c75",
+   "step_sha256": "935e9c4dac6d17ea28475d4d75815c4703e284940ae508ebeb665983a16229c8",
+   "rows": 5373,
+   "nodes": 64226,
+   "tetrahedra": 309741,
+   "residual": 1.465085868423976e-12,
+   "smallest_patch": 50
+  },
+  {
+   "key": "VF_close_0.34",
+   "csv_sha256": "35c0f946715c652c1051751fcb46ed22c03f76adf3dbf5211b4b6be303977967",
+   "json_sha256": "888a11a3e1f8222d545d556adc5e5eabe6c25f8641d5ce094c0c4300ce33d5ef",
+   "step_sha256": "935e9c4dac6d17ea28475d4d75815c4703e284940ae508ebeb665983a16229c8",
+   "rows": 5373,
+   "nodes": 39810,
+   "tetrahedra": 177882,
+   "residual": 1.2290158888126114e-12,
+   "smallest_patch": 43
+  }
+ ],
+ "validated_CSV_rows": 48357,
+ "scope": "Linear elastic frictionless horn face with no axial preload. All values are numerical scenarios, not production tolerances, load ratings or control settings. Flat R160 moments only. Opening uses a reversal at the same torque magnitude. Compare stress ratios only within this model."
+}

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline' data:;style-src 'unsafe-inline';img-src data:;connect-src 'none'">
+<title>拆支撐之前　/　UH02H</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eceee9;color:#152e36;font:15px/1.55 "Microsoft JhengHei",system-ui,sans-serif}header,main,footer{width:min(1500px,94%);margin:auto}header,nav,.row,.label,.tools,.foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.label{justify-content:space-between}header{min-height:78px;padding:12px 0}a{color:#116760;text-decoration:none;font-weight:700}header b{letter-spacing:2px}header a{padding:4px}main{display:grid;grid-template-columns:minmax(0,1fr) minmax(338px,360px);background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 15px 55px #1933390b}aside{padding:23px}section{display:flex;flex-direction:column;background:#182c36;color:#f4f4ed;min-width:0;position:relative}#stage{width:100%;min-height:409px;flex:1;position:relative;background:radial-gradient(ellipse at 50% 46%,#304955,#102530 88%);overflow:hidden}canvas{display:block;position:absolute;inset:0;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}#stage .tag{position:absolute;left:22px;top:16px;pointer-events:none;font:600 14px/1.8 Consolas,monospace;letter-spacing:1px}#stage .legend{position:absolute;bottom:16px;left:18px;right:18px;pointer-events:none;font-size:13px}i{width:9px;height:9px;display:inline-block;border-radius:9px;background:var(--c);margin:0 5px 1px 4px}#message{position:absolute;top:40%;text-align:center;left:10%;right:10%;pointer-events:none}#message:empty{display:none}.pad{padding:15px 20px;background:#10242e}.row{gap:7px}.tools{margin:0 0 14px}.spread{justify-content:space-between}.tools label{white-space:nowrap}button,select{border:none;border-radius:7px;background:#e7efed;color:#1c3a40;font:600 14px "Microsoft JhengHei",sans-serif;cursor:pointer;min-height:36px;padding:6px 11px;max-width:100%}select{min-width:0}button:hover,select:hover{box-shadow:0 0 0 1px #659c98 inset}section button{background:#2c4651;color:#fff}button.active,button[aria-pressed=true]{background:#a6d9cf;color:#163841}input{accent-color:#6acdb9}input[type=range]{min-width:64px;flex:1;cursor:pointer}#readZ{min-width:76px;text-align:right}#pick{width:100%;max-width:100%;margin:9px 0;background:#14353c;color:white;height:43px}#project{flex:1}h1{font-size:25px;line-height:1.3;margin:5px 0 12px}h2{font-size:17px;margin:0 0 6px}.small,footer{font-size:13px;color:#526b71;line-height:1.7}footer{padding:17px 3px 30px;max-width:1420px}footer a{margin-right:14px}.index{font-size:12px;font-weight:800;letter-spacing:1px;color:#39736d}p{margin:8px 0}.line{border-top:1px solid #dce4e1;margin:15px 0}b,output,#numbers{font-variant-numeric:tabular-nums}table{border-collapse:collapse;width:100%;text-align:right}th,td{padding:3px 0}th{font-size:12px;color:#63797b}td{font-size:14px}th:first-child,td:first-child{text-align:left}tr+tr{border-top:1px solid #e8eeec}.call{margin:12px 0;border-radius:9px;background:#f0f5f2;padding:11px 13px;font-size:13px;color:#1b5551}.hot{background:#fff2df;color:#83440d}.label small{font:12px Consolas,sans-serif}#radius{padding:4px}#find{max-width:100%;min-height:29px;padding:3px 10px;font-size:13px;margin-top:8px;background:white;color:#7b3b10}#find[hidden]{display:none}.case a{font-size:14px}label{cursor:pointer}.key{background:#e7efed;padding:4px 8px;border-radius:4px}#raw{overflow-wrap:anywhere}#project,#pick{font-size:14px}summary{cursor:pointer}
+@media(max-width:950px){header{min-height:65px}main{grid-template-columns:minmax(0,1fr) 318px}aside{padding:17px}.pad{padding:13px}.tools{gap:7px}.tools button{padding:5px 9px}#stage{min-height:390px}}
+@media(max-width:730px){body{font-size:14px}header{padding:12px 0;gap:2px;font-size:13px}main{display:flex;flex-direction:column}section{order:1}aside{display:contents}.select{order:0;padding:14px 16px 5px}.report{order:2;padding:1px 16px 15px}h1{font-size:19px;margin:3px 0 9px}#stage{min-height:330px;height:50vh;flex:auto}#stage .legend{font-size:12px;left:10px;bottom:8px;right:6px}.tools{font-size:13px;margin-bottom:6px}.tools button{padding:5px 8px;min-height:29px;font-size:13px}.pad{padding:10px}.index{font-size:11px}.tools{justify-content:flex-start}.pad .row{gap:3px}header b{letter-spacing:1px}header nav{gap:5px}}
+</style></head><body>
+<header><b>不可視之手　/　UH02H</b><nav><a href="START.html">回到總覽</a><a href="Colors.html">分色列印</a><a href="UnseenHand.html">雙臂組立</a></nav></header>
+<main>
+<section>
+ <div id="stage"><div id="message">讀取切片路徑…</div><div class="tag" id="tag"></div>
+ <div class="legend"><span><i style="--c:#fed465"></i>支撐</span>　<span><i style="--c:#ff8569"></i>介面</span>　<span><i style="--c:#4bead6"></i>須轉彎</span>　<span><i style="--c:#ff53ae"></i>窄處</span></div></div>
+ <div class="pad">
+ <div class="tools spread"><div class="row"><button id="reset">全貌</button><button id="top">俯視</button><button id="east">側視</button><button id="base">底視</button></div>
+ <div class="row"><button id="shell" title="切換外殼顯示">半透明</button><label><input id="lines" type="checkbox" checked>支撐線</label><label><input id="spots" type="checkbox" checked>窄處</label></div></div>
+ <div class="row"><label for="z">剖切 Z</label><input type="range" id="z" min="0" step=".02"><output id="readZ"></output></div>
+ </div>
+</section><aside>
+ <div class="select"><div class="label"><span class="index">切片檢視　/　基準盤</span><small id="count"></small></div>
+ <h1>拆支撐之前</h1>
+ <div class="row"><select id="project" aria-label="選擇基準專案"></select><button id="prev" aria-label="上一件">←</button><button id="next" aria-label="下一件">→</button></div>
+ <select id="pick" aria-label="選擇零件"></select>
+ </div>
+ <div class="report"><div id="where" class="label"></div><p class="small" id="settings"></p><div class="line"></div>
+ <h2 id="support">支撐路徑</h2><div id="numbers"></div>
+ <div class="call" id="call"><span id="advice"></span><br><button id="find" hidden>放大最深窄處</button></div>
+ <p class="small">拖曳旋轉，滾輪縮放。按住 Shift 拖曳平移。Z 剖切會隱藏指定高度以上的部分。窄處標記採用直徑 1.68 mm 的虛擬球。</p>
+ <div class="line"></div><div class="row case"><a id="studio">基準 3MF ↗</a>　<a id="color">對照分色盤 ↗</a></div>
+ </div>
+</aside></main>
+<footer>這裡顯示六個基準專案在 Bambu Studio 重開切片後的支撐中心線。色檔分盤可能改變路徑，請在實際列印檔複查。球形探針從外部沿六個軸向或可轉彎的連通區接近，數值按路徑長度加權。支撐本體、工具柄與黏著力未計。格距 0.42 mm，已扣除約 0.64 mm 的格點誤差餘量。請先試拆試片，勿向細枝施力。<br>
+<a href="05_bambu/support/all_projects.csv">全部零件檢核表</a><a href="05_bambu/support/all_projects.json">原始計算結果</a>旋轉視圖僅供檢查。<details><summary>Three.js 授權</summary><pre style="white-space:pre-wrap">@@CREDITS@@</pre></details></footer>
+<script>
+'use strict';
+const I=@@ITEMS@@,G=@@META@@,engine='data:text/javascript;base64,@@THREE@@';
+const $=x=>document.getElementById(x),put=(k,v)=>$(k).textContent=v,clamp=(x,l,h)=>Math.max(l,Math.min(h,x)),pct=x=>(x*100).toFixed(2)+'%',labels={main:'主盤及試片',lids:'J016 備用蓋',tools:'組裝治具',options:'配合選件',blocks:'測試方塊',bench:'傳動台架'};
+let T,renderer,scene,cam,grp,plane,lid,points,paths,shell=0,seq=0,A,U=[],zoom=1,az=-1.08,el=.65,r=1,shift=[0,0],drag=null,queued=false;
+function bytes(s){const t=atob(s),p=new Uint8Array(t.length);for(let i=0;i<t.length;i++)p[i]=t.charCodeAt(i);return p}
+function decode(g){const a=bytes(g.data),geo=new T.BufferGeometry(),n=g.N*3,q=new Uint16Array(a.buffer,0,n),xyz=new Float32Array(n);
+ for(let k=0;k<n;k++)xyz[k]=q[k]*g.step[k%3]+g.a[k%3];
+ geo.setAttribute('position',new T.BufferAttribute(xyz,3));geo.setAttribute('normal',new T.BufferAttribute(new Int8Array(a.buffer,2*n,n),3,true));
+ const Index=g.N>65535?Uint32Array:Uint16Array;
+ geo.setIndex(new T.BufferAttribute(new Index(a.buffer,(n*3+3)&~3,3*g.F),1));geo.computeBoundingBox();geo.computeBoundingSphere();delete g.data;return geo}
+
+function paint(){
+ if(!renderer||!A||queued)return;queued=true;
+ requestAnimationFrame(()=>{queued=false;
+ const e=$('stage'),w=e.clientWidth,h=e.clientHeight;
+ if(!renderer||!w||!h)return;
+ const half=r/zoom/Math.min(w,h),x=half*w,y=half*h;
+ const dx=-2*half*shift[0],dy=2*half*shift[1];
+ Object.assign(cam,{left:-x+dx,right:x+dx,top:y+dy,bottom:-y+dy});
+ cam.up.set(0,0,1);
+ cam.position.set(4*r*Math.cos(az)*Math.cos(el),4*r*Math.sin(az)*Math.cos(el),4*r*Math.sin(el));cam.lookAt(0,0,0);
+ cam.updateProjectionMatrix();
+ renderer.setSize(w,h);renderer.render(scene,cam)
+ })
+}
+function clipNow(){
+ const h=+$('z').value,last=+$('z').max;
+ plane.constant=h>=last?1000:h-A.center[2];
+ put('readZ',h>=last?'全部':h.toFixed(2)+' mm');paint()
+}
+function mode(){
+ if(!lid)return;
+ lid.visible=shell!==2;lid.material.transparent=shell===0;lid.material.opacity=shell===0?.23:1;
+ lid.material.depthWrite=shell===1;lid.material.needsUpdate=true;put('shell',['半透明','實體','已隱藏'][shell]);
+ points.visible=$('spots').checked;paths.visible=$('lines').checked;paint()
+}
+function reset(a=-1.08,b=.65){
+ az=a;el=b;shift=[0,0];zoom=1;
+ if(lid){
+ const w=$('stage').clientWidth,h=$('stage').clientHeight,v=new T.Vector3(Math.cos(a)*Math.cos(b),Math.sin(a)*Math.cos(b),Math.sin(b));
+ const hvec=new T.Vector3(-Math.sin(a),Math.cos(a),0),uvec=new T.Vector3().crossVectors(v,hvec),dims=A.box[1].map((x,i)=>x-A.box[0][i]);
+ const proj=v=>(Math.abs(v.x)*dims[0]+Math.abs(v.y)*dims[1]+Math.abs(v.z)*dims[2]);
+ zoom=clamp(.77*2*r/Math.min(w,h)*Math.min(w/proj(hvec),h/proj(uvec)),.65,3.6);
+ }
+ paint()
+}
+function showPart(k){if(k!==location.hash.slice(1))location.hash=k;else fill(k)}
+function fill(k){
+ if(!I.some(q=>q.key===k))k='F20';
+ const a=I.find(m=>m.key===k);
+ $('project').value=a.project;U=I.filter(r=>r.project===a.project);
+ $('pick').replaceChildren(...U.map(m=>new Option(m.part,m.key)));$('pick').value=k;
+ view(a).catch(err=>{put('message','無法載入，請用新版 Chrome 或 Edge 開啟。');console.error(err);document.body.dataset.ready='error'})
+}
+async function view(a){
+ const job=++seq;A=a;let p=a.profile,m=a.meta,b=a.box;
+ document.body.dataset.ready='busy';put('message','讀取 '+a.key+' …');
+ put('count',(U.indexOf(a)+1)+' / '+U.length);
+ put('tag',a.key+'   /   '+b[1].map((x,i)=>(x-b[0][i]).toFixed(1)).join(' × ')+' mm');
+ put('where',G[a.project].plates[a.plate-1]);
+ put('settings','層高 '+m.layer_height+' mm　'+m.walls+' 圈壁　填充 '+m.infill+'　'+m.layer_count+' 層　淨重 '+(+m.part_g).toFixed(2)+' g');
+ $('studio').href=G[a.project].file;
+ $('color').href='Colors.html#'+a.key;$('color').hidden=!['lids','main'].includes(a.project);
+ $('find').hidden=true;$('call').classList.remove('hot');
+ $('z').max=(Math.ceil(50*Math.max(b[1][2],+m.last_z))/50).toFixed(2);$('z').value=$('z').max;
+ put('support',p?'支撐中心線　'+(p.support_length_mm/1000).toFixed(2)+' m':'此件沒有支撐路徑');
+ if(p){
+ const f=p['flex_1.68'],axis=p['axis_1.68'];
+ $('numbers').innerHTML='<table><tr><th>探針直徑</th><th>直線接近</th><th>可轉彎</th></tr>'+['1.68','3.0'].map(x=>'<tr><td>'+x+' mm</td><td>'+pct(p['axis_'+x].clear_fraction)+'</td><td>'+pct(p['flex_'+x].clear_fraction)+'</td></tr>').join('')+'</table>';
+ if(f.review_length_mm>.00001){
+ const xy=f.plate_xyz;
+ put('advice','粉紅色區域共約 '+f.review_length_mm.toFixed(1)+' mm，請優先檢查。最深窄處的基準盤座標為 '+xy.map(x=>x.toFixed(1)).join(' / ')+' mm。');
+ $('call').classList.add('hot');$('find').hidden=false;
+ $('find').onclick=()=>{
+ shell=0;$('spots').checked=true;$('lines').checked=true;mode();reset(-Math.PI/2,.27);
+ const d=new T.Vector3(...xy.map((v,i)=>v-a.center[i])),right=new T.Vector3(-Math.sin(az),Math.cos(az),0),above=new T.Vector3(-Math.cos(az)*Math.sin(el),-Math.sin(az)*Math.sin(el),Math.cos(el));
+ zoom=clamp(r/9,1.25,9);const unit=2*r/zoom/Math.min($('stage').clientWidth,$('stage').clientHeight);
+ shift=[-d.dot(right)/unit,d.dot(above)/unit];$('z').value=xy[2]+2.4;clipNow()
+ }
+ }else put('advice',axis.review_length_mm>0?'有些區段需要轉彎才能靠近，請先確認拆除方向。':'在這項格點檢查中，1.68 mm 探針都能以直線靠近。仍須檢查黏著與枝條間隙。')
+ }else{
+ put('numbers',m.support=='1'?'此設定允許支撐，切片未產生支撐線。':'支撐功能關閉。');
+ put('advice','仍請依切片預覽檢查首層、橋接方向與外緣。')
+ }
+ const blob=await new Response(new Blob([bytes(a.blob)]).stream().pipeThrough(new DecompressionStream('deflate'))).json();
+ if(job!==seq)return;
+ if(grp){scene.remove(grp);grp.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)o.material.dispose()})}
+ grp=new T.Group();scene.add(grp);const clip={clippingPlanes:[plane]};
+ lid=new T.Mesh(decode(blob.mesh),new T.MeshStandardMaterial({...clip,color:0xb7d4da,metalness:.05,roughness:.63,side:T.DoubleSide}));
+ grp.add(lid);paths=new T.Group();points=new T.Group();grp.add(paths,points);
+ for(const [key,q] of Object.entries(blob.paths)){
+  const c=new Int16Array(bytes(q.data).buffer),v=new Float32Array(q.count*6);
+  if(c.length!==q.count*5)throw Error('length '+key);
+  for(let i=0,j=0;i<c.length;i+=5,j+=6){v[j]=(c[i]-.5*c[i+3])/200;v[j+1]=(c[i+1]-.5*c[i+4])/200;v[j+2]=v[j+5]=c[i+2]/200;v[j+3]=(c[i]+.5*c[i+3])/200;v[j+4]=(c[i+1]+.5*c[i+4])/200}
+  const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(v,3));
+  paths.add(new T.LineSegments(g,new T.LineBasicMaterial({...clip,color:key.includes('interface')?0xff8569:key.includes('transition')?0xffb358:0xfed465})))
+ }
+ for(const [kind,q] of Object.entries(blob.points)){
+  if(q.count<1)continue;
+  const v=Float32Array.from(new Int16Array(bytes(q.data).buffer),x=>x/200);
+  if(v.length!==q.count*3)throw Error('point length');
+  const g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(v,3));
+  const mark=new T.Points(g,new T.PointsMaterial({...clip,color:kind==='axis'?0x4bead6:0xff53ae,size:kind==='axis'?1.65:5.2,sizeAttenuation:false,depthTest:false,transparent:true,opacity:kind==='axis'?.47:.98,depthWrite:false}));mark.renderOrder=kind==='axis'?4:5;points.add(mark)
+ }
+ r=new T.Box3().setFromObject(grp).getSize(new T.Vector3()).length()*.5+1;
+ shell=p?0:1;
+ put('message','');reset();mode();clipNow();
+ document.body.dataset.key=a.key;document.body.dataset.ready='yes';
+}
+async function init(){
+ T=await import(engine);
+ const stage=$('stage');
+ scene=new T.Scene();cam=new T.OrthographicCamera(-1,1,1,-1,.01,4000);
+ renderer=new T.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:true});
+ renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));renderer.localClippingEnabled=true;plane=new T.Plane(new T.Vector3(0,0,-1),1);
+ stage.prepend(renderer.domElement);const l=new T.DirectionalLight(0xfff8ef,2.15);l.position.set(-3,-5,7);
+ const d=new T.DirectionalLight(0xc0e1ff,1.65);d.position.set(3,4,1);scene.add(l,d,new T.HemisphereLight(0xffffff,0x93b6d1,1.26));
+ $('project').replaceChildren(...Object.keys(labels).map(k=>new Option(labels[k],k)));
+ $('project').onchange=()=>showPart(I.find(q=>q.project===$('project').value).key);
+ $('pick').onchange=()=>showPart($('pick').value);
+ $('prev').onclick=()=>showPart(U[(U.indexOf(A)+U.length-1)%U.length].key);
+ $('next').onclick=()=>showPart(U[(U.indexOf(A)+1)%U.length].key);
+ $('reset').onclick=()=>{$('z').value=$('z').max;reset();clipNow()};
+ $('top').onclick=()=>reset(-Math.PI/2,Math.PI/2-.0001);
+ $('base').onclick=()=>reset(-Math.PI/2,-Math.PI/2+.0001);
+ $('east').onclick=()=>reset(.00001,.00001);
+ $('shell').onclick=()=>{shell=(shell+1)%3;mode()};$('lines').onchange=$('spots').onchange=mode;
+ $('z').oninput=clipNow;
+ stage.onwheel=e=>{e.preventDefault();const t=clamp(zoom*Math.exp(-e.deltaY*.00125),.28,24);shift=shift.map(v=>v*t/zoom);zoom=t;paint()};
+ stage.onpointerdown=e=>{stage.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY]};
+ stage.onpointermove=e=>{if(!drag)return;const x=e.clientX-drag[0],y=e.clientY-drag[1];drag=[e.clientX,e.clientY];
+ if(e.shiftKey||e.buttons===2){shift[0]+=x;shift[1]+=y}else{az-=x*.009;el=clamp(el+y*.009,-1.57,1.57)}paint()};
+ stage.onpointerup=stage.onpointercancel=stage.onlostpointercapture=()=>drag=null;stage.oncontextmenu=e=>e.preventDefault();
+ new ResizeObserver(paint).observe(stage);onhashchange=()=>fill(location.hash.slice(1));fill(location.hash.slice(1))
+}
+init().catch(e=>{put('message','請用支援 WebGL 2 的新版 Chrome 或 Edge。');document.body.dataset.ready='error';console.error(e)});
+</script></body></html>

@@ -1,0 +1,349 @@
+{
+  "summary": {
+    "model": "UH02H_ParallelTool.step",
+    "bytes": 23469595,
+    "sha256": "bd353e5f60b63d9dd01c84ae5b1ccfa1cc5229ce2f3993814cbff8da26eb1d8b",
+    "read_count": 35,
+    "expected_count": 35,
+    "unique_names": 35,
+    "missing": [],
+    "largest_bounds_error_mm": 0.0,
+    "largest_volume_error": 9.133367570024475e-07,
+    "failed_validity": [],
+    "changed_solids": []
+  },
+  "items": [
+    {
+      "name": "F50  Gripper carrier",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.173272743519419e-08
+    },
+    {
+      "name": "F60  Guide frame",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.7202408275629466e-08,
+      "support_check": {
+        "raw_source": [
+          [
+            -64.0,
+            -24.0,
+            -8.87748
+          ],
+          [
+            64.0,
+            35.5,
+            16.0
+          ]
+        ],
+        "raw_step": [
+          [
+            -64.0,
+            -24.0,
+            -8.93249
+          ],
+          [
+            64.0,
+            35.5,
+            16.0
+          ]
+        ],
+        "raw_delta": 0.05500999999999934,
+        "planes_source": [
+          [
+            -64.0,
+            -23.999999999999943,
+            -8.000000000000002
+          ],
+          [
+            64.0,
+            35.50000000000006,
+            16.0
+          ]
+        ],
+        "planes_step": [
+          [
+            -64.0,
+            -23.999999999999943,
+            -8.000000000000002
+          ],
+          [
+            64.0,
+            35.50000000000006,
+            16.0
+          ]
+        ],
+        "plane_delta": 0.0
+      }
+    },
+    {
+      "name": "F61  Pinion 18T",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 7.594791462395278e-11
+    },
+    {
+      "name": "F62R  Jaw R D6.2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 9.133367570024475e-07
+    },
+    {
+      "name": "F63R  Rack R",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.64850380410553e-13
+    },
+    {
+      "name": "F64R  Rack pin R",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.509903313490213e-14
+    },
+    {
+      "name": "F65R  Thrust pad R",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.6209256159527285e-14
+    },
+    {
+      "name": "F62L  Jaw L D6.2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 9.133367570024475e-07
+    },
+    {
+      "name": "F63L  Rack L",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.64628335805628e-13
+    },
+    {
+      "name": "F64L  Rack pin L",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.509903313490213e-14
+    },
+    {
+      "name": "F65L  Thrust pad L",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.6209256159527285e-14
+    },
+    {
+      "name": "rail1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.241051954068098e-14
+    },
+    {
+      "name": "rail2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.241051954068098e-14
+    },
+    {
+      "name": "bearing1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.440092820663267e-14
+    },
+    {
+      "name": "bearing2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.884981308350689e-14
+    },
+    {
+      "name": "F6servo13",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.3298697960381105e-15
+    },
+    {
+      "name": "F6servo18",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 3,
+      "solids_expected": 3,
+      "volume_rel_error": 1.4158301198108347e-09
+    },
+    {
+      "name": "F6horn",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.9968028886505635e-14
+    },
+    {
+      "name": "F6screw",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.145106232058879e-11
+    },
+    {
+      "name": "F5bolt-4.95,-4.95",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.0596634680837269e-11
+    },
+    {
+      "name": "F5bolt-4.95,4.95",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.0596634680837269e-11
+    },
+    {
+      "name": "F5bolt4.95,-4.95",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.0588863119664893e-11
+    },
+    {
+      "name": "F5bolt4.95,4.95",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.0589307208874743e-11
+    },
+    {
+      "name": "bearing_bolt-18",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4295675754283366e-11
+    },
+    {
+      "name": "bearing_bolt18",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4014123195238426e-11
+    },
+    {
+      "name": "F6casebolt41",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.7363888105137448e-13
+    },
+    {
+      "name": "F6casebolt42",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.884981308350689e-15
+    },
+    {
+      "name": "F6casebolt46",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.7075230118734908e-13
+    },
+    {
+      "name": "F6casebolt47",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.1968204205459188e-13
+    },
+    {
+      "name": "F6casebolt48",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.929390229335695e-14
+    },
+    {
+      "name": "F6casebolt49",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.552713678800501e-14
+    },
+    {
+      "name": "F6casebolt50",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.4861002973229915e-14
+    },
+    {
+      "name": "F52  Camera cover",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.3298697960381105e-14
+    },
+    {
+      "name": "FM5H",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.9745984281580604e-14
+    },
+    {
+      "name": "FJ5Z",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4106271706282314e-11
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+ "scope": "Fresh generation of four main links and completed base parts. No cached result solids supplied to the rebuild. Vertex-to-face upper bounds, not a continuous surface guarantee. Small meshing differences may occur after BRep serialization.",
+ "parts": {
+  "F20N": {
+   "original_sha256": "d9b5e50a8aea8c3ada7fdd3be8c371454ca09e0f7af074c34733113148283885",
+   "repeated_sha256": "4df3c398d85c837441829041f018da9f105758c0c8b0c7abe01551438ab2772d",
+   "volume_mm3": [
+    72728.97170183666,
+    72728.97083295738
+   ],
+   "vertices": [
+    136733,
+    136733
+   ],
+   "faces": [
+    273766,
+    273766
+   ],
+   "original_to_repeat": {
+    "n": 136733,
+    "max_mm": 0.006997949715078197,
+    "rms_mm": 2.7812595133277173e-05,
+    "above_0_05mm": 0
+   },
+   "repeat_to_original": {
+    "n": 136733,
+    "max_mm": 0.011258152727024968,
+    "rms_mm": 4.972562230916368e-05,
+    "above_0_05mm": 0
+   },
+   "forward_centroids": {
+    "n": 1335,
+    "max_mm": 0.012233800682156331,
+    "rms_mm": 0.0008973851156805656,
+    "above_0_05mm": 0
+   },
+   "reverse_centroids": {
+    "n": 1335,
+    "max_mm": 0.011813989349199184,
+    "rms_mm": 0.0008897008911403493,
+    "above_0_05mm": 0
+   },
+   "worst_mm": 0.012233800682156331,
+   "absolute_volume_change_mm3": 0.0008688792877364904,
+   "within_tolerance": true
+  },
+  "F30P": {
+   "original_sha256": "19a49758d698e9fe3781ecb098220f7d1ecc249b4ec4a380abc1a2d34af3dfe4",
+   "repeated_sha256": "19a49758d698e9fe3781ecb098220f7d1ecc249b4ec4a380abc1a2d34af3dfe4",
+   "volume_mm3": [
+    58501.60858931994,
+    58501.60858931994
+   ],
+   "vertices": [
+    194742,
+    194742
+   ],
+   "faces": [
+    389764,
+    389764
+   ],
+   "worst_mm": 0,
+   "absolute_volume_change_mm3": 0.0,
+   "within_tolerance": true
+  },
+  "L20M": {
+   "original_sha256": "1d5b658ae2584c048d18c7ccb853f153842d46f99d19c19b8f11631ad5649784",
+   "repeated_sha256": "07a1b1e034c77c3cb2496625d9bf8ba9aa19c0041ecb11c5a92583ca94a6d2f6",
+   "volume_mm3": [
+    68688.9121370018,
+    68688.90839287167
+   ],
+   "vertices": [
+    138217,
+    138215
+   ],
+   "faces": [
+    276722,
+    276718
+   ],
+   "original_to_repeat": {
+    "n": 138217,
+    "max_mm": 0.018761291372009936,
+    "rms_mm": 7.409520555703514e-05,
+    "above_0_05mm": 0
+   },
+   "repeat_to_original": {
+    "n": 138215,
+    "max_mm": 0.010248115277740071,
+    "rms_mm": 4.493230573134239e-05,
+    "above_0_05mm": 0
+   },
+   "forward_centroids": {
+    "n": 1175,
+    "max_mm": 0.009269836677098199,
+    "rms_mm": 0.0008716295003593522,
+    "above_0_05mm": 0
+   },
+   "reverse_centroids": {
+    "n": 1171,
+    "max_mm": 0.012525758262404874,
+    "rms_mm": 0.0009735483713262926,
+    "above_0_05mm": 0
+   },
+   "worst_mm": 0.018761291372009936,
+   "absolute_volume_change_mm3": 0.003744130124687217,
+   "within_tolerance": true
+  },
+  "L30N": {
+   "original_sha256": "23ccab8619a86687acf5e63f13379d034f6e194d1587b852421757cd1e104f80",
+   "repeated_sha256": "3c05460f7dc7f954df7d56ad86a57c3eb26a354af9fe0539b7cb9b5501be24a3",
+   "volume_mm3": [
+    54744.64443150058,
+    54744.64298669889
+   ],
+   "vertices": [
+    193353,
+    193350
+   ],
+   "faces": [
+    386974,
+    386968
+   ],
+   "original_to_repeat": {
+    "n": 193353,
+    "max_mm": 0.007093157798603602,
+    "rms_mm": 2.4272988338959526e-05,
+    "above_0_05mm": 0
+   },
+   "repeat_to_original": {
+    "n": 193350,
+    "max_mm": 7.266694886769065e-11,
+    "rms_mm": 4.759112467776962e-13,
+    "above_0_05mm": 0
+   },
+   "forward_centroids": {
+    "n": 4288,
+    "max_mm": 0.009265698029288874,
+    "rms_mm": 0.00039866074543374154,
+    "above_0_05mm": 0
+   },
+   "reverse_centroids": {
+    "n": 4282,
+    "max_mm": 0.011105135591869217,
+    "rms_mm": 0.0003679882163763074,
+    "above_0_05mm": 0
+   },
+   "worst_mm": 0.011105135591869217,
+   "absolute_volume_change_mm3": 0.001444801688194275,
+   "within_tolerance": true
+  },
+  "L00M": {
+   "original_sha256": "4686109c8052cfd58b7a5a32098dc052be4f61697aaa0d356dd7d0ded96c8f7b",
+   "repeated_sha256": "b5778b64bbf8ef227f9a2d71448e68be9836c0baa59b326225de8f1fa66c5249",
+   "volume_mm3": [
+    111100.93291175713,
+    111100.9255021593
+   ],
+   "vertices": [
+    85362,
+    85362
+   ],
+   "faces": [
+    170968,
+    170968
+   ],
+   "original_to_repeat": {
+    "n": 85362,
+    "max_mm": 0.02146434298142224,
+    "rms_mm": 0.00010389635375521202,
+    "above_0_05mm": 0
+   },
+   "repeat_to_original": {
+    "n": 85362,
+    "max_mm": 0.012998261493850196,
+    "rms_mm": 6.291699566757266e-05,
+    "above_0_05mm": 0
+   },
+   "forward_centroids": {
+    "n": 5786,
+    "max_mm": 0.007975119329681703,
+    "rms_mm": 0.0003692491461239465,
+    "above_0_05mm": 0
+   },
+   "reverse_centroids": {
+    "n": 5786,
+    "max_mm": 0.00962592281976005,
+    "rms_mm": 0.00037710272059566895,
+    "above_0_05mm": 0
+   },
+   "worst_mm": 0.02146434298142224,
+   "absolute_volume_change_mm3": 0.007409597834339365,
+   "within_tolerance": true
+  }
+ },
+ "passed": true
+}

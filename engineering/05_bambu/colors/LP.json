@@ -1,0 +1,119 @@
+{
+  "code": "LP",
+  "region": "LP",
+  "arm": "主動臂",
+  "chinese": "紫",
+  "hue": "#8664CC",
+  "project": "01_Leader_Purple_X1C_PETG_04_UH02H.3mf",
+  "filename": "01_Leader_Purple_X1C_PETG_04_UH02H.3mf",
+  "sha256": "a76f8dee000068f5eb1e1ea0958167cd54d11394e6ea09194590704692dc003a",
+  "stamp": [
+    "08f021fadbee14cdca13aab5fff86cb9717e93939b31476ad138dafc24058135",
+    "2c67d4b2785e42e9787c4e0187821c8ec7362a6ecd3e90ad34811789a805b40d",
+    "LP",
+    "LP",
+    "#8664CC",
+    [
+      "L00 - Table base",
+      "L01 - Yaw support",
+      "L02 - XIAO plate",
+      "L10 - Turret",
+      "L11 - Shoulder saddle",
+      "L20 - Upper arm",
+      "L30 - Forearm",
+      "L31 - Wrist saddle",
+      "L40 - Pitch and roll mount",
+      "L50 - Handle root",
+      "L60 - Trigger"
+    ]
+  ],
+  "reference_sha256": "0aaaa63c51cfe8047490d4c1a2c8cd0d4db0fd880dde6b8aef000764b8c48068",
+  "check": {
+    "file": "01_Leader_Purple_X1C_PETG_04_UH02H.3mf",
+    "sha256": "a76f8dee000068f5eb1e1ea0958167cd54d11394e6ea09194590704692dc003a",
+    "application": "BambuStudio-02.08.02.61",
+    "project_settings_checked": 580,
+    "process_overrides_checked": 130,
+    "objects": 11,
+    "parts": 11,
+    "coupons": 0,
+    "plates": 2,
+    "max_assembly_vertex_deviation_mm": 3.863425234840179e-06,
+    "max_bed_vertex_deviation_mm": 3.800000001774606e-06,
+    "all_watertight": true,
+    "no_print_jobs": true,
+    "modifier_volumes": 4,
+    "colors": [
+      "#8664CC"
+    ]
+  },
+  "plates": [
+    {
+      "index": 1,
+      "source_index": 3,
+      "name": "LP Purple - 01 Leader",
+      "codes": [
+        "L11",
+        "L20",
+        "L30",
+        "L31",
+        "L40",
+        "L50",
+        "L60"
+      ],
+      "layers": 915,
+      "max_z": 65.2,
+      "mass_g": 264.3179016113281,
+      "seconds": 103397.609375,
+      "warnings": "",
+      "cached": 0,
+      "changes": 0,
+      "digest": "538e06b1f222e6c0a0f97f00ae5970ee3aba28c1d65f983722523ae2719a16a4",
+      "components": 6290,
+      "supports": [
+        "L11",
+        "L20",
+        "L30",
+        "L40",
+        "L50",
+        "L60"
+      ],
+      "net_g": 233.68953088401048,
+      "extra_g": 30.29322793314515,
+      "plate_residual_g": 0.33514279417249426
+    },
+    {
+      "index": 2,
+      "source_index": 5,
+      "name": "LP Purple - 03L Base",
+      "codes": [
+        "L00",
+        "L01",
+        "L02",
+        "L10"
+      ],
+      "layers": 1185,
+      "max_z": 87.0,
+      "mass_g": 177.9629669189453,
+      "seconds": 55407.58984375,
+      "warnings": "",
+      "cached": 0,
+      "changes": 0,
+      "digest": "f47e88911d269231e8da480004a93cc70f119c54db0e744b540236ad6fcf0b20",
+      "components": 4284,
+      "supports": [
+        "L00",
+        "L01",
+        "L02",
+        "L10"
+      ],
+      "net_g": 165.3301615244546,
+      "extra_g": 12.297663248587194,
+      "plate_residual_g": 0.3351421459035091
+    }
+  ],
+  "physical_print": false,
+  "mass_g": 442.28086853027344,
+  "seconds": 158805.19921875,
+  "components": 10574
+}

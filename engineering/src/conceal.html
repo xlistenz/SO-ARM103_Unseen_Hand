@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>不可視之手 | 藏線前後對照</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f5f8;color:#1a2737;margin:0;font:15px/1.55 'Microsoft JhengHei',system-ui,sans-serif}button{font:inherit;cursor:pointer}main,header>div{margin:auto;width:min(1300px,94vw)}header{padding:18px 0;border-bottom:1px solid #dbe0e7}header div,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header strong{font-size:16px}header span,.mono{font:600 12px Consolas,monospace;letter-spacing:.1em;color:#46627c}.muted{color:#506276}a{color:#1c6272;text-underline-offset:4px}.tag{background:#e8e2f8;color:#574781;border-radius:4px;padding:5px 8px;margin-right:12px}h1{letter-spacing:.02em;margin:24px 0 4px;font-size:clamp(26px,3.4vw,40px);line-height:1.35}p{margin:4px 0 14px}.stats{color:#00665b;font-weight:600;font-size:16px}.stats em{font-size:37px;font-family:system-ui,sans-serif;font-style:normal;padding-left:6px;font-variant-numeric:tabular-nums}.scenes{display:flex;gap:7px;flex-wrap:wrap;margin:11px 0}.scenes button,.jump{border:1px solid #cfdae3;border-radius:50px;background:white;padding:7px 15px;font-size:14px;color:#42566b}.scenes button[aria-pressed=true]{background:#172c40;color:white;border-color:#172c40}#frame{position:relative;overflow:hidden;width:100%;aspect-ratio:2470/1032;background:#d2dce6;isolation:isolate;border-radius:16px;touch-action:pan-y;cursor:ew-resize;user-select:none;outline-offset:4px}#frame img{position:absolute;display:block;pointer-events:none;max-width:none}#new{position:absolute;inset:0;clip-path:inset(0 0 0 46%)}.edge{position:absolute;top:0;bottom:0;left:46%;width:2px;background:white;box-shadow:0 0 8px #0003;pointer-events:none}.edge b{position:absolute;top:48%;left:1px;transform:translate(-50%,-50%);font:600 18px system-ui;border-radius:50%;width:42px;height:42px;line-height:40px;text-align:center;background:white;color:#42566b;box-shadow:0 4px 14px #24394d24}.pin{position:absolute;left:16px;top:14px;background:#223549e8;color:#fff;border-radius:6px;padding:6px 13px;font-size:14px;pointer-events:none}.right{left:auto;right:16px;background:#00695ce6}.bar{display:flex;align-items:center;gap:16px;margin:12px 0 6px}.bar input{flex:1;min-width:70px;accent-color:#00776c}.bar button{min-width:82px}.lead{font-size:15px;padding:8px 0}section{margin:24px 0 44px}.board{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:start}article{padding:20px 25px;border-radius:16px;background:white;border:1px solid #e5e8ef}h2{font-size:20px;margin:0 0 8px}small,.note{font-size:13px;color:#567}ul{padding-left:21px;margin:8px 0}li{margin:8px 0}table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.4;white-space:nowrap;font-variant-numeric:tabular-nums}td,th{font-weight:500;text-align:right;padding:8px 3px;border-bottom:1px solid #e7ebf2}th{color:#506276;font-weight:700}td:first-child,th:first-child{text-align:left}td:last-child{font-weight:700;color:#00685f}.foot{padding-top:13px;display:flex;gap:17px;flex-wrap:wrap}.note{margin:15px 0 0;color:#506276}@media(max-width:760px){.board{grid-template-columns:1fr;gap:14px}article{padding:16px}.scenes{gap:5px}.scenes button,.jump{font-size:13px;padding:6px 10px}.row{gap:2px}.pin{font-size:11px;top:6px;left:7px;padding:3px 7px}.right{left:auto;right:7px}.stats em{font-size:25px}.edge b{width:29px;height:29px;line-height:28px}.stats{font-size:13px}.bar{gap:8px}header{padding:10px 0}header span{font-size:10px}h1{margin:14px 0 6px}table{font-size:12px}.lead{font-size:14px}main{width:94vw}}
+</style>
+<header><div><strong>不可視之手　<span>SO-101 × SO-102</span></strong><span>UH02H　 /　 PETG</span></div></header>
+<main>
+<div class="row"><div><h1>樹枝骨架裡的藏線空間</h1><p class="muted">兩側為同一姿勢與相同線長。拖曳白線，或選一個局部放大。</p></div><div class="stats">此視角的伺服線投影減少<em>@@PRODUCT@@%</em></div></div>
+<div id="tabs" class="scenes"></div>
+<div id="frame" aria-label="左側原短蓋與右側延伸護蓋的 CAD 對照" role="img">
+<img src="short.png" draggable="false" alt=""><div id="new"><img src="extended.png" draggable="false" alt=""></div>
+<span class="pin" id="a">原短蓋</span><span class="pin right" id="b">延伸護蓋</span><div class="edge"><b>↔</b></div></div>
+<div class="bar"><button class="jump" id="oldOnly">看原短蓋</button><input id="pos" type="range" min="0" max="100" value="46" aria-label="調整原短蓋畫面佔比"><button class="jump" id="newOnly">看延伸蓋</button></div>
+<div class="lead" id="caption" aria-live="polite"></div>
+<section class="board">
+<article><h2>環繞 12 個角度看外露面積</h2><a href="paths.html">再看取放時，從不同方向會看見多少線 ↗</a>
+<p class="muted">伺服線合計減少 <b>@@BUS@@%</b>。納入從臂相機線預留空間後，合計減少 <b>@@ALL@@%</b>。</p>
+<table><thead><tr><th>路段</th><th>短蓋 mm²</th><th>延伸 mm²</th><th>減少</th></tr></thead><tbody>@@ROWS@@</tbody></table>
+<p class="note">按正投影逐像素比較線材、硬體與列印件的前後遮擋。取相隔 30° 的 12 個方位、仰角 16°、開口 40 mm、每像素 0.21 mm。表格使用一組標準姿勢，和上圖的展示姿勢分開計算。面積不代表線長或允許行程。</p>
+</article>
+<article><h2>先走線，再扣蓋</h2><p class="muted">主動臂紫色 8 片，從動臂薄荷綠 15 片，F52 橘色 1 片。蓋頂三條短槽標示伺服線，圓環標示相機線。</p>
+<ul><li><b>底座 03</b>　預留控制板接頭進出空間。斷電、拔開相應接頭，將回線放進 C 形護蓋後裝上。讓線自然成弧，確認沒有壓在卡鉤下。</li>
+<li><b>固定段 22、23、32、33</b>　把線從側邊放入直槽，延伸端朝最近的關節。先對好槽，再壓在卡鉤上方，避免在曲面末端施力。</li>
+<li><b>獨立相機路徑</b>　依序經過 F05、F13、F25、F24、F35、F34、F41、F52。畫面省略選配相機線，圖表以 Ø4 mm 估計，接頭從側面裝入。</li>
+<li><b>活動段 04、42、43</b>　保留肩、腕轉動所需的線彎。先逐軸慢慢手動擺動，再合併動作。若碰到齒輪、拉緊、擦枝或頂開護蓋，停止使用並重新排線。</li></ul>
+<p class="note">模型假設每段伺服線的可彎部分長 150 mm、外徑包絡 Ø3.2 mm。尚未確認套件的實際導線、插頭及卡扣耐久度。上圖僅供看外觀。</p>
+<div class="foot"><a href="paths.html">10 條取放路徑的藏線效果 ↗</a><a href="compare.png">完整對照圖</a><a href="extended.png">延伸版大圖</a><a href="surface.csv">投影資料 CSV</a><a href="surface.json">量測條件</a></div>
+</article>
+</section>
+</main>
+<script>
+const $=id=>document.getElementById(id)
+const cuts=[
+ ['雙臂',0,0,2470,1032,'紫色主動臂在左，薄荷綠從動臂在右。長臂正面能看到連續的枝條，固定線從側面進槽。'],
+ ['主動臂',15,80,1150,882,'主動臂保留手握接觸面、扳機和腕部線彎。延伸蓋與主臂同色。'],
+ ['從動臂',1240,80,1210,882,'從動臂同時保留伺服線與相機線的卡槽，兩者分居長臂兩側。'],
+ ['底座回線',1,510,699,426,'03 的弧形端從控制板下方向後包住回線，內側開口可讓導線側向裝入。'],
+ ['肩與上臂',1750,114,680,768,'22 和 23 往兩端延伸，包住進出固定槽的線。底座轉台上方仍留給活動線彎。'],
+ ['肘與前臂',1520,115,710,390,'32 和 33 沿著前臂延伸，靠近轉軸的端部加寬，下緣收短。'],
+ ['主臂手腕',570,94,600,570,'43 沿著腕部出線方向張開，手腕轉動時線彎能在開口移動。'],
+ ['從臂手腕',1280,112,574,449,'靠近夾爪的導線避開齒輪和光軸。橘色 F52 對應預留的腕部相機線。']
+]
+function place(i){
+ const [label,x,y,w,h,caption]=cuts[i]
+ $('frame').style.aspectRatio=w+'/'+h
+ document.querySelectorAll('#frame img').forEach(el=>Object.assign(el.style,{left:-100*x/w+'%',top:-100*y/h+'%',width:247000/w+'%',height:103200/h+'%'}))
+ $('caption').textContent=caption;Array.from($('tabs').children).forEach((b,n)=>b.setAttribute('aria-pressed',n===i))
+}
+function move(p){
+ p=Math.max(0,Math.min(100,Number(p)));$('pos').value=p
+ $('new').style.clipPath='inset(0 0 0 '+p+'%)'
+ const e=document.querySelector('.edge');e.style.left=p+'%';e.hidden=p<=0||p>=100;$('a').hidden=p<22;$('b').hidden=p>78
+}
+cuts.forEach(([k],i)=>{let b=document.createElement('button');b.textContent=k;b.onclick=()=>place(i);$('tabs').append(b)})
+const frame=$('frame')
+const drag=e=>{const r=frame.getBoundingClientRect();move((e.clientX-r.left)*100/r.width)}
+frame.onpointerdown=e=>{frame.setPointerCapture(e.pointerId);drag(e)}
+frame.onpointermove=e=>{if(frame.hasPointerCapture(e.pointerId))drag(e)}
+$('pos').oninput=e=>move(e.target.value)
+$('oldOnly').onclick=()=>move(100);$('newOnly').onclick=()=>move(0)
+place(window.innerWidth<600?2:0);move(46)
+</script></html>

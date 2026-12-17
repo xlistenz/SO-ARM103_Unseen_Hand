@@ -1,0 +1,609 @@
+{
+  "model": "mm. Fixed split at guide. Straight line lower bound on each side regardless of radius or interference; separate maxima summed. Individually shortened bends are not tested as a collective fixed-length harness. Full validation requires the reference bank. Range covers joint endpoints and selected intermediate knots; all covers the pick paths only. Plugs excluded from all lengths.",
+  "angles": {
+    "table": [
+      [
+        -28.0,
+        -43.56272900484614,
+        4.934137302986174,
+        -74.89154877819101,
+        2.789,
+        41.475
+      ],
+      [
+        28.0,
+        -0.8458609283665738,
+        78.685145167124,
+        81.95488301969613,
+        2.789,
+        84.0
+      ]
+    ],
+    "side": [
+      [
+        -22.0,
+        -42.29231704678254,
+        68.20526271925428,
+        -73.84285231754818,
+        2.789,
+        41.475
+      ],
+      [
+        22.0,
+        -1.1843926599132055,
+        75.82876500029107,
+        -26.301594477065198,
+        2.789,
+        63.75
+      ]
+    ],
+    "all": [
+      [
+        -28.0,
+        -43.56272900484614,
+        4.934137302986174,
+        -74.89154877819101,
+        2.789,
+        41.475
+      ],
+      [
+        28.0,
+        -0.8458609283665738,
+        78.685145167124,
+        81.95488301969613,
+        2.789,
+        84.0
+      ]
+    ]
+  },
+  "chains": {
+    "01": {
+      "reference_A": 77.6,
+      "straight_guide": 15.400000000000006,
+      "reference_B": 57.0,
+      "tip": 0.0,
+      "total": 150.0,
+      "all": {
+        "chord": 106.63219976431816,
+        "optimized": 119.37559146050083
+      },
+      "side": {
+        "chord": 106.63219976431816,
+        "optimized": 119.37559146050083
+      },
+      "table": {
+        "chord": 106.63219976431816,
+        "optimized": 119.37559146050083
+      },
+      "range": {
+        "chord": 106.63219976431816,
+        "optimized": 119.37559146050083
+      }
+    },
+    "12": {
+      "reference_A": 39.8,
+      "straight_guide": 15.4,
+      "reference_B": 94.8,
+      "tip": 0.0,
+      "total": 150.0,
+      "all": {
+        "chord": 107.6713354149318,
+        "optimized": 126.47238463390204
+      },
+      "side": {
+        "chord": 106.34704168214283,
+        "optimized": 124.92133955819865
+      },
+      "table": {
+        "chord": 107.6713354149318,
+        "optimized": 126.47238463390204
+      },
+      "range": {
+        "chord": 115.26886208522241,
+        "optimized": 136.24088829599418
+      }
+    },
+    "23": {
+      "reference_A": 48.76,
+      "straight_guide": 66.24000000000004,
+      "reference_B": 35.0,
+      "tip": 0.0,
+      "total": 150.00000000000003,
+      "all": {
+        "chord": 131.29018808229935,
+        "optimized": 139.11652918833872
+      },
+      "side": {
+        "chord": 131.29018808229935,
+        "optimized": 139.11652918833872
+      },
+      "table": {
+        "chord": 131.29018808229935,
+        "optimized": 139.11652918833872
+      },
+      "range": {
+        "chord": 131.29018808229935,
+        "optimized": 139.11652918833872
+      }
+    },
+    "34": {
+      "reference_A": 39.76,
+      "straight_guide": 66.2400000000001,
+      "reference_B": 44.0,
+      "tip": 0.0,
+      "total": 150.00000000000009,
+      "all": {
+        "chord": 139.09466522841598,
+        "optimized": 145.58869258109812
+      },
+      "side": {
+        "chord": 136.41563443077143,
+        "optimized": 142.93440519883612
+      },
+      "table": {
+        "chord": 139.09466522841598,
+        "optimized": 145.58869258109812
+      },
+      "range": {
+        "chord": 139.09466522841598,
+        "optimized": 145.58869258109812
+      }
+    },
+    "45": {
+      "reference_A": 97.2,
+      "straight_guide": 15.399999999999977,
+      "reference_B": 37.4,
+      "tip": 0.0,
+      "total": 149.99999999999997,
+      "all": {
+        "chord": 97.93145382183043,
+        "optimized": 141.5910418880166
+      },
+      "side": {
+        "chord": 97.20323136906542,
+        "optimized": 137.15180704729414
+      },
+      "table": {
+        "chord": 97.93145382183043,
+        "optimized": 141.5910418880166
+      },
+      "range": {
+        "chord": 97.93145382183043,
+        "optimized": 144.1437380824501
+      }
+    },
+    "56": {
+      "reference_A": 28.9,
+      "straight_guide": 15.400000000000006,
+      "reference_B": 105.7,
+      "tip": 0.0,
+      "total": 150.0,
+      "all": {
+        "chord": 85.95978607106343,
+        "optimized": 114.76225380694876
+      },
+      "side": {
+        "chord": 85.9597860710634,
+        "optimized": 114.76225380694876
+      },
+      "table": {
+        "chord": 85.95978607106343,
+        "optimized": 114.76225380694876
+      },
+      "range": {
+        "chord": 93.09783262821371,
+        "optimized": 136.4941596463988
+      }
+    }
+  },
+  "bends": {
+    "01a": {
+      "fixed_length": 77.6,
+      "variable": 0,
+      "screen": {
+        "all": {
+          "chord": 40.95796929780578,
+          "optimized": 49.51910956192073,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "side": {
+          "chord": 40.95796929780578,
+          "optimized": 49.51910956192073,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "table": {
+          "chord": 40.95796929780578,
+          "optimized": 49.51910956192073,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "range": {
+          "chord": 40.95796929780578,
+          "optimized": 49.51910956192073,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        }
+      }
+    },
+    "01b": {
+      "fixed_length": 57.0,
+      "variable": 0,
+      "screen": {
+        "all": {
+          "chord": 50.27423046651237,
+          "optimized": 54.456481898580094,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "side": {
+          "chord": 50.27423046651237,
+          "optimized": 54.456481898580094,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "table": {
+          "chord": 50.27423046651237,
+          "optimized": 54.456481898580094,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "range": {
+          "chord": 50.27423046651237,
+          "optimized": 54.456481898580094,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        }
+      }
+    },
+    "12a": {
+      "fixed_length": 39.8,
+      "variable": 0,
+      "screen": {
+        "all": {
+          "chord": 24.74994544095557,
+          "optimized": 38.32761658291943,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "side": {
+          "chord": 24.74994544095557,
+          "optimized": 38.32761658291943,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "table": {
+          "chord": 24.74994544095557,
+          "optimized": 38.32761658291943,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "range": {
+          "chord": 24.74994544095557,
+          "optimized": 38.32761658291943,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        }
+      }
+    },
+    "12b": {
+      "fixed_length": 94.8,
+      "variable": 1,
+      "screen": {
+        "all": {
+          "chord": 67.52138997397623,
+          "optimized": 72.7447680509826,
+          "angle": 28.0,
+          "nominal_used_count": 0,
+          "samples": 9
+        },
+        "side": {
+          "chord": 66.19709624118725,
+          "optimized": 71.19372297527921,
+          "angle": 22.0,
+          "nominal_used_count": 0,
+          "samples": 7
+        },
+        "table": {
+          "chord": 67.52138997397623,
+          "optimized": 72.7447680509826,
+          "angle": 28.0,
+          "nominal_used_count": 0,
+          "samples": 9
+        },
+        "range": {
+          "chord": 75.11891664426683,
+          "optimized": 82.51327171307476,
+          "angle": 70.0,
+          "nominal_used_count": 0,
+          "samples": 19
+        }
+      }
+    },
+    "23a": {
+      "fixed_length": 48.76,
+      "variable": 2,
+      "screen": {
+        "all": {
+          "chord": 35.076959193839514,
+          "optimized": 40.59960159989281,
+          "angle": -22.0,
+          "nominal_used_count": 0,
+          "samples": 8
+        },
+        "side": {
+          "chord": 35.076959193839514,
+          "optimized": 40.59960159989281,
+          "angle": -22.0,
+          "nominal_used_count": 0,
+          "samples": 7
+        },
+        "table": {
+          "chord": 35.076959193839514,
+          "optimized": 40.59960159989281,
+          "angle": -22.0,
+          "nominal_used_count": 0,
+          "samples": 8
+        },
+        "range": {
+          "chord": 35.076959193839514,
+          "optimized": 40.59960159989281,
+          "angle": -22.0,
+          "nominal_used_count": 0,
+          "samples": 21
+        }
+      }
+    },
+    "23b": {
+      "fixed_length": 35.0,
+      "variable": 0,
+      "screen": {
+        "all": {
+          "chord": 29.973228888459804,
+          "optimized": 32.27692758844587,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "side": {
+          "chord": 29.973228888459804,
+          "optimized": 32.27692758844587,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "table": {
+          "chord": 29.973228888459804,
+          "optimized": 32.27692758844587,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "range": {
+          "chord": 29.973228888459804,
+          "optimized": 32.27692758844587,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        }
+      }
+    },
+    "34a": {
+      "fixed_length": 39.76,
+      "variable": 3,
+      "screen": {
+        "all": {
+          "chord": 34.3445105804532,
+          "optimized": 36.8398116241683,
+          "angle": 23.0,
+          "nominal_used_count": 0,
+          "samples": 11
+        },
+        "side": {
+          "chord": 31.66547978280866,
+          "optimized": 34.18552424190631,
+          "angle": 68.0,
+          "nominal_used_count": 0,
+          "samples": 3
+        },
+        "table": {
+          "chord": 34.3445105804532,
+          "optimized": 36.8398116241683,
+          "angle": 23.0,
+          "nominal_used_count": 0,
+          "samples": 11
+        },
+        "range": {
+          "chord": 34.3445105804532,
+          "optimized": 36.8398116241683,
+          "angle": 23.0,
+          "nominal_used_count": 0,
+          "samples": 22
+        }
+      }
+    },
+    "34b": {
+      "fixed_length": 44.0,
+      "variable": 0,
+      "screen": {
+        "all": {
+          "chord": 38.510154647962665,
+          "optimized": 42.508880956929715,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "side": {
+          "chord": 38.510154647962665,
+          "optimized": 42.508880956929715,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "table": {
+          "chord": 38.510154647962665,
+          "optimized": 42.508880956929715,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "range": {
+          "chord": 38.510154647962665,
+          "optimized": 42.508880956929715,
+          "angle": 0.0,
+          "nominal_used_count": 0,
+          "samples": 1
+        }
+      }
+    },
+    "45a": {
+      "fixed_length": 97.2,
+      "variable": 4,
+      "screen": {
+        "all": {
+          "chord": 64.2576193856755,
+          "optimized": 91.84804547019237,
+          "angle": -13.0,
+          "nominal_used_count": 0,
+          "samples": 21
+        },
+        "side": {
+          "chord": 63.5293969329105,
+          "optimized": 91.34708536405623,
+          "angle": -26.5,
+          "nominal_used_count": 0,
+          "samples": 7
+        },
+        "table": {
+          "chord": 64.2576193856755,
+          "optimized": 91.84804547019237,
+          "angle": -13.0,
+          "nominal_used_count": 0,
+          "samples": 21
+        },
+        "range": {
+          "chord": 64.2576193856755,
+          "optimized": 91.84804547019237,
+          "angle": -13.0,
+          "nominal_used_count": 0,
+          "samples": 23
+        }
+      }
+    },
+    "45b": {
+      "fixed_length": 37.4,
+      "variable": 4,
+      "screen": {
+        "all": {
+          "chord": 18.273834436154957,
+          "optimized": 34.34299641782424,
+          "angle": 82.0,
+          "nominal_used_count": 0,
+          "samples": 21
+        },
+        "side": {
+          "chord": 18.273834436154946,
+          "optimized": 30.404721683237945,
+          "angle": -26.5,
+          "nominal_used_count": 0,
+          "samples": 7
+        },
+        "table": {
+          "chord": 18.273834436154957,
+          "optimized": 34.34299641782424,
+          "angle": 82.0,
+          "nominal_used_count": 0,
+          "samples": 21
+        },
+        "range": {
+          "chord": 18.273834436154957,
+          "optimized": 36.895692612257776,
+          "angle": 84.0,
+          "nominal_used_count": 0,
+          "samples": 23
+        }
+      }
+    },
+    "56a": {
+      "fixed_length": 28.9,
+      "variable": 4,
+      "screen": {
+        "all": {
+          "chord": 17.125289048655585,
+          "optimized": 28.331838228935716,
+          "angle": -74.0,
+          "nominal_used_count": 0,
+          "samples": 21
+        },
+        "side": {
+          "chord": 17.12528904865555,
+          "optimized": 28.331838228935716,
+          "angle": -74.0,
+          "nominal_used_count": 0,
+          "samples": 7
+        },
+        "table": {
+          "chord": 17.125289048655585,
+          "optimized": 28.331838228935716,
+          "angle": -74.0,
+          "nominal_used_count": 0,
+          "samples": 21
+        },
+        "range": {
+          "chord": 17.125289048655585,
+          "optimized": 28.331838228935716,
+          "angle": -74.0,
+          "nominal_used_count": 0,
+          "samples": 23
+        }
+      }
+    },
+    "56b": {
+      "fixed_length": 105.7,
+      "variable": 5,
+      "screen": {
+        "all": {
+          "chord": 53.43449702240785,
+          "optimized": 71.03041557801305,
+          "angle": 2.789,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "side": {
+          "chord": 53.43449702240785,
+          "optimized": 71.03041557801305,
+          "angle": 2.789,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "table": {
+          "chord": 53.43449702240785,
+          "optimized": 71.03041557801305,
+          "angle": 2.789,
+          "nominal_used_count": 0,
+          "samples": 1
+        },
+        "range": {
+          "chord": 60.572543579558115,
+          "optimized": 92.76232141746307,
+          "angle": -80.0,
+          "nominal_used_count": 0,
+          "samples": 19
+        }
+      }
+    }
+  }
+}

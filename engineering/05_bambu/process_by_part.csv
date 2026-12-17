@@ -1,0 +1,85 @@
+﻿plate,part,height,walls,base,top,infill,pattern,enable_support,seam,slot,filament_colour,outer_wall_speed,inner_wall_speed,top_surface_speed,outer_wall_acceleration,small_perimeter_speed,initial_layer_speed,initial_layer_line_width,wall_generator,brim_type,brim_width,brim_object_gap,support_top_z_distance,support_bottom_z_distance,support_object_xy_distance,support_on_build_plate_only,elefant_foot_compensation,xy_hole_compensation,xy_contour_compensation
+1,Q01 - Slide 6.0,0.16,5,6,6,30%,gyroid,0,aligned,3,#FA974F,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,Q02 - Slide 6.1,0.16,5,6,6,30%,gyroid,0,aligned,3,#FA974F,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,Q03 - Slide 6.2,0.16,5,6,6,30%,gyroid,0,aligned,3,#FA974F,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,Q04 - Slide 6.3,0.16,5,6,6,30%,gyroid,0,aligned,3,#FA974F,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,Q05 - Shaft clip,0.16,5,6,6,30%,gyroid,0,aligned,3,#FA974F,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,Q06 - MF106 trial,0.16,5,6,6,30%,gyroid,1,aligned,3,#FA974F,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,1,0.14,0,0
+1,Q07 - Pilots,0.16,5,6,6,30%,gyroid,0,aligned,3,#FA974F,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,Q12 - Rail sample,0.2,5,6,6,30%,gyroid,1,aligned,3,#FA974F,44,73,36,1300,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,Q13 - Cover,0.16,3,5,5,20%,gyroid,0,aligned,3,#FA974F,35,49,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,Q14 - Bend gauge,0.16,3,5,5,20%,gyroid,0,aligned,3,#FA974F,35,49,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,Q15 - Jaw socket,0.16,5,6,6,30%,gyroid,1,aligned,3,#FA974F,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,1,0.14,0,0
+2,Q08 - 18T and horn,0.12,4,6,6,100%,zig-zag,0,back,3,#FA974F,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,Q09A - Test rack A,0.12,4,6,6,100%,zig-zag,0,back,3,#FA974F,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,Q09B - Test rack B,0.12,4,6,6,100%,zig-zag,0,back,3,#FA974F,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,Q10A - Test washer A,0.12,4,6,6,100%,zig-zag,0,back,3,#FA974F,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,Q10B - Test washer B,0.12,4,6,6,100%,zig-zag,0,back,3,#FA974F,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,Q11A - Test nail A,0.12,4,6,6,100%,zig-zag,0,back,3,#FA974F,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,Q11B - Test nail B,0.12,4,6,6,100%,zig-zag,0,back,3,#FA974F,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,Q16 - Rack key,0.12,4,6,6,100%,zig-zag,0,back,3,#FA974F,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+3,L11 - Shoulder saddle,0.2,4,5,5,20%,gyroid,1,aligned,1,#9274CD,44,73,36,1300,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+3,L20 - Upper arm,0.2,5,5,5,27%,gyroid,1,aligned,1,#9274CD,35,56,36,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+3,L30 - Forearm,0.2,5,5,5,27%,gyroid,1,aligned,1,#9274CD,35,56,36,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+3,L31 - Wrist saddle,0.2,4,5,5,20%,gyroid,1,aligned,1,#9274CD,44,73,36,1300,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,1,0.14,0,0
+3,L40 - Pitch and roll mount,0.2,4,6,6,20%,gyroid,1,aligned,1,#9274CD,44,73,36,1300,50%,25,0.46,arachne,outer_only,3.5,0.16,0.24,0.24,0.38,0,0.14,0,0
+3,L50 - Handle root,0.2,4,5,5,20%,gyroid,1,aligned,1,#9274CD,44,73,36,1300,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+3,L51 - Teaching grip,0.2,5,6,6,20%,gyroid,1,aligned,1,#9274CD,34,52,36,1300,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.45,0,0.14,0,0
+3,L60 - Trigger,0.2,6,6,6,32%,gyroid,1,aligned,1,#9274CD,33,52,36,1300,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+4,F11 - Shoulder saddle,0.2,5,6,6,30%,gyroid,1,aligned,2,#51C7A6,44,73,36,1300,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+4,F20 - Upper arm,0.2,5,6,6,27%,gyroid,1,aligned,2,#51C7A6,35,56,36,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+4,F30 - Forearm,0.2,5,6,6,27%,gyroid,1,aligned,2,#51C7A6,35,56,36,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+4,F31 - Wrist saddle,0.2,5,6,6,30%,gyroid,1,aligned,2,#51C7A6,44,73,36,1300,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,1,0.14,0,0
+4,F40 - Pitch and roll mount,0.2,5,6,6,30%,gyroid,1,aligned,2,#51C7A6,44,73,36,1300,50%,25,0.46,arachne,outer_only,3.5,0.16,0.24,0.24,0.38,0,0.14,0,0
+5,L00 - Table base,0.2,4,6,6,20%,gyroid,1,aligned,1,#9274CD,44,73,36,1300,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+5,L01 - Yaw support,0.2,4,6,6,20%,gyroid,1,aligned,1,#9274CD,44,73,36,1300,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+5,L02 - XIAO plate,0.2,4,5,5,20%,gyroid,1,aligned,1,#9274CD,44,73,36,1300,50%,25,0.46,arachne,outer_only,4.5,0.16,0.24,0.24,0.38,0,0.14,0,0
+5,L10 - Turret,0.2,5,6,6,30%,gyroid,1,aligned,1,#9274CD,44,73,36,1300,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+6,F00 - Table base,0.2,4,6,6,20%,gyroid,1,aligned,2,#51C7A6,44,73,36,1300,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+6,F01 - Yaw support,0.2,4,6,6,20%,gyroid,1,aligned,2,#51C7A6,44,73,36,1300,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+6,F02 - XIAO plate,0.2,4,5,5,20%,gyroid,1,aligned,2,#51C7A6,44,73,36,1300,50%,25,0.46,arachne,outer_only,4.5,0.16,0.24,0.24,0.38,0,0.14,0,0
+6,F10 - Turret,0.2,5,6,6,30%,gyroid,1,aligned,2,#51C7A6,44,73,36,1300,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+7,F50 - Gripper carrier,0.16,5,6,6,30%,gyroid,1,aligned,3,#FA974F,32,46,26,900,50%,25,0.46,arachne,outer_only,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+7,F52 - Camera cover,0.16,3,5,5,20%,gyroid,1,aligned,3,#FA974F,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+7,F60 - Guide frame,0.16,4,6,6,24%,gyroid,1,aligned,3,#FA974F,32,46,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,1,0.14,0,0
+7,F62L - Jaw L D6.2,0.16,6,6,6,30%,gyroid,1,aligned,3,#FA974F,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,1,0.14,0,0
+7,F62R - Jaw R D6.2,0.16,6,6,6,30%,gyroid,1,aligned,3,#FA974F,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,1,0.14,0,0
+8,F61 - Pinion 18T,0.12,4,6,6,100%,zig-zag,0,back,3,#FA974F,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+8,F63L - Rack L,0.12,4,6,6,100%,zig-zag,0,back,3,#FA974F,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+8,F63R - Rack R,0.12,4,6,6,100%,zig-zag,0,back,3,#FA974F,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+8,F64L - Rack pin L,0.12,4,6,6,100%,zig-zag,0,back,3,#FA974F,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+8,F64R - Rack pin R,0.12,4,6,6,100%,zig-zag,0,back,3,#FA974F,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+8,F65L - Thrust pad L,0.12,4,6,6,100%,zig-zag,0,back,3,#FA974F,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+8,F65R - Thrust pad R,0.12,4,6,6,100%,zig-zag,0,back,3,#FA974F,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+9,L03 - Bus cover S,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+9,L04 - Bus cover S,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+9,L22 - Bus cover,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+9,L23 - Bus cover,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+9,L32 - Bus cover,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+9,L33 - Bus cover,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+9,L42 - Bus cover S,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+9,L43 - Bus cover S,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,F03 - Bus cover S,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,F04 - Bus cover S,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,F05 - Camera cover,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,F13 - Camera cover S,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,F22 - Bus cover,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,F23 - Bus cover,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,F24 - Camera cover,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,F25 - Camera cover,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,F32 - Bus cover,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,F33 - Bus cover,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,F34 - Camera cover,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,F35 - Camera cover,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,F41 - Camera cover S,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,F42 - Bus cover S,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,F43 - Bus cover S,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+11,Q17A - Flat Y 2.4,0.2,5,6,6,30%,gyroid,0,aligned,2,#51C7A6,44,73,36,1300,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+11,Q17B - Flat Y 3.2,0.2,5,6,6,30%,gyroid,0,aligned,2,#51C7A6,44,73,36,1300,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+11,Q17C - Flat Y 4.0,0.2,5,6,6,30%,gyroid,0,aligned,2,#51C7A6,44,73,36,1300,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+11,Q18A - Slope Y 2.4,0.2,5,6,6,30%,gyroid,1,aligned,2,#51C7A6,44,73,36,1300,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+11,Q18B - Slope Y 3.2,0.2,5,6,6,30%,gyroid,1,aligned,2,#51C7A6,44,73,36,1300,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+11,Q18C - Slope Y 4.0,0.2,5,6,6,30%,gyroid,1,aligned,2,#51C7A6,44,73,36,1300,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+11,Q19 - Finger branch 1x,0.16,6,6,6,30%,gyroid,1,aligned,2,#51C7A6,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,1,0.14,0,0
+11,Q20 - Upper root 1x,0.2,5,6,6,27%,gyroid,1,aligned,2,#51C7A6,35,56,36,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+11,Q21 - Forearm fork 1x,0.2,5,6,6,27%,gyroid,1,aligned,2,#51C7A6,35,56,36,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0

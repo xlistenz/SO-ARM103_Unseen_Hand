@@ -1,0 +1,12 @@
+﻿plate,part,first_components,first_area_mm2,layer_components,touch_below_or_support,disconnected,disconnected_above_0.2mm2,contact_less_than_0.07mm2,support_generated,longest_feature,open_segment_mm,open_wall_mm
+1,L11,1,302.83,570,570,0,0,0,True,Bridge,1.6,0.27
+1,L20,5,2629.32,1823,1823,0,0,0,True,Floating vertical shell,3.87,0.54
+1,L30,8,1870.13,1804,1804,0,0,0,True,Sparse infill,3.08,1.06
+1,L31,1,478.08,541,541,0,0,0,False,Overhang wall,1.04,1.04
+1,L40,1,277.29,634,634,0,0,0,True,Bridge,2.81,0.26
+1,L50,1,252.17,683,683,0,0,0,True,Bridge,4.09,1.61
+1,L60,1,328.76,235,235,0,0,0,True,Sparse infill,0.75,0.23
+2,L00,3,1745.78,2539,2539,0,0,0,True,Bridge,9.2,0.29
+2,L01,1,325.18,226,226,0,0,0,True,Floating vertical shell,2.42,1.06
+2,L02,1,110.96,467,467,0,0,0,True,Sparse infill,1.74,0.27
+2,L10,1,1570.55,1052,1052,0,0,0,True,Sparse infill,9.47,0.87

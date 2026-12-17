@@ -1,0 +1,25 @@
+﻿name,index,part_g,assigned_extras_g,layer_count,last_z,layer_height,walls,bottom_layers,top_layers,infill,pattern,support,plate_only,brim,brim_setting_mm,seam,segments
+VAL - F62L D6.0,1,13.737,1.11,100,16.04,0.16,6,6,6,30%,gyroid,1,1,no_brim,4,aligned,175018
+VAR - F62R D6.0,1,13.737,1.11,100,16.04,0.16,6,6,6,30%,gyroid,1,1,no_brim,4,aligned,175018
+VBL - F62L D6.1,2,13.715,1.11,100,16.04,0.16,6,6,6,30%,gyroid,1,1,no_brim,4,aligned,176097
+VBR - F62R D6.1,2,13.715,1.11,100,16.04,0.16,6,6,6,30%,gyroid,1,1,no_brim,4,aligned,176096
+VCL - F62L D6.3,3,13.673,1.11,100,16.04,0.16,6,6,6,30%,gyroid,1,1,no_brim,4,aligned,176111
+VCR - F62R D6.3,3,13.673,1.11,100,16.04,0.16,6,6,6,30%,gyroid,1,1,no_brim,4,aligned,176111
+VDL - F63L relief 0.085,4,1.636,0,36,4.4,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,35834
+VDR - F63R relief 0.085,4,1.636,0,36,4.4,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,35834
+VE - F61 key 2.10,5,1.382,0,82,9.92,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,53209
+VF - F61 key 2.35,6,1.388,0,82,9.92,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,53315
+VG1 - F60 boss 5.70,7,29.349,0.76,150,24.04,0.16,4,6,6,24%,gyroid,1,1,outer_only,3,aligned,264666
+VG2L - F65L boss 5.70,8,0.045,0,13,1.64,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,1350
+VG2R - F65R boss 5.70,8,0.045,0,13,1.64,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,1350
+VH1 - F60 boss 5.90,9,29.358,0.76,150,24.04,0.16,4,6,6,24%,gyroid,1,1,outer_only,3,aligned,264784
+VH2L - F65L boss 5.90,10,0.047,0,13,1.64,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,1396
+VH2R - F65R boss 5.90,10,0.047,0,13,1.64,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,1396
+VI1 - Bus long 0.31,11,1.172,0,48,7.72,0.16,3,5,5,20%,gyroid,0,0,no_brim,4,aligned,4688
+VI2 - Bus short 0.31,11,0.518,0,48,7.72,0.16,3,5,5,20%,gyroid,0,0,no_brim,4,aligned,3005
+VI3 - Cam long 0.31,11,1.174,0,48,7.72,0.16,3,5,5,20%,gyroid,0,0,no_brim,4,aligned,4727
+VI4 - Cam short 0.31,11,0.519,0,48,7.72,0.16,3,5,5,20%,gyroid,0,0,no_brim,4,aligned,3039
+VJ1 - Bus long 0.16,12,1.17,0,48,7.72,0.16,3,5,5,20%,gyroid,0,0,no_brim,4,aligned,4667
+VJ2 - Bus short 0.16,12,0.517,0,48,7.72,0.16,3,5,5,20%,gyroid,0,0,no_brim,4,aligned,2987
+VJ3 - Cam long 0.16,12,1.171,0,48,7.72,0.16,3,5,5,20%,gyroid,0,0,no_brim,4,aligned,4696
+VJ4 - Cam short 0.16,12,0.517,0,48,7.72,0.16,3,5,5,20%,gyroid,0,0,no_brim,4,aligned,3031

@@ -1,0 +1,6 @@
+﻿plate,part,first_components,first_area_mm2,layer_components,touch_below_or_support,disconnected,disconnected_above_0.2mm2,contact_less_than_0.07mm2,support_generated,longest_feature,open_segment_mm,open_wall_mm
+1,T90,1,7308.55,260,260,0,0,0,False,Floating vertical shell,2.69,0.27
+1,T91A,1,1165.44,114,114,0,0,0,False,Sparse infill,7.4,0.0
+1,T91B,1,1165.44,114,114,0,0,0,False,Sparse infill,1.15,0.0
+1,T92,1,1629.17,269,269,0,0,0,False,Bridge,1.88,0.0
+2,S90,1,100.84,130,130,0,0,0,False,Inner wall,0.15,0.15

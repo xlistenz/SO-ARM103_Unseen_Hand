@@ -1,0 +1,85 @@
+﻿name,index,part_g,assigned_extras_g,layer_count,last_z,layer_height,walls,bottom_layers,top_layers,infill,pattern,support,plate_only,brim,brim_setting_mm,seam,segments
+F00 - Table base,6,85.097,5.861,435,87.0,0.2,4,6,6,20%,gyroid,1,0,outer_only,3,aligned,796034
+F01 - Yaw support,6,23.861,3.351,158,31.6,0.2,4,6,6,20%,gyroid,1,0,outer_only,3,aligned,111390
+F02 - XIAO plate,6,9.966,1.645,255,51.0,0.2,4,5,5,20%,gyroid,1,0,outer_only,4.5,aligned,54783
+F03 - Bus cover S,10,3.632,2.092,291,46.6,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,40231
+F04 - Bus cover S,10,1.117,0.139,56,9.0,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,14097
+F05 - Camera cover,10,1.713,0.328,73,11.72,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,13995
+F10 - Turret,6,47.163,1.82,299,59.8,0.2,5,6,6,30%,gyroid,1,0,no_brim,4,aligned,503320
+F11 - Shoulder saddle,4,14.663,0.816,140,28.0,0.2,5,6,6,30%,gyroid,1,0,no_brim,4,aligned,119133
+F13 - Camera cover S,10,1.584,0.436,68,10.92,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,17937
+F20 - Upper arm,4,78.391,10.588,171,34.2,0.2,5,6,6,27%,gyroid,1,0,no_brim,4,aligned,815326
+F22 - Bus cover,10,2.077,0.38,58,9.32,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,17933
+F23 - Bus cover,10,2.41,1.288,99,15.88,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,27894
+F24 - Camera cover,10,2.345,0.61,74,11.88,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,20882
+F25 - Camera cover,10,2.058,0.342,62,9.96,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,20612
+F30 - Forearm,4,62.556,9.791,174,34.8,0.2,5,6,6,27%,gyroid,1,0,no_brim,4,aligned,744084
+F31 - Wrist saddle,4,13.514,0,128,25.6,0.2,5,6,6,30%,gyroid,1,1,no_brim,4,aligned,124816
+F32 - Bus cover,10,2.517,0.39,70,11.24,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,22478
+F33 - Bus cover,10,2.342,0.692,74,11.88,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,28130
+F34 - Camera cover,10,1.86,0.749,91,14.6,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,24232
+F35 - Camera cover,10,1.899,0.3,60,9.64,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,16591
+F40 - Pitch and roll mount,4,33.498,9.706,329,65.8,0.2,5,6,6,30%,gyroid,1,0,outer_only,3.5,aligned,291991
+F41 - Camera cover S,10,1.934,0.805,95,15.24,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,26463
+F42 - Bus cover S,10,2.185,0.636,61,9.8,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,29119
+F43 - Bus cover S,10,2.008,1.323,229,36.68,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,29626
+F50 - Gripper carrier,7,11.936,4.835,180,28.84,0.16,5,6,6,30%,gyroid,1,0,outer_only,4,aligned,181651
+F52 - Camera cover,7,1.72,0.433,70,11.24,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,19926
+F60 - Guide frame,7,29.353,0.759,150,24.04,0.16,4,6,6,24%,gyroid,1,1,outer_only,3,aligned,264667
+F61 - Pinion 18T,8,1.386,0,82,9.92,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,53307
+F62L - Jaw L D6.2,7,13.69,1.078,100,16.04,0.16,6,6,6,30%,gyroid,1,1,no_brim,4,aligned,176605
+F62R - Jaw R D6.2,7,13.69,1.078,100,16.04,0.16,6,6,6,30%,gyroid,1,1,no_brim,4,aligned,176608
+F63L - Rack L,8,1.647,0,36,4.4,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,36289
+F63R - Rack R,8,1.647,0,36,4.4,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,36289
+F64L - Rack pin L,8,0.152,0,34,4.16,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,1517
+F64R - Rack pin R,8,0.152,0,34,4.16,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,1517
+F65L - Thrust pad L,8,0.046,0,13,1.64,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,1393
+F65R - Thrust pad R,8,0.046,0,13,1.64,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,1393
+L00 - Table base,5,85.097,5.885,435,87.0,0.2,4,6,6,20%,gyroid,1,0,outer_only,3,aligned,796021
+L01 - Yaw support,5,23.104,2.943,158,31.6,0.2,4,6,6,20%,gyroid,1,0,outer_only,3,aligned,102737
+L02 - XIAO plate,5,9.965,1.646,255,51.0,0.2,4,5,5,20%,gyroid,1,0,outer_only,4.5,aligned,53238
+L03 - Bus cover S,9,3.632,2.092,291,46.6,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,40231
+L04 - Bus cover S,9,1.117,0.139,56,9.0,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,14097
+L10 - Turret,5,47.164,1.821,299,59.8,0.2,5,6,6,30%,gyroid,1,0,no_brim,4,aligned,503336
+L11 - Shoulder saddle,3,14.084,0.764,140,28.0,0.2,4,5,5,20%,gyroid,1,0,no_brim,4,aligned,108079
+L20 - Upper arm,3,72.927,9.219,174,34.8,0.2,5,5,5,27%,gyroid,1,0,no_brim,4,aligned,794011
+L22 - Bus cover,9,2.077,0.38,58,9.32,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,17933
+L23 - Bus cover,9,2.41,1.288,99,15.88,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,27894
+L30 - Forearm,3,60.09,8.818,174,34.8,0.2,5,5,5,27%,gyroid,1,0,no_brim,4,aligned,714979
+L31 - Wrist saddle,3,13.143,0,128,25.6,0.2,4,5,5,20%,gyroid,1,1,no_brim,4,aligned,119126
+L32 - Bus cover,9,2.517,0.39,70,11.24,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,22478
+L33 - Bus cover,9,2.342,0.692,74,11.88,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,28130
+L40 - Pitch and roll mount,3,31.768,9.144,311,62.2,0.2,4,6,6,20%,gyroid,1,0,outer_only,3.5,aligned,281203
+L42 - Bus cover S,9,2.185,0.636,61,9.8,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,29119
+L43 - Bus cover S,9,1.639,0.447,78,12.52,0.16,3,5,5,20%,gyroid,1,0,outer_only,3,aligned,25952
+L50 - Handle root,3,29.776,0.586,326,65.2,0.2,4,5,5,20%,gyroid,1,0,outer_only,3,aligned,237286
+L51 - Teaching grip,3,35.225,1.628,125,25.0,0.2,5,6,6,20%,gyroid,1,0,no_brim,4,aligned,299364
+L60 - Trigger,3,11.901,1.762,160,32.0,0.2,6,6,6,32%,gyroid,1,0,no_brim,4,aligned,141600
+Q01 - Slide 6.0,1,5.829,0,100,16.04,0.16,5,6,6,30%,gyroid,0,0,no_brim,4,aligned,104316
+Q02 - Slide 6.1,1,5.816,0,100,16.04,0.16,5,6,6,30%,gyroid,0,0,no_brim,4,aligned,106324
+Q03 - Slide 6.2,1,5.79,0,100,16.04,0.16,5,6,6,30%,gyroid,0,0,no_brim,4,aligned,106561
+Q04 - Slide 6.3,1,5.764,0,100,16.04,0.16,5,6,6,30%,gyroid,0,0,no_brim,4,aligned,106789
+Q05 - Shaft clip,1,5.989,0,150,24.04,0.16,5,6,6,30%,gyroid,0,0,no_brim,4,aligned,21747
+Q06 - MF106 trial,1,9.044,0.555,59,9.48,0.16,5,6,6,30%,gyroid,1,1,no_brim,4,aligned,91445
+Q07 - Pilots,1,10.422,0,57,9.16,0.16,5,6,6,30%,gyroid,0,0,no_brim,4,aligned,130939
+Q08 - 18T and horn,2,1.386,0,82,9.92,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,53307
+Q09A - Test rack A,2,0.729,0,36,4.4,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,17032
+Q09B - Test rack B,2,0.729,0,36,4.4,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,17032
+Q10A - Test washer A,2,0.046,0,13,1.64,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,1393
+Q10B - Test washer B,2,0.046,0,13,1.64,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,1393
+Q11A - Test nail A,2,0.152,0,34,4.16,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,1517
+Q11B - Test nail B,2,0.152,0,34,4.16,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,1517
+Q12 - Rail sample,1,5.765,0.526,101,20.2,0.2,5,6,6,30%,gyroid,1,0,outer_only,3,aligned,28591
+Q13 - Cover,1,1.171,0,48,7.72,0.16,3,5,5,20%,gyroid,0,0,no_brim,4,aligned,4674
+Q14 - Bend gauge,1,1.655,0,18,2.92,0.16,3,5,5,20%,gyroid,0,0,no_brim,4,aligned,21930
+Q15 - Jaw socket,1,3.942,0.336,100,16.04,0.16,5,6,6,30%,gyroid,1,1,no_brim,4,aligned,59781
+Q16 - Rack key,2,0.49,0,36,4.4,0.12,4,6,6,100%,zig-zag,0,0,no_brim,4,back,8193
+Q17A - Flat Y 2.4,11,0.868,0,22,4.4,0.2,5,6,6,30%,gyroid,0,0,no_brim,4,aligned,5818
+Q17B - Flat Y 3.2,11,1.099,0,22,4.4,0.2,5,6,6,30%,gyroid,0,0,no_brim,4,aligned,7163
+Q17C - Flat Y 4.0,11,1.395,0,22,4.4,0.2,5,6,6,30%,gyroid,0,0,no_brim,4,aligned,8998
+Q18A - Slope Y 2.4,11,0.887,0.105,55,11.0,0.2,5,6,6,30%,gyroid,1,0,no_brim,4,aligned,9462
+Q18B - Slope Y 3.2,11,1.103,0.115,59,11.8,0.2,5,6,6,30%,gyroid,1,0,no_brim,4,aligned,11986
+Q18C - Slope Y 4.0,11,1.433,0.131,63,12.6,0.2,5,6,6,30%,gyroid,1,0,no_brim,4,aligned,15558
+Q19 - Finger branch 1x,11,4.683,0.282,96,15.4,0.16,6,6,6,30%,gyroid,1,1,no_brim,4,aligned,40321
+Q20 - Upper root 1x,11,5.901,0.467,69,13.8,0.2,5,6,6,27%,gyroid,1,0,no_brim,4,aligned,64218
+Q21 - Forearm fork 1x,11,10.973,1.007,65,13.0,0.2,5,6,6,27%,gyroid,1,0,no_brim,4,aligned,132636

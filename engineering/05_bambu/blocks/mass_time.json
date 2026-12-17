@@ -1,0 +1,156 @@
+{
+  "plates": {
+    "1": {
+      "name": "B1   Light test block",
+      "objects": 1,
+      "plate_g": 49.85826873779297,
+      "net_g": 49.523129854850346,
+      "extra_g": 0,
+      "delta_g": 0.33513888294262273,
+      "time_s": 12913.1025390625,
+      "model_time_s": 12351.607421875,
+      "warnings": "",
+      "notes": [],
+      "extras": {}
+    },
+    "2": {
+      "name": "B2   Heavy test block",
+      "objects": 1,
+      "plate_g": 104.6786880493164,
+      "net_g": 104.34354865707168,
+      "extra_g": 0,
+      "delta_g": 0.3351393922447272,
+      "time_s": 20777.4765625,
+      "model_time_s": 20215.98046875,
+      "warnings": "",
+      "notes": [],
+      "extras": {}
+    }
+  },
+  "parts": {
+    "B1 - Light check block": {
+      "g": 49.52312985485034,
+      "com": [
+        0.0020380807248464943,
+        0.02185627631789913,
+        17.104944936451314
+      ],
+      "inertia": [
+        [
+          24132.18873328722,
+          -2.587851352527867,
+          -0.48052171929620946
+        ],
+        [
+          -2.587851352527899,
+          13236.506477005561,
+          -4.485144518236101
+        ],
+        [
+          -0.4805217192961828,
+          -4.485144518236087,
+          26281.683864828075
+        ]
+      ],
+      "segments": 700949,
+      "layers": 170,
+      "line_height_min": 0.199997,
+      "line_height_max": 0.389872,
+      "max_bed_delta": -0.1,
+      "plate": 1,
+      "identify_id": 101,
+      "source": "B1 - Light check block",
+      "plate_s": 12913.1025390625,
+      "model_share_s": 12351.607421875,
+      "extra_g": 0,
+      "feature_g": {
+        "Inner wall": 9.887657801261454,
+        "Outer wall": 3.161486887714672,
+        "Bottom surface": 0.5316070727755628,
+        "Internal solid infill": 4.712440086204123,
+        "Sparse infill": 29.589971900764652,
+        "Bridge": 0.8541097924163206,
+        "Floating vertical shell": 0.10810709298118029,
+        "Top surface": 0.6764751325508865,
+        "Gap infill": 0.0012740881521139259
+      }
+    },
+    "B2 - Heavy check block": {
+      "g": 104.34354865707168,
+      "com": [
+        -0.0026059127144104307,
+        0.00030754550844191866,
+        16.942255906944517
+      ],
+      "inertia": [
+        [
+          45501.969875174924,
+          0.5948586364091994,
+          0.29775702728252285
+        ],
+        [
+          0.594858636409132,
+          23874.095437813427,
+          0.472837640117817
+        ],
+        [
+          0.29775702728249887,
+          0.47283764011783475,
+          49399.800453102405
+        ]
+      ],
+      "segments": 86812,
+      "layers": 170,
+      "line_height_min": 0.199997,
+      "line_height_max": 0.200001,
+      "max_bed_delta": -0.1,
+      "plate": 2,
+      "identify_id": 102,
+      "source": "B2 - Heavy check block",
+      "plate_s": 20777.4765625,
+      "model_share_s": 20215.98046875,
+      "extra_g": 0,
+      "feature_g": {
+        "Inner wall": 9.955319491416311,
+        "Outer wall": 3.1854186613799285,
+        "Bottom surface": 0.5316070727755628,
+        "Internal solid infill": 5.218197181437194,
+        "Sparse infill": 84.67271808865404,
+        "Floating vertical shell": 0.08154017547546001,
+        "Top surface": 0.6974260305262929,
+        "Gap infill": 0.0013219554261881667
+      }
+    }
+  },
+  "computed_density_g_cm3": 1.27,
+  "diameter_mm": 1.75,
+  "compare": "Line midpoints and distributed segment mass; plate time from Studio, object seconds apportioned by nominal extrusion times.",
+  "totals": {
+    "light": {
+      "objects": 1,
+      "plate_g": 49.85826873779297,
+      "net_g": 49.523129854850346,
+      "extra_g": 0,
+      "delta_g": 0.33513888294262273,
+      "time_s": 12913.1025390625,
+      "time": "3 h 35 m"
+    },
+    "heavy": {
+      "objects": 1,
+      "plate_g": 104.6786880493164,
+      "net_g": 104.34354865707168,
+      "extra_g": 0,
+      "delta_g": 0.3351393922447272,
+      "time_s": 20777.4765625,
+      "time": "5 h 46 m"
+    }
+  },
+  "line_pitch": {
+    "B2 - Heavy check block": {
+      "comparisons": 26449,
+      "median_pitch_mm": 0.40800061274464383,
+      "nominal_pitch_mm": 0.40707963267948966,
+      "fraction_within_10um": 1.0
+    }
+  }
+}

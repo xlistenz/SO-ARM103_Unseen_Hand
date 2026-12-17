@@ -1,0 +1,171 @@
+{
+  "model": "100 g solid box. 100 Hz carried windows. g and inertia multiplied by 1.5. Equal and uniform pressure patches, separate net normal balance, linear torsional shear. Lower bound is for the assumed uniform-normal wrench allocation. Trial field includes the maximum corner. Guide and PETG friction unmeasured. Pinion FEA factors use the 0.27 mm mesh. Central values assume mu_face 0.45 and mu_rail 0.12. At least two faces must maintain contact. Overshoot, creep, moisture, print anisotropy, clearance and servo force control still require tests.",
+  "assumptions": {
+    "SF": 1.5,
+    "efficiency": 0.82
+  },
+  "cases": {
+    "near_160": {
+      "geometric_area_per_face_mm2": 336.08613924208294,
+      "centre_G_yz": [
+        -3.5518031144305465e-14,
+        63.36471603416712
+      ],
+      "polar_radius": 8.026995226759157,
+      "pitch_sensitivity_pct": 0.015480823424796064,
+      "central": {
+        "face_normal_N": 2.06701214134966,
+        "rack_N": 5.126879125764025,
+        "shaft_Nm": 0.08998735638801947,
+        "lug_factor4": 1.4515253110514106,
+        "lug_factor2": 0.7257025161494306,
+        "tooth_factor": 2.0011452947095627,
+        "t": 10.22
+      }
+    },
+    "table_180": {
+      "geometric_area_per_face_mm2": 336.08613924208294,
+      "centre_G_yz": [
+        -3.5518031144305465e-14,
+        63.36471603416712
+      ],
+      "polar_radius": 8.026995226759157,
+      "pitch_sensitivity_pct": 0.015480823424796064,
+      "central": {
+        "face_normal_N": 2.06701214134966,
+        "rack_N": 5.126879125764025,
+        "shaft_Nm": 0.08998735638801947,
+        "lug_factor4": 1.4515253110514106,
+        "lug_factor2": 0.7257025161494306,
+        "tooth_factor": 2.0011452947095627,
+        "t": 10.22
+      }
+    },
+    "table_190": {
+      "geometric_area_per_face_mm2": 336.08613924208294,
+      "centre_G_yz": [
+        -3.5518031144305465e-14,
+        63.36471603416712
+      ],
+      "polar_radius": 8.026995226759157,
+      "pitch_sensitivity_pct": 0.015480823424796064,
+      "central": {
+        "face_normal_N": 2.06701214134966,
+        "rack_N": 5.126879125764025,
+        "shaft_Nm": 0.08998735638801947,
+        "lug_factor4": 1.4515253110514106,
+        "lug_factor2": 0.7257025161494306,
+        "tooth_factor": 2.0011452947095627,
+        "t": 10.22
+      }
+    },
+    "side_300": {
+      "geometric_area_per_face_mm2": 380.2900388237318,
+      "centre_G_yz": [
+        -3.647162109461916e-14,
+        62.10073836441095
+      ],
+      "polar_radius": 8.59337517556841,
+      "pitch_sensitivity_pct": 0.03381433231086639,
+      "central": {
+        "face_normal_N": 2.4683271911310194,
+        "rack_N": 5.99903736505229,
+        "shaft_Nm": 0.10529554142229894,
+        "lug_factor4": 1.2404981607716232,
+        "lug_factor2": 0.620197684254383,
+        "tooth_factor": 1.7102127249340655,
+        "t": 10.34
+      }
+    },
+    "level_300": {
+      "geometric_area_per_face_mm2": 380.2900388237318,
+      "centre_G_yz": [
+        -3.647162109461916e-14,
+        62.10073836441095
+      ],
+      "polar_radius": 8.59337517556841,
+      "pitch_sensitivity_pct": 0.03381433231086639,
+      "central": {
+        "face_normal_N": 2.4705835136905256,
+        "rack_N": 6.0042510814329955,
+        "shaft_Nm": 0.1053870529525199,
+        "lug_factor4": 1.2394209896984398,
+        "lug_factor2": 0.6196591433469797,
+        "tooth_factor": 1.7087276830899543,
+        "t": 10.34
+      }
+    },
+    "edge_314": {
+      "geometric_area_per_face_mm2": 380.2900388237318,
+      "centre_G_yz": [
+        -3.647162109461916e-14,
+        62.10073836441095
+      ],
+      "polar_radius": 8.59337517556841,
+      "pitch_sensitivity_pct": 0.03381433231086639,
+      "central": {
+        "face_normal_N": 2.4705835136905256,
+        "rack_N": 6.0042510814329955,
+        "shaft_Nm": 0.1053870529525199,
+        "lug_factor4": 1.2394209896984398,
+        "lug_factor2": 0.6196591433469797,
+        "tooth_factor": 1.7087276830899543,
+        "t": 10.34
+      }
+    },
+    "cube_232": {
+      "geometric_area_per_face_mm2": 501.7014271221173,
+      "centre_G_yz": [
+        -4.0788464380648265e-14,
+        58.91743487500993
+      ],
+      "polar_radius": 10.008253309239702,
+      "pitch_sensitivity_pct": 0.014624848702715632,
+      "central": {
+        "face_normal_N": 1.6617743026563971,
+        "rack_N": 4.02420050552649,
+        "shaft_Nm": 0.07063306081235042,
+        "lug_factor4": 1.849260445031924,
+        "lug_factor2": 0.9245536042380121,
+        "tooth_factor": 2.5494828165191232,
+        "t": 7.59
+      }
+    },
+    "tilt_285": {
+      "geometric_area_per_face_mm2": 450.33129986370545,
+      "centre_G_yz": [
+        0.2049159407158275,
+        57.878212929015554
+      ],
+      "polar_radius": 9.037008671917505,
+      "pitch_sensitivity_pct": 0.034658973834567064,
+      "central": {
+        "face_normal_N": 1.8406064519106595,
+        "rack_N": 4.384447784063691,
+        "shaft_Nm": 0.07695614732293989,
+        "lug_factor4": 1.6973163290475413,
+        "lug_factor2": 0.8485878415713614,
+        "tooth_factor": 2.3400050689070575,
+        "t": 10.31
+      }
+    },
+    "cube_292": {
+      "geometric_area_per_face_mm2": 501.7014271221173,
+      "centre_G_yz": [
+        -4.0788464380648265e-14,
+        58.91743487500993
+      ],
+      "polar_radius": 10.008253309239702,
+      "pitch_sensitivity_pct": 0.014624848702715632,
+      "central": {
+        "face_normal_N": 2.433462796473713,
+        "rack_N": 5.7549083844802285,
+        "shaft_Nm": 0.10101057174767097,
+        "lug_factor4": 1.2931213358350861,
+        "lug_factor2": 0.6465070915107162,
+        "tooth_factor": 1.7827616625028138,
+        "t": 10.33
+      }
+    }
+  }
+}

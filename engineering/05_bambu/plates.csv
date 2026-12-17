@@ -1,0 +1,12 @@
+﻿index,name,parts,part_g,support_brim_g,residual_g,total_g,studio_time,seconds,warning
+1,"00A Orange - fits, rails, clips",11,61.186,1.417,0.335,62.938,9 h 33 m,34352.05,
+2,00B Orange - motion tests,8,3.728,0,0.335,4.063,1 h 23 m,4958.74,
+3,01 Violet - leader,8,268.915,31.922,0.335,301.172,31 h 21 m,112868.55,
+4,02 Mint - follower,5,202.622,30.902,0.335,233.859,24 h 34 m,88466.44,
+5,03L Violet - leader base,4,165.33,12.295,0.335,177.96,15 h 23 m,55395.61,
+6,03F Mint - follower base,4,166.087,12.677,0.335,179.099,15 h 29 m,55767.13,
+7,04 Orange - parallel gripper,5,70.389,8.182,0.335,78.906,11 h 39 m,41952.5,
+8,"05 Orange - drive, solid",7,5.074,0,0.335,5.409,1 h 26 m,5162.29,
+9,06L Violet - bus lids,8,17.919,6.065,0.335,24.319,4 h 28 m,16095.55,
+10,06F Mint - bus and camera lids,15,31.682,10.513,0.335,42.529,7 h 28 m,26894.66,
+11,00C Mint - branch tests,9,28.342,2.106,0.335,30.783,3 h 58 m,14261.73,

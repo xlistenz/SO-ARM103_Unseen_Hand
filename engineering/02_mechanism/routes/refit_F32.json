@@ -1,0 +1,40 @@
+{
+  "arm": "F",
+  "span": "45a",
+  "cover": "F32",
+  "knot_samples": 335,
+  "decoupled_pitch": false,
+  "input_angle_deg": [
+    -83.0,
+    84.0
+  ],
+  "pitch_deg": null,
+  "old_sha256": "5ccf664bcf492fc8ffb3b88cdb80af0dd376fae4e5c34d203931792b08a1a5d0",
+  "new_sha256": "e1f05a53900eeb819dfec8d99533cfcd5d0a20032d0fcf1757cb9f49da8e2816",
+  "cover_packet_sha256": "819fe6cee25ead2e33a8cb72740b718b99e7d54156c9e4eb45e3ed5d455f3be6",
+  "largest_path_shift_mm": 1.57313090746734,
+  "length_target_mm": 97.2,
+  "largest_length_error_mm": 0.0051325811587474846,
+  "bend_min_knots_mm": 6.779139305946054,
+  "largest_knot_jump_mm": 0.5142604678504499,
+  "bound_target_mm": 0.325,
+  "enclosed_fraction": 1.0,
+  "verified": true,
+  "unresolved": [],
+  "counts": {
+    "capsule_triangle_queries": 202,
+    "nodes": 17,
+    "accepted_intervals": 9,
+    "unresolved": 0
+  },
+  "yaw_chord_error_mm": 0.0,
+  "nearest_probe_only": [
+    0.622128170294945,
+    [
+      70.953125,
+      0.0,
+      24
+    ]
+  ],
+  "note": "Radius 1.6 mm polyline with piecewise linear interpolation at 0.5 deg. Bounds are for this loop against this cover only. Sampled bend radii. No material, force, fit, wear or thermal guarantee."
+}

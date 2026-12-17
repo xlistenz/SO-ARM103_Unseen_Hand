@@ -1,0 +1,239 @@
+{
+  "view": [
+    0.0,
+    -17.0,
+    18.0,
+    30.0,
+    2.789,
+    41.475
+  ],
+  "shape_sha256": "636fc38b038ab89e182c452869bbc93473069d331f7bbd7d48c98be8a370c02e",
+  "gauge": "Projection of assumed plug dimensions, with intentional contact to motor lead stubs. Geometry only. No material or hardware to print.",
+  "cables": {
+    "F_BUS_01": {
+      "length_polyline": 149.98847419015834,
+      "spline": 149.986779859159,
+      "spline_approx_upper_sample": 0.002995494968579584,
+      "radius": 1.6,
+      "solid_mm3": 1206.2646150632318,
+      "circle_radial_deviation_samples": 6.343200703518015e-05,
+      "square_end_deviation_samples": 0.002982203304804332,
+      "entry": [
+        -87.4,
+        14.75,
+        59.25
+      ],
+      "exit": [
+        -13.999999999999996,
+        -4.95,
+        24.0
+      ]
+    },
+    "F_BUS_12": {
+      "length_polyline": 150.0009852372828,
+      "spline": 149.99853233504874,
+      "spline_approx_upper_sample": 0.0026802502635237036,
+      "radius": 1.6,
+      "solid_mm3": 1206.3595988525606,
+      "circle_radial_deviation_samples": 0.0001252620565814766,
+      "square_end_deviation_samples": 0.003297723605952138,
+      "entry": [
+        -13.999999999999996,
+        4.95,
+        24.0
+      ],
+      "exit": [
+        25.449200000000012,
+        22.52220000000002,
+        105.00000000000003
+      ]
+    },
+    "F_BUS_23": {
+      "length_polyline": 149.9757782424396,
+      "spline": 149.97493264176788,
+      "spline_approx_upper_sample": 0.002002095030426749,
+      "radius": 1.6,
+      "solid_mm3": 1206.1698575748835,
+      "circle_radial_deviation_samples": 0.0003146559742897015,
+      "square_end_deviation_samples": 0.006983417609855075,
+      "entry": [
+        35.349199999999996,
+        22.522200000000016,
+        105.0
+      ],
+      "exit": [
+        12.322423721221544,
+        22.52220000000001,
+        226.0107217028603
+      ]
+    },
+    "F_BUS_34": {
+      "length_polyline": 149.98435466383626,
+      "spline": 149.98369207533372,
+      "spline_approx_upper_sample": 0.00175234314314632,
+      "radius": 1.6,
+      "solid_mm3": 1206.2412534562488,
+      "circle_radial_deviation_samples": 5.266655710145507e-05,
+      "square_end_deviation_samples": 0.0034108777337255435,
+      "entry": [
+        9.427943844466462,
+        22.52220000000001,
+        235.4781387868943
+      ],
+      "exit": [
+        145.1493998123437,
+        22.522200000000037,
+        232.97760009651714
+      ]
+    },
+    "F_BUS_45": {
+      "length_polyline": 149.95917593455022,
+      "spline": 149.95352544937126,
+      "spline_approx_upper_sample": 0.004736239953376931,
+      "radius": 1.6,
+      "solid_mm3": 1205.989937468576,
+      "circle_radial_deviation_samples": 0.00033797852810324436,
+      "square_end_deviation_samples": 0.005830900517129534,
+      "entry": [
+        145.32217863607275,
+        22.52220000000003,
+        242.87609227856538
+      ],
+      "exit": [
+        174.08471468984578,
+        13.822200000000034,
+        222.9842614382697
+      ]
+    },
+    "F_BUS_56": {
+      "length_polyline": 149.99956094046885,
+      "spline": 149.9933740938109,
+      "spline_approx_upper_sample": 0.003666562562832439,
+      "radius": 1.6,
+      "solid_mm3": 1206.3177461514772,
+      "circle_radial_deviation_samples": 0.00016610278351025798,
+      "square_end_deviation_samples": 0.004674452913935256,
+      "entry": [
+        179.18359163145533,
+        13.822200000000034,
+        231.47021771522063
+      ],
+      "exit": [
+        233.21752850980423,
+        4.772168259721019,
+        209.56139829124305
+      ]
+    },
+    "CAM_reserve_D4": {
+      "length_polyline": 684.1513840548455,
+      "spline": 684.144323062554,
+      "spline_approx_upper_sample": 0.0037826007009986403,
+      "radius": 2.0,
+      "solid_mm3": 8597.288223301579,
+      "circle_radial_deviation_samples": 0.0002511168099581518,
+      "square_end_deviation_samples": 0.0080873181788773,
+      "entry": [
+        -96.62000000000003,
+        -28.235000000000014,
+        59.50000000000003
+      ],
+      "exit": [
+        258.14715980958294,
+        -19.89291544383216,
+        237.65420438379655
+      ]
+    }
+  },
+  "step_read": {
+    "F_BUS_01": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1206.2646150629735
+    },
+    "F_BUS_12": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1206.3595988526001
+    },
+    "F_BUS_23": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1206.1698575749456
+    },
+    "F_BUS_34": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1206.2412534564328
+    },
+    "F_BUS_45": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1205.9899374685074
+    },
+    "F_BUS_56": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1206.3177461510788
+    },
+    "CAM_reserve_D4": {
+      "valid": true,
+      "solids": 1,
+      "volume": 8597.288223302623
+    },
+    "F_J1_5264_ref_N": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "F_J1_5264_ref_P": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "F_J2_5264_ref_N": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "F_J2_5264_ref_P": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "F_J3_5264_ref_N": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "F_J3_5264_ref_P": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "F_J4_5264_ref_N": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "F_J4_5264_ref_P": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "F_J5_5264_ref_N": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "F_J5_5264_ref_P": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "F_J6_5264_ref_P": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    }
+  }
+}

@@ -1,0 +1,443 @@
+{
+  "F11/F10": {
+    "max_sampled_mm3": 0,
+    "max_minor_extent_mm": 0.0,
+    "samples": [
+      {
+        "offset": 0.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 0.08,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 0.24,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 0.48,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 1.2,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 1.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 3.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 4.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 6.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 7.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 9.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 10.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 12.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 13.3291,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 13.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 15.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 16.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 18.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 19.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 21.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 22.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 24.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 25.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 26.57819,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 26.65819,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      }
+    ],
+    "classification": "no common solid in CAD samples"
+  },
+  "FM3/F20": {
+    "max_sampled_mm3": 0.0019856007752020437,
+    "max_minor_extent_mm": 1.0000000003174137e-05,
+    "samples": [
+      {
+        "offset": 0.0,
+        "common_mm3": 0.0019856007752020437,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 0.08,
+        "common_mm3": 0.0019760601047911952,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 0.24,
+        "common_mm3": 0.0019569787640731718,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 0.48,
+        "common_mm3": 0.0019283567529411317,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 1.2,
+        "common_mm3": 0.001842490719524855,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 1.5,
+        "common_mm3": 0.0018067132056265969,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 3.0,
+        "common_mm3": 0.0016278256361215398,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 4.5,
+        "common_mm3": 0.001448938066590474,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 6.0,
+        "common_mm3": 0.0012700504970507337,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 7.5,
+        "common_mm3": 0.0010911629275631184,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 9.0,
+        "common_mm3": 0.0009122753579832335,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 9.04904,
+        "common_mm3": 0.0009064269270645014,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 10.5,
+        "common_mm3": 0.0007333877884618603,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 12.0,
+        "common_mm3": 0.0005545002189442191,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 13.5,
+        "common_mm3": 0.00037561264940138216,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 15.0,
+        "common_mm3": 0.00019672519036334756,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 16.5,
+        "common_mm3": 1.7837952288289686e-05,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 5
+      },
+      {
+        "offset": 18.0,
+        "common_mm3": 1.953469191015795e-07,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 1
+      },
+      {
+        "offset": 18.01808,
+        "common_mm3": 1.2996575466685114e-07,
+        "thin_extent_mm": 1.0000000003174137e-05,
+        "pieces": 1
+      },
+      {
+        "offset": 18.09808,
+        "common_mm3": 8.462521755297203e-17,
+        "thin_extent_mm": 0.0,
+        "pieces": 1
+      }
+    ],
+    "classification": "nominal mating contact, retain for physical fit test"
+  },
+  "F31/F30": {
+    "max_sampled_mm3": 0,
+    "max_minor_extent_mm": 0.0,
+    "samples": [
+      {
+        "offset": 0.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 0.08,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 0.24,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 0.48,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 1.2,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 1.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 3.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 4.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 6.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 7.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 9.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 10.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 12.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 12.83995,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 13.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 15.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 16.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 18.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 19.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 21.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 22.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 24.0,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 25.5,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 25.59991,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      },
+      {
+        "offset": 25.67991,
+        "common_mm3": 0,
+        "thin_extent_mm": 0.0,
+        "pieces": 0
+      }
+    ],
+    "classification": "no common solid in CAD samples"
+  }
+}

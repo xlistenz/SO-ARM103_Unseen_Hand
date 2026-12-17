@@ -1,0 +1,25 @@
+﻿plate,part,height,walls,base,top,infill,pattern,enable_support,seam,slot,filament_colour,outer_wall_speed,inner_wall_speed,top_surface_speed,outer_wall_acceleration,small_perimeter_speed,initial_layer_speed,initial_layer_line_width,wall_generator,brim_type,brim_width,brim_object_gap,support_top_z_distance,support_bottom_z_distance,support_object_xy_distance,support_on_build_plate_only,elefant_foot_compensation,xy_hole_compensation,xy_contour_compensation
+1,JL03 - Bus cover S 0.16,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,JL04 - Bus cover S 0.16,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,JL22 - Bus cover 0.16,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,JL23 - Bus cover 0.16,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,JL32 - Bus cover 0.16,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,JL33 - Bus cover 0.16,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,JL42 - Bus cover S 0.16,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+1,JL43 - Bus cover S 0.16,0.16,3,5,5,20%,gyroid,1,aligned,1,#9274CD,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,JF03 - Bus cover S 0.16,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,JF04 - Bus cover S 0.16,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,JF05 - Camera cover 0.16,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,JF13 - Camera cover S 0.16,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,JF22 - Bus cover 0.16,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,JF23 - Bus cover 0.16,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,JF24 - Camera cover 0.16,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,JF25 - Camera cover 0.16,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,JF32 - Bus cover 0.16,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,JF33 - Bus cover 0.16,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,JF34 - Camera cover 0.16,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,JF35 - Camera cover 0.16,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,JF41 - Camera cover S 0.16,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,JF42 - Bus cover S 0.16,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+2,JF43 - Bus cover S 0.16,0.16,3,5,5,20%,gyroid,1,aligned,2,#51C7A6,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0
+3,JF52 - Camera cover 0.16,0.16,3,5,5,20%,gyroid,1,aligned,3,#FA974F,29,44,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,0,0.14,0,0

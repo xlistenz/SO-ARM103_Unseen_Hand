@@ -1,0 +1,218 @@
+[
+  {
+    "key": "F04_released",
+    "nodes": 6896,
+    "tetrahedra": 23492,
+    "h_mm": 0.64,
+    "short": true,
+    "width": 14.7,
+    "deflection": 0.21,
+    "force_per_side_N": 4.938561715849573,
+    "average_per_tab_N": 4.938561715849573,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 11.43359535590005,
+    "peak_build_strain": 0.011542409338430645,
+    "root_patch_utilization": 0.701084992072099,
+    "root_patch_capacity": 1.426360585817762,
+    "root_patch_xyz": [
+      -3.1952875215493366,
+      -6.343065818875566,
+      5.850478326573921
+    ],
+    "root_patch_build_strain": 0.004817384786891994,
+    "peak_normal_strain_patch": 0.004819602620575793,
+    "top_percentile": [
+      0.0015260579802156252,
+      0.0037727768608032115,
+      0.006070722954013807,
+      0.007494180083402121
+    ],
+    "peak_build_xyz": [
+      -3.1952875215493366,
+      -6.343065818875566,
+      5.850478326573921
+    ],
+    "energy_Nmm": 1.0370979603285873,
+    "overlap_at_patch_unity_mm": 0.29953572302173
+  },
+  {
+    "key": "F22_released",
+    "nodes": 12216,
+    "tetrahedra": 42474,
+    "h_mm": 0.64,
+    "short": false,
+    "width": 32.54,
+    "deflection": 0.21,
+    "force_per_side_N": 9.48411896828311,
+    "average_per_tab_N": 4.742059484141555,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 11.533099532737028,
+    "peak_build_strain": 0.011623760208145732,
+    "root_patch_utilization": 0.729182063074403,
+    "root_patch_capacity": 1.3713996142249645,
+    "root_patch_xyz": [
+      -12.69449805995498,
+      -6.343065818875567,
+      5.853102925531067
+    ],
+    "root_patch_build_strain": 0.0051525771346064885,
+    "peak_normal_strain_patch": 0.005153714834150769,
+    "top_percentile": [
+      0.0015729950189665505,
+      0.0038621790451463713,
+      0.005909903695807533,
+      0.0070224659783646145
+    ],
+    "peak_build_xyz": [
+      -12.69449805995498,
+      -6.343065818875567,
+      5.853102925531067
+    ],
+    "energy_Nmm": 1.9916649833395477,
+    "overlap_at_patch_unity_mm": 0.2879939189872425
+  },
+  {
+    "key": "F04_released",
+    "nodes": 13971,
+    "tetrahedra": 53137,
+    "h_mm": 0.46,
+    "short": true,
+    "width": 14.7,
+    "deflection": 0.21,
+    "force_per_side_N": 4.283750275709268,
+    "average_per_tab_N": 4.283750275709268,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 10.97083431786477,
+    "peak_build_strain": 0.011145167365153526,
+    "root_patch_utilization": 0.6841149272079695,
+    "root_patch_capacity": 1.461742698819963,
+    "root_patch_xyz": [
+      -3.2127801764071755,
+      -6.343031532825868,
+      5.85402779770691
+    ],
+    "root_patch_build_strain": 0.00464038296762948,
+    "peak_normal_strain_patch": 0.004691125800749118,
+    "top_percentile": [
+      0.0013716343402913932,
+      0.0035861152934647668,
+      0.005851225583963414,
+      0.007525734798939487
+    ],
+    "peak_build_xyz": [
+      3.214565890162385,
+      6.34303153282568,
+      5.842058089873631
+    ],
+    "energy_Nmm": 0.8995875578990215,
+    "overlap_at_patch_unity_mm": 0.30696596675219223
+  },
+  {
+    "key": "F22_released",
+    "nodes": 25379,
+    "tetrahedra": 99056,
+    "h_mm": 0.46,
+    "short": false,
+    "width": 32.54,
+    "deflection": 0.21,
+    "force_per_side_N": 8.428854347154978,
+    "average_per_tab_N": 4.214427173577489,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 10.764868413834309,
+    "peak_build_strain": 0.011026235826656624,
+    "root_patch_utilization": 0.6755538387633455,
+    "root_patch_capacity": 1.4802669197033633,
+    "root_patch_xyz": [
+      -12.713054672636208,
+      -6.343031532825869,
+      5.85497554867994
+    ],
+    "root_patch_build_strain": 0.004731592697714922,
+    "peak_normal_strain_patch": 0.004731592697714922,
+    "top_percentile": [
+      0.001441017904467842,
+      0.0035382311572676956,
+      0.005522416834112914,
+      0.007151480464033186
+    ],
+    "peak_build_xyz": [
+      -12.713054672636208,
+      -6.343031532825869,
+      5.85497554867994
+    ],
+    "energy_Nmm": 1.7700594129025384,
+    "overlap_at_patch_unity_mm": 0.31085605313770626
+  },
+  {
+    "key": "F04_released",
+    "nodes": 30787,
+    "tetrahedra": 130347,
+    "h_mm": 0.33,
+    "short": true,
+    "width": 14.7,
+    "deflection": 0.21,
+    "force_per_side_N": 3.7891454790004433,
+    "average_per_tab_N": 3.7891454790004433,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 11.07164528687056,
+    "peak_build_strain": 0.011215986284401678,
+    "root_patch_utilization": 0.6558361650042303,
+    "root_patch_capacity": 1.5247710531387817,
+    "root_patch_xyz": [
+      3.214439590376322,
+      -6.342430194114935,
+      5.825775028541823
+    ],
+    "root_patch_build_strain": 0.004589696686533254,
+    "peak_normal_strain_patch": 0.004589696686533254,
+    "top_percentile": [
+      0.001367458469940553,
+      0.0034468419776518483,
+      0.005825319762335386,
+      0.007123185645297355
+    ],
+    "peak_build_xyz": [
+      3.214439590376322,
+      -6.342430194114935,
+      5.825775028541823
+    ],
+    "energy_Nmm": 0.7957205505901581,
+    "overlap_at_patch_unity_mm": 0.32020192115914414
+  },
+  {
+    "key": "F22_released",
+    "nodes": 55699,
+    "tetrahedra": 238818,
+    "h_mm": 0.33,
+    "short": false,
+    "width": 32.54,
+    "deflection": 0.21,
+    "force_per_side_N": 7.349801322029556,
+    "average_per_tab_N": 3.674900661014778,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 10.756242632536116,
+    "peak_build_strain": 0.011156590550220278,
+    "root_patch_utilization": 0.6300394922832648,
+    "root_patch_capacity": 1.5872020916911054,
+    "root_patch_xyz": [
+      -12.715053035926111,
+      -6.343031532825868,
+      5.823094635230216
+    ],
+    "root_patch_build_strain": 0.004598546439340276,
+    "peak_normal_strain_patch": 0.004598546439340276,
+    "top_percentile": [
+      0.0013825538148982863,
+      0.0033717146416062187,
+      0.00554821829490933,
+      0.007069739795673989
+    ],
+    "peak_build_xyz": [
+      -12.715053035926111,
+      -6.343031532825868,
+      5.823094635230216
+    ],
+    "energy_Nmm": 1.543458277626809,
+    "overlap_at_patch_unity_mm": 0.3333124392551321
+  }
+]

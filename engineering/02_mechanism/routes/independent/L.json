@@ -1,0 +1,117 @@
+{
+  "arm": "L",
+  "poses": 5741,
+  "triangles_per_group": [
+    375404,
+    386826,
+    393456,
+    646986,
+    200926,
+    201118,
+    91576,
+    760
+  ],
+  "FCL_count": 251,
+  "worst_FCL_delta_mm": 1.5450100515068677e-05,
+  "cap_mm": 0.75,
+  "pair_cap_mm": 3.0,
+  "max_polyline_chord_error_mm": 0.003,
+  "segment_count": 7323134,
+  "minimum_by_span": {
+    "01a": [
+      0.75,
+      0
+    ],
+    "01b": [
+      0.75,
+      0
+    ],
+    "12a": [
+      0.75,
+      0
+    ],
+    "12b": [
+      0.75,
+      0
+    ],
+    "23a": [
+      0.75,
+      0
+    ],
+    "23b": [
+      0.75,
+      0
+    ],
+    "34a": [
+      0.75,
+      0
+    ],
+    "34b": [
+      0.75,
+      0
+    ],
+    "45a": [
+      0.6220552713126519,
+      5657
+    ],
+    "45b": [
+      0.4462383960631253,
+      8235
+    ],
+    "56a": [
+      0.5567183244027449,
+      8247
+    ],
+    "56b": [
+      0.5685921551717597,
+      2583
+    ],
+    "01g": [
+      0.75,
+      0
+    ],
+    "12g": [
+      0.75,
+      0
+    ],
+    "23g": [
+      0.75,
+      0
+    ],
+    "34g": [
+      0.75,
+      0
+    ],
+    "45g": [
+      0.75,
+      0
+    ],
+    "56g": [
+      0.75,
+      0
+    ]
+  },
+  "closest": [
+    8235,
+    0.4462383960631253,
+    "45b",
+    "LM4",
+    3.0,
+    "cap",
+    1338
+  ],
+  "closest_pair": [
+    0,
+    0.6589550989178563,
+    "45b",
+    "LM4",
+    3.0,
+    "cap",
+    1260
+  ],
+  "source_csv": "8311bf2dcfb2478ff93986d8f4d29e6341937b6f6f4ad0badc08717c7050fe7d",
+  "result_csv": "23af84378a91ba7e5abeb593c16e534b53a4716ed50470656a1f0a3b4c4728eb",
+  "reference": "ad64fc7e8e74995c15af3d47b5f60abe1fb0de302a30ed25087c5e812de44476",
+  "chords": "Distance from each reduced line segment to the closest triangle on each posed collision mesh, less the cable radius and the maximum excess at all original polyline vertices. Rigid link poses use six-decimal angles from the accepted CSV rows. Segment to segment checks exclude immediately adjoining wire spans. Shared connector socket PCB_socket3 omitted for lead egress. Real slack, wire radius and deformation unmeasured.",
+  "clear": true
+}

@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>不可視之手 · 代表件評圖</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f3ef;color:#152e35;font:16px/1.65 "Segoe UI","Microsoft JhengHei",sans-serif}
+main{max-width:1420px;padding:32px 4.2% 40px;margin:auto}header{padding-bottom:18px;border-bottom:2px solid #16373d}
+nav,.title,.th{display:flex;align-items:center;gap:10px;flex-wrap:wrap}nav{margin-top:17px}.title{justify-content:space-between}small,aside{color:#45565c;font-size:14px;letter-spacing:.03em}h1{font-size:clamp(26px,3vw,42px);letter-spacing:.035em;font-weight:700;margin:8px 0}p{margin:5px 0;color:#45565c}
+mark,.id{font-family:Consolas,monospace;font-weight:bold;letter-spacing:.09em;color:#176455;background:none}
+button{border:1px solid #bcc9c3;padding:9px 18px;background:none;border-radius:25px;color:inherit;cursor:pointer;font:inherit;font-size:15px}button:hover{background:#e0e6e1}button.on{background:#183d41;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.heads{position:sticky;top:0;background:#f2f3ef;z-index:1;border-bottom:1px solid #b2c0bb}
+.th{padding:12px 8px;font-size:17px;font-weight:700}.th i{width:10px;height:10px;border-radius:50%;background:#70858b}.th:nth-child(2) i{background:#9274cd}.th:nth-child(3) i{background:#279877}
+section{padding:16px 0;border-bottom:1px solid #b2c0bb}section h2{margin:0 0 10px;font-size:18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}section small{font-weight:400}
+a{display:block;background:#fdfefb;border-radius:7px;overflow:hidden;min-width:0}img{width:100%;display:block;height:auto;aspect-ratio:1.31;object-fit:contain}a:hover{outline:2px solid #89a79c}aside{margin-top:22px}
+@media(max-width:650px){.grid{gap:4px}.th{padding:9px 0;gap:3px;font-size:12px}.th i{display:none}section h2{font-size:16px;gap:5px 10px}small,p,aside{font-size:13px}main{padding:14px}.title small{display:none}button{padding:7px 10px}}
+body.board main{max-width:1200px;padding:22px 36px}body.board nav,body.board aside{display:none}body.board section{padding:9px 0}body.board .th{padding:7px 8px}body.board img{height:227px;object-fit:contain}
+body.board .heads{position:static}body.board section h2{margin-bottom:5px;font-size:17px}body.board h1{font-size:33px}body.board p{font-size:15px}
+</style></head><body><main>
+<header><div class="title"><mark>UH01 &nbsp; / &nbsp; V02 &nbsp; · &nbsp; DESIGN REVIEW &nbsp; 01</mark><small>SO-101 × SO-102　 /　PETG</small></div>
+<h1>不可視之手　<span style="font-weight:400">分枝結構比選</span></h1>
+<p>每一列採用相同姿勢、比例與照明。深色為舵機、螺絲與伺服線，藍線為腕部相機的預留路徑。</p>
+<nav><button data-mode="angle" class="on">斜視 · 裝蓋</button><button data-mode="angle_open">斜視 · 拆蓋</button><button data-mode="front">正視 · 裝蓋</button><small>點選任一影像查看大圖</small></nav></header>
+<div class="heads grid"><div class="th"><i></i>v01　前版</div><div class="th"><i></i>A　低拱分枝</div><div class="th"><i></i>B　高拱交錯</div></div>
+<article></article>
+<aside>首輪可製造候選的裝配渲染，圖中省略相鄰臂節與部分線路。藍線只作空間檢查，相機與線材不計入套件。各圖可用於外觀比較，尺寸以正式 CAD 為準。A 與 B 分別搭配第一、第二款握把、扳機及夾指。</aside>
+</main><script>
+const entries=[['L20','主臂上臂','從肩軸座向肘部展開，底側為可拆的伺服線蓋。'],['F30','從臂前臂','兩側分開收納伺服線和相機線，關節保留活動彎。'],['L51','主臂握把','沿手掌和手指保留連續接觸帶，分枝退入中央。'],['L60','主臂扳機','保留指環和四個鎖點，在軸座與指環之間新增三個透孔。'],['F62R','平行夾指','由兩個滑孔座向指腹分岔，左右夾面保持完整。']]
+function draw(mode='angle'){
+document.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.mode===mode))
+document.querySelector('article').innerHTML=entries.map(([key,label,detail],i)=>{
+const name=i>=2&&mode==='angle_open'?'angle':mode
+return '<section><h2><span class="id">'+key+'</span>'+label+'<small>'+detail+'</small></h2><div class="grid">'+['01','A','B'].map(code=>{
+ const src=key+'_'+code+'_'+name+'.png'
+ return '<a href="'+src+'" target="_blank" rel="noopener"><img alt="'+label+' '+code+'" src="'+src+'"></a>'
+}).join('')+'</div></section>'
+}).join('')}
+document.querySelectorAll('button').forEach(b=>b.onclick=()=>draw(b.dataset.mode))
+if(location.hash==='#board')document.body.classList.add('board')
+draw()
+</script></body></html>

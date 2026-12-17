@@ -1,0 +1,22 @@
+{
+  "grid": 5,
+  "pitch_deg": [
+    -100,
+    120,
+    2
+  ],
+  "roll": 2.789,
+  "yaw": 0.0,
+  "origin": "J1 centre on table",
+  "step_1_z": 5,
+  "both_elbows": true,
+  "selection": "best peak gravity torque among body-clear poses; angles counts IK solutions, geom_verified counts tested until minimum certified",
+  "payload_nominal": 100,
+  "drag_Nm": 0.04,
+  "multiplier": 1.1,
+  "ECC_mm": 15.0,
+  "threshold": 0.8417772954545453,
+  "cells": 6934,
+  "checks": 10207,
+  "failed": 1355
+}

@@ -1,0 +1,3 @@
+﻿name,index,part_g,assigned_extras_g,layer_count,last_z,layer_height,walls,bottom_layers,top_layers,infill,pattern,support,plate_only,brim,brim_setting_mm,seam,segments
+B1 - Light check block,1,49.523,0,170,34.0,0.2,4,6,6,36.5%,gyroid,0,0,no_brim,4,back,700949
+B2 - Heavy check block,2,104.344,0,170,34.0,0.2,4,6,6,100%,zig-zag,0,0,no_brim,4,back,86812

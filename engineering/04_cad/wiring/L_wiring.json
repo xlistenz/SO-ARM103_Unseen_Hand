@@ -1,0 +1,215 @@
+{
+  "view": [
+    0.0,
+    -17.0,
+    18.0,
+    30.0,
+    2.789,
+    41.475
+  ],
+  "shape_sha256": "7e81d88454b0d420677d54ea1076e019cbe2d556e2a6ad81ddda7a98d3cdc763",
+  "gauge": "Projection of assumed plug dimensions, with intentional contact to motor lead stubs. Geometry only. No material or hardware to print.",
+  "cables": {
+    "L_BUS_01": {
+      "length_polyline": 149.98847419015834,
+      "spline": 149.986779859159,
+      "spline_approx_upper_sample": 0.002995494968579584,
+      "radius": 1.6,
+      "solid_mm3": 1206.2646150632318,
+      "circle_radial_deviation_samples": 6.343200703518015e-05,
+      "square_end_deviation_samples": 0.002982203304804332,
+      "entry": [
+        -87.4,
+        14.75,
+        59.25
+      ],
+      "exit": [
+        -13.999999999999996,
+        -4.95,
+        24.0
+      ]
+    },
+    "L_BUS_12": {
+      "length_polyline": 150.00098523717145,
+      "spline": 149.99853233493786,
+      "spline_approx_upper_sample": 0.0026802502712214905,
+      "radius": 1.6,
+      "solid_mm3": 1206.3595988516759,
+      "circle_radial_deviation_samples": 0.0001252620565710405,
+      "square_end_deviation_samples": 0.0032977236027389167,
+      "entry": [
+        -13.999999999999996,
+        4.95,
+        24.0
+      ],
+      "exit": [
+        25.449200000000012,
+        22.52220000000002,
+        105.00000000000003
+      ]
+    },
+    "L_BUS_23": {
+      "length_polyline": 149.9757782424396,
+      "spline": 149.97493264176788,
+      "spline_approx_upper_sample": 0.002002095030426749,
+      "radius": 1.6,
+      "solid_mm3": 1206.1698575748835,
+      "circle_radial_deviation_samples": 0.0003146559742897015,
+      "square_end_deviation_samples": 0.006983417609855075,
+      "entry": [
+        35.349199999999996,
+        22.522200000000016,
+        105.0
+      ],
+      "exit": [
+        12.322423721221544,
+        22.52220000000001,
+        226.0107217028603
+      ]
+    },
+    "L_BUS_34": {
+      "length_polyline": 149.98435466383629,
+      "spline": 149.9836920753336,
+      "spline_approx_upper_sample": 0.0017523431431747385,
+      "radius": 1.6,
+      "solid_mm3": 1206.2412534562493,
+      "circle_radial_deviation_samples": 5.2666557097902356e-05,
+      "square_end_deviation_samples": 0.0034108777337415017,
+      "entry": [
+        9.427943844466462,
+        22.52220000000001,
+        235.4781387868943
+      ],
+      "exit": [
+        145.1493998123437,
+        22.522200000000037,
+        232.97760009651714
+      ]
+    },
+    "L_BUS_45": {
+      "length_polyline": 149.95917854035878,
+      "spline": 149.95352771529696,
+      "spline_approx_upper_sample": 0.004737832052374604,
+      "radius": 1.6,
+      "solid_mm3": 1205.9899627218963,
+      "circle_radial_deviation_samples": 0.0003379746987337562,
+      "square_end_deviation_samples": 0.00583039045256073,
+      "entry": [
+        145.32217863607275,
+        22.52220000000003,
+        242.87609227856538
+      ],
+      "exit": [
+        174.08471468984578,
+        13.822200000000034,
+        222.9842614382697
+      ]
+    },
+    "L_BUS_56": {
+      "length_polyline": 150.00199368694507,
+      "spline": 150.000528147754,
+      "spline_approx_upper_sample": 0.002916456260035784,
+      "radius": 1.6,
+      "solid_mm3": 1206.375022153332,
+      "circle_radial_deviation_samples": 0.00010650324849192927,
+      "square_end_deviation_samples": 0.002915581135414902,
+      "entry": [
+        179.18359163145533,
+        13.822200000000034,
+        231.47021771522063
+      ],
+      "exit": [
+        230.61452610284175,
+        -22.1778140563471,
+        202.02562814924923
+      ]
+    }
+  },
+  "step_read": {
+    "L_BUS_01": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1206.2646150629735
+    },
+    "L_BUS_12": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1206.3595988516379
+    },
+    "L_BUS_23": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1206.1698575749456
+    },
+    "L_BUS_34": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1206.2412534564112
+    },
+    "L_BUS_45": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1205.989962721992
+    },
+    "L_BUS_56": {
+      "valid": true,
+      "solids": 1,
+      "volume": 1206.3750221534385
+    },
+    "L_J1_5264_ref_N": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "L_J1_5264_ref_P": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "L_J2_5264_ref_N": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "L_J2_5264_ref_P": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "L_J3_5264_ref_N": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "L_J3_5264_ref_P": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "L_J4_5264_ref_N": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "L_J4_5264_ref_P": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "L_J5_5264_ref_N": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "L_J5_5264_ref_P": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    },
+    "L_J6_5264_ref_N": {
+      "valid": true,
+      "solids": 1,
+      "volume": 173.17795000000007
+    }
+  }
+}

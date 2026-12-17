@@ -1,0 +1,12 @@
+{
+  "save": 0,
+  "reopen_and_slice": 0,
+  "message": "Success.",
+  "process": "Bambu Studio CLI. Load authoring model > export editable 3MF > close > load 3MF > slice all plates > check saved objects, settings, transforms and deposited layers. No printer I/O.",
+  "project_sha256": "0aaaa63c51cfe8047490d4c1a2c8cd0d4db0fd880dde6b8aef000764b8c48068",
+  "validation_cache_sha256": "6fba9f6271ecf7a3ee869c7fcee16045ac4739557f9d8504a48285ecf28d6b21",
+  "warning_count": 0,
+  "all_layers_checked": true,
+  "times_estimated": true,
+  "physical_print": false
+}

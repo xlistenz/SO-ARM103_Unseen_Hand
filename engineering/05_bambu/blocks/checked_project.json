@@ -1,0 +1,82 @@
+{
+  "summary": {
+    "file": "UnseenHand_Test_Blocks_X1C_PETG_v02.3mf",
+    "sha256": "34f21748e2cf4ad4f13de7fc8f56043385d6e5de23b7c645220dcaa84d3fbd34",
+    "application": "BambuStudio-02.08.02.61",
+    "project_settings_checked": 580,
+    "process_overrides_checked": 28,
+    "objects": 2,
+    "parts": 2,
+    "coupons": 0,
+    "plates": 2,
+    "max_assembly_vertex_deviation_mm": 9.000000318337698e-07,
+    "max_bed_vertex_deviation_mm": 9.000000318337698e-07,
+    "all_watertight": true,
+    "no_print_jobs": true,
+    "modifier_volumes": 0,
+    "colors": [
+      "#278D85"
+    ]
+  },
+  "objects": [
+    {
+      "part": "B1 - Light check block",
+      "plate": 1,
+      "triangles": 2140,
+      "vertices": 1072,
+      "volume_mm3": 86570.7546346534,
+      "watertight": true,
+      "bed_vertex_deviation_mm": 9.000000034120603e-07,
+      "assembly_vertex_deviation_mm": 9.000000034120603e-07,
+      "settings": {
+        "name": "B1 - Light check block",
+        "bottom_shell_layers": "6",
+        "bottom_shell_thickness": "1.2",
+        "brim_type": "no_brim",
+        "brim_width": "4",
+        "enable_support": "0",
+        "extruder": "1",
+        "internal_solid_infill_speed": "50,50",
+        "layer_height": "0.2",
+        "seam_position": "back",
+        "sparse_infill_density": "36.5%",
+        "sparse_infill_pattern": "gyroid",
+        "sparse_infill_speed": "55,55",
+        "top_shell_layers": "6",
+        "top_shell_thickness": "1.2",
+        "wall_loops": "4"
+      },
+      "min_z_mm": 0.0
+    },
+    {
+      "part": "B2 - Heavy check block",
+      "plate": 2,
+      "triangles": 2492,
+      "vertices": 1248,
+      "volume_mm3": 86438.50124478339,
+      "watertight": true,
+      "bed_vertex_deviation_mm": 9.000000318337698e-07,
+      "assembly_vertex_deviation_mm": 9.000000318337698e-07,
+      "settings": {
+        "name": "B2 - Heavy check block",
+        "bottom_shell_layers": "6",
+        "bottom_shell_thickness": "1.2",
+        "brim_type": "no_brim",
+        "brim_width": "4",
+        "enable_support": "0",
+        "extruder": "1",
+        "internal_solid_infill_speed": "50,50",
+        "layer_height": "0.2",
+        "seam_position": "back",
+        "sparse_infill_density": "100%",
+        "sparse_infill_pattern": "zig-zag",
+        "sparse_infill_speed": "55,55",
+        "top_shell_layers": "6",
+        "top_shell_thickness": "1.2",
+        "wall_loops": "4"
+      },
+      "min_z_mm": 0.0
+    }
+  ],
+  "modifiers": []
+}

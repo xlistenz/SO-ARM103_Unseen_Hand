@@ -1,0 +1,115 @@
+{
+  "x_axis": "closing",
+  "inner_planar_patch_yz_bounds": [
+    -12.919827354428705,
+    46.49999999999997,
+    12.919827354428595,
+    77.49999999999997
+  ],
+  "patch_mm2": 501.70142712211737,
+  "samples": [
+    {
+      "gauge": "straight",
+      "box_in_G_mm": [
+        40,
+        30,
+        34
+      ],
+      "center_Z": 70.5,
+      "min_to_non_jaw": 39.51251044026696,
+      "nearest": "rail2",
+      "min_gap_at_size": 0.0,
+      "clear_each_at_82": 21.0,
+      "ideal_support": "area",
+      "ideal_face_overlap_mm2": 336.08613924208294,
+      "ideal_line_mm": 0.0,
+      "positions": 45
+    },
+    {
+      "gauge": "side",
+      "box_in_G_mm": [
+        40,
+        44,
+        26
+      ],
+      "center_Z": 64.5,
+      "min_to_non_jaw": 37.50000603142617,
+      "nearest": "rail1",
+      "min_gap_at_size": 0.0,
+      "clear_each_at_82": 21.0,
+      "ideal_support": "area",
+      "ideal_face_overlap_mm2": 380.2900388237318,
+      "ideal_line_mm": 0.0,
+      "positions": 45
+    },
+    {
+      "gauge": "cube",
+      "box_in_G_mm": [
+        75,
+        75,
+        75
+      ],
+      "center_Z": 64.5,
+      "min_to_non_jaw": 13.000006031426164,
+      "nearest": "rail1",
+      "min_gap_at_size": 0.0,
+      "clear_each_at_82": 3.5,
+      "ideal_support": "area",
+      "ideal_face_overlap_mm2": 501.7014271221173,
+      "ideal_line_mm": 0.0,
+      "positions": 45
+    },
+    {
+      "gauge": "cylinder_y",
+      "box_in_G_mm": [
+        70,
+        76,
+        70
+      ],
+      "center_Z": 64.5,
+      "min_to_non_jaw": 15.500006031426164,
+      "nearest": "rail1",
+      "min_gap_at_size": 0.0,
+      "clear_each_at_82": 6.0,
+      "ideal_support": "line",
+      "ideal_face_overlap_mm2": 0.0,
+      "ideal_line_mm": 14.626539954758925,
+      "positions": 45
+    },
+    {
+      "gauge": "sphere",
+      "box_in_G_mm": [
+        60,
+        60,
+        60
+      ],
+      "center_Z": 64.5,
+      "min_to_non_jaw": 22.84752572770522,
+      "nearest": "rail2",
+      "min_gap_at_size": 0.0,
+      "clear_each_at_82": 11.0,
+      "ideal_support": "point",
+      "ideal_face_overlap_mm2": 0.0,
+      "ideal_line_mm": 0.0,
+      "positions": 45
+    },
+    {
+      "gauge": "pen_y",
+      "box_in_G_mm": [
+        10,
+        120,
+        10
+      ],
+      "center_Z": 66.0,
+      "min_to_non_jaw": 47.00000603142617,
+      "nearest": "rail1",
+      "min_gap_at_size": 0.0,
+      "clear_each_at_82": 36.0,
+      "ideal_support": "line",
+      "ideal_face_overlap_mm2": 0.0,
+      "ideal_line_mm": 13.692113725250728,
+      "positions": 45
+    }
+  ],
+  "note": "Nominal G frame only. No bars beyond the local mounted gripper, camera, table, second arm or cables in this gauge check. Rounded items have no area grip in ideal rigid contact."
+}

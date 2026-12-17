@@ -1,0 +1,1341 @@
+{
+  "summary": {
+    "model": "UH02H_Follower.step",
+    "bytes": 93280036,
+    "sha256": "d3b29a10dd79e9464116085e99986fc0c786bc253cccb69980452a9862592585",
+    "read_count": 146,
+    "expected_count": 146,
+    "unique_names": 146,
+    "missing": [],
+    "largest_bounds_error_mm": 7.844391802791506e-12,
+    "largest_volume_error": 7.729559807101438e-06,
+    "failed_validity": [],
+    "changed_solids": []
+  },
+  "items": [
+    {
+      "name": "F00  Table base",
+      "bounds_error_mm": 6.0182969718880486e-12,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.27234807134613e-08,
+      "support_check": {
+        "raw_source": [
+          [
+            -61.2,
+            -52.13043,
+            -0.63199
+          ],
+          [
+            25.745,
+            52.13043,
+            72.0
+          ]
+        ],
+        "raw_step": [
+          [
+            -61.2,
+            -52.13043,
+            -0.41554
+          ],
+          [
+            25.745,
+            52.13043,
+            72.0
+          ]
+        ],
+        "raw_delta": 0.21645000000000003,
+        "planes_source": [
+          [
+            -61.200000002591004,
+            -52.130429222581576,
+            0.0
+          ],
+          [
+            25.745000000000026,
+            52.130429222581576,
+            72.00000000000033
+          ]
+        ],
+        "planes_step": [
+          [
+            -61.20000000258528,
+            -52.13042922257556,
+            0.0
+          ],
+          [
+            25.74499999999999,
+            52.13042922258151,
+            72.0
+          ]
+        ],
+        "plane_delta": 6.0182969718880486e-12
+      }
+    },
+    {
+      "name": "F01  Yaw support",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.6929790902509012e-11
+    },
+    {
+      "name": "F02  XIAO plate",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 2.2248869413488137e-13
+    },
+    {
+      "name": "FM1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 9.614531393253856e-14
+    },
+    {
+      "name": "F03  Bus cover S",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.8413716652030416e-14
+    },
+    {
+      "name": "F04  Bus cover S",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 2.353672812205332e-14
+    },
+    {
+      "name": "F05  Camera cover",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.3306690738754696e-14
+    },
+    {
+      "name": "FPCB_board",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.773159728050814e-15
+    },
+    {
+      "name": "FPCB_socket",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.440892098500626e-16
+    },
+    {
+      "name": "FPCB_socket3",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 6.661338147750939e-16
+    },
+    {
+      "name": "FPCB_USB",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.1102230246251565e-15
+    },
+    {
+      "name": "FPCB_jack",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 8.881784197001252e-16
+    },
+    {
+      "name": "FPCB_jackS1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.6415315207705135e-14
+    },
+    {
+      "name": "FPCB_jackS2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.5638159090467525e-14
+    },
+    {
+      "name": "FPCB_cap",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.440892098500626e-16
+    },
+    {
+      "name": "FPCB_coil",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.3306690738754696e-16
+    },
+    {
+      "name": "FPCB_driver",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.440892098500626e-16
+    },
+    {
+      "name": "FPCB_P0",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.7763568394002505e-15
+    },
+    {
+      "name": "FPCB_tails0",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 7,
+      "solids_expected": 7,
+      "volume_rel_error": 0.0
+    },
+    {
+      "name": "FPCB_P1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.9984014443252818e-15
+    },
+    {
+      "name": "FPCB_tails1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 7,
+      "solids_expected": 7,
+      "volume_rel_error": 0.0
+    },
+    {
+      "name": "F00A2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.706546346573305e-14
+    },
+    {
+      "name": "F00B2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.773159728050814e-14
+    },
+    {
+      "name": "F00A1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.706546346573305e-14
+    },
+    {
+      "name": "F00B1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.773159728050814e-14
+    },
+    {
+      "name": "F01C2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.706546346573305e-14
+    },
+    {
+      "name": "F01C1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.728750807065808e-14
+    },
+    {
+      "name": "F02P1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.728750807065808e-14
+    },
+    {
+      "name": "F02P2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.728750807065808e-14
+    },
+    {
+      "name": "F02P3",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.750955267558311e-14
+    },
+    {
+      "name": "F02P4",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.773159728050814e-14
+    },
+    {
+      "name": "F10  Turret",
+      "bounds_error_mm": 2.7000623958883807e-13,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 6.266964724943591e-11,
+      "support_check": {
+        "raw_source": [
+          [
+            -12.2008,
+            -22.9778,
+            18.6
+          ],
+          [
+            47.91796,
+            23.0222,
+            102.8
+          ]
+        ],
+        "raw_step": [
+          [
+            -12.2008,
+            -22.9778,
+            18.6
+          ],
+          [
+            47.87719,
+            23.0222,
+            102.8
+          ]
+        ],
+        "raw_delta": 0.04077000000000197,
+        "planes_source": [
+          [
+            -12.2008,
+            -22.977800000000002,
+            18.599999999999977
+          ],
+          [
+            47.59920000000004,
+            23.02220000000001,
+            102.80000000000001
+          ]
+        ],
+        "planes_step": [
+          [
+            -12.2008,
+            -22.977800000000002,
+            18.599999999999707
+          ],
+          [
+            47.59920000000002,
+            23.0222,
+            102.80000000000001
+          ]
+        ],
+        "plane_delta": 2.7000623958883807e-13
+      }
+    },
+    {
+      "name": "F11  Shoulder saddle",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.1306740921065455e-06
+    },
+    {
+      "name": "FM2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 9.614531393253856e-14
+    },
+    {
+      "name": "F13  Camera cover S",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 6.439293542825908e-15
+    },
+    {
+      "name": "FM1H",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.9745984281580604e-14
+    },
+    {
+      "name": "FM1I",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.107825191113079e-14
+    },
+    {
+      "name": "F10A2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.706546346573305e-14
+    },
+    {
+      "name": "F10B2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.728750807065808e-14
+    },
+    {
+      "name": "F11A1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.773159728050814e-14
+    },
+    {
+      "name": "F11B1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.728750807065808e-14
+    },
+    {
+      "name": "FJ1Z",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105827617072464e-11
+    },
+    {
+      "name": "F10H1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105605572467539e-11
+    },
+    {
+      "name": "F10I1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4106271706282314e-11
+    },
+    {
+      "name": "F10H2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105605572467539e-11
+    },
+    {
+      "name": "F10I2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4106493750887239e-11
+    },
+    {
+      "name": "F10H3",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105605572467539e-11
+    },
+    {
+      "name": "F10I3",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105827617072464e-11
+    },
+    {
+      "name": "F10H4",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105827617072464e-11
+    },
+    {
+      "name": "F10I4",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105827617072464e-11
+    },
+    {
+      "name": "F20  Upper arm",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 8.774015514134703e-09
+    },
+    {
+      "name": "FM3",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 9.592326932761353e-14
+    },
+    {
+      "name": "F22  Bus cover",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 6.439293542825908e-15
+    },
+    {
+      "name": "F23  Bus cover",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 2.964295475749168e-14
+    },
+    {
+      "name": "F24  Camera cover",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.206324095117452e-13
+    },
+    {
+      "name": "F25  Camera cover",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.944000516118649e-13
+    },
+    {
+      "name": "FM2H",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.9968028886505635e-14
+    },
+    {
+      "name": "FM2I",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.1522341120980855e-14
+    },
+    {
+      "name": "F20A2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.773159728050814e-14
+    },
+    {
+      "name": "F20B2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.750955267558311e-14
+    },
+    {
+      "name": "F20A1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.706546346573305e-14
+    },
+    {
+      "name": "F20B1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.750955267558311e-14
+    },
+    {
+      "name": "FJ2Z",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105827617072464e-11
+    },
+    {
+      "name": "F20H1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4106049661677389e-11
+    },
+    {
+      "name": "F20I1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105827617072464e-11
+    },
+    {
+      "name": "F20H2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105827617072464e-11
+    },
+    {
+      "name": "F20I2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4106271706282314e-11
+    },
+    {
+      "name": "F20H3",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105827617072464e-11
+    },
+    {
+      "name": "F20I3",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105383527862614e-11
+    },
+    {
+      "name": "F20H4",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105827617072464e-11
+    },
+    {
+      "name": "F20I4",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105605572467539e-11
+    },
+    {
+      "name": "F30  Forearm",
+      "bounds_error_mm": 7.844391802791506e-12,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 6.80369859118457e-07,
+      "support_check": {
+        "raw_source": [
+          [
+            12.26344,
+            -32.4278,
+            220.78333
+          ],
+          [
+            143.10271,
+            32.2722,
+            256.71994
+          ]
+        ],
+        "raw_step": [
+          [
+            12.26344,
+            -32.4278,
+            220.81976
+          ],
+          [
+            143.10271,
+            32.2722,
+            256.71994
+          ]
+        ],
+        "raw_delta": 0.036429999999995744,
+        "planes_source": [
+          [
+            12.263443030836513,
+            -32.42780000000003,
+            220.81976479223417
+          ],
+          [
+            143.10270771980763,
+            32.272200000000026,
+            256.7199401912433
+          ]
+        ],
+        "planes_step": [
+          [
+            12.26344303083711,
+            -32.427800000000005,
+            220.81976479223027
+          ],
+          [
+            143.10270771980032,
+            32.272200000000005,
+            256.7199401912355
+          ]
+        ],
+        "plane_delta": 7.844391802791506e-12
+      }
+    },
+    {
+      "name": "F31  Wrist saddle",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 7.729559807101438e-06
+    },
+    {
+      "name": "FM4",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 9.614531393253856e-14
+    },
+    {
+      "name": "F32  Bus cover",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.8185453143360064e-13
+    },
+    {
+      "name": "F33  Bus cover",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 7.982503547054876e-14
+    },
+    {
+      "name": "F34  Camera cover",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 9.303668946358812e-14
+    },
+    {
+      "name": "F35  Camera cover",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.2878587085651816e-14
+    },
+    {
+      "name": "FM3H",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.9745984281580604e-14
+    },
+    {
+      "name": "FM3I",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.1300296516055823e-14
+    },
+    {
+      "name": "F30A2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.684341886080802e-14
+    },
+    {
+      "name": "F30B2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.773159728050814e-14
+    },
+    {
+      "name": "F31A1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.706546346573305e-14
+    },
+    {
+      "name": "F31B1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.706546346573305e-14
+    },
+    {
+      "name": "FJ3Z",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105605572467539e-11
+    },
+    {
+      "name": "F30H1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105827617072464e-11
+    },
+    {
+      "name": "F30I1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105605572467539e-11
+    },
+    {
+      "name": "F30H2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105161483257689e-11
+    },
+    {
+      "name": "F30I2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105827617072464e-11
+    },
+    {
+      "name": "F30H3",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105383527862614e-11
+    },
+    {
+      "name": "F30I3",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105383527862614e-11
+    },
+    {
+      "name": "F30H4",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105605572467539e-11
+    },
+    {
+      "name": "F30I4",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105383527862614e-11
+    },
+    {
+      "name": "F40  Pitch and roll mount",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 9.788341193139871e-07
+    },
+    {
+      "name": "FM5",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 9.636735853746359e-14
+    },
+    {
+      "name": "F42  Bus cover S",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.9960036108132044e-15
+    },
+    {
+      "name": "F43  Bus cover S",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.184119634624949e-13
+    },
+    {
+      "name": "F41  Camera cover S",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 2.460254222569347e-13
+    },
+    {
+      "name": "FM4H",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.9745984281580604e-14
+    },
+    {
+      "name": "FM4I",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.107825191113079e-14
+    },
+    {
+      "name": "F40A2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.728750807065808e-14
+    },
+    {
+      "name": "F40A1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.728750807065808e-14
+    },
+    {
+      "name": "FJ4Z",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4106049661677389e-11
+    },
+    {
+      "name": "F40H1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105383527862614e-11
+    },
+    {
+      "name": "F40I1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4106937840097089e-11
+    },
+    {
+      "name": "F40H2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105383527862614e-11
+    },
+    {
+      "name": "F40I2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4106937840097089e-11
+    },
+    {
+      "name": "F40H3",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105605572467539e-11
+    },
+    {
+      "name": "F40I3",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4107159884702014e-11
+    },
+    {
+      "name": "F40H4",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105383527862614e-11
+    },
+    {
+      "name": "F40I4",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4106493750887239e-11
+    },
+    {
+      "name": "F50  Gripper carrier",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.173272743519419e-08
+    },
+    {
+      "name": "F60  Guide frame",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.7202407831540256e-08
+    },
+    {
+      "name": "F61  Pinion 18T",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 7.594858075776756e-11
+    },
+    {
+      "name": "F62R  Jaw R D6.2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 9.133367567804029e-07
+    },
+    {
+      "name": "F63R  Rack R",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.645173135031655e-13
+    },
+    {
+      "name": "F64R  Rack pin R",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.454392162258955e-14
+    },
+    {
+      "name": "F65R  Thrust pad R",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.554312234475219e-14
+    },
+    {
+      "name": "F62L  Jaw L D6.2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 9.133367562252914e-07
+    },
+    {
+      "name": "F63L  Rack L",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.649614027130156e-13
+    },
+    {
+      "name": "F64L  Rack pin L",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.454392162258955e-14
+    },
+    {
+      "name": "F65L  Thrust pad L",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.687538997430238e-14
+    },
+    {
+      "name": "rail1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.241051954068098e-14
+    },
+    {
+      "name": "rail2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.241051954068098e-14
+    },
+    {
+      "name": "bearing1",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.417888360170764e-14
+    },
+    {
+      "name": "bearing2",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.951594689828198e-14
+    },
+    {
+      "name": "F6servo13",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.552713678800501e-15
+    },
+    {
+      "name": "F6servo18",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 3,
+      "solids_expected": 3,
+      "volume_rel_error": 1.4158301198108347e-09
+    },
+    {
+      "name": "F6horn",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.063416270128073e-14
+    },
+    {
+      "name": "F6screw",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.145195049900849e-11
+    },
+    {
+      "name": "F5bolt-4.95,-4.95",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.0596634680837269e-11
+    },
+    {
+      "name": "F5bolt-4.95,4.95",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.0597078770047119e-11
+    },
+    {
+      "name": "F5bolt4.95,-4.95",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.0588419030455043e-11
+    },
+    {
+      "name": "F5bolt4.95,4.95",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.0588863119664893e-11
+    },
+    {
+      "name": "bearing_bolt-18",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.429589779888829e-11
+    },
+    {
+      "name": "bearing_bolt18",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4014123195238426e-11
+    },
+    {
+      "name": "F6casebolt41",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.7363888105137448e-13
+    },
+    {
+      "name": "F6casebolt42",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 5.10702591327572e-15
+    },
+    {
+      "name": "F6casebolt46",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.7053025658242404e-13
+    },
+    {
+      "name": "F6casebolt47",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.1945999744966684e-13
+    },
+    {
+      "name": "F6casebolt48",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.884981308350689e-14
+    },
+    {
+      "name": "F6casebolt49",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.574918139293004e-14
+    },
+    {
+      "name": "F6casebolt50",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 3.552713678800501e-14
+    },
+    {
+      "name": "F52  Camera cover",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.39648317751562e-14
+    },
+    {
+      "name": "FM5H",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 4.0190073491430667e-14
+    },
+    {
+      "name": "FJ5Z",
+      "bounds_error_mm": 0.0,
+      "valid": true,
+      "solids": 1,
+      "solids_expected": 1,
+      "volume_rel_error": 1.4105383527862614e-11
+    }
+  ]
+}

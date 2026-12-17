@@ -1,0 +1,63 @@
+{
+  "q": [
+    0.0,
+    76.03201640816089,
+    -73.82448942364482,
+    -2.2075251445669437,
+    2.789
+  ],
+  "tip": [
+    482.7994063057107,
+    -0.17779999999992446,
+    118.99995779011951
+  ],
+  "shoulder": [
+    30.399200000000004,
+    -18.277800000000003,
+    119.0
+  ],
+  "by_group": {
+    "PETG": 0.584984476578803,
+    "motor": 0.5371503975870828,
+    "shaft": 0.20925016582991862,
+    "bearing": 0.007890066973309295,
+    "screw": 0.04484414705908425,
+    "wire": 0.03869595363692112,
+    "object": 0.44365304831679003
+  },
+  "cases": {
+    "all": {
+      "shoulder_Nm": 1.8664682559819092,
+      "reserve_Nm": 2.1078250565801007,
+      "deficit_vs_rated_Nm": 0.8858032559819093
+    },
+    "zero_print": {
+      "shoulder_Nm": 1.2814837794031062,
+      "reserve_Nm": 1.464342132343417,
+      "deficit_vs_rated_Nm": 0.3008187794031063
+    },
+    "motors_rods_net": {
+      "shoulder_Nm": 1.1900536117337914,
+      "reserve_Nm": 1.3637689479071706,
+      "deficit_vs_rated_Nm": 0.20938861173379153
+    },
+    "bare_motors_and_box": {
+      "shoulder_Nm": 0.9808034459038728,
+      "reserve_Nm": 1.13359376549426,
+      "deficit_vs_rated_Nm": 0.000138445903872908
+    }
+  },
+  "moment_per_gram": {
+    "F20": 0.00058702947648132,
+    "F30": 0.001670384923540394,
+    "F31": 0.002176688825425831,
+    "F40": 0.002747946684348861,
+    "F50": 0.0032152403027547885,
+    "F60": 0.00364361444014217,
+    "F62R": 0.003928349604434245
+  },
+  "loaded_100_Nm": 1.8664682559819092,
+  "rated_Nm": 0.9806649999999999,
+  "mass_tip_removal_for_static_equality_g": 199.66125767480412,
+  "note": "Fixed geometry and full horizontal extension only. Same motor and rail positioning in each subtraction. Weightless printing is a mathematical diagnostic. No ability to assemble or move without these parts is assumed."
+}

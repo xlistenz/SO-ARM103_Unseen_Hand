@@ -1,0 +1,3950 @@
+[
+  {
+    "id": "Q01",
+    "group": "00A",
+    "stl": "04_cad/STL/00A/Q01 - Slide 6.0.stl",
+    "step": "04_cad/STEP/00A/Q01 - Slide 6.0.step",
+    "stl_volume": 5152.614663123451,
+    "stl_triangles": 1364,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        0.0
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        10.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 5155.738781196426,
+    "STEP_volume_mm3": 5155.738781195168,
+    "STEP_relative_error": 2.441380431150719e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 5155.738781196426,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0006063170401768847,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "8443e1babdfeca7450c059aef145394cad6b7fa32da5fb0b62572fede2444b22",
+    "sha256_step": "c1a13ea26180d84cfa266f1695652f764008180f074488a569fd652c3662c1f4"
+  },
+  {
+    "id": "Q02",
+    "group": "00A",
+    "stl": "04_cad/STL/00A/Q02 - Slide 6.1.stl",
+    "step": "04_cad/STEP/00A/Q02 - Slide 6.1.step",
+    "stl_volume": 5134.78120972602,
+    "stl_triangles": 1380,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        0.0
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        10.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 5137.87001480234,
+    "STEP_volume_mm3": 5137.870014800599,
+    "STEP_relative_error": 3.388400671155978e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 5137.87001480234,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0006015456060188829,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "b71e6189ea7bfbddf49b368f4dd3334eca4cd87c34b0ee384450e40bc36bd5c6",
+    "sha256_step": "e98a84a31c080891218b1d3ceae77146c0d081fbf03703b4e796fa337712d4f7"
+  },
+  {
+    "id": "Q03",
+    "group": "00A",
+    "stl": "04_cad/STL/00A/Q03 - Slide 6.2.stl",
+    "step": "04_cad/STEP/00A/Q03 - Slide 6.2.step",
+    "stl_volume": 5116.281924816589,
+    "stl_triangles": 1476,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        0.0
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        10.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 5119.496184999698,
+    "STEP_volume_mm3": 5119.496184998283,
+    "STEP_relative_error": 2.76445533131664e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 5119.496184999698,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0006282414122067426,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "deddd76dc80c468e32910a1593aad4350168d9e5c829db1061a15c6670c68b8e",
+    "sha256_step": "5efe430a4764a1b1e487b0f9e7238f120a155dd8c1c98c3947ed18d8cd9de338"
+  },
+  {
+    "id": "Q04",
+    "group": "00A",
+    "stl": "04_cad/STL/00A/Q04 - Slide 6.3.stl",
+    "step": "04_cad/STEP/00A/Q04 - Slide 6.3.step",
+    "stl_volume": 5097.4281571579995,
+    "stl_triangles": 1492,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        0.0
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        10.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 5100.6174083016795,
+    "STEP_volume_mm3": 5100.617408300561,
+    "STEP_relative_error": 2.1926904736346842e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 5100.6174083016795,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0006256588703623667,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "a2f88b716d68c5c3ad8a6c913fcb4bd4bd28b3dfc61a71c9b0734776a6ae848e",
+    "sha256_step": "01b5352f9915fb3c04ce9f104199a995fb48d4838ebc423e300eb0e47f5e5dfe"
+  },
+  {
+    "id": "Q05",
+    "group": "00A",
+    "stl": "04_cad/STL/00A/Q05 - Shaft clip.stl",
+    "step": "04_cad/STEP/00A/Q05 - Shaft clip.step",
+    "stl_volume": 5856.616379365198,
+    "stl_triangles": 1828,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -59.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        8.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 5856.334679354515,
+    "STEP_volume_mm3": 5856.334679353613,
+    "STEP_relative_error": 1.5409895581797173e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 5856.334679354515,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 4.809944741768213e-05,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "a6dd01cab7d70502b3fab4c12aff89a1774e88c40ad35a9d0f84b9709e782ee3",
+    "sha256_step": "9130fb6b40c0d57b05225fb0e481be6a3d373db7f2462b5143924ba598ecbab9"
+  },
+  {
+    "id": "Q06",
+    "group": "00A",
+    "stl": "04_cad/STL/00A/Q06 - MF106 trial.stl",
+    "step": "04_cad/STEP/00A/Q06 - MF106 trial.step",
+    "stl_volume": 9623.544610288904,
+    "stl_triangles": 8270,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -5.75
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        8.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 9622.093591799345,
+    "STEP_volume_mm3": 9622.09359179958,
+    "STEP_relative_error": 2.4424906541753444e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 9622.093591799345,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0001507779667558884,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "3455138fcf03c8911af173948b5a30f7ff762c610e9091d22f91a37c75493208",
+    "sha256_step": "2c841fc41af3603ba7bab3a8fc1dedb026bb4957a6fcba73a2895f5a675b7071"
+  },
+  {
+    "id": "Q07",
+    "group": "00A",
+    "stl": "04_cad/STL/00A/Q07 - Pilots.stl",
+    "step": "04_cad/STEP/00A/Q07 - Pilots.step",
+    "stl_volume": 11864.799278155222,
+    "stl_triangles": 7196,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 11864.45082588492,
+    "STEP_volume_mm3": 11864.450825884966,
+    "STEP_relative_error": 3.774758283725532e-15,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 11864.45082588492,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 2.9368576921373624e-05,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "9aa8eeceb91b70b14a36d722cb721be89a17b62c62d8f5d63a02959c27101414",
+    "sha256_step": "b7eaef49c8df92f6060f2e362fce4ec8a7e422023bde10777a3b15c7e2a8ada6"
+  },
+  {
+    "id": "Q08",
+    "group": "00B",
+    "stl": "04_cad/STL/00B/Q08 - 18T and horn.stl",
+    "step": "04_cad/STEP/00B/Q08 - 18T and horn.step",
+    "stl_volume": 1167.1831189498582,
+    "stl_triangles": 10408,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9848077530122081,
+        0.17364817766693033,
+        2.1265768495757713e-17,
+        -8.881784197001252e-16
+      ],
+      [
+        0.17364817766693033,
+        -0.9848077530122081,
+        -1.2060416625018979e-16,
+        0.0
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        8.000000000000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1168.5248272373515,
+    "STEP_volume_mm3": 1168.5248273260975,
+    "STEP_relative_error": 7.594702644553308e-11,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1168.5248272373515,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0011495268861037022,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "cde5225d2258299b457ec38e45fee8ca1c50fefb0e126513c18d66b5966a0096",
+    "sha256_step": "b689178959884d92feac80c53894c12d38853687809210d5b4f56c89c456f7b8"
+  },
+  {
+    "id": "Q09A",
+    "group": "00B",
+    "stl": "04_cad/STL/00B/Q09A - Test rack A.stl",
+    "step": "04_cad/STEP/00B/Q09A - Test rack A.step",
+    "stl_volume": 606.0629566598855,
+    "stl_triangles": 216,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        9.667500000000004
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.900000000000007
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 606.0629635865351,
+    "STEP_volume_mm3": 606.0629635863086,
+    "STEP_relative_error": 3.738120923912902e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 606.0629635865351,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 1.1428553881032144e-08,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "59ef6055531335802641e48e24b86f49029f8271a84eb55374cfb51906cdc890",
+    "sha256_step": "ae25477e662e5514e11fd540cf3361d0ca1e9c379fd3191e31871f99d53dee07"
+  },
+  {
+    "id": "Q10A",
+    "group": "00B",
+    "stl": "04_cad/STL/00B/Q10A - Test washer A.stl",
+    "step": "04_cad/STEP/00B/Q10A - Test washer A.step",
+    "stl_volume": 40.5358444016708,
+    "stl_triangles": 1008,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 40.573669121112204,
+    "STEP_volume_mm3": 40.57366912111286,
+    "STEP_relative_error": 1.6209256159527285e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 40.573669121112204,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0009331178368272575,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "420428e11ea0b8c8f96a04c5cdeb16976e8b41631295c36cf42e30e68dfc6419",
+    "sha256_step": "a83e6ec045337ced64e0f1b9c8e49920feb3a35b677b01a729958bcbb1240e0e"
+  },
+  {
+    "id": "Q11A",
+    "group": "00B",
+    "stl": "04_cad/STL/00B/Q11A - Test nail A.stl",
+    "step": "04_cad/STEP/00B/Q11A - Test nail A.step",
+    "stl_volume": 127.74833789153108,
+    "stl_triangles": 68,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        -1.0000000000000002,
+        4.500000000000001
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        0.0
+      ],
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        1.6500000000000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 127.74834147307811,
+    "STEP_volume_mm3": 127.74834147307621,
+    "STEP_relative_error": 1.4876988529977098e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 127.74834147307811,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 2.8035943122617368e-08,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "5111f70743f6da7bdf8846bab4291b6763bccdb733fff94f0720dafaeecab502",
+    "sha256_step": "8358275e6644d46fb26449a6c300fe69539161e13ec8091217aaeb070ba386bf"
+  },
+  {
+    "id": "Q09B",
+    "group": "00B",
+    "stl": "04_cad/STL/00B/Q09B - Test rack B.stl",
+    "step": "04_cad/STEP/00B/Q09B - Test rack B.step",
+    "stl_volume": 606.0629566598855,
+    "stl_triangles": 216,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        9.667500000000004
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.900000000000007
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 606.0629635865351,
+    "STEP_volume_mm3": 606.0629635863086,
+    "STEP_relative_error": 3.738120923912902e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 606.0629635865351,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 1.1428553881032144e-08,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "59ef6055531335802641e48e24b86f49029f8271a84eb55374cfb51906cdc890",
+    "sha256_step": "7956ca5b53ec2ad5c024c89b7f9148b31257234aee03a968313cfcf0ba2ac621"
+  },
+  {
+    "id": "Q10B",
+    "group": "00B",
+    "stl": "04_cad/STL/00B/Q10B - Test washer B.stl",
+    "step": "04_cad/STEP/00B/Q10B - Test washer B.step",
+    "stl_volume": 40.5358444016708,
+    "stl_triangles": 1008,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 40.573669121112204,
+    "STEP_volume_mm3": 40.57366912111286,
+    "STEP_relative_error": 1.6209256159527285e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 40.573669121112204,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0009331178368272575,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "420428e11ea0b8c8f96a04c5cdeb16976e8b41631295c36cf42e30e68dfc6419",
+    "sha256_step": "7cb2f5d5d8fb4e2048c265c3d9a20b5be95e7e69111c16ca329f27ce18cee7a4"
+  },
+  {
+    "id": "Q11B",
+    "group": "00B",
+    "stl": "04_cad/STL/00B/Q11B - Test nail B.stl",
+    "step": "04_cad/STEP/00B/Q11B - Test nail B.step",
+    "stl_volume": 127.74833789153108,
+    "stl_triangles": 68,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        -1.0000000000000002,
+        4.500000000000001
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        0.0
+      ],
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        1.6500000000000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 127.74834147307811,
+    "STEP_volume_mm3": 127.74834147307621,
+    "STEP_relative_error": 1.4876988529977098e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 127.74834147307811,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 2.8035943122617368e-08,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "5111f70743f6da7bdf8846bab4291b6763bccdb733fff94f0720dafaeecab502",
+    "sha256_step": "518151da9b12a74fd4cfca828f36fe5e0ae48807ecbf646be3120e54b1f6f4af"
+  },
+  {
+    "id": "Q12",
+    "group": "00A",
+    "stl": "04_cad/STL/00A/Q12 - Rail sample.stl",
+    "step": "04_cad/STEP/00A/Q12 - Rail sample.step",
+    "stl_volume": 6797.885707628316,
+    "stl_triangles": 148,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0000000000000002,
+        -4.875000000000001
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        10.080000000000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 6797.885736666661,
+    "STEP_volume_mm3": 6797.885736666862,
+    "STEP_relative_error": 2.9531932455029164e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 6797.885736666661,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 4.2717025472427395e-09,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "cea7318ea726f3ee6f3919e08bbcb4a83b9b52872301ef9e4509c9610118be6c",
+    "sha256_step": "6bf87dae70b55ccbb808cf47bb4df83b14007e70bed8d6cafa8d39d9bf728e6c"
+  },
+  {
+    "id": "Q13",
+    "group": "00A",
+    "stl": "04_cad/STL/00A/Q13 - Cover.stl",
+    "step": "04_cad/STEP/00A/Q13 - Cover.step",
+    "stl_volume": 997.8235363139828,
+    "stl_triangles": 2156,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        1.7763568394002505e-15
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        8.881784197001252e-16
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        7.930000000000001
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 997.824538203179,
+    "STEP_volume_mm3": 997.8245382031945,
+    "STEP_relative_error": 1.554312234475219e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 997.824538203179,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 1.004074543509148e-06,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "7f704ba15bdb7a59440cfd88a3575e410c754413d9abe3e1c556c58d5809f0af",
+    "sha256_step": "8f120b17c588296c56b42b43e44748ab49d7e648427d508a25de0247f850b620"
+  },
+  {
+    "id": "Q14",
+    "group": "00A",
+    "stl": "04_cad/STL/00A/Q14 - Bend gauge.stl",
+    "step": "04_cad/STEP/00A/Q14 - Bend gauge.step",
+    "stl_volume": 1632.810221735476,
+    "stl_triangles": 1168,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -8.005247403203683
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -8.881784197001252e-16
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1633.783978352581,
+    "STEP_volume_mm3": 1633.7839783525633,
+    "STEP_relative_error": 1.0880185641326534e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1633.783978352581,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0005963685210472747,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "5e7c1d77cfd2339122c7b4e3e328c0bea9a285c12c60b4f97c3e0aa2e42984c1",
+    "sha256_step": "2643091140e7fdc906dea1b744f504f5b9ae3d26bb57cfd524ddc47319eb76d9"
+  },
+  {
+    "id": "Q15",
+    "group": "00A",
+    "stl": "04_cad/STL/00A/Q15 - Jaw socket.stl",
+    "step": "04_cad/STEP/00A/Q15 - Jaw socket.step",
+    "stl_volume": 3306.8906838318508,
+    "stl_triangles": 1214,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        -10.525
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        -2.0249999999999986
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        10.000000000000007
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 3306.758471110876,
+    "STEP_volume_mm3": 3306.754601337856,
+    "STEP_relative_error": 1.1702617696007778e-06,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 3306.758471110876,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 4.115119216374641e-05,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "09d6de9cecd6b7107322664b6ebc171ed5c10db57bcbd39232df69018937ec05",
+    "sha256_step": "5239d33081b45cd61bac0dc0d26a4dbdcd41d84cdcfdea908d307d7cfc6105ad"
+  },
+  {
+    "id": "Q16",
+    "group": "00B",
+    "stl": "04_cad/STL/00B/Q16 - Rack key.stl",
+    "step": "04_cad/STEP/00B/Q16 - Rack key.step",
+    "stl_volume": 408.87223270047207,
+    "stl_triangles": 152,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        -1.0000000000000002,
+        -8.500000000000002
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        -2.5000000000000004
+      ],
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        1.9000000000000006
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 408.87223485570485,
+    "STEP_volume_mm3": 408.8722348555652,
+    "STEP_relative_error": 3.4161562467716067e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 408.87223485570485,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 5.2708228892583975e-09,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "50aa3bf115339fe5e3ded795ed2c8787304e50feb6d31e287f163eff6edd60d2",
+    "sha256_step": "b727e9adbd3942bb74e6ed0245bf6391ada6c982f2233019ef32f9a73ee0e037"
+  },
+  {
+    "id": "Q17A",
+    "group": "00C",
+    "stl": "04_cad/STL/00C/Q17A - Flat Y 2.4.stl",
+    "step": "04_cad/STEP/00C/Q17A - Flat Y 2.4.step",
+    "stl_volume": 771.4050754081017,
+    "stl_triangles": 5248,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        2.8007187442286714
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        5.551115123125783e-16
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 771.584170284178,
+    "STEP_volume_mm3": 771.5841703689318,
+    "STEP_relative_error": 1.0984391174417851e-10,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 771.584170284178,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.000232167205712841,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "df07534db799141afa6b950f9c654a9c2294eac78b93de9bd0519ec0e90a41ee",
+    "sha256_step": "fe590028f6f79f089d50548a69569449612c3a39f56eba491eb68e822e032f16"
+  },
+  {
+    "id": "Q17B",
+    "group": "00C",
+    "stl": "04_cad/STL/00C/Q17B - Flat Y 3.2.stl",
+    "step": "04_cad/STEP/00C/Q17B - Flat Y 3.2.step",
+    "stl_volume": 962.7504860597543,
+    "stl_triangles": 5112,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        2.600293591805496
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        8.881784197001252e-16
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        6.661338147750939e-16
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 963.0701645132599,
+    "STEP_volume_mm3": 963.0701645256128,
+    "STEP_relative_error": 1.2826628648099359e-11,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 963.0701645132599,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0003320470573500156,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "ca246b805242ef18be2bc35c6b08843909d5419c649ee2f596aaeab264ec24ed",
+    "sha256_step": "aedc4cee614283c431a6b4288eb64077c81cc6c41be10d63e8d89c2e4e9ce97c"
+  },
+  {
+    "id": "Q17C",
+    "group": "00C",
+    "stl": "04_cad/STL/00C/Q17C - Flat Y 4.0.stl",
+    "step": "04_cad/STEP/00C/Q17C - Flat Y 4.0.step",
+    "stl_volume": 1211.3369315546518,
+    "stl_triangles": 5396,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        2.400500998049438
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -8.881784197001252e-16
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        6.661338147750939e-16
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1211.844301700953,
+    "STEP_volume_mm3": 1211.8443017726152,
+    "STEP_relative_error": 5.913469713902941e-11,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1211.844301700953,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00041885143988151796,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "605f04d3a9b53b909fd4d2a7ff588ce2a0f5a996096f0c088725422620146a1c",
+    "sha256_step": "b3a5e7390b483df968e0197f12246471e02e7c3e5cba54489b88407d8b41c156"
+  },
+  {
+    "id": "Q18A",
+    "group": "00C",
+    "stl": "04_cad/STL/00C/Q18A - Slope Y 2.4.stl",
+    "step": "04_cad/STEP/00C/Q18A - Slope Y 2.4.step",
+    "stl_volume": 786.4335864036517,
+    "stl_triangles": 5532,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        2.8000528298808742
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.00014636752112462403
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        5.551115123125783e-16
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 786.6421206410212,
+    "STEP_volume_mm3": 786.6421204581792,
+    "STEP_relative_error": 2.324335168779612e-10,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 786.6421206410212,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.000265164227638337,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "7b0e428fc66d151f79aa7af1b14a5e91d0a1c6d349961f6f4be439e6eb9ce210",
+    "sha256_step": "72e275eee6ed49b3f9ddc044287a769a2ec8368682c383d1f8cbdd75f4751941"
+  },
+  {
+    "id": "Q18B",
+    "group": "00C",
+    "stl": "04_cad/STL/00C/Q18B - Slope Y 3.2.stl",
+    "step": "04_cad/STEP/00C/Q18B - Slope Y 3.2.step",
+    "stl_volume": 985.6546676139711,
+    "stl_triangles": 5432,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        2.6000704398411667
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0008598905275656321
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        6.661338147750939e-16
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 986.0098749422465,
+    "STEP_volume_mm3": 986.0098748392513,
+    "STEP_relative_error": 1.0445655451718494e-10,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 986.0098749422465,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0003603769524473943,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "cb9854ba41fbab5580dac129de386501428bd79b8a8358914548833f0148b966",
+    "sha256_step": "eda6bad91936980925b4abe48a0f99f2e23c9d412d82f0bcd93738e7334c4103"
+  },
+  {
+    "id": "Q18C",
+    "group": "00C",
+    "stl": "04_cad/STL/00C/Q18C - Slope Y 4.0.stl",
+    "step": "04_cad/STEP/00C/Q18C - Slope Y 4.0.step",
+    "stl_volume": 1243.882342963827,
+    "stl_triangles": 5550,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        2.4000880498014574
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0009408548668883299
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        8.881784197001252e-16
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1244.4621103007094,
+    "STEP_volume_mm3": 1244.4621101356797,
+    "STEP_relative_error": 1.326112553101666e-10,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1244.4621103007094,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.000466094864302935,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "331c3854a5bbc9d830f0586a004080f85307dec0ee025bdd1fd06bd8500708c8",
+    "sha256_step": "a772d9c0116c16c071544610803a1a0a1af29c8d49c19e025d10d5f16c94a31d"
+  },
+  {
+    "id": "Q19",
+    "group": "00C",
+    "stl": "04_cad/STL/00C/Q19 - Finger branch 1x.stl",
+    "step": "04_cad/STEP/00C/Q19 - Finger branch 1x.step",
+    "stl_volume": 3964.3329557620036,
+    "stl_triangles": 52344,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        44.75
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        9.999999999999996
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 3964.9614205951125,
+    "STEP_volume_mm3": 3964.9610611129156,
+    "STEP_relative_error": 9.066474015995141e-08,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 3964.9614205951125,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0001584391013371711,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "5b6e69718748101c331702c92173d5687f7763695b08d7af8d462df5e1f072a7",
+    "sha256_step": "74b8539e221e683f2c3b155c0721d140f97b1230b94ffaf0b2563e78e6d21561"
+  },
+  {
+    "id": "Q20",
+    "group": "00C",
+    "stl": "04_cad/STL/00C/Q20 - Upper root 1x.stl",
+    "step": "04_cad/STEP/00C/Q20 - Upper root 1x.step",
+    "stl_volume": 5082.373193807415,
+    "stl_triangles": 26504,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        7.5
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0000000000000002,
+        17.950000000000003
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        1.8908485888147205e-16
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 5088.272954286023,
+    "STEP_volume_mm3": 5088.272972469335,
+    "STEP_relative_error": 3.5735725489871584e-09,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 5088.272954286023,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0011608314535243025,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "3b87ea1d1d19af9f52e461aefaf0fb7aafac5b65c4fd9059742dfb4fc2660746",
+    "sha256_step": "69da0eec5b6ffbeda224d9d42b0cb00228d3ad6331011b7842c51fe4e7dd7a04"
+  },
+  {
+    "id": "Q21",
+    "group": "00C",
+    "stl": "04_cad/STL/00C/Q21 - Forearm fork 1x.stl",
+    "step": "04_cad/STEP/00C/Q21 - Forearm fork 1x.step",
+    "stl_volume": 10010.060947055043,
+    "stl_triangles": 55548,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        9.900000000000002
+      ],
+      [
+        0.0,
+        0.0,
+        1.0000000000000002,
+        0.5
+      ],
+      [
+        0.0,
+        -1.0000000000000002,
+        0.0,
+        -20.000000000000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 10021.196931364344,
+    "STEP_volume_mm3": 10021.197088943387,
+    "STEP_relative_error": 1.5724572977049434e-08,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 10021.196931364344,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0011124949135918882,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "1b13b31a0f4e0545a6bb65a413e540074811ba89374d9069737ca1307baf3284",
+    "sha256_step": "4f8cfbeb2717f41ef960a283d9073e7fbbcd7638705f73c45f2f71d4f089b6bf"
+  },
+  {
+    "id": "L00",
+    "group": "03L",
+    "stl": "04_cad/STL/03L/L00 - Table base.stl",
+    "step": "04_cad/STEP/03L/L00 - Table base.step",
+    "stl_volume": 111100.93179235685,
+    "stl_triangles": 170968,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -36.00000000000015
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        16.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 111142.53941459219,
+    "STEP_volume_mm3": 111142.54082871198,
+    "STEP_relative_error": 1.2723479159149065e-08,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 111142.53941459219,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00037451563802282095,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "609788e0f100b80a3cda6128e5de2af67e81151c53d230ca3969979781f02eef",
+    "sha256_step": "21966e12d9103735d053213b7e609270185b139775d309ec5875055d518deb3d"
+  },
+  {
+    "id": "L01",
+    "group": "03L",
+    "stl": "04_cad/STL/03L/L01 - Yaw support.stl",
+    "step": "04_cad/STEP/03L/L01 - Yaw support.step",
+    "stl_volume": 23059.832554834193,
+    "stl_triangles": 36184,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        -0.6317921440254981
+      ],
+      [
+        0.0,
+        0.0,
+        1.0000000000000002,
+        -19.29999999999996
+      ],
+      [
+        0.0,
+        -1.0000000000000002,
+        0.0,
+        69.50000000000001
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 23053.539470543077,
+    "STEP_volume_mm3": 23053.539470160085,
+    "STEP_relative_error": 1.6613155295885917e-11,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 23053.539470543077,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0002729024445057293,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "275adb400297a5ce6ea6f398fbe4f384a25e8fd38df2f6dd076ca74084a494d6",
+    "sha256_step": "8980dc7c3e7ac60dcc49f3f6724dd3c3dc20609ef19730379a402c0045e5eee6"
+  },
+  {
+    "id": "L02",
+    "group": "03L",
+    "stl": "04_cad/STL/03L/L02 - XIAO plate.stl",
+    "step": "04_cad/STEP/03L/L02 - XIAO plate.step",
+    "stl_volume": 9329.409932727425,
+    "stl_triangles": 43472,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        1.0000000000000002,
+        0.8299999999999996
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        2.8750000000000018
+      ],
+      [
+        -1.0000000000000002,
+        0.0,
+        0.0,
+        25.500000000000007
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 9327.457703592354,
+    "STEP_volume_mm3": 9327.457703594377,
+    "STEP_relative_error": 2.169375790117556e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 9327.457703592354,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0002092553706103395,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "abb3fa94dced7bea76b45c3066689c88e437730fcd520b0527cb30e605ea6ae3",
+    "sha256_step": "12192a66a8740d423b75b2b457f1223a935c8ccbb4de5ed20091f2108dec044d"
+  },
+  {
+    "id": "L10",
+    "group": "03L",
+    "stl": "04_cad/STL/03L/L10 - Turret.stl",
+    "step": "04_cad/STEP/03L/L10 - Turret.step",
+    "stl_volume": 53536.43995283087,
+    "stl_triangles": 129848,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        -1.0000000000000002,
+        0.0
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        -42.300000000000004
+      ],
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        59.800000000000026
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 53543.313191446694,
+    "STEP_volume_mm3": 53543.31318809113,
+    "STEP_relative_error": 6.267009133864576e-11,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 53543.313191446694,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00012838424195393827,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "ad17ec4477f54245999e87c710be5d2155305517b7fc9e9794e719dc149227d0",
+    "sha256_step": "045bfd0395e5bf93a32c7a7d12aee8d5159bd6e78f6bb9c70afa5fccd82b2ea6"
+  },
+  {
+    "id": "L11",
+    "group": "01",
+    "stl": "04_cad/STL/01/L11 - Shoulder saddle.stl",
+    "step": "04_cad/STEP/01/L11 - Shoulder saddle.step",
+    "stl_volume": 12310.337199607675,
+    "stl_triangles": 149788,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        1.0000000000000002,
+        1.3399422483892618
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        36.0482484193392
+      ],
+      [
+        -1.0000000000000002,
+        0.0,
+        0.0,
+        -25.849907336607405
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 12307.575645602767,
+    "STEP_volume_mm3": 12307.631681948198,
+    "STEP_relative_error": 4.5529962231505294e-06,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 12307.575645602767,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00021977608050927078,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "4d181ede54473112bbdc513ccb72d3be58302908a3e87382f3483dd30d2cb5c3",
+    "sha256_step": "f5d72863f6a0d4682462d517c05d08e10a024da854b5fa233fc0ea7e468c07ba"
+  },
+  {
+    "id": "L20",
+    "group": "01",
+    "stl": "04_cad/STL/01/L20 - Upper arm.stl",
+    "step": "04_cad/STEP/01/L20 - Upper arm.step",
+    "stl_volume": 68688.91532830134,
+    "stl_triangles": 276722,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        -6.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0000000000000002,
+        -1.075000000000001
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        3.747002708109901e-16
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 68735.02868219522,
+    "STEP_volume_mm3": 68735.0285658819,
+    "STEP_relative_error": 1.6921984924422873e-09,
+    "integrator": "Gauss-Kronrod",
+    "fixed_order_mm3": 68738.32835471744,
+    "estimated_integration_error": 3.0867374208467703e-07,
+    "step_vs_stl_relative": 0.0006713344847586455,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "8df629e8824c61e7b8b1b6c0b810f121eed278d1ca8b03b6d2ef0bba8d0b6d58",
+    "sha256_step": "a59e66b7f25d8b58086395f82a4013198c0cd1754dc2b35a5696aa315bdc7889"
+  },
+  {
+    "id": "L30",
+    "group": "01",
+    "stl": "04_cad/STL/01/L30 - Forearm.stl",
+    "step": "04_cad/STEP/01/L30 - Forearm.step",
+    "stl_volume": 54744.60409382391,
+    "stl_triangles": 386718,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        -11.497471440563373
+      ],
+      [
+        0.0,
+        0.0,
+        1.0000000000000002,
+        1.075000000000001
+      ],
+      [
+        0.0,
+        -1.0000000000000002,
+        0.0,
+        -19.999999999999993
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 54783.472607405485,
+    "STEP_volume_mm3": 54783.46585429912,
+    "STEP_relative_error": 1.2326904530457483e-07,
+    "integrator": "Gauss-Kronrod",
+    "fixed_order_mm3": 54773.30453525835,
+    "estimated_integration_error": 2.8290916025346715e-07,
+    "step_vs_stl_relative": 0.0007098738061672716,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "fbae8ca3f9bb9dd27e80b4598f93389fe3502ec18c8e8064912e2b2b8ac8733e",
+    "sha256_step": "d69750b5037a53652082b550cbbcf0bd12636f688fcd0d30d12d78c4d11203b4"
+  },
+  {
+    "id": "L31",
+    "group": "01",
+    "stl": "04_cad/STL/01/L31 - Wrist saddle.stl",
+    "step": "04_cad/STEP/01/L31 - Wrist saddle.step",
+    "stl_volume": 11716.619971693375,
+    "stl_triangles": 142158,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        1.0000000000000002,
+        1.9954827448316
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        35.450000000000045
+      ],
+      [
+        -1.0000000000000002,
+        0.0,
+        0.0,
+        -28.17000000000001
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 11714.49625190339,
+    "STEP_volume_mm3": 11714.58679980278,
+    "STEP_relative_error": 7.729559807101438e-06,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 11714.49625190339,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0001735288756916642,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "e455b46aa5d22a3f8ab3b0f1f018924c8ae19b348b5a55bd591be1084aad9930",
+    "sha256_step": "08950c57e2a59761cc0dbc46527f9395b9766553442b9d250a864eee8453b9a3"
+  },
+  {
+    "id": "L40",
+    "group": "01",
+    "stl": "04_cad/STL/01/L40 - Pitch and roll mount.stl",
+    "step": "04_cad/STEP/01/L40 - Pitch and roll mount.step",
+    "stl_volume": 29617.61556426976,
+    "stl_triangles": 98386,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        -1.0000000000000004,
+        0.0,
+        -0.13499999999995005
+      ],
+      [
+        0.0,
+        0.0,
+        1.0000000000000004,
+        -1.3188922897345563
+      ],
+      [
+        -1.0000000000000004,
+        0.0,
+        0.0,
+        35.20000000000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 29648.2852911986,
+    "STEP_volume_mm3": 29648.276677868365,
+    "STEP_relative_error": 2.905169776967753e-07,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 29648.2852911986,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0010352323444833278,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "3a0d079c1dd7a9ba1b9fb68416754f6e42583a315664bf47fb41c56b4d7e99c4",
+    "sha256_step": "8e07a2138d28138fb4440068584dd37ef99dda33f112f06d46fbb7ac37c3f6bf"
+  },
+  {
+    "id": "L50",
+    "group": "01",
+    "stl": "04_cad/STL/01/L50 - Handle root.stl",
+    "step": "04_cad/STEP/01/L50 - Handle root.step",
+    "stl_volume": 38357.095110071365,
+    "stl_triangles": 53448,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        -1.0000000000000002,
+        20.425000000000004
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        -1.9999999999999982
+      ],
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        35.20000000000001
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 38332.90311181037,
+    "STEP_volume_mm3": 38332.90009784595,
+    "STEP_relative_error": 7.862604112229832e-08,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 38332.90311181037,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0006307832268315217,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "5080e1c171ac0cae47c5a301f38a5c53dcf66cd7dbb8dd602328352ca0e9e731",
+    "sha256_step": "549c5509ea735a06821199121f568d4175db03256942bac459189f42c3b15ff5"
+  },
+  {
+    "id": "L51",
+    "group": "01",
+    "stl": "04_cad/STL/01/L51 - Teaching grip.stl",
+    "step": "04_cad/STEP/01/L51 - Teaching grip.step",
+    "stl_volume": 46627.864061455424,
+    "stl_triangles": 56610,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        49.81670255114051
+      ],
+      [
+        0.0,
+        0.0,
+        1.0000000000000002,
+        -66.73471796415495
+      ],
+      [
+        0.0,
+        -1.0000000000000002,
+        0.0,
+        12.500000000000988
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 46680.69538576964,
+    "STEP_volume_mm3": 46680.69618837831,
+    "STEP_relative_error": 1.719358855289954e-08,
+    "integrator": "Gauss-Kronrod",
+    "fixed_order_mm3": 46413.06701143528,
+    "estimated_integration_error": 1.9740568372007603e-07,
+    "step_vs_stl_relative": 0.001133059126475322,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "d7aa4c305b9e7c6b1131b9fb095dfaaabbedb043f0e7efe2e377e42496266e5c",
+    "sha256_step": "eba07654591ecdcfa4a2a6ade0930718caab62d654edac4d661dd640dcf1961d"
+  },
+  {
+    "id": "L60",
+    "group": "01",
+    "stl": "04_cad/STL/01/L60 - Trigger.stl",
+    "step": "04_cad/STEP/01/L60 - Trigger.step",
+    "stl_volume": 10370.544166480315,
+    "stl_triangles": 61214,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        10.999897969244252
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        -20.498433589538354
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        6.000000000000441
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 10375.414741040548,
+    "STEP_volume_mm3": 10375.414839487188,
+    "STEP_relative_error": 9.488453578399003e-09,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 10375.414741040548,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00046966416888860607,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "b4f59d2016dd196f6eafa75989ac0982c9d12ca0d4ae242049ff46498b5749e5",
+    "sha256_step": "cc620964fe6ba00f1d5759c35c9d412842706f45bbd72fbf274badc14195f00a"
+  },
+  {
+    "id": "L03",
+    "group": "06L",
+    "stl": "04_cad/STL/06L/L03 - Bus cover S.stl",
+    "step": "04_cad/STEP/06L/L03 - Bus cover S.step",
+    "stl_volume": 3059.174658904478,
+    "stl_triangles": 6050,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        18.634986275024175
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        -6.758094889377288
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        7.983593073784327
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 3059.5142949851934,
+    "STEP_volume_mm3": 3059.5142949853093,
+    "STEP_relative_error": 3.7969627442180354e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 3059.5142949851934,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00011102212809022127,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "45e817a990653b61311314926137fadfea5143f31a639d3b786ecb873708888f",
+    "sha256_step": "dfaaad9a31b98b474b5a1015c121ec4c4cf0e9bbdecb18355aa06ac853506ef7"
+  },
+  {
+    "id": "L04",
+    "group": "06L",
+    "stl": "04_cad/STL/06L/L04 - Bus cover S.stl",
+    "step": "04_cad/STEP/06L/L04 - Bus cover S.step",
+    "stl_volume": 940.2332162031729,
+    "stl_triangles": 2358,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.996917333733128,
+        -9.608468044710109e-18,
+        0.07845909572784494,
+        -0.17288060158252438
+      ],
+      [
+        0.0,
+        -0.9999999999999999,
+        -1.224646799147353e-16,
+        -0.9749999999999988
+      ],
+      [
+        0.07845909572784494,
+        1.220871621770789e-16,
+        -0.996917333733128,
+        8.677867039273027
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 940.1497300598223,
+    "STEP_volume_mm3": 940.1497300598443,
+    "STEP_relative_error": 2.3314683517128287e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 940.1497300598223,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 8.87930163387951e-05,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "eb55d3106770eae9f6e02d12c83efbd9dbf9b6e88a1f8a5e95447834f4cce653",
+    "sha256_step": "bb097076fb31bd903341075999e90b399e046cd2598f214b2b223680e948e1de"
+  },
+  {
+    "id": "L42",
+    "group": "06L",
+    "stl": "04_cad/STL/06L/L42 - Bus cover S.stl",
+    "step": "04_cad/STEP/06L/L42 - Bus cover S.step",
+    "stl_volume": 1836.3211875348497,
+    "stl_triangles": 9344,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9981347984218668,
+        -7.47628985339831e-18,
+        0.061048539534856866,
+        3.469871307966322
+      ],
+      [
+        0.0,
+        -0.9999999999999999,
+        -1.224646799147353e-16,
+        11.004454561710546
+      ],
+      [
+        0.061048539534856866,
+        1.2223625860049279e-16,
+        -0.9981347984218668,
+        9.51865704451639
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1836.8642265215024,
+    "STEP_volume_mm3": 1836.8642265214926,
+    "STEP_relative_error": 5.329070518200751e-15,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1836.8642265215024,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00029572113545772716,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "85cb8b4b13adfca8c89b7329c943e170904b81dd96f6b3eff7a30108f02dea5d",
+    "sha256_step": "125885728a906c9bae587551daaf4008ea6e3acffd556fea9a968458e2314a90"
+  },
+  {
+    "id": "L43",
+    "group": "06L",
+    "stl": "04_cad/STL/06L/L43 - Bus cover S.stl",
+    "step": "04_cad/STEP/06L/L43 - Bus cover S.step",
+    "stl_volume": 1346.123608404049,
+    "stl_triangles": 3138,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9876883405951378,
+        -1.9157696688784726e-17,
+        0.15643446504023087,
+        -2.6564629901596035
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        -2.5999999999999988
+      ],
+      [
+        0.15643446504023087,
+        1.2095693648649962e-16,
+        -0.9876883405951378,
+        10.177866151194378
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1345.963375128146,
+    "STEP_volume_mm3": 1345.9633751279546,
+    "STEP_relative_error": 1.4221956945448255e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1345.963375128146,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00011903310743088813,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "85acc3abeae6ae25eb53feeabc10ae5803115abdccf0e4435000d2ca3f8b04d3",
+    "sha256_step": "40915942cb959566db4cf47e946271035b56d033fa0a45465a2f806a51468941"
+  },
+  {
+    "id": "L22",
+    "group": "06L",
+    "stl": "04_cad/STL/06L/L22 - Bus cover.stl",
+    "step": "04_cad/STEP/06L/L22 - Bus cover.step",
+    "stl_volume": 1758.2659501158435,
+    "stl_triangles": 4674,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9998476951563913,
+        -2.1373033680837913e-18,
+        0.01745240643728351,
+        12.743897491767495
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        -4.708346824490562
+      ],
+      [
+        0.01745240643728351,
+        1.2244602795081332e-16,
+        -0.9998476951563913,
+        9.155458163221773
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1758.5533866435535,
+    "STEP_volume_mm3": 1758.553386643566,
+    "STEP_relative_error": 7.105427357601002e-15,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1758.5533866435535,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00016347727583743143,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "e37803cb211be93d76a12878cc006b04219223b8c95196fe5caaa9096f71c304",
+    "sha256_step": "fb111072cde2b8fa42bb25f975b1c146919140843abc21f76f85f2a672d59c22"
+  },
+  {
+    "id": "L23",
+    "group": "06L",
+    "stl": "04_cad/STL/06L/L23 - Bus cover.stl",
+    "step": "04_cad/STEP/06L/L23 - Bus cover.step",
+    "stl_volume": 2036.7685110320233,
+    "stl_triangles": 4870,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9743700647852351,
+        -2.7548558866703657e-17,
+        0.224951054343865,
+        -17.83016164028434
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        1.7763568394002505e-15
+      ],
+      [
+        0.224951054343865,
+        1.1932591810242374e-16,
+        -0.9743700647852351,
+        11.386708267921598
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 2037.1064586960879,
+    "STEP_volume_mm3": 2037.1064586960288,
+    "STEP_relative_error": 2.8976820942716586e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 2037.1064586960879,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0001659234528494924,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "1a6fc62114e3454a8c366ce6939b792cade32db55029d17dafc2a963c686e7c9",
+    "sha256_step": "01740d1329bb802e82e62d7d8beba9f61f1677056618c16217ecaf0837b271b1"
+  },
+  {
+    "id": "L32",
+    "group": "06L",
+    "stl": "04_cad/STL/06L/L32 - Bus cover.stl",
+    "step": "04_cad/STEP/06L/L32 - Bus cover.step",
+    "stl_volume": 2125.0028176668698,
+    "stl_triangles": 4444,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9987599146148438,
+        6.097010765295597e-18,
+        -0.04978587107352563,
+        19.068527691908706
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        8.881784197001252e-16
+      ],
+      [
+        -0.04978587107352563,
+        1.2231281325497523e-16,
+        -0.9987599146148438,
+        8.730182245261974
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 2124.198553341666,
+    "STEP_volume_mm3": 2124.1985533420493,
+    "STEP_relative_error": 1.8052226380405045e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 2124.198553341666,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00037847682748182176,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "8d1aa752c4c47a62cd396ccadbc7c302fae2a7223c7f46cae17077316e589a94",
+    "sha256_step": "40bf6c459f19de5dcb4b5e6e72c43a86b3f98b2b56309198d93932bbc4a12ee0"
+  },
+  {
+    "id": "L33",
+    "group": "06L",
+    "stl": "04_cad/STL/06L/L33 - Bus cover.stl",
+    "step": "04_cad/STEP/06L/L33 - Bus cover.step",
+    "stl_volume": 1978.9251470619263,
+    "stl_triangles": 6476,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9921668957130779,
+        -1.529821166699893e-17,
+        0.12491937820480273,
+        -15.799370991999325
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        0.07943406946608889
+      ],
+      [
+        0.12491937820480273,
+        1.2150540130549867e-16,
+        -0.9921668957130779,
+        9.900321766396848
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1978.59162898023,
+    "STEP_volume_mm3": 1978.591628980071,
+    "STEP_relative_error": 8.049116928532385e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1978.59162898023,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00016853496573654425,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "c03033ebeaf407fed8efc2475be1af656ee25dba20b47b49b4301fe96d6a7a36",
+    "sha256_step": "68c1215247679cd67f604c9a1192209f1f5138f1f10dfe785e4ea100b5384b00"
+  },
+  {
+    "id": "F00",
+    "group": "03F",
+    "stl": "04_cad/STL/03F/F00 - Table base.stl",
+    "step": "04_cad/STEP/03F/F00 - Table base.step",
+    "stl_volume": 111100.93179235685,
+    "stl_triangles": 170968,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -36.00000000000015
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        16.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 111142.53941459219,
+    "STEP_volume_mm3": 111142.54082871198,
+    "STEP_relative_error": 1.2723479159149065e-08,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 111142.53941459219,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00037451563802282095,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "609788e0f100b80a3cda6128e5de2af67e81151c53d230ca3969979781f02eef",
+    "sha256_step": "3ede13396dfeec385bbbca7e62680b919ac00d04de10aa61b3dd4d814086ec23"
+  },
+  {
+    "id": "F01",
+    "group": "03F",
+    "stl": "04_cad/STL/03F/F01 - Yaw support.stl",
+    "step": "04_cad/STEP/03F/F01 - Yaw support.step",
+    "stl_volume": 24160.977992576783,
+    "stl_triangles": 35904,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        1.7282078559745013
+      ],
+      [
+        0.0,
+        0.0,
+        1.0000000000000002,
+        -19.29999999999996
+      ],
+      [
+        0.0,
+        -1.0000000000000002,
+        0.0,
+        69.50000000000001
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 24154.25326467751,
+    "STEP_volume_mm3": 24154.253264268587,
+    "STEP_relative_error": 1.692967988020655e-11,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 24154.25326467751,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0002783301367296209,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "553c97625641d5ca2ef70fd52f24dc27380c92ce0c11c40f27d8c70532694a7d",
+    "sha256_step": "786026cade441508f654da4a315678b6c7b7325b408a1f3e4069a09ba1053aa7"
+  },
+  {
+    "id": "F02",
+    "group": "03F",
+    "stl": "04_cad/STL/03F/F02 - XIAO plate.stl",
+    "step": "04_cad/STEP/03F/F02 - XIAO plate.step",
+    "stl_volume": 9323.512105510514,
+    "stl_triangles": 43660,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        1.0000000000000002,
+        0.8299999999999996
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        2.8750000000000018
+      ],
+      [
+        -1.0000000000000002,
+        0.0,
+        0.0,
+        25.500000000000007
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 9321.45181765702,
+    "STEP_volume_mm3": 9321.451817659088,
+    "STEP_relative_error": 2.2182256032010628e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 9321.45181765702,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0002209776560709864,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "f1e54976facc064fb491b696ec03c60d7ba5c5eeb9b7e4161b33a3ec3f7fcb2f",
+    "sha256_step": "bd588133a623e4123e2d4837c5c03520b10eecad7062ce50656d40b9490269ff"
+  },
+  {
+    "id": "F10",
+    "group": "03F",
+    "stl": "04_cad/STL/03F/F10 - Turret.stl",
+    "step": "04_cad/STEP/03F/F10 - Turret.step",
+    "stl_volume": 53536.43995283087,
+    "stl_triangles": 129848,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        -1.0000000000000002,
+        0.0
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        -42.300000000000004
+      ],
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        59.800000000000026
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 53543.313191446694,
+    "STEP_volume_mm3": 53543.31318809113,
+    "STEP_relative_error": 6.267009133864576e-11,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 53543.313191446694,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00012838424195393827,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "ad17ec4477f54245999e87c710be5d2155305517b7fc9e9794e719dc149227d0",
+    "sha256_step": "31fa4fa1b20a154fe44a0c5e115e79ce819988a3ff29949c883015199c4fb274"
+  },
+  {
+    "id": "F11",
+    "group": "02",
+    "stl": "04_cad/STL/02/F11 - Shoulder saddle.stl",
+    "step": "04_cad/STEP/02/F11 - Shoulder saddle.step",
+    "stl_volume": 12588.244564282933,
+    "stl_triangles": 149876,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        1.0000000000000002,
+        -0.38505775161073785
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        36.0482484193392
+      ],
+      [
+        -1.0000000000000002,
+        0.0,
+        0.0,
+        -25.849907336607405
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 12585.736323116898,
+    "STEP_volume_mm3": 12585.78831069186,
+    "STEP_relative_error": 4.13067409232859e-06,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 12585.736323116898,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00019512280513223068,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "ed2acdafad0ac0fd9c9bdd49e71727d5de5fb21ed668ac4f5eb9c92722f5e1e8",
+    "sha256_step": "6c39116f86740a0c1ba2baef11d45015865c2393ab6d3dc9f184ab00aec8925b"
+  },
+  {
+    "id": "F20",
+    "group": "02",
+    "stl": "04_cad/STL/02/F20 - Upper arm.stl",
+    "step": "04_cad/STEP/02/F20 - Upper arm.step",
+    "stl_volume": 72728.97492066363,
+    "stl_triangles": 273766,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        -6.0
+      ],
+      [
+        0.0,
+        0.0,
+        -1.0000000000000002,
+        0.0
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        7.216449660063522e-16
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 72776.2654659682,
+    "STEP_volume_mm3": 72776.26533518345,
+    "STEP_relative_error": 1.7970798182886938e-09,
+    "integrator": "Gauss-Kronrod",
+    "fixed_order_mm3": 72777.0423707332,
+    "estimated_integration_error": 2.6484099515455815e-07,
+    "step_vs_stl_relative": 0.0006502279809581513,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "3d4906f5cfcdbab3121796a5c0706dda4fb264f6a54b812eace6d0b7fc29f132",
+    "sha256_step": "1aca0f85801b1f6ec576529a9ccdfe0948f88ff5fdba3114d16a7fc599d32d18"
+  },
+  {
+    "id": "F30",
+    "group": "02",
+    "stl": "04_cad/STL/02/F30 - Forearm.stl",
+    "step": "04_cad/STEP/02/F30 - Forearm.step",
+    "stl_volume": 58501.56616366711,
+    "stl_triangles": 389498,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        -11.497471440563373
+      ],
+      [
+        0.0,
+        0.0,
+        1.0000000000000002,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0000000000000002,
+        0.0,
+        -19.999999999999993
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 58540.70250799256,
+    "STEP_volume_mm3": 58540.69522248017,
+    "STEP_relative_error": 1.2445208330547075e-07,
+    "integrator": "Gauss-Kronrod",
+    "fixed_order_mm3": 58530.13528008815,
+    "estimated_integration_error": 2.5721277119671663e-07,
+    "step_vs_stl_relative": 0.000668854893621118,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "44b33ce8df9562932dfc9b1941076ddc5a3bf424125303e7a312a2cbcf7b80e9",
+    "sha256_step": "e20a271eea8b4dfe5694c659d548bbd2e7db17c2ea9a7343043f622e7f1d1945"
+  },
+  {
+    "id": "F31",
+    "group": "02",
+    "stl": "04_cad/STL/02/F31 - Wrist saddle.stl",
+    "step": "04_cad/STEP/02/F31 - Wrist saddle.step",
+    "stl_volume": 11716.619971693375,
+    "stl_triangles": 142158,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        1.0000000000000002,
+        1.9954827448316
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        35.450000000000045
+      ],
+      [
+        -1.0000000000000002,
+        0.0,
+        0.0,
+        -28.17000000000001
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 11714.49625190339,
+    "STEP_volume_mm3": 11714.58679980278,
+    "STEP_relative_error": 7.729559807101438e-06,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 11714.49625190339,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0001735288756916642,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "e455b46aa5d22a3f8ab3b0f1f018924c8ae19b348b5a55bd591be1084aad9930",
+    "sha256_step": "5a926a08d4faf93948ab3269f467410d7e893dea66b886e0116b57e8ff511a4b"
+  },
+  {
+    "id": "F40",
+    "group": "02",
+    "stl": "04_cad/STL/02/F40 - Pitch and roll mount.stl",
+    "step": "04_cad/STEP/02/F40 - Pitch and roll mount.step",
+    "stl_volume": 31055.253037996892,
+    "stl_triangles": 96684,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        -1.0000000000000004,
+        0.0,
+        -0.13499999999995005
+      ],
+      [
+        0.0,
+        0.0,
+        1.0000000000000004,
+        -1.3188922897345563
+      ],
+      [
+        -1.0000000000000004,
+        0.0,
+        0.0,
+        35.20000000000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 31092.908639941852,
+    "STEP_volume_mm3": 31092.939074741687,
+    "STEP_relative_error": 9.788341190919425e-07,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 31092.908639941852,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0012135156876256215,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "daa9f628b9a9d816560b72f5e48d1f919152f783fa24b8aed2adab02f7fffed4",
+    "sha256_step": "61aa090383736b25f3f7a77553a2bea4388cbb92b624879c219a8e0349a80941"
+  },
+  {
+    "id": "F50",
+    "group": "04",
+    "stl": "04_cad/STL/04/F50 - Gripper carrier.stl",
+    "step": "04_cad/STEP/04/F50 - Gripper carrier.step",
+    "stl_volume": 10038.307167587991,
+    "stl_triangles": 44886,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        1.7749999999999986
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -12.825
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        62.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 10043.229580915067,
+    "STEP_volume_mm3": 10043.230100478724,
+    "STEP_relative_error": 5.173272721314959e-08,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 10043.229580915067,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0004904146494568717,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "7d38755b89b00d274674fd306ba31c02f3e9a59e1bbb729dd249887875548d3d",
+    "sha256_step": "961dce9ad8f23b99f2ac87a83ae57597cc02993666f8b37ad37015520419ad88"
+  },
+  {
+    "id": "F60",
+    "group": "04",
+    "stl": "04_cad/STL/04/F60 - Guide frame.stl",
+    "step": "04_cad/STEP/04/F60 - Guide frame.step",
+    "stl_volume": 29406.278680377112,
+    "stl_triangles": 66878,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        7.105427357601002e-15
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        -5.75
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        8.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 29416.35254023455,
+    "STEP_volume_mm3": 29416.352034202446,
+    "STEP_relative_error": 1.7202408275629466e-08,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 29416.35254023455,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00034255792563286924,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "24173ea244ca9edd8f9f3ee8c65a1ec98a15f16b3b70d9b14a32075bc3dd23af",
+    "sha256_step": "a09e3c0cd03abe36d04f1188b791d29f8f75c554e4c8217941cd28ec456025c1"
+  },
+  {
+    "id": "F61",
+    "group": "05",
+    "stl": "04_cad/STL/05/F61 - Pinion 18T.stl",
+    "step": "04_cad/STEP/05/F61 - Pinion 18T.step",
+    "stl_volume": 1167.1831189498582,
+    "stl_triangles": 10408,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9848077530122081,
+        0.17364817766693033,
+        2.1265768495757713e-17,
+        -8.881784197001252e-16
+      ],
+      [
+        0.17364817766693033,
+        -0.9848077530122081,
+        -1.2060416625018979e-16,
+        0.0
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        8.000000000000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1168.5248272373515,
+    "STEP_volume_mm3": 1168.5248273260975,
+    "STEP_relative_error": 7.594702644553308e-11,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1168.5248272373515,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0011495268861037022,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "cde5225d2258299b457ec38e45fee8ca1c50fefb0e126513c18d66b5966a0096",
+    "sha256_step": "f7bb63b5ff98d2053eef76b459a991af253f0014c7c895df33bf40b85eab9db1"
+  },
+  {
+    "id": "F62R",
+    "group": "04",
+    "stl": "04_cad/STL/04/F62R - Jaw R D6.2.stl",
+    "step": "04_cad/STEP/04/F62R - Jaw R D6.2.step",
+    "stl_volume": 11439.175179008555,
+    "stl_triangles": 81950,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        27.5
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        10.000000000000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 11440.268870948179,
+    "STEP_volume_mm3": 11440.258422130102,
+    "STEP_relative_error": 9.133367576685814e-07,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 11440.268870948179,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 9.469591160171653e-05,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "f17a33ebc04dfd5d6ec595a493cc1d44142458c7962b898287b9bac618074bf8",
+    "sha256_step": "ce52117fdef7330fcb6b7c9b8a3a1d72776fbca351bb60d2518cdd292af3cc5c"
+  },
+  {
+    "id": "F63R",
+    "group": "05",
+    "stl": "04_cad/STL/05/F63R - Rack R.stl",
+    "step": "04_cad/STEP/05/F63R - Rack R.step",
+    "stl_volume": 1367.2446522916546,
+    "stl_triangles": 710,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        -1.0000000000000002,
+        -31.500000000000007
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        -2.5000000000000004
+      ],
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        1.9000000000000006
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1367.254507613455,
+    "STEP_volume_mm3": 1367.2545076128185,
+    "STEP_relative_error": 4.655165142253281e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1367.254507613455,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 7.208162158489628e-06,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "b442e039e408e59ff5969a13dbe33d44a9bb004ab2db7c4290a518198e13db39",
+    "sha256_step": "ca73cbfd26abf9824510dca7e5a3d6042daa3c289220c3f8051861937f13115b"
+  },
+  {
+    "id": "F64R",
+    "group": "05",
+    "stl": "04_cad/STL/05/F64R - Rack pin R.stl",
+    "step": "04_cad/STEP/05/F64R - Rack pin R.step",
+    "stl_volume": 127.74833789153108,
+    "stl_triangles": 68,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        -1.0000000000000002,
+        4.500000000000001
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        0.0
+      ],
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        1.6500000000000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 127.74834147307811,
+    "STEP_volume_mm3": 127.74834147307621,
+    "STEP_relative_error": 1.4876988529977098e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 127.74834147307811,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 2.8035943122617368e-08,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "5111f70743f6da7bdf8846bab4291b6763bccdb733fff94f0720dafaeecab502",
+    "sha256_step": "6e0aa9c14ce7f2d23d14370ccbcb0353ea8568feefefab79b0de027f31637b71"
+  },
+  {
+    "id": "F65R",
+    "group": "05",
+    "stl": "04_cad/STL/05/F65R - Thrust pad R.stl",
+    "step": "04_cad/STEP/05/F65R - Thrust pad R.step",
+    "stl_volume": 40.5358444016708,
+    "stl_triangles": 1008,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 40.573669121112204,
+    "STEP_volume_mm3": 40.57366912111286,
+    "STEP_relative_error": 1.6209256159527285e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 40.573669121112204,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0009331178368272575,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "420428e11ea0b8c8f96a04c5cdeb16976e8b41631295c36cf42e30e68dfc6419",
+    "sha256_step": "840e7a54ecdf486c5eaa2aa043229878e242cc34a65b15e4ec01a878061992b7"
+  },
+  {
+    "id": "F62L",
+    "group": "04",
+    "stl": "04_cad/STL/04/F62L - Jaw L D6.2.stl",
+    "step": "04_cad/STEP/04/F62L - Jaw L D6.2.step",
+    "stl_volume": 11439.175179008555,
+    "stl_triangles": 81950,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        27.5
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        10.000000000000002
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 11440.268870948179,
+    "STEP_volume_mm3": 11440.258422130102,
+    "STEP_relative_error": 9.133367576685814e-07,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 11440.268870948179,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 9.469591160171653e-05,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "f17a33ebc04dfd5d6ec595a493cc1d44142458c7962b898287b9bac618074bf8",
+    "sha256_step": "c809ada75afb3d32a4edd5405f9538602c0c09ef5af67bcf32bdd2da7d7a16b1"
+  },
+  {
+    "id": "F63L",
+    "group": "05",
+    "stl": "04_cad/STL/05/F63L - Rack L.stl",
+    "step": "04_cad/STEP/05/F63L - Rack L.step",
+    "stl_volume": 1367.2446522916546,
+    "stl_triangles": 710,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        -1.0000000000000002,
+        -31.500000000000007
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        -2.5000000000000004
+      ],
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        1.9000000000000006
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1367.254507613455,
+    "STEP_volume_mm3": 1367.2545076128185,
+    "STEP_relative_error": 4.655165142253281e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1367.254507613455,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 7.208162158489628e-06,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "b442e039e408e59ff5969a13dbe33d44a9bb004ab2db7c4290a518198e13db39",
+    "sha256_step": "753c343a9dc20f824f53d0a766dcb32b36892fd42106e479e4017088507cbadf"
+  },
+  {
+    "id": "F64L",
+    "group": "05",
+    "stl": "04_cad/STL/05/F64L - Rack pin L.stl",
+    "step": "04_cad/STEP/05/F64L - Rack pin L.step",
+    "stl_volume": 127.74833789153108,
+    "stl_triangles": 68,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.0,
+        0.0,
+        -1.0000000000000002,
+        4.500000000000001
+      ],
+      [
+        0.0,
+        1.0000000000000002,
+        0.0,
+        0.0
+      ],
+      [
+        1.0000000000000002,
+        0.0,
+        0.0,
+        1.6500000000000004
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 127.74834147307811,
+    "STEP_volume_mm3": 127.74834147307621,
+    "STEP_relative_error": 1.4876988529977098e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 127.74834147307811,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 2.8035943122617368e-08,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "5111f70743f6da7bdf8846bab4291b6763bccdb733fff94f0720dafaeecab502",
+    "sha256_step": "e9527a4a7137bcf8086f8cc8d228bd47b19f3dc554275bab076f3124cbc27f2d"
+  },
+  {
+    "id": "F65L",
+    "group": "05",
+    "stl": "04_cad/STL/05/F65L - Thrust pad L.stl",
+    "step": "04_cad/STEP/05/F65L - Thrust pad L.step",
+    "stl_volume": 40.5358444016708,
+    "stl_triangles": 1008,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 40.573669121112204,
+    "STEP_volume_mm3": 40.57366912111286,
+    "STEP_relative_error": 1.6209256159527285e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 40.573669121112204,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0009331178368272575,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "420428e11ea0b8c8f96a04c5cdeb16976e8b41631295c36cf42e30e68dfc6419",
+    "sha256_step": "483e7571cd0f7c4b87eba516c09ea225b330bb79743c206eace1505697a1efe8"
+  },
+  {
+    "id": "F03",
+    "group": "06F",
+    "stl": "04_cad/STL/06F/F03 - Bus cover S.stl",
+    "step": "04_cad/STEP/06F/F03 - Bus cover S.step",
+    "stl_volume": 3059.174658904478,
+    "stl_triangles": 6050,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        18.634986275024175
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        -6.758094889377288
+      ],
+      [
+        0.0,
+        1.2246467991473532e-16,
+        -1.0,
+        7.983593073784327
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 3059.5142949851934,
+    "STEP_volume_mm3": 3059.5142949853093,
+    "STEP_relative_error": 3.7969627442180354e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 3059.5142949851934,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00011102212809022127,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "45e817a990653b61311314926137fadfea5143f31a639d3b786ecb873708888f",
+    "sha256_step": "541a3b7a89198b2b4464f703893a0f011c82cced9b1b9764c7f56a8bc6d9d934"
+  },
+  {
+    "id": "F04",
+    "group": "06F",
+    "stl": "04_cad/STL/06F/F04 - Bus cover S.stl",
+    "step": "04_cad/STEP/06F/F04 - Bus cover S.step",
+    "stl_volume": 940.2332162031729,
+    "stl_triangles": 2358,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.996917333733128,
+        -9.608468044710109e-18,
+        0.07845909572784494,
+        -0.17288060158252438
+      ],
+      [
+        0.0,
+        -0.9999999999999999,
+        -1.224646799147353e-16,
+        -0.9749999999999988
+      ],
+      [
+        0.07845909572784494,
+        1.220871621770789e-16,
+        -0.996917333733128,
+        8.677867039273027
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 940.1497300598223,
+    "STEP_volume_mm3": 940.1497300598443,
+    "STEP_relative_error": 2.3314683517128287e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 940.1497300598223,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 8.87930163387951e-05,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "eb55d3106770eae9f6e02d12c83efbd9dbf9b6e88a1f8a5e95447834f4cce653",
+    "sha256_step": "ac7abab51f12112b547815955279803a9d3275ef35433d70ca5e46e91d40d82f"
+  },
+  {
+    "id": "F42",
+    "group": "06F",
+    "stl": "04_cad/STL/06F/F42 - Bus cover S.stl",
+    "step": "04_cad/STEP/06F/F42 - Bus cover S.step",
+    "stl_volume": 1836.3211875348497,
+    "stl_triangles": 9344,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9981347984218668,
+        -7.47628985339831e-18,
+        0.061048539534856866,
+        3.469871307966322
+      ],
+      [
+        0.0,
+        -0.9999999999999999,
+        -1.224646799147353e-16,
+        11.004454561710546
+      ],
+      [
+        0.061048539534856866,
+        1.2223625860049279e-16,
+        -0.9981347984218668,
+        9.51865704451639
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1836.8642265215024,
+    "STEP_volume_mm3": 1836.8642265214926,
+    "STEP_relative_error": 5.329070518200751e-15,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1836.8642265215024,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00029572113545772716,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "85cb8b4b13adfca8c89b7329c943e170904b81dd96f6b3eff7a30108f02dea5d",
+    "sha256_step": "d715617a3658bf31fd1f8db0d3a1c0c6267ced07f9bb3219392713903d9ba173"
+  },
+  {
+    "id": "F43",
+    "group": "06F",
+    "stl": "04_cad/STL/06F/F43 - Bus cover S.stl",
+    "step": "04_cad/STEP/06F/F43 - Bus cover S.step",
+    "stl_volume": 1698.0178457533375,
+    "stl_triangles": 5112,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.8571673007021122,
+        6.307397298776126e-17,
+        -0.5150380749100542,
+        -0.3995488535257046
+      ],
+      [
+        0.0,
+        -0.9999999999999999,
+        -1.224646799147353e-16,
+        -2.312404075289959
+      ],
+      [
+        -0.5150380749100542,
+        1.0497271911386186e-16,
+        -0.8571673007021122,
+        28.35801152953477
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1698.2913578521684,
+    "STEP_volume_mm3": 1698.291357851628,
+    "STEP_relative_error": 3.1818991885756986e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1698.2913578521684,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0001610772813573913,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "ba2e2822bb54081304607a340ab52dfe7d0dcf813a90da79043cbc37b064a9d7",
+    "sha256_step": "ad0f8343e48a6b90d4a2d5d75a55784a94219009a5f57a5bfe7a84c51591470e"
+  },
+  {
+    "id": "F05",
+    "group": "06F",
+    "stl": "04_cad/STL/06F/F05 - Camera cover.stl",
+    "step": "04_cad/STEP/06F/F05 - Camera cover.step",
+    "stl_volume": 1450.1233131880726,
+    "stl_triangles": 4222,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9981347984218668,
+        -7.47628985339831e-18,
+        0.061048539534856866,
+        -7.8329391852350945
+      ],
+      [
+        0.0,
+        -0.9999999999999999,
+        -1.224646799147353e-16,
+        -1.4278265266331394
+      ],
+      [
+        0.061048539534856866,
+        1.2223625860049279e-16,
+        -0.9981347984218668,
+        8.908468689717525
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1450.05119343967,
+    "STEP_volume_mm3": 1450.0511934397161,
+    "STEP_relative_error": 3.175237850427948e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1450.05119343967,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 4.9733527970108327e-05,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "c2544593a577edebedc9dea43542a379b4fe41e789996b6f6511059951f390bd",
+    "sha256_step": "c167fd08aa32a6c60568526c62f84ddc7f26b63fe9445c143361b7012f73ecce"
+  },
+  {
+    "id": "F13",
+    "group": "06F",
+    "stl": "04_cad/STL/06F/F13 - Camera cover S.stl",
+    "step": "04_cad/STEP/06F/F13 - Camera cover S.step",
+    "stl_volume": 1335.626995369938,
+    "stl_triangles": 3822,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9990482215818578,
+        -5.341834311772723e-18,
+        0.043619387365336,
+        -0.1456723287086561
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        -0.4999999999999991
+      ],
+      [
+        0.043619387365336,
+        1.223481206754078e-16,
+        -0.9990482215818578,
+        10.731727089576905
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1335.4378153459145,
+    "STEP_volume_mm3": 1335.4378153459236,
+    "STEP_relative_error": 6.8833827526759706e-15,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1335.4378153459145,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00014164135995320404,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "88035979f9979e02600e5d1ba7256c481d55628c6eafdff89874a86625b9d88d",
+    "sha256_step": "a52ad78948cf6b0f6990e71b6ac33533937dfd1b64b44d427f7e828b4ca072bc"
+  },
+  {
+    "id": "F41",
+    "group": "06F",
+    "stl": "04_cad/STL/06F/F41 - Camera cover S.stl",
+    "step": "04_cad/STEP/06F/F41 - Camera cover S.step",
+    "stl_volume": 1624.4260243849042,
+    "stl_triangles": 5072,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9990482215818578,
+        5.341834311772723e-18,
+        -0.043619387365336,
+        -2.7313795859781003
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        -2.658708625335107
+      ],
+      [
+        -0.043619387365336,
+        1.223481206754078e-16,
+        -0.9990482215818578,
+        14.273183291874245
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1624.2478180768549,
+    "STEP_volume_mm3": 1624.2478180772528,
+    "STEP_relative_error": 2.4491519923230953e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1624.2478180768549,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00010970416933508975,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "5c28261a0f7e513620fca4fdbf2aaafd7030dffca0065a423dfb13811836f712",
+    "sha256_step": "dc9082c7383a6400f4057855801d6fecdfa4311e26939ed1ad1eb140037b29c6"
+  },
+  {
+    "id": "F52",
+    "group": "04",
+    "stl": "04_cad/STL/04/F52 - Camera cover.stl",
+    "step": "04_cad/STEP/04/F52 - Camera cover.step",
+    "stl_volume": 1457.2387749144516,
+    "stl_triangles": 4102,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9953961983671789,
+        1.1737719403576166e-17,
+        -0.09584575252022398,
+        6.968129329423418
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        2.800000000000001
+      ],
+      [
+        -0.09584575252022398,
+        1.2190087682138094e-16,
+        -0.9953961983671789,
+        9.452902246555773
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1457.1466329319765,
+    "STEP_volume_mm3": 1457.1466329320415,
+    "STEP_relative_error": 4.463096558993129e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1457.1466329319765,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 6.323053160284253e-05,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "d2187299aa190b176dd92b1d387c4a4eb713f5f2e3bb3ee1028b43cb895f98c3",
+    "sha256_step": "1f0dff4094d0c29b162dfaa7b5a34aeb034b88d95daccc024f7ec2f369e0eb7d"
+  },
+  {
+    "id": "F22",
+    "group": "06F",
+    "stl": "04_cad/STL/06F/F22 - Bus cover.stl",
+    "step": "04_cad/STEP/06F/F22 - Bus cover.step",
+    "stl_volume": 1758.2659501158435,
+    "stl_triangles": 4674,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9998476951563913,
+        -2.1373033680837913e-18,
+        0.01745240643728351,
+        12.743897491767495
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        -4.708346824490562
+      ],
+      [
+        0.01745240643728351,
+        1.2244602795081332e-16,
+        -0.9998476951563913,
+        9.155458163221773
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1758.5533866435535,
+    "STEP_volume_mm3": 1758.553386643566,
+    "STEP_relative_error": 7.105427357601002e-15,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1758.5533866435535,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00016347727583743143,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "e37803cb211be93d76a12878cc006b04219223b8c95196fe5caaa9096f71c304",
+    "sha256_step": "bcb814275c60879b7925a76d96bba6ee10f1b04071dac96e7403ba187bad9c6d"
+  },
+  {
+    "id": "F23",
+    "group": "06F",
+    "stl": "04_cad/STL/06F/F23 - Bus cover.stl",
+    "step": "04_cad/STEP/06F/F23 - Bus cover.step",
+    "stl_volume": 2036.7685110320233,
+    "stl_triangles": 4870,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9743700647852351,
+        -2.7548558866703657e-17,
+        0.224951054343865,
+        -17.83016164028434
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        1.7763568394002505e-15
+      ],
+      [
+        0.224951054343865,
+        1.1932591810242374e-16,
+        -0.9743700647852351,
+        11.386708267921598
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 2037.1064586960879,
+    "STEP_volume_mm3": 2037.1064586960288,
+    "STEP_relative_error": 2.8976820942716586e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 2037.1064586960879,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.0001659234528494924,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "1a6fc62114e3454a8c366ce6939b792cade32db55029d17dafc2a963c686e7c9",
+    "sha256_step": "340b6e214a3c123c80f3f8860b61813fc222d672e796a90d381e0913cd5e7064"
+  },
+  {
+    "id": "F24",
+    "group": "06F",
+    "stl": "04_cad/STL/06F/F24 - Camera cover.stl",
+    "step": "04_cad/STEP/06F/F24 - Camera cover.step",
+    "stl_volume": 1982.0505228339664,
+    "stl_triangles": 5096,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9975640502598243,
+        8.542704229054943e-18,
+        -0.0697564737441253,
+        15.764234718908527
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        2.944697510889875
+      ],
+      [
+        -0.0697564737441253,
+        1.2216636210951633e-16,
+        -0.9975640502598243,
+        9.045620746377326
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1982.289090462536,
+    "STEP_volume_mm3": 1982.2890904619003,
+    "STEP_relative_error": 3.207434318142077e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1982.289090462536,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00012036404984905325,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "79d601218994f819c544a8a4d5f19d491114e33c4ae4e9c4e025aaf3eedb52b8",
+    "sha256_step": "4236095707bc3045e70b7f0871db3fae9a211ae485aa7bee4d807024feae86d7"
+  },
+  {
+    "id": "F25",
+    "group": "06F",
+    "stl": "04_cad/STL/06F/F25 - Camera cover.stl",
+    "step": "04_cad/STEP/06F/F25 - Camera cover.step",
+    "stl_volume": 1734.1228536592253,
+    "stl_triangles": 7682,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9981347984218668,
+        -7.47628985339831e-18,
+        0.061048539534856866,
+        -11.20526728263163
+      ],
+      [
+        0.0,
+        -0.9999999999999999,
+        -1.224646799147353e-16,
+        1.7763568394002505e-15
+      ],
+      [
+        0.061048539534856866,
+        1.2223625860049279e-16,
+        -0.9981347984218668,
+        8.971477216015298
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1734.1576442013868,
+    "STEP_volume_mm3": 1734.1576442010498,
+    "STEP_relative_error": 1.942890293094024e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1734.1576442013868,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 2.0062328197401058e-05,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "6418ffe815c4031385417e452d98dd1a6bb676c4c9358ec21de5bd8c986ee14d",
+    "sha256_step": "c09e318328980d8068a6ee759ca1e73cf584ccb8db38068fd308b84d45691d71"
+  },
+  {
+    "id": "F32",
+    "group": "06F",
+    "stl": "04_cad/STL/06F/F32 - Bus cover.stl",
+    "step": "04_cad/STEP/06F/F32 - Bus cover.step",
+    "stl_volume": 2125.0028176668698,
+    "stl_triangles": 4444,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9987599146148438,
+        6.097010765295597e-18,
+        -0.04978587107352563,
+        19.068527691908706
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        8.881784197001252e-16
+      ],
+      [
+        -0.04978587107352563,
+        1.2231281325497523e-16,
+        -0.9987599146148438,
+        8.730182245261974
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 2124.198553341666,
+    "STEP_volume_mm3": 2124.1985533420493,
+    "STEP_relative_error": 1.8052226380405045e-13,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 2124.198553341666,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00037847682748182176,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "8d1aa752c4c47a62cd396ccadbc7c302fae2a7223c7f46cae17077316e589a94",
+    "sha256_step": "370b7788f14351f960bc59092d9eda87f724abe1748f98cc7d4b59189efad915"
+  },
+  {
+    "id": "F33",
+    "group": "06F",
+    "stl": "04_cad/STL/06F/F33 - Bus cover.stl",
+    "step": "04_cad/STEP/06F/F33 - Bus cover.step",
+    "stl_volume": 1978.9251470619263,
+    "stl_triangles": 6476,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9921668957130779,
+        -1.529821166699893e-17,
+        0.12491937820480273,
+        -15.799370991999325
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        0.07943406946608889
+      ],
+      [
+        0.12491937820480273,
+        1.2150540130549867e-16,
+        -0.9921668957130779,
+        9.900321766396848
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1978.59162898023,
+    "STEP_volume_mm3": 1978.591628980071,
+    "STEP_relative_error": 8.049116928532385e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1978.59162898023,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 0.00016853496573654425,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "c03033ebeaf407fed8efc2475be1af656ee25dba20b47b49b4301fe96d6a7a36",
+    "sha256_step": "48b619c7740ea0885014cbfd70ec8aaf779018ab7ca162f7309fee3563380133"
+  },
+  {
+    "id": "F34",
+    "group": "06F",
+    "stl": "04_cad/STL/06F/F34 - Camera cover.stl",
+    "step": "04_cad/STEP/06F/F34 - Camera cover.step",
+    "stl_volume": 1570.0500490719253,
+    "stl_triangles": 4240,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9832549075639546,
+        2.2317415298489425e-17,
+        -0.18223552549214744,
+        8.363177642394099
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        -0.7999999999999998
+      ],
+      [
+        -0.18223552549214744,
+        1.2041399752941237e-16,
+        -0.9832549075639546,
+        10.96312374062926
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1569.9104753519994,
+    "STEP_volume_mm3": 1569.9104753521447,
+    "STEP_relative_error": 9.259260025373806e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1569.9104753519994,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 8.889762454589167e-05,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "a21f07d67bc4084d52e4ea700a398c2182bd40128e4e1a09ee947b77b5e8d08b",
+    "sha256_step": "ce10da7193f5459a3d9da1534d34ca0c798196d1027158a35e1531a9750bcfa5"
+  },
+  {
+    "id": "F35",
+    "group": "06F",
+    "stl": "04_cad/STL/06F/F35 - Camera cover.stl",
+    "step": "04_cad/STEP/06F/F35 - Camera cover.step",
+    "stl_volume": 1600.727154231906,
+    "stl_triangles": 5574,
+    "stl_volume_ok": true,
+    "design_to_stl": [
+      [
+        0.9983868184748591,
+        -6.953320530696101e-18,
+        0.05677817094314274,
+        -10.184454981297307
+      ],
+      [
+        0.0,
+        -1.0,
+        -1.2246467991473532e-16,
+        0.0012093587074346601
+      ],
+      [
+        0.05677817094314274,
+        1.2226712215561458e-16,
+        -0.9983868184748591,
+        8.841022470135371
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "CAD_volume_mm3": 1600.720965006786,
+    "STEP_volume_mm3": 1600.7209650067657,
+    "STEP_relative_error": 1.2656542480726785e-14,
+    "integrator": "OCCT",
+    "fixed_order_mm3": 1600.720965006786,
+    "estimated_integration_error": 0.0,
+    "step_vs_stl_relative": 3.866508495264931e-06,
+    "stl_self_hits": 0,
+    "STEP_valid": true,
+    "STEP_solids": 1,
+    "sha256_stl": "821dbeb26d93b1f6c6d3d1049b16956ec12f36f4c88791acd682169727623f38",
+    "sha256_step": "5e34fe38ec679e5eba50e4985f2348dfdac11792bed2af9fb2f914ca389f97ee"
+  }
+]

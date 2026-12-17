@@ -1,0 +1,248 @@
+{
+  "pixels": [
+    931,
+    1035
+  ],
+  "plane": [
+    [
+      11.627906976744187,
+      0.0,
+      0.0,
+      372.093023255814
+    ],
+    [
+      0.0,
+      6.502243063613337,
+      9.639971773895835,
+      673.1880571053943
+    ]
+  ],
+  "mm_per_pixel": 0.086,
+  "crop_mm": [
+    -32.0,
+    57.0,
+    -40.0,
+    40.0
+  ],
+  "polygon_mm": [
+    [
+      40.5,
+      -25.8
+    ],
+    [
+      40.5,
+      25.8
+    ],
+    [
+      -17.0,
+      25.8
+    ],
+    [
+      -17.0,
+      -25.8
+    ],
+    [
+      40.5,
+      -25.8
+    ]
+  ],
+  "illustrations": [
+    {
+      "id": "F30_oblique_v01_part",
+      "markers": []
+    },
+    {
+      "id": "F30_oblique_v01_uncovered",
+      "markers": []
+    },
+    {
+      "id": "F30_oblique_v01_closed",
+      "markers": []
+    },
+    {
+      "id": "F30_oblique_v02_part",
+      "markers": [
+        [
+          791.0,
+          343.0
+        ],
+        [
+          681.0,
+          371.0
+        ],
+        [
+          657.0,
+          374.0
+        ],
+        [
+          406.0,
+          386.0
+        ],
+        [
+          219.0,
+          409.0
+        ],
+        [
+          597.0,
+          436.0
+        ],
+        [
+          226.0,
+          442.0
+        ],
+        [
+          652.0,
+          491.0
+        ],
+        [
+          195.0,
+          497.0
+        ]
+      ]
+    },
+    {
+      "id": "F30_oblique_v02_uncovered",
+      "markers": [
+        [
+          791.0,
+          343.0
+        ],
+        [
+          681.0,
+          371.0
+        ],
+        [
+          657.0,
+          374.0
+        ],
+        [
+          406.0,
+          386.0
+        ],
+        [
+          219.0,
+          409.0
+        ],
+        [
+          597.0,
+          436.0
+        ],
+        [
+          226.0,
+          442.0
+        ],
+        [
+          652.0,
+          491.0
+        ],
+        [
+          195.0,
+          497.0
+        ]
+      ]
+    },
+    {
+      "id": "F30_oblique_v02_closed",
+      "markers": [
+        [
+          791.0,
+          343.0
+        ],
+        [
+          681.0,
+          371.0
+        ],
+        [
+          657.0,
+          374.0
+        ],
+        [
+          406.0,
+          386.0
+        ],
+        [
+          219.0,
+          409.0
+        ],
+        [
+          597.0,
+          436.0
+        ],
+        [
+          226.0,
+          442.0
+        ],
+        [
+          652.0,
+          491.0
+        ],
+        [
+          195.0,
+          497.0
+        ]
+      ]
+    }
+  ],
+  "metrics": [
+    {
+      "part": "F30",
+      "projection_deg": 34,
+      "version": "v01",
+      "mode": "part",
+      "mask_pixels": 401400,
+      "opening_pixels": 15741,
+      "background_pct": 3.922,
+      "junctions": 0
+    },
+    {
+      "part": "F30",
+      "projection_deg": 34,
+      "version": "v01",
+      "mode": "uncovered",
+      "mask_pixels": 401400,
+      "opening_pixels": 15741,
+      "background_pct": 3.922,
+      "junctions": 0
+    },
+    {
+      "part": "F30",
+      "projection_deg": 34,
+      "version": "v01",
+      "mode": "closed",
+      "mask_pixels": 401400,
+      "opening_pixels": 15741,
+      "background_pct": 3.922,
+      "junctions": 0
+    },
+    {
+      "part": "F30",
+      "projection_deg": 34,
+      "version": "v02",
+      "mode": "part",
+      "mask_pixels": 401400,
+      "opening_pixels": 47422,
+      "background_pct": 11.814,
+      "junctions": 9
+    },
+    {
+      "part": "F30",
+      "projection_deg": 34,
+      "version": "v02",
+      "mode": "uncovered",
+      "mask_pixels": 401400,
+      "opening_pixels": 47422,
+      "background_pct": 11.814,
+      "junctions": 9
+    },
+    {
+      "part": "F30",
+      "projection_deg": 34,
+      "version": "v02",
+      "mode": "closed",
+      "mask_pixels": 401400,
+      "opening_pixels": 47422,
+      "background_pct": 11.814,
+      "junctions": 9
+    }
+  ]
+}

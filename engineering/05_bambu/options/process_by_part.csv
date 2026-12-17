@@ -1,0 +1,25 @@
+﻿plate,part,height,walls,base,top,infill,pattern,enable_support,seam,slot,filament_colour,outer_wall_speed,inner_wall_speed,top_surface_speed,outer_wall_acceleration,small_perimeter_speed,initial_layer_speed,initial_layer_line_width,wall_generator,brim_type,brim_width,brim_object_gap,support_top_z_distance,support_bottom_z_distance,support_object_xy_distance,support_on_build_plate_only,elefant_foot_compensation,xy_hole_compensation,xy_contour_compensation
+1,VAL - F62L D6.0,0.16,6,6,6,30%,gyroid,1,aligned,1,#278D85,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,1,0.14,0,0
+1,VAR - F62R D6.0,0.16,6,6,6,30%,gyroid,1,aligned,1,#278D85,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,1,0.14,0,0
+2,VBL - F62L D6.1,0.16,6,6,6,30%,gyroid,1,aligned,1,#278D85,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,1,0.14,0,0
+2,VBR - F62R D6.1,0.16,6,6,6,30%,gyroid,1,aligned,1,#278D85,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,1,0.14,0,0
+3,VCL - F62L D6.3,0.16,6,6,6,30%,gyroid,1,aligned,1,#278D85,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,1,0.14,0,0
+3,VCR - F62R D6.3,0.16,6,6,6,30%,gyroid,1,aligned,1,#278D85,32,46,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,1,0.14,0,0
+4,VDL - F63L relief 0.085,0.12,4,6,6,100%,zig-zag,0,back,1,#278D85,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+4,VDR - F63R relief 0.085,0.12,4,6,6,100%,zig-zag,0,back,1,#278D85,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+5,VE - F61 key 2.10,0.12,4,6,6,100%,zig-zag,0,back,1,#278D85,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+6,VF - F61 key 2.35,0.12,4,6,6,100%,zig-zag,0,back,1,#278D85,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+7,VG1 - F60 boss 5.70,0.16,4,6,6,24%,gyroid,1,aligned,1,#278D85,32,46,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,1,0.14,0,0
+8,VG2L - F65L boss 5.70,0.12,4,6,6,100%,zig-zag,0,back,1,#278D85,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+8,VG2R - F65R boss 5.70,0.12,4,6,6,100%,zig-zag,0,back,1,#278D85,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+9,VH1 - F60 boss 5.90,0.16,4,6,6,24%,gyroid,1,aligned,1,#278D85,32,46,26,900,50%,25,0.46,arachne,outer_only,3,0.16,0.24,0.24,0.38,1,0.14,0,0
+10,VH2L - F65L boss 5.90,0.12,4,6,6,100%,zig-zag,0,back,1,#278D85,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+10,VH2R - F65R boss 5.90,0.12,4,6,6,100%,zig-zag,0,back,1,#278D85,23,37,26,900,50%,18,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+11,VI1 - Bus long 0.31,0.16,3,5,5,20%,gyroid,0,aligned,1,#278D85,35,49,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+11,VI2 - Bus short 0.31,0.16,3,5,5,20%,gyroid,0,aligned,1,#278D85,35,49,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+11,VI3 - Cam long 0.31,0.16,3,5,5,20%,gyroid,0,aligned,1,#278D85,35,49,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+11,VI4 - Cam short 0.31,0.16,3,5,5,20%,gyroid,0,aligned,1,#278D85,35,49,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+12,VJ1 - Bus long 0.16,0.16,3,5,5,20%,gyroid,0,aligned,1,#278D85,35,49,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+12,VJ2 - Bus short 0.16,0.16,3,5,5,20%,gyroid,0,aligned,1,#278D85,35,49,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+12,VJ3 - Cam long 0.16,0.16,3,5,5,20%,gyroid,0,aligned,1,#278D85,35,49,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0
+12,VJ4 - Cam short 0.16,0.16,3,5,5,20%,gyroid,0,aligned,1,#278D85,35,49,26,900,50%,25,0.46,arachne,no_brim,4,0.16,0.24,0.24,0.38,0,0.14,0,0

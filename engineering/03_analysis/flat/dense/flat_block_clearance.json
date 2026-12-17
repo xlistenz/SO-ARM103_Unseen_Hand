@@ -1,0 +1,85 @@
+{
+  "rows": 2761,
+  "Hz": 100,
+  "minima": {
+    "table_F": 8.999999999999801,
+    "table_L": 18.599999999999973,
+    "nonadjacent_F_cap4": 4.0,
+    "nonadjacent_L_cap4": 4.0,
+    "fixture_F_cap12": 12.0,
+    "fixture_L_cap12": 12.0,
+    "cable_F": 0.5429645386116002,
+    "cable_L": 0.5429679245037828,
+    "interarm_y_bound": 302.1179092653103,
+    "interarm_body_cap85": 85.0,
+    "environment_cap14": 14.0,
+    "item_nonjaw_cap20": 20.0,
+    "jaw_to_item_cap25": 0.0,
+    "item_to_furniture_cap40": 40.0,
+    "item_bottom": -2.5934809855243657e-13,
+    "wire_external_F_cap6": 1.6500000000092103,
+    "wire_external_L_cap6": 6.0
+  },
+  "while_turning": {
+    "table_F": 18.599999999999973,
+    "table_L": 18.599999999999973,
+    "nonadjacent_F_cap4": 4.0,
+    "nonadjacent_L_cap4": 4.0,
+    "fixture_F_cap12": 12.0,
+    "fixture_L_cap12": 12.0,
+    "cable_F": 0.5429645386116002,
+    "cable_L": 0.5429679245037828,
+    "interarm_y_bound": 305.4243794820922,
+    "interarm_body_cap85": 85.0,
+    "environment_cap14": 14.0,
+    "item_nonjaw_cap20": 20.0,
+    "jaw_to_item_cap25": 0.0,
+    "item_to_furniture_cap40": 40.0,
+    "item_bottom": 11.999999999999833,
+    "wire_external_F_cap6": 1.6500000000092103,
+    "wire_external_L_cap6": 6.0
+  },
+  "bounds_F": [
+    [
+      -116.28797255004838,
+      -146.07315559166415,
+      0.0
+    ],
+    [
+      213.8558589870461,
+      145.7592188798758,
+      262.9420560881856
+    ]
+  ],
+  "bounds_L": [
+    [
+      -116.28797255004838,
+      -122.57788888764992,
+      0.0
+    ],
+    [
+      227.26678544210608,
+      117.15120066836931,
+      261.90494085212595
+    ]
+  ],
+  "total_seconds": 27.6,
+  "placement_delta_y": 500.0,
+  "stages": [
+    "ready",
+    "approach",
+    "descend",
+    "grip",
+    "hold",
+    "lift",
+    "raise",
+    "transfer",
+    "lower",
+    "land",
+    "settle",
+    "release",
+    "retract",
+    "clear",
+    "return"
+  ]
+}

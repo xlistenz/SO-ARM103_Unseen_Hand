@@ -1,0 +1,220 @@
+{
+  "method": "Each reference trajectory checked against 4 payloads, camera and five alternate sets of masses. Also 5 fresh full dynamics solves and comparison of signed extrema at all 512 mass-box corners plus 256 interior points. Fixed geometry and mass distribution in each group. Same corner and random comparisons for separate test blocks, with three mass sets plus all alternate payloads. No hardware.",
+  "tests": {
+    "near_160": {
+      "samples": 2761,
+      "all_rows": 55220,
+      "retained": [
+        1,
+        51,
+        32,
+        34,
+        4
+      ],
+      "maximum_discrepancy_Nm": 3.850830765372848e-11
+    },
+    "table_180": {
+      "samples": 2761,
+      "all_rows": 55220,
+      "retained": [
+        1,
+        2,
+        32,
+        50,
+        4
+      ],
+      "maximum_discrepancy_Nm": 4.012432053279724e-11
+    },
+    "table_190": {
+      "samples": 2761,
+      "all_rows": 55220,
+      "retained": [
+        1,
+        2,
+        32,
+        5,
+        4
+      ],
+      "maximum_discrepancy_Nm": 3.5113911778239526e-11
+    },
+    "side_300": {
+      "samples": 3441,
+      "all_rows": 68820,
+      "retained": [
+        1,
+        6,
+        97,
+        1,
+        1
+      ],
+      "maximum_discrepancy_Nm": 3.986411201140072e-11
+    },
+    "level_300": {
+      "samples": 3441,
+      "all_rows": 68820,
+      "retained": [
+        1,
+        90,
+        74,
+        20,
+        3
+      ],
+      "maximum_discrepancy_Nm": 3.661559944134751e-11
+    },
+    "edge_314": {
+      "samples": 3441,
+      "all_rows": 68820,
+      "retained": [
+        1,
+        5,
+        12,
+        31,
+        2
+      ],
+      "maximum_discrepancy_Nm": 4.181210933040802e-11
+    },
+    "cube_232": {
+      "samples": 3441,
+      "all_rows": 68820,
+      "retained": [
+        1,
+        8,
+        7,
+        69,
+        3
+      ],
+      "maximum_discrepancy_Nm": 4.27568536132128e-11
+    },
+    "tilt_285": {
+      "samples": 3441,
+      "all_rows": 68820,
+      "retained": [
+        1,
+        6,
+        98,
+        496,
+        1
+      ],
+      "maximum_discrepancy_Nm": 4.010980436675027e-11
+    },
+    "cube_292": {
+      "samples": 3441,
+      "all_rows": 68820,
+      "retained": [
+        1,
+        6,
+        97,
+        616,
+        1
+      ],
+      "maximum_discrepancy_Nm": 4.61980453891897e-11
+    }
+  },
+  "blocks": {
+    "B1": {
+      "block_160": {
+        "samples": 2761,
+        "retained": [
+          1,
+          51,
+          31,
+          34,
+          4
+        ],
+        "maximum_discrepancy_Nm": 4.3894887724604814e-11
+      },
+      "block_180": {
+        "samples": 2761,
+        "retained": [
+          1,
+          2,
+          31,
+          49,
+          4
+        ],
+        "maximum_discrepancy_Nm": 4.3480552491814706e-11
+      },
+      "block_190": {
+        "samples": 2761,
+        "retained": [
+          1,
+          2,
+          31,
+          5,
+          4
+        ],
+        "maximum_discrepancy_Nm": 4.3480552491814706e-11
+      },
+      "flat_block": {
+        "samples": 2761,
+        "retained": [
+          1,
+          3,
+          61,
+          19,
+          4
+        ],
+        "maximum_discrepancy_Nm": 4.705924885883839e-11
+      }
+    },
+    "B2": {
+      "block_160": {
+        "samples": 2761,
+        "retained": [
+          1,
+          51,
+          32,
+          34,
+          4
+        ],
+        "maximum_discrepancy_Nm": 4.299982592215201e-11
+      },
+      "block_180": {
+        "samples": 2761,
+        "retained": [
+          1,
+          2,
+          32,
+          50,
+          4
+        ],
+        "maximum_discrepancy_Nm": 4.167693967715991e-11
+      },
+      "block_190": {
+        "samples": 2761,
+        "retained": [
+          1,
+          2,
+          32,
+          5,
+          4
+        ],
+        "maximum_discrepancy_Nm": 3.57993634736431e-11
+      },
+      "flat_block": {
+        "samples": 2761,
+        "retained": [
+          1,
+          3,
+          61,
+          19,
+          4
+        ],
+        "maximum_discrepancy_Nm": 4.302157501773207e-11
+      }
+    },
+    "ref": {
+      "flat_160": {
+        "samples": 2761,
+        "retained": [
+          1,
+          3,
+          61,
+          19,
+          4
+        ],
+        "maximum_discrepancy_Nm": 4.285598438624749e-11
+      }
+    }
+  }
+}

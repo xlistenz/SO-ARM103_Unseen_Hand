@@ -1,0 +1,13 @@
+{
+  "tests": 297,
+  "notes": "Unloaded leader grip or follower with full B block envelope. Rigid forward kinematics on nine yaw stations only. Adjacent joints have separate checks. No flexure in this collision sweep.",
+  "min_by_test": {
+    "table": 18.599999999999987,
+    "nonadjacent_cap4": 4.0,
+    "fixture_cap12": 12.0,
+    "wire": 0.538567310272732,
+    "wire_mesh_capsules_cap2": 0.4672615093004119
+  },
+  "y_min": -145.2138422875767,
+  "y_max": 144.9013774305813
+}

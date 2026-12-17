@@ -1,0 +1,5 @@
+﻿part,slot,colour,modifier,walls,infill,pattern,matrix_local_mm
+VG1 - F60 boss 5.70,1,#278D85,Guide lock left,7,45%,gyroid,1 0 0 -57.625 0 1 0 -5.75 0 0 1 -7.8250000000000002 0 0 0 1
+VG1 - F60 boss 5.70,1,#278D85,Guide lock right,7,45%,gyroid,1 0 0 57.625 0 1 0 -5.75 0 0 1 -7.8250000000000002 0 0 0 1
+VH1 - F60 boss 5.90,1,#278D85,Guide lock left,7,45%,gyroid,1 0 0 -57.625 0 1 0 -5.75 0 0 1 -7.8250000000000002 0 0 0 1
+VH1 - F60 boss 5.90,1,#278D85,Guide lock right,7,45%,gyroid,1 0 0 57.625 0 1 0 -5.75 0 0 1 -7.8250000000000002 0 0 0 1

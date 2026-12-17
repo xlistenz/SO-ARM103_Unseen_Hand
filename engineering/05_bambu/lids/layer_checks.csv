@@ -1,0 +1,25 @@
+﻿plate,part,first_components,first_area_mm2,layer_components,touch_below_or_support,disconnected,disconnected_above_0.2mm2,contact_less_than_0.07mm2,support_generated,longest_feature,open_segment_mm,open_wall_mm
+1,JL03,1,198.36,455,455,0,0,0,True,Overhang wall,5.79,5.79
+1,JL04,2,54.84,252,252,0,0,0,True,Overhang wall,10.37,10.37
+1,JL22,1,40.51,395,395,0,0,0,True,Bridge,5.7,2.9
+1,JL23,1,14.39,516,516,0,0,0,True,Outer wall,0.0,0.0
+1,JL32,2,59.62,418,418,0,0,0,True,Overhang wall,8.46,8.46
+1,JL33,2,49.1,513,513,0,0,0,True,Overhang wall,8.74,8.74
+1,JL42,2,13.31,258,258,0,0,0,True,Overhang wall,12.28,12.28
+1,JL43,2,52.74,310,310,0,0,0,True,Overhang wall,0.13,0.13
+2,JF03,1,198.34,455,455,0,0,0,True,Overhang wall,5.79,5.79
+2,JF04,2,54.84,252,252,0,0,0,True,Overhang wall,10.37,10.37
+2,JF05,1,14.83,440,440,0,0,0,True,Overhang wall,7.15,7.15
+2,JF13,1,6.36,291,291,0,0,0,True,Overhang wall,11.65,11.65
+2,JF22,1,40.51,395,395,0,0,0,True,Bridge,5.7,2.9
+2,JF23,1,14.39,516,516,0,0,0,True,Outer wall,0.0,0.0
+2,JF24,1,12.64,429,429,0,0,0,True,Overhang wall,8.5,8.5
+2,JF25,2,60.42,444,444,0,0,0,True,Overhang wall,9.07,9.07
+2,JF32,2,59.62,418,418,0,0,0,True,Overhang wall,8.46,8.46
+2,JF33,2,49.1,513,513,0,0,0,True,Overhang wall,8.74,8.74
+2,JF34,2,21.04,475,475,0,0,0,True,Outer wall,0.0,0.0
+2,JF35,2,118.03,425,425,0,0,0,True,Overhang wall,13.43,13.43
+2,JF41,2,13.41,357,357,0,0,0,True,Outer wall,0.2,0.2
+2,JF42,2,13.31,258,258,0,0,0,True,Overhang wall,12.28,12.28
+2,JF43,1,20.4,379,379,0,0,0,True,Overhang wall,1.53,1.53
+3,JF52,1,10.86,438,438,0,0,0,True,Overhang wall,8.42,8.42

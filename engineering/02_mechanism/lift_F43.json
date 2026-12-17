@@ -1,0 +1,82 @@
+{
+  "lid": "F43",
+  "local_axes": [
+    "-X_mm",
+    "+Z_mm",
+    "-Ry_deg"
+  ],
+  "pose": [
+    0.0,
+    -17.0,
+    18.0,
+    30.0,
+    2.789,
+    41.475
+  ],
+  "knots": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2.5,
+      0
+    ],
+    [
+      10.85,
+      18,
+      0
+    ],
+    [
+      20.65,
+      32,
+      0
+    ],
+    [
+      37.45,
+      56,
+      0
+    ]
+  ],
+  "step_bound_mm": 0.2,
+  "n": 342,
+  "min_body": [
+    0,
+    11,
+    0.0,
+    2.1153846153846154,
+    0.0,
+    0.5058533126949497,
+    "F40",
+    1.5,
+    "01a",
+    219.48000617546265
+  ],
+  "min_flex": [
+    0,
+    0,
+    0.0,
+    0.0,
+    0.0,
+    4.0,
+    "--",
+    1.5,
+    "01a",
+    217.66676765474665
+  ],
+  "min_bed": [
+    0,
+    0,
+    0.0,
+    0.0,
+    0.0,
+    4.0,
+    "--",
+    1.5,
+    "01a",
+    217.66676765474665
+  ],
+  "assumptions": "After snap release. Before 2.05 mm lift the parent under the hooks is excluded. Lead radius BUS 1.60, CAM 2 mm. Flexible wire is held still. Cable estimates truncated at 1.5, rigid at 4. Bed from AABB or exact mesh. Verify physical motion, finger and tool access before use."
+}

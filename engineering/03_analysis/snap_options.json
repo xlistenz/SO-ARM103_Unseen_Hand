@@ -1,0 +1,594 @@
+[
+  {
+    "key": "snap_S16",
+    "nodes": 7249,
+    "tetrahedra": 26364,
+    "h_mm": 0.46,
+    "short": true,
+    "width": 14.700000000000001,
+    "deflection": 0.16,
+    "force_per_side_N": 2.6879956793985267,
+    "average_per_tab_N": 2.6879956793985267,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 6.8576079318567835,
+    "peak_build_strain": 0.006981854487267705,
+    "root_patch_utilization": 0.4042107719494019,
+    "root_patch_capacity": 2.4739568299411316,
+    "root_patch_xyz": [
+      3.211588553663419,
+      -6.342430194114934,
+      5.84387565790926
+    ],
+    "root_patch_build_strain": 0.0028933707334497754,
+    "peak_normal_strain_patch": 0.0028933707334497754,
+    "top_percentile": [
+      0.00156969231940816,
+      0.0028105678952631973,
+      0.0039082987548458925,
+      0.005053215731756346
+    ],
+    "peak_build_xyz": [
+      3.211588553663419,
+      -6.342430194114934,
+      5.84387565790926
+    ],
+    "energy_Nmm": 0.4300793087039494,
+    "overlap_at_patch_unity_mm": 0.39583309279058104,
+    "worst_assumed_plus_0p08": 10.286411897785175
+  },
+  {
+    "key": "snap_L16",
+    "nodes": 15363,
+    "tetrahedra": 57658,
+    "h_mm": 0.46,
+    "short": false,
+    "width": 32.540000000000006,
+    "deflection": 0.16,
+    "force_per_side_N": 5.6480960763632595,
+    "average_per_tab_N": 2.8240480381816297,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 7.18649780344224,
+    "peak_build_strain": 0.007430305099165032,
+    "root_patch_utilization": 0.4332479903110707,
+    "root_patch_capacity": 2.3081468866872368,
+    "root_patch_xyz": [
+      6.288173247850288,
+      6.342430194114846,
+      5.853275302077839
+    ],
+    "root_patch_build_strain": 0.003248795500717114,
+    "peak_normal_strain_patch": 0.003248795500717114,
+    "top_percentile": [
+      0.0015458864035689463,
+      0.0029499706476641342,
+      0.004166593086229655,
+      0.005313727572871468
+    ],
+    "peak_build_xyz": [
+      -6.290087454525548,
+      -6.3424301941149865,
+      5.85028959338069
+    ],
+    "energy_Nmm": 0.9036953722180342,
+    "overlap_at_patch_unity_mm": 0.3693035018699579,
+    "worst_assumed_plus_0p08": 10.77974670516336
+  },
+  {
+    "key": "snap_S21",
+    "nodes": 7259,
+    "tetrahedra": 26368,
+    "h_mm": 0.46,
+    "short": true,
+    "width": 14.700000000000001,
+    "deflection": 0.21,
+    "force_per_side_N": 3.8203482242053384,
+    "average_per_tab_N": 3.8203482242053384,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 8.975414222281323,
+    "peak_build_strain": 0.009155385918380218,
+    "root_patch_utilization": 0.5303318823685366,
+    "root_patch_capacity": 1.8856116957062052,
+    "root_patch_xyz": [
+      3.211588553663419,
+      -6.342430194114934,
+      5.84387565790926
+    ],
+    "root_patch_build_strain": 0.003637541365647597,
+    "peak_normal_strain_patch": 0.0036590231203535322,
+    "top_percentile": [
+      0.0021066739147837976,
+      0.003642879866720338,
+      0.005104898405799224,
+      0.006412566051554763
+    ],
+    "peak_build_xyz": [
+      3.211588553663419,
+      -6.342430194114934,
+      5.84387565790926
+    ],
+    "energy_Nmm": 0.8022731270833084,
+    "overlap_at_patch_unity_mm": 0.39597845609830307,
+    "worst_assumed_plus_0p08": 12.394619640293255
+  },
+  {
+    "key": "snap_S21",
+    "nodes": 15476,
+    "tetrahedra": 63190,
+    "h_mm": 0.33,
+    "short": true,
+    "width": 14.700000000000001,
+    "deflection": 0.21,
+    "force_per_side_N": 3.3675035354403855,
+    "average_per_tab_N": 3.3675035354403855,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 8.493576013147113,
+    "peak_build_strain": 0.008670078798518914,
+    "root_patch_utilization": 0.5016727479287691,
+    "root_patch_capacity": 1.9933313183318195,
+    "root_patch_xyz": [
+      -3.2135289569331995,
+      6.34243019411483,
+      5.823489672684223
+    ],
+    "root_patch_build_strain": 0.0037290728003970914,
+    "peak_normal_strain_patch": 0.0037290728003970914,
+    "top_percentile": [
+      0.0018335043988352688,
+      0.003574685927138513,
+      0.00516447492529013,
+      0.006322084303967425
+    ],
+    "peak_build_xyz": [
+      3.214439590376323,
+      -6.342430194114934,
+      5.825775028541825
+    ],
+    "energy_Nmm": 0.7071757424426123,
+    "overlap_at_patch_unity_mm": 0.4185995768496821,
+    "worst_assumed_plus_0p08": 11.729224018155536
+  },
+  {
+    "key": "snap_S21",
+    "nodes": 30963,
+    "tetrahedra": 138846,
+    "h_mm": 0.25,
+    "short": true,
+    "width": 14.700000000000001,
+    "deflection": 0.21,
+    "force_per_side_N": 3.0738373834107993,
+    "average_per_tab_N": 3.0738373834107993,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 8.556676854592203,
+    "peak_build_strain": 0.00874698027186904,
+    "root_patch_utilization": 0.4890908844872691,
+    "root_patch_capacity": 2.0446097682812767,
+    "root_patch_xyz": [
+      -3.2113397083064763,
+      -6.35442398144927,
+      5.791122758310526
+    ],
+    "root_patch_build_strain": 0.0036531593943715146,
+    "peak_normal_strain_patch": 0.0036531593943715146,
+    "top_percentile": [
+      0.0018324986722286455,
+      0.0033832597346380943,
+      0.005149162231794156,
+      0.006133345658061966
+    ],
+    "peak_build_xyz": [
+      3.2146607428233898,
+      -6.345828657844043,
+      5.799992480368591
+    ],
+    "energy_Nmm": 0.6455058505164228,
+    "overlap_at_patch_unity_mm": 0.4293680513390681,
+    "worst_assumed_plus_0p08": 11.816363275389232
+  },
+  {
+    "key": "snap_L21",
+    "nodes": 15303,
+    "tetrahedra": 57253,
+    "h_mm": 0.46,
+    "short": false,
+    "width": 32.540000000000006,
+    "deflection": 0.21,
+    "force_per_side_N": 8.1657206134316,
+    "average_per_tab_N": 4.0828603067158,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 9.69594242878466,
+    "peak_build_strain": 0.010066126373790615,
+    "root_patch_utilization": 0.5620823711204338,
+    "root_patch_capacity": 1.7790986719733581,
+    "root_patch_xyz": [
+      6.392952483042494,
+      -6.327,
+      5.704688158473089
+    ],
+    "root_patch_build_strain": 0.004279134579655913,
+    "peak_normal_strain_patch": 0.004279134579655913,
+    "top_percentile": [
+      0.0020993711198819486,
+      0.0038473073092353417,
+      0.0054966678039847505,
+      0.007112234978478603
+    ],
+    "peak_build_xyz": [
+      -6.290087454525548,
+      -6.3424301941149865,
+      5.85028959338069
+    ],
+    "energy_Nmm": 1.7148013288201602,
+    "overlap_at_patch_unity_mm": 0.3736107211144052,
+    "worst_assumed_plus_0p08": 13.389634782607388
+  },
+  {
+    "key": "snap_L21",
+    "nodes": 33100,
+    "tetrahedra": 138406,
+    "h_mm": 0.33,
+    "short": false,
+    "width": 32.540000000000006,
+    "deflection": 0.21,
+    "force_per_side_N": 7.0971753163260125,
+    "average_per_tab_N": 3.5485876581630063,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 9.089382367956373,
+    "peak_build_strain": 0.009262694269170143,
+    "root_patch_utilization": 0.5263090507925111,
+    "root_patch_capacity": 1.9000243269505048,
+    "root_patch_xyz": [
+      -6.287175304526304,
+      -6.342430194114987,
+      5.823790691858136
+    ],
+    "root_patch_build_strain": 0.003987399332408839,
+    "peak_normal_strain_patch": 0.003987399332408839,
+    "top_percentile": [
+      0.0018471225927994737,
+      0.0037929299627338514,
+      0.005534537313093813,
+      0.006867933454872319
+    ],
+    "peak_build_xyz": [
+      -6.2870648349784775,
+      6.34303153282568,
+      5.823997486837802
+    ],
+    "energy_Nmm": 1.490406816428851,
+    "overlap_at_patch_unity_mm": 0.399005108659606,
+    "worst_assumed_plus_0p08": 12.552004222415944
+  },
+  {
+    "key": "snap_L21",
+    "nodes": 67507,
+    "tetrahedra": 309669,
+    "h_mm": 0.25,
+    "short": false,
+    "width": 32.540000000000006,
+    "deflection": 0.21,
+    "force_per_side_N": 6.522864535255394,
+    "average_per_tab_N": 3.261432267627697,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 9.272551004443756,
+    "peak_build_strain": 0.009719859745409006,
+    "root_patch_utilization": 0.5325196450769277,
+    "root_patch_capacity": 1.877864993798567,
+    "root_patch_xyz": [
+      6.288660291693509,
+      -6.35442398144927,
+      5.791122758310525
+    ],
+    "root_patch_build_strain": 0.004063034078058394,
+    "peak_normal_strain_patch": 0.004063034078058394,
+    "top_percentile": [
+      0.0018857890486225174,
+      0.0036314936871595835,
+      0.005497199300816679,
+      0.006644186535458517
+    ],
+    "peak_build_xyz": [
+      -6.288547408896762,
+      6.354373457244522,
+      5.791222508281176
+    ],
+    "energy_Nmm": 1.3698015524036846,
+    "overlap_at_patch_unity_mm": 0.39435164869769906,
+    "worst_assumed_plus_0p08": 12.804951387088996
+  },
+  {
+    "key": "snap_S25",
+    "nodes": 7257,
+    "tetrahedra": 26358,
+    "h_mm": 0.46,
+    "short": true,
+    "width": 14.700000000000001,
+    "deflection": 0.25,
+    "force_per_side_N": 4.599978660835811,
+    "average_per_tab_N": 4.599978660835811,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 10.800946786663696,
+    "peak_build_strain": 0.011020474486111178,
+    "root_patch_utilization": 0.6384834096313597,
+    "root_patch_capacity": 1.5662114080260419,
+    "root_patch_xyz": [
+      -3.2127801764071755,
+      -6.343031532825869,
+      5.854027797706911
+    ],
+    "root_patch_build_strain": 0.004368564747465403,
+    "peak_normal_strain_patch": 0.004392556178600022,
+    "top_percentile": [
+      0.0025200877828608394,
+      0.004337358029304309,
+      0.006043165565974543,
+      0.007719284715564552
+    ],
+    "peak_build_xyz": [
+      3.211588553663419,
+      -6.342430194114934,
+      5.84387565790926
+    ],
+    "energy_Nmm": 1.149994665209218,
+    "overlap_at_patch_unity_mm": 0.39155285200651047,
+    "worst_assumed_plus_0p08": 14.257249758396078
+  },
+  {
+    "key": "snap_L25",
+    "nodes": 15318,
+    "tetrahedra": 57365,
+    "h_mm": 0.46,
+    "short": false,
+    "width": 32.540000000000006,
+    "deflection": 0.25,
+    "force_per_side_N": 9.869295435367015,
+    "average_per_tab_N": 4.934647717683507,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 11.287394573557306,
+    "peak_build_strain": 0.011778346551701287,
+    "root_patch_utilization": 0.6835993805481293,
+    "root_patch_capacity": 1.462845093859172,
+    "root_patch_xyz": [
+      6.288173247850288,
+      6.342430194114846,
+      5.853275302077839
+    ],
+    "root_patch_build_strain": 0.005086157670282709,
+    "peak_normal_strain_patch": 0.005086157670282709,
+    "top_percentile": [
+      0.0025072139347113546,
+      0.0045971153878971395,
+      0.0065619401082245695,
+      0.00846729267983086
+    ],
+    "peak_build_xyz": [
+      6.285191327052927,
+      -6.343031532825869,
+      5.85267461488807
+    ],
+    "energy_Nmm": 2.4673238588424784,
+    "overlap_at_patch_unity_mm": 0.365711273464793,
+    "worst_assumed_plus_0p08": 14.899360837095644
+  },
+  {
+    "key": "snap_S31",
+    "nodes": 7257,
+    "tetrahedra": 26359,
+    "h_mm": 0.46,
+    "short": true,
+    "width": 14.700000000000001,
+    "deflection": 0.31,
+    "force_per_side_N": 5.779385791525579,
+    "average_per_tab_N": 5.779385791525579,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 13.39683371183295,
+    "peak_build_strain": 0.013677152417793489,
+    "root_patch_utilization": 0.8040403366982377,
+    "root_patch_capacity": 1.243718697132116,
+    "root_patch_xyz": [
+      -3.212780176407176,
+      -6.343031532825869,
+      5.854027797706911
+    ],
+    "root_patch_build_strain": 0.00548785387924948,
+    "peak_normal_strain_patch": 0.005506963620647582,
+    "top_percentile": [
+      0.003130452067789266,
+      0.005335136590036743,
+      0.0075471245785574915,
+      0.009379230061054317
+    ],
+    "peak_build_xyz": [
+      3.211588553663419,
+      -6.342430194114934,
+      5.84387565790926
+    ],
+    "energy_Nmm": 1.7916095953725402,
+    "overlap_at_patch_unity_mm": 0.38555279611095594,
+    "worst_assumed_plus_0p08": 16.85408112133823
+  },
+  {
+    "key": "snap_S31",
+    "nodes": 15488,
+    "tetrahedra": 63155,
+    "h_mm": 0.33,
+    "short": true,
+    "width": 14.700000000000001,
+    "deflection": 0.31,
+    "force_per_side_N": 4.593232364744308,
+    "average_per_tab_N": 4.593232364744308,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 12.359382645334698,
+    "peak_build_strain": 0.012737674566369036,
+    "root_patch_utilization": 0.7204837009428106,
+    "root_patch_capacity": 1.3879564502172916,
+    "root_patch_xyz": [
+      3.214439590376323,
+      -6.342430194114934,
+      5.825775028541825
+    ],
+    "root_patch_build_strain": 0.005434176941030723,
+    "peak_normal_strain_patch": 0.005434176941030723,
+    "top_percentile": [
+      0.0026085704917032035,
+      0.005313164411634632,
+      0.00759075179393908,
+      0.00912875334379653
+    ],
+    "peak_build_xyz": [
+      3.214439590376323,
+      -6.342430194114934,
+      5.825775028541825
+    ],
+    "energy_Nmm": 1.4239020330712213,
+    "overlap_at_patch_unity_mm": 0.43026649956736035,
+    "worst_assumed_plus_0p08": 15.548900747356555
+  },
+  {
+    "key": "snap_S31",
+    "nodes": 31044,
+    "tetrahedra": 139173,
+    "h_mm": 0.25,
+    "short": true,
+    "width": 14.700000000000001,
+    "deflection": 0.31,
+    "force_per_side_N": 4.254881663572007,
+    "average_per_tab_N": 4.254881663572007,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 12.9233183499805,
+    "peak_build_strain": 0.013111187780681094,
+    "root_patch_utilization": 0.722829565782157,
+    "root_patch_capacity": 1.3834519883230336,
+    "root_patch_xyz": [
+      -3.2113397083064745,
+      -6.35442398144927,
+      5.791122758310525
+    ],
+    "root_patch_build_strain": 0.005390865870331086,
+    "peak_normal_strain_patch": 0.005397458483637095,
+    "top_percentile": [
+      0.002654209461529018,
+      0.005017805153197699,
+      0.007512405322713024,
+      0.008809120697792196
+    ],
+    "peak_build_xyz": [
+      -3.214660742823396,
+      6.345828657844038,
+      5.799992480368596
+    ],
+    "energy_Nmm": 1.319013315707153,
+    "overlap_at_patch_unity_mm": 0.4288701163801404,
+    "worst_assumed_plus_0p08": 16.25836824674966
+  },
+  {
+    "key": "snap_L31",
+    "nodes": 15388,
+    "tetrahedra": 57895,
+    "h_mm": 0.46,
+    "short": false,
+    "width": 32.540000000000006,
+    "deflection": 0.31,
+    "force_per_side_N": 12.06639604404026,
+    "average_per_tab_N": 6.03319802202013,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 14.133975652910877,
+    "peak_build_strain": 0.014657090167590031,
+    "root_patch_utilization": 0.8471127191439627,
+    "root_patch_capacity": 1.1804804454010975,
+    "root_patch_xyz": [
+      6.288173247850288,
+      6.342430194114846,
+      5.853275302077839
+    ],
+    "root_patch_build_strain": 0.006320691136750799,
+    "peak_normal_strain_patch": 0.006320691136750799,
+    "top_percentile": [
+      0.0030720080352007457,
+      0.005671393682448249,
+      0.008157492732511437,
+      0.010387243836026405
+    ],
+    "peak_build_xyz": [
+      -6.290087454525548,
+      -6.3424301941149865,
+      5.85028959338069
+    ],
+    "energy_Nmm": 3.7405827736515174,
+    "overlap_at_patch_unity_mm": 0.36594893807434026,
+    "worst_assumed_plus_0p08": 17.781453240758847
+  },
+  {
+    "key": "snap_L31",
+    "nodes": 33179,
+    "tetrahedra": 138861,
+    "h_mm": 0.33,
+    "short": false,
+    "width": 32.540000000000006,
+    "deflection": 0.31,
+    "force_per_side_N": 9.738482902115202,
+    "average_per_tab_N": 4.869241451057601,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 13.370077005288005,
+    "peak_build_strain": 0.01385907140675113,
+    "root_patch_utilization": 0.7742675615884944,
+    "root_patch_capacity": 1.291543194639836,
+    "root_patch_xyz": [
+      6.380922061299321,
+      -6.327,
+      5.680197397494932
+    ],
+    "root_patch_build_strain": 0.005993959503389195,
+    "peak_normal_strain_patch": 0.005993959503389195,
+    "top_percentile": [
+      0.0026753521147871917,
+      0.005594502589766021,
+      0.008186251943539084,
+      0.010199087830747277
+    ],
+    "peak_build_xyz": [
+      -6.285154910483035,
+      6.34303153282568,
+      5.824968045843804
+    ],
+    "energy_Nmm": 3.018929699656738,
+    "overlap_at_patch_unity_mm": 0.40037839033834915,
+    "worst_assumed_plus_0p08": 16.820419458265555
+  },
+  {
+    "key": "snap_L31",
+    "nodes": 67726,
+    "tetrahedra": 310531,
+    "h_mm": 0.25,
+    "short": false,
+    "width": 32.540000000000006,
+    "deflection": 0.31,
+    "force_per_side_N": 9.021419799313222,
+    "average_per_tab_N": 4.510709899656611,
+    "root_patch_mm": 0.55,
+    "peak_build_normal_stress_MPa": 13.613160028958173,
+    "peak_build_strain": 0.01429811829495908,
+    "root_patch_utilization": 0.7795932029113318,
+    "root_patch_capacity": 1.2827202652172642,
+    "root_patch_xyz": [
+      6.288660291693509,
+      -6.35442398144927,
+      5.791122758310525
+    ],
+    "root_patch_build_strain": 0.005938030292062476,
+    "peak_normal_strain_patch": 0.005938030292062476,
+    "top_percentile": [
+      0.002747594335706648,
+      0.005361825757125012,
+      0.0080908103197643,
+      0.00972272676967302
+    ],
+    "peak_build_xyz": [
+      -6.288547408896762,
+      6.354373457244522,
+      5.791222508281176
+    ],
+    "energy_Nmm": 2.7966401377872714,
+    "overlap_at_patch_unity_mm": 0.3976432822173519,
+    "worst_assumed_plus_0p08": 17.126233584818348
+  }
+]

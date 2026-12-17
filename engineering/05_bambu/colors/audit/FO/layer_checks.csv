@@ -1,0 +1,19 @@
+﻿plate,part,first_components,first_area_mm2,layer_components,touch_below_or_support,disconnected,disconnected_above_0.2mm2,contact_less_than_0.07mm2,support_generated,longest_feature,open_segment_mm,open_wall_mm
+1,F11,1,302.89,570,570,0,0,0,True,Sparse infill,0.65,0.27
+1,F20,4,2648.8,1639,1639,0,0,0,True,Floating vertical shell,4.53,0.87
+1,F30,9,1746.45,1618,1618,0,0,0,True,Sparse infill,6.55,0.81
+1,F31,1,477.75,541,541,0,0,0,False,Overhang wall,1.04,1.04
+1,F40,1,277.29,673,673,0,0,0,True,Floating vertical shell,7.2,1.83
+2,F00,3,1745.78,2539,2539,0,0,0,True,Bridge,9.2,0.29
+2,F01,1,325.21,226,226,0,0,0,True,Floating vertical shell,2.42,1.06
+2,F02,1,110.96,467,467,0,0,0,True,Sparse infill,1.74,0.27
+2,F10,1,1570.55,1052,1052,0,0,0,True,Sparse infill,9.47,0.87
+3,F50,1,226.75,193,193,0,0,0,True,Floating vertical shell,1.21,0.13
+3,F60,1,2895.5,621,621,0,0,0,True,Bridge,3.36,0.0
+4,F61,1,100.84,130,130,0,0,0,False,Inner wall,0.15,0.15
+4,F63L,1,264.47,36,36,0,0,0,False,Outer wall,0.13,0.13
+4,F63R,1,264.47,36,36,0,0,0,False,Outer wall,0.13,0.13
+4,F64L,1,32.08,34,34,0,0,0,False,Inner wall,0.0,0.0
+4,F64R,1,32.08,34,34,0,0,0,False,Inner wall,0.0,0.0
+4,F65L,1,24.64,13,13,0,0,0,False,Inner wall,0.0,0.0
+4,F65R,1,24.64,13,13,0,0,0,False,Inner wall,0.0,0.0

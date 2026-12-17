@@ -1,0 +1,90 @@
+{
+  "code": "JLG",
+  "region": "LG",
+  "arm": "主動臂",
+  "chinese": "綠",
+  "hue": "#49BF8E",
+  "project": "J016\\J016_02_Leader_Green_X1C_PETG_04_UH02H.3mf",
+  "filename": "J016_02_Leader_Green_X1C_PETG_04_UH02H.3mf",
+  "sha256": "fd0f752334a471e872ca6cab249bdb4edd7d2226e220eabccfba55b02853cc6f",
+  "stamp": [
+    "08f021fadbee14cdca13aab5fff86cb9717e93939b31476ad138dafc24058135",
+    "fdb6058906e45155e216af15eb612b14ca4312f7cf1565db36653b20653082f0",
+    "JLG",
+    "LG",
+    "#49BF8E",
+    [
+      "JL03 - Bus cover S 0.16",
+      "JL04 - Bus cover S 0.16",
+      "JL22 - Bus cover 0.16",
+      "JL23 - Bus cover 0.16",
+      "JL32 - Bus cover 0.16",
+      "JL33 - Bus cover 0.16",
+      "JL42 - Bus cover S 0.16",
+      "JL43 - Bus cover S 0.16"
+    ]
+  ],
+  "reference_sha256": "366d900f476a5e064d5e6a1baf3332f5fcd3b82806120fc509d3c80eded72659",
+  "check": {
+    "file": "J016_02_Leader_Green_X1C_PETG_04_UH02H.3mf",
+    "sha256": "fd0f752334a471e872ca6cab249bdb4edd7d2226e220eabccfba55b02853cc6f",
+    "application": "BambuStudio-02.08.02.61",
+    "project_settings_checked": 580,
+    "process_overrides_checked": 168,
+    "objects": 8,
+    "parts": 8,
+    "coupons": 0,
+    "plates": 1,
+    "max_assembly_vertex_deviation_mm": 1.900000000887303e-06,
+    "max_bed_vertex_deviation_mm": 1.900000000887303e-06,
+    "all_watertight": true,
+    "no_print_jobs": true,
+    "modifier_volumes": 0,
+    "colors": [
+      "#49BF8E"
+    ]
+  },
+  "plates": [
+    {
+      "index": 1,
+      "source_index": 1,
+      "name": "LG Green - J016 L covers",
+      "codes": [
+        "JL03",
+        "JL04",
+        "JL22",
+        "JL23",
+        "JL32",
+        "JL33",
+        "JL42",
+        "JL43"
+      ],
+      "layers": 519,
+      "max_z": 46.6,
+      "mass_g": 24.369359970092773,
+      "seconds": 16136.26953125,
+      "warnings": "",
+      "cached": 0,
+      "changes": 0,
+      "digest": "aaa8a839e1cbeb1aac4ce997dd0561c42542f1de69199320f1f2b30acd7ac97d",
+      "components": 3117,
+      "supports": [
+        "JL03",
+        "JL04",
+        "JL22",
+        "JL23",
+        "JL32",
+        "JL33",
+        "JL42",
+        "JL43"
+      ],
+      "net_g": 17.912650318149826,
+      "extra_g": 6.12157376238948,
+      "plate_residual_g": 0.3351358895534675
+    }
+  ],
+  "physical_print": false,
+  "mass_g": 24.369359970092773,
+  "seconds": 16136.26953125,
+  "components": 3117
+}

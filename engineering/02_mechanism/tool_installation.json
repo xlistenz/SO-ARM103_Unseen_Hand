@@ -1,0 +1,429 @@
+{
+  "40.0": {
+    "F6casebolt42": [
+      [
+        0.1485314800553282,
+        "F60"
+      ],
+      [
+        7.4867696041033485,
+        "bearing2"
+      ],
+      [
+        8.050006031427003,
+        "rail1"
+      ],
+      [
+        9.498355738436922,
+        "F62L"
+      ],
+      [
+        9.62679221993593,
+        "F65L"
+      ],
+      [
+        10.236822382110448,
+        "bearing_bolt18"
+      ]
+    ],
+    "F6casebolt49": [
+      [
+        0.14853148005533176,
+        "F60"
+      ],
+      [
+        7.486942378448425,
+        "bearing2"
+      ],
+      [
+        8.050006031427003,
+        "rail1"
+      ],
+      [
+        9.498355738436919,
+        "F62R"
+      ],
+      [
+        9.626792219935927,
+        "F65L"
+      ],
+      [
+        10.237017567453195,
+        "bearing_bolt18"
+      ]
+    ],
+    "F6casebolt50": [
+      [
+        0.0,
+        "F63L"
+      ],
+      [
+        0.14853148005533703,
+        "F60"
+      ],
+      [
+        2.7500060314252153,
+        "rail1"
+      ],
+      [
+        6.5630347138762115,
+        "bearing2"
+      ],
+      [
+        7.800000000000001,
+        "F62R"
+      ],
+      [
+        8.70307052029088,
+        "F65L"
+      ],
+      [
+        9.313017661711061,
+        "bearing_bolt18"
+      ],
+      [
+        12.763094609068398,
+        "F63R"
+      ]
+    ],
+    "drop_rods": {
+      "F63R / bearing1": {
+        "minimum": 0.0,
+        "where": 0.3,
+        "last_contact": 3.2,
+        "contacts": 30,
+        "steps": 201
+      },
+      "F63L / bearing2": {
+        "minimum": 0.0,
+        "where": 0.3,
+        "last_contact": 3.2,
+        "contacts": 30,
+        "steps": 201
+      },
+      "rail1 / F60": {
+        "minimum": 0.0,
+        "where": 0.3,
+        "last_contact": 2.1,
+        "contacts": 19,
+        "steps": 201
+      },
+      "rail2 / F60": {
+        "minimum": 0.0,
+        "where": 0.3,
+        "last_contact": 2.1,
+        "contacts": 19,
+        "steps": 201
+      }
+    },
+    "close_tool": {
+      "F63R / F61": {
+        "minimum": 0.12450008595733478,
+        "where": 4.1000000000000005,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 161
+      },
+      "F63L / F61": {
+        "minimum": 0.12450008595733499,
+        "where": 4.7,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 161
+      },
+      "F60 / F6servo13": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 0.0,
+        "contacts": 1,
+        "steps": 161
+      }
+    }
+  },
+  "82.0": {
+    "F6casebolt42": [
+      [
+        0.1485314800553282,
+        "F60"
+      ],
+      [
+        7.4867696041033485,
+        "bearing2"
+      ],
+      [
+        8.050006031427003,
+        "rail1"
+      ],
+      [
+        9.62679221993593,
+        "F65L"
+      ],
+      [
+        10.236822382110448,
+        "bearing_bolt18"
+      ]
+    ],
+    "F6casebolt49": [
+      [
+        0.14853148005533176,
+        "F60"
+      ],
+      [
+        7.486942378448425,
+        "bearing2"
+      ],
+      [
+        8.050006031427003,
+        "rail1"
+      ],
+      [
+        9.626792219935927,
+        "F65L"
+      ],
+      [
+        10.237017567453195,
+        "bearing_bolt18"
+      ]
+    ],
+    "F6casebolt50": [
+      [
+        0.14853148005533703,
+        "F60"
+      ],
+      [
+        2.7500060314252153,
+        "rail1"
+      ],
+      [
+        4.300000000000008,
+        "F63L"
+      ],
+      [
+        6.5630347138762115,
+        "bearing2"
+      ],
+      [
+        8.70307052029088,
+        "F65L"
+      ],
+      [
+        9.313017661711061,
+        "bearing_bolt18"
+      ],
+      [
+        12.760928022680439,
+        "F63R"
+      ]
+    ],
+    "drop_rods": {
+      "F63R / bearing1": {
+        "minimum": 0.0,
+        "where": 0.3,
+        "last_contact": 3.2,
+        "contacts": 30,
+        "steps": 201
+      },
+      "F63L / bearing2": {
+        "minimum": 0.0,
+        "where": 0.3,
+        "last_contact": 3.2,
+        "contacts": 30,
+        "steps": 201
+      },
+      "rail1 / F60": {
+        "minimum": 0.0,
+        "where": 0.3,
+        "last_contact": 2.1,
+        "contacts": 19,
+        "steps": 201
+      },
+      "rail2 / F60": {
+        "minimum": 0.0,
+        "where": 0.3,
+        "last_contact": 2.1,
+        "contacts": 19,
+        "steps": 201
+      }
+    },
+    "close_tool": {
+      "F63R / F61": {
+        "minimum": 0.12450927618080346,
+        "where": 2.9000000000000004,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 161
+      },
+      "F63L / F61": {
+        "minimum": 0.12450927618080175,
+        "where": 1.8,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 161
+      },
+      "F60 / F6servo13": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 0.0,
+        "contacts": 1,
+        "steps": 161
+      }
+    }
+  },
+  "84.0": {
+    "F6casebolt42": [
+      [
+        0.1485314800553282,
+        "F60"
+      ],
+      [
+        7.4867696041033485,
+        "bearing2"
+      ],
+      [
+        8.050006031427003,
+        "rail1"
+      ],
+      [
+        9.62679221993593,
+        "F65L"
+      ],
+      [
+        10.236822382110448,
+        "bearing_bolt18"
+      ]
+    ],
+    "F6casebolt49": [
+      [
+        0.14853148005533176,
+        "F60"
+      ],
+      [
+        7.486942378448425,
+        "bearing2"
+      ],
+      [
+        8.050006031427003,
+        "rail1"
+      ],
+      [
+        9.626792219935927,
+        "F65L"
+      ],
+      [
+        10.237017567453195,
+        "bearing_bolt18"
+      ]
+    ],
+    "F6casebolt50": [
+      [
+        0.14853148005533703,
+        "F60"
+      ],
+      [
+        2.7500060314252153,
+        "rail1"
+      ],
+      [
+        5.300000000000008,
+        "F63L"
+      ],
+      [
+        6.5630347138762115,
+        "bearing2"
+      ],
+      [
+        8.70307052029088,
+        "F65L"
+      ],
+      [
+        9.313017661711061,
+        "bearing_bolt18"
+      ],
+      [
+        12.75000000000121,
+        "F63R"
+      ]
+    ],
+    "drop_rods": {
+      "F62R / F60": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 11.899999999999999,
+        "contacts": 120,
+        "steps": 201
+      },
+      "F63R / bearing1": {
+        "minimum": 0.0,
+        "where": 0.3,
+        "last_contact": 3.2,
+        "contacts": 30,
+        "steps": 201
+      },
+      "F63R / F60": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 13.200000000000001,
+        "contacts": 133,
+        "steps": 201
+      },
+      "F62L / F60": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 11.899999999999999,
+        "contacts": 120,
+        "steps": 201
+      },
+      "F63L / bearing2": {
+        "minimum": 0.0,
+        "where": 0.3,
+        "last_contact": 3.2,
+        "contacts": 30,
+        "steps": 201
+      },
+      "F63L / F60": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 13.200000000000001,
+        "contacts": 133,
+        "steps": 201
+      },
+      "rail1 / F60": {
+        "minimum": 0.0,
+        "where": 0.3,
+        "last_contact": 2.1,
+        "contacts": 19,
+        "steps": 201
+      },
+      "rail2 / F60": {
+        "minimum": 0.0,
+        "where": 0.3,
+        "last_contact": 2.1,
+        "contacts": 19,
+        "steps": 201
+      }
+    },
+    "close_tool": {
+      "F63R / F61": {
+        "minimum": 0.12451226753929553,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 161
+      },
+      "F63L / F61": {
+        "minimum": 0.12451226753929336,
+        "where": 0.0,
+        "last_contact": null,
+        "contacts": 0,
+        "steps": 161
+      },
+      "F60 / F6servo13": {
+        "minimum": 0.0,
+        "where": 0.0,
+        "last_contact": 0.0,
+        "contacts": 1,
+        "steps": 161
+      }
+    }
+  }
+}

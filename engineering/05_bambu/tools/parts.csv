@@ -1,0 +1,5 @@
+﻿name,index,part_g,assigned_extras_g,layer_count,last_z,layer_height,walls,bottom_layers,top_layers,infill,pattern,support,plate_only,brim,brim_setting_mm,seam,segments
+T20 - Lift fork trial,2,17.662,0.817,152,30.4,0.2,5,6,6,30%,gyroid,1,0,no_brim,4,aligned,143745
+T40 - Wrist fork trial,2,14.185,8.242,329,65.8,0.2,5,6,6,30%,gyroid,1,0,outer_only,3.5,aligned,163349
+T74 - Rack spacer,1,11.003,0,61,9.8,0.16,5,6,6,30%,gyroid,0,0,no_brim,4,aligned,85173
+T82 - Opening gauge,1,2.377,0,16,2.6,0.16,5,6,6,30%,gyroid,0,0,no_brim,4,aligned,19581

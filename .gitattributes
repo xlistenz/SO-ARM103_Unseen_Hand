@@ -1,0 +1,15 @@
+# Frozen engineering exports and test fixtures are compared byte for byte.
+* text=auto eol=lf
+engineering/** -text
+workshop/** -text
+*.zip binary
+*.png binary
+*.stl binary
+*.npz binary
+*.pdf binary
+*.3mf binary
+*.step -text -diff
+*.STEP -text -diff
+*.obj -text -diff
+engineering/*.html -text -diff
+workshop/*.html -text -diff

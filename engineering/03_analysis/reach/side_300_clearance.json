@@ -1,0 +1,87 @@
+{
+  "rows": 861,
+  "Hz": 25,
+  "minima": {
+    "table_F": 18.59999999999998,
+    "table_L": 10.120945521526778,
+    "nonadjacent_F_cap4": 4.0,
+    "nonadjacent_L_cap4": 4.0,
+    "fixture_F_cap12": 12.0,
+    "fixture_L_cap12": 12.0,
+    "cable_F": 0.5369250222288837,
+    "cable_L": 0.5369352991790008,
+    "interarm_y_bound": 293.5360276507645,
+    "interarm_body_cap85": 85.0,
+    "environment_cap14": 8.264135367114813,
+    "item_nonjaw_cap20": 20.0,
+    "jaw_to_item_cap25": 0.0,
+    "item_to_furniture_cap40": 1.4210854715202004e-14,
+    "item_bottom": 81.99995465681893,
+    "wire_external_F_cap6": 1.6500000000092103,
+    "wire_external_L_cap6": 6.0
+  },
+  "while_turning": {
+    "table_F": 18.59999999999998,
+    "table_L": 18.59999999999998,
+    "nonadjacent_F_cap4": 4.0,
+    "nonadjacent_L_cap4": 4.0,
+    "fixture_F_cap12": 12.0,
+    "fixture_L_cap12": 12.0,
+    "cable_F": 0.5602991853693311,
+    "cable_L": 0.6939409804690295,
+    "interarm_y_bound": 294.9205872788723,
+    "interarm_body_cap85": 85.0,
+    "environment_cap14": 14.0,
+    "item_nonjaw_cap20": 20.0,
+    "jaw_to_item_cap25": 0.0,
+    "item_to_furniture_cap40": 15.999894576972688,
+    "item_bottom": 97.99995465681893,
+    "wire_external_F_cap6": 1.6500000000092103,
+    "wire_external_L_cap6": 6.0
+  },
+  "bounds_F": [
+    [
+      -116.28797255004838,
+      -154.6708070731055,
+      0.0
+    ],
+    [
+      303.1281910366258,
+      154.3411004944216,
+      249.5992262696583
+    ]
+  ],
+  "bounds_L": [
+    [
+      -116.28797255004838,
+      -106.74707797053475,
+      0.0
+    ],
+    [
+      256.5074193376997,
+      106.41768650362265,
+      249.5992262696583
+    ]
+  ],
+  "total_seconds": 34.4,
+  "placement_delta_y": 500.0,
+  "stages": [
+    "ready",
+    "approach",
+    "descend",
+    "grip",
+    "hold",
+    "lift",
+    "raise",
+    "transfer",
+    "lower",
+    "land",
+    "settle",
+    "release",
+    "retract",
+    "clear",
+    "exit",
+    "return",
+    "home"
+  ]
+}

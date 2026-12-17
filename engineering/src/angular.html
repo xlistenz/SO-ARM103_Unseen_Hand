@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>不可視之手・取放時的藏線效果</title>
+<style>
+:root{--ink:#1a2b3e;--gray:#576b7d;--line:#dce3ea;--deep:#086655;--faint:#ecf3f7;--paper:#f5f7fa}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);font:15px/1.56 system-ui,'Microsoft JhengHei',sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+main,header>div{margin:auto;width:min(1350px,94vw)}a{color:var(--deep);font-weight:650;text-decoration:none}a:hover{text-decoration:underline}header{border-bottom:1px solid var(--line);background:white}
+header>div,nav,.line,.read,.pair{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between;align-items:center}header>div{padding:14px 0}nav{font-size:14px;gap:24px}
+main{padding:32px 0 54px}h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,3vw,37px);letter-spacing:.02em}h2{font-size:19px}h3{font-size:16px}p,.sub{color:var(--gray);font-size:14px}.mint{color:var(--deep)}
+.mono{font:600 12px/1.5 Consolas,monospace;letter-spacing:.09em;color:var(--gray)}.hero{display:flex;justify-content:space-between;align-items:center;gap:17px;flex-wrap:wrap}
+button,select,.jump{font:inherit;color:var(--ink);background:white;border-radius:9px;border:1px solid #cbd6dc;padding:8px 13px;cursor:pointer;font-weight:600}
+button:hover,.jump:hover{border-color:#056859;text-decoration:none}button[aria-pressed="true"],.jump{background:var(--ink);color:white;border-color:var(--ink)}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #ae602b;outline-offset:1px}
+.switch{display:flex;gap:4px;background:#e4ebf0;border-radius:12px;padding:4px}.switch button{background:transparent;border:0;color:#344d5f;font-size:14px}
+.switch button[aria-pressed=true]{background:white;color:#105d53;box-shadow:0 2px 3px #30405114}
+.metrics,.panel{display:grid;gap:16px;margin-top:22px}.metrics{grid-template-columns:repeat(4,minmax(0,1fr))}.metric,article{background:white;border:1px solid var(--line);border-radius:16px;padding:21px;min-width:0}
+.metric{padding:16px 22px;font-size:13px;color:var(--gray)}.metric b{display:block;font:650 clamp(22px,2.4vw,34px)/1.36 system-ui,sans-serif;color:var(--ink);letter-spacing:-.025em}
+.metric:first-child{background:#104f49;border-color:transparent;color:#ceece8}.metric:first-child b{color:white}
+.panel{grid-template-columns:minmax(0,1.83fr) minmax(365px,1fr);margin-top:16px}select{width:100%;margin:14px 0 5px;font-size:16px}
+.sm,.sm button{font-size:13px}.sm button{padding:6px 10px}.list{display:grid;grid-template-columns:58px repeat(12,minmax(0,1fr));align-items:center;gap:4px;margin:18px 0 0;text-align:center}
+.list small{font-size:12px;color:var(--gray);font-weight:600}.list small:nth-child(13n+1){text-align:left}
+.cell{height:44px;width:100%;padding:0;border-radius:7px;border:none;font-size:clamp(12px,1.2vw,15px);font-weight:580}
+.cell:hover{box-shadow:inset 0 0 0 2px var(--ink)}.cell[aria-pressed=true]{outline:3px solid #14283d;outline-offset:-2px;box-shadow:inset 0 0 0 4px white}
+.key{display:inline-block;height:9px;width:90px;background:linear-gradient(90deg,#e6f3f1,#056358);border-radius:3px}
+.note{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;color:#5a6876;font-size:12px}.note.end{justify-content:flex-end}
+.summary{display:flex;align-items:center;gap:10px;padding:14px 0}.angle{width:90px;height:90px;flex:none}.big{font-weight:750;font-size:27px;line-height:1.32}
+#result{color:var(--deep);font-weight:650;font-size:15px}
+.bar{display:grid;grid-template-columns:54px 1fr 65px;align-items:center;gap:8px;font-size:13px;line-height:2}.bar span:last-child{text-align:right}
+.track{height:10px;background:var(--faint);border-radius:4px}.track i{display:block;height:100%;border-radius:4px;background:#b5c3cd}
+.bar:nth-child(2) i{background:#ab6d48}.bar:nth-child(3) i{background:#087767}
+.viewer{border-top:1px solid var(--line);margin-top:14px;padding-top:15px}.viewer .switch{margin-top:10px}.viewer button{flex:1;white-space:nowrap}.jump{flex:1;text-align:center;font-size:14px}.pair{gap:8px;margin:11px 0}.jump:first-child{background:#654995;border-color:#654995}.jump+ .jump{background:#086655;border-color:#086655}
+.jump:hover{filter:brightness(1.3)}.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;text-align:right;font-size:14px;white-space:nowrap}th,td{padding:8px 9px;border-bottom:1px solid var(--line)}
+thead{color:var(--gray);font-size:13px}th:first-child,td:first-child{text-align:left}td:nth-child(4){font-weight:700}tr:last-child td{border-bottom:0}.rail{display:flex;border-radius:4px;overflow:hidden;height:8px;background:var(--faint);min-width:65px}
+.rail i{background:#9072c8}.rail b{background:#33aa90}.rail b.cam{background:#256cb4}.leader,.follower{display:inline-block;width:.64em;height:.64em;margin-right:5px;border-radius:50%;background:#9072c8}.follower{background:#33aa90}
+section{min-width:0}.explain p{margin:10px 0} .explain nav{margin-top:18px;justify-content:flex-start;gap:16px}
+@media(max-width:1050px){.panel{grid-template-columns:1fr}.list{grid-template-columns:60px repeat(12,minmax(0,1fr))}.cell{font-size:15px}.metric{padding:13px}}
+@media(max-width:700px){main{padding:18px 0}.metrics{grid-template-columns:repeat(2,1fr);gap:8px}.metric{padding:10px 14px}
+header nav{gap:12px}.line{gap:9px}.list{grid-template-columns:46px repeat(12,minmax(0,1fr));gap:2px}.cell{font-size:11px;border-radius:4px;height:36px}.cell[aria-pressed=true]{outline-width:2px;box-shadow:inset 0 0 0 2px white}
+.list small{font-size:10px;letter-spacing:-.04em}.list small:first-child{font-size:9px}
+article{padding:14px 10px}.note.end{justify-content:flex-start}.switch button{padding:6px 9px}.jump{padding:9px 5px}.sm button{padding:7px 6px}.sub,.explain p{font-size:13px}th,td{padding:7px 4px;font-size:12px}}
+@media(max-width:400px){.list{grid-template-columns:40px repeat(12,minmax(0,1fr))}.list small{font-size:9px}.cell{font-size:10px}.metric{font-size:12px}}
+</style>
+<header><div><strong>不可視之手　<span class="mono">UH02H</span></strong><nav><a href="../../START.html">總覽</a><a href="index.html">短蓋與延伸蓋</a><a href="../../Service.html">拆蓋換線 ↗</a></nav></div></header>
+<main>
+<div class="hero"><div><div class="mono">SO-101 × SO-102　 /　 10 × 7 × 12</div><h1>取放時，還會看見多少線？</h1>
+<p>每一格都以相同視角和姿勢比較短蓋與延伸蓋。可選一格，回到 3D 查看露線的位置。</p></div>
+<div class="switch" id="scenario"><button aria-pressed="true">僅伺服線</button><button aria-pressed="false">加上預留相機線</button></div></div>
+<div class="metrics">
+<div class="metric">全體投影面積減少<b id="pct"></b>依各次面積加總後計算</div>
+<div class="metric">短蓋平均外露 · mm²<b id="short"></b>雙臂分開投影後相加</div>
+<div class="metric">延伸蓋平均外露 · mm²<b id="long"></b>同一線長及線路</div>
+<div class="metric">露線更少的對照組<b id="improve"></b>10 條路徑，各 84 組</div></div>
+<div class="panel">
+<article>
+<div class="line"><h2>找出遮蔽較弱的方向</h2><div class="switch" id="kind"><button aria-pressed="true">減幅 %</button><button aria-pressed="false">露線 mm²</button></div></div>
+<select aria-label="取放路徑" id="route"></select>
+<div class="line sm"><p id="routeSummary"></p><span class="sub">每隔 30°，仰角 +16°</span></div>
+<div class="list" id="grid"></div>
+<div class="note end" id="legend"></div>
+<div class="note sm"><b>從全部路徑跳到</b><button id="worst">露線最多</button><button id="weak">減幅最小</button><button id="best">減幅最大</button></div>
+</article>
+<article><div class="line"><h2>所選姿勢</h2><span class="mono" id="pathName"></span></div>
+<div class="summary" aria-live="polite">
+<svg viewBox="-49 -49 98 98" class="angle" aria-label="方位示意">
+<circle r="32" fill="#f1f6f7" stroke="#c3d5da" stroke-dasharray="2 3"/>
+<path d="M0 -29V29M-29 0H29" stroke="#b1c5ce"/>
+<g fill="#62788e" font-size="10" text-anchor="middle"><text x="40" y="3">X</text><text x="0" y="-37">Y</text></g>
+<path d="M-7 -5L10 -5L10 5L-7 5Z" fill="#9d92cf"/><circle r="4.5" fill="#243950"/>
+<g id="pointer"><path d="M18 0L33 -6V6Z" fill="#00695b"/><path d="M18 0H9" stroke="#00695b" stroke-width="1.6"/></g>
+</svg>
+<div><div id="position" class="big"></div><p id="timing"></p><div id="result"></div></div></div>
+<div class="line sm"><b>可見線材投影</b><span>雙臂合計　mm²</span></div><div id="values"></div>
+<div class="viewer"><h3>從這個方位看 3D</h3>
+<div class="switch" id="caps"><button aria-pressed="false">拆蓋</button><button aria-pressed="false">短蓋</button><button aria-pressed="true">延伸蓋</button></div>
+<div class="pair"><a class="jump" id="armL" target="_blank" rel="noopener">主動臂 L　↗</a><a class="jump" id="armF" target="_blank" rel="noopener">從動臂 F　↗</a></div>
+<p class="sm">單臂姿勢以原始關節角與開口載入。「短蓋對照」可原位切換，拖曳可旋轉，滾輪可放大。</p></div>
+</article></div>
+<article style="margin-top:16px"><div class="line"><h2>選擇拍攝方向</h2><div class="switch" id="focusAngle"><button aria-pressed="true">全部路徑</button><button aria-pressed="false">所選路徑</button></div></div>
+<p style="margin-top:7px" id="angleAdvice"></p>
+<div class="note sm" style="margin-top:9px"><b>保持姿勢，切到</b><button id="goMean"></button><button id="goWorst"></button><span>方位角是觀察方向，無須改變關節角度。</span></div>
+</article>
+<div class="panel">
+<article><div class="line"><h2>露線分布</h2><div class="switch" id="scope"><button aria-pressed="true">所選姿勢</button><button aria-pressed="false">全部平均</button></div></div>
+<div class="wrap"><table><thead><tr><th>線段</th><th>短蓋</th><th>延伸蓋</th><th>減幅</th><th>主臂</th><th>從臂</th><th>外露分布</th></tr></thead><tbody id="lines"></tbody></table></div>
+<div class="note"><b><i class="leader"></i>主臂　<i class="follower"></i>從臂</b>　右側三欄為延伸後數值。單位為 mm²。藍色為相機線。</div>
+</article>
+<article class="explain"><h2>怎麼讀這組數字？</h2>
+<p>從 +X 看向底座是 0°，從 +Y 看是 90°。每個視角各算主臂、從臂的線材可見面積，相加後比較。沒有用另一支手臂或桌面擋住線材。</p>
+<p>在每條數位路徑選接近、持物、返回等七個時刻，使用 0.24 mm 的正投影網格作深度判斷，不含接頭及陰影。外露面積會隨視角及彎線形狀變化，圖中數值無法代表外露線長或防夾性能。</p>
+<p>相機模式僅模擬預留的線材裝入後，並重新計算遮擋。關節活動段須能自由彎曲。實機請先斷電，慢慢轉到兩端，確認不磨、不拉、不夾線。</p>
+<nav><a href="poses/pairs.csv">840 組資料</a><a href="poses/segments.json">線段統計</a><a href="poses/result.json">條件與摘要</a></nav>
+</article></div></main>
+<script>
+'use strict';
+const D=@@MEASURE@@,paths=D.cases;
+const $=id=>document.getElementById(id),txt=(id,s)=>$(id).textContent=s;
+const names=['平桌直取 · 160 mm','越障直取 · 160 mm','越障直取 · 180 mm','越障直取 · 190 mm','平移側取 · 300 mm','仰腕側取 · 300 mm','邊界側取 · 314 mm','75 mm 方盒 · 232 mm','肩角偏移 · 斜取 285 mm','肩角偏移 · 方盒 292 mm'];
+const sequence=['起點','接近','接重','搬移','放下前','退開','回程'],segs=['01　底座','12　轉台','23　上臂','34　前臂','45　腕彎','56　末端','CAM　相機'];
+let limited=0,route=0,frame=3,az=7,cam=0,kind=0,scope=0,caps=2;
+const f=(n,d=1)=>n.toFixed(d),count=n=>Math.round(n).toLocaleString('en-US'),red=v=>100*(1-v[2]/v[1]),pt=(x,y,z)=>paths[x].steps[y].angles[z][cam],pick=()=>pt(route,frame,az);
+const average=list=>list.reduce((r,a)=>r.map((q,i)=>q+a[i]/list.length),[0,0,0]);
+const all=[0,1].map(k=>paths.flatMap((r,x)=>r.steps.flatMap((s,y)=>s.angles.map((p,z)=>({x,y,z,rec:p[k]})))));
+paths.forEach((v,i)=>$('route').add(new Option(('0'+(i+1)).slice(-2)+'　'+names[i],i)));
+function radio(id,fn){
+ const boxes=[...$(id).children];boxes.forEach((b,i)=>b.onclick=()=>{boxes.forEach(q=>q.setAttribute('aria-pressed',q===b));fn(i)})
+}
+radio('scenario',n=>{cam=n;render()});radio('kind',n=>{kind=n;matrix()});radio('scope',n=>{scope=n;distribution()});radio('caps',n=>{caps=n;links()});
+$('route').onchange=e=>{route=+e.target.value;render()};
+function locate(name){
+ const fn=name==='worst'?q=>q.rec.tot[2]:name==='weak'?q=>-q.rec.pct:q=>q.rec.pct;
+ const r=all[cam].reduce((a,b)=>fn(a)>=fn(b)?a:b);
+ route=r.x;frame=r.y;az=r.z;render()
+}
+for(const id of ['worst','weak','best'])$(id).onclick=()=>locate(id);
+function links(){for(const side of 'LF')$('arm'+side).href='../../UnseenHand.html#lead-'+[route,frame,az,side,cam,caps].join('-')}
+function distribution(){
+ const data=scope?all[cam].map(q=>q.rec):[pick()];
+ let rows=[];
+ for(let j=0;j<6+cam;j++){
+  const [a,b]=[0,1].map(t=>average(data.map(rec=>rec.arm[t][j]))),tot=a.map((v,i)=>v+b[i]);
+  rows.push([j,a,b,tot])
+ }
+ const peak=Math.max(1,...rows.map(v=>v[3][2]));
+ $('lines').innerHTML=rows.map(([j,a,b,t])=>'<tr><td>'+segs[j]+'</td><td>'+f(t[1])+'</td><td>'+f(t[2])+'</td><td>'+(t[1]>0?f(red(t))+'%':'—')+'</td><td>'+(j===6?'—':f(a[2]))+'</td><td>'+f(b[2])+'</td><td><span class="rail"><i style="width:'+a[2]*100/peak+'%"></i><b class="'+(j===6?'cam':'')+'" style="width:'+b[2]*100/peak+'%"></b></span></td></tr>').join('');
+}
+function detail(){
+ const a=paths[route],s=a.steps[frame],d=pick();
+ txt('pathName',a.path.toUpperCase());txt('position',sequence[frame]+'　'+az*30+'°');txt('timing',f(s.sec,2)+' 秒 · '+(s.grams?'持物':'空載')+' · 開口 '+f(s.w,0)+' mm');
+ $('pointer').setAttribute('transform','rotate('+(-az*30)+')');
+ txt('result','比短蓋少 '+f(d.pct)+'%');
+ $('values').innerHTML=d.tot.map((n,j)=>'<div class="bar"><span>'+['拆蓋','短蓋','延伸蓋'][j]+'</span><div class="track"><i style="width:'+n*100/Math.max(...d.tot)+'%"></i></div><span>'+f(n)+'</span></div>').join('');
+ $('grid').querySelectorAll('button').forEach((b,i)=>{b.setAttribute('aria-pressed',i===12*frame+az);b.tabIndex=i===12*frame+az?0:-1});
+ links();distribution();
+}
+radio('focusAngle',i=>{limited=i;viewTips()});
+function viewTips(){
+ const loc=all[cam].filter(q=>!limited||q.x===route),means=[],peak=[];
+ for(let i=0;i<12;i++){
+  const samples=loc.filter(q=>q.z===i).map(q=>q.rec.tot[2]);
+  means.push(samples.reduce((a,b)=>a+b,0)/samples.length);peak.push(Math.max(...samples))
+ }
+ const index=a=>a.indexOf(Math.min(...a)),m=index(means),p=index(peak);
+ txt('angleAdvice','每個方位各看 '+(loc.length/12)+' 個時刻。延伸蓋在 '+m*30+'° 的平均露線最少，約 '+count(means[m])+' mm²。若要減少動作中最明顯的露線，'+p*30+'° 的峰值最低，約 '+count(peak[p])+' mm²。');
+ for(const [id,u,name] of [['goMean',m,'平均最少'],['goWorst',p,'峰值最少']]){
+  txt(id,name+' '+u*30+'°');$(id).onclick=()=>{az=u;detail();if(window.innerWidth<1050)$('position').scrollIntoView({block:'center'})}
+ }
+}
+function matrix(){
+ viewTips();
+ const r=paths[route].steps.flatMap(s=>s.angles.map(v=>v[cam].tot)),vals=average(r);
+ txt('routeSummary','本路徑平均 '+f(vals[1],0)+' → '+f(vals[2],0)+' mm²，減少 '+f(red(vals))+'%');
+ const value=q=>kind?q.tot[2]:q.pct;
+ const range=all[cam].map(v=>value(v.rec)),lo=Math.min(...range),hi=Math.max(...range);
+ $('legend').innerHTML=(kind?'較少':'減幅小')+'　'+f(lo,0)+' <span class="key"></span> '+f(hi,0)+'　'+(kind?'露線多 · mm²':'減幅大 · %');
+ const grid=$('grid');grid.innerHTML='<small>'+(kind?'mm²':'%')+'</small>'+Array.from({length:12},(_,i)=>'<small>'+(i*30)+'°</small>').join('');
+ for(let j=0;j<7;j++){
+  let lab=document.createElement('small');lab.textContent=sequence[j];grid.append(lab);
+  for(let u=0;u<12;u++){
+   const d=pt(route,j,u),v=value(d),r=(v-lo)/(hi-lo),b=document.createElement('button');
+   const pale=[230,243,241],deep=[5,99,88],rgb=pale.map((n,i)=>Math.round(n*(1-r)+deep[i]*r));
+   b.style.background='rgb('+rgb+')';b.style.color=r>.59?'white':'#132a3c';b.className='cell';
+   b.textContent=f(v/((kind&&window.innerWidth<660)?1000:1),kind&&window.innerWidth<660?1:0);
+   b.title=sequence[j]+'，'+(u*30)+'°，短蓋 '+f(d.tot[1])+' → 延伸蓋 '+f(d.tot[2])+' mm²，減少 '+f(d.pct)+'%';
+   b.setAttribute('aria-label',b.title);b.onclick=()=>{frame=j;az=u;detail()};grid.append(b)
+  }
+ }
+ if(kind&&window.innerWidth<660)grid.firstChild.textContent='千mm²';
+ detail();
+}
+$('grid').onkeydown=e=>{
+ if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))return;
+ e.preventDefault();frame=(frame+(e.key==='ArrowDown'?1:e.key==='ArrowUp'?-1:0)+7)%7;az=(az+(e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0)+12)%12;
+ detail();$('grid').querySelector('[aria-pressed=true]').focus()
+};
+function render(){
+ const d=D.meta[cam?'BUS_CAM':'BUS'];txt('pct',f(d.pct)+'%');txt('short',count(d.short));txt('long',count(d.H));txt('improve',d.improved+' / '+d.pairs);
+ $('route').value=route;matrix();
+}
+matchMedia('(max-width:659px)').addEventListener('change',matrix);render();
+</script>
+</html>

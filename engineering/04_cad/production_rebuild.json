@@ -1,0 +1,438 @@
+{
+  "scope": "Rebuilt from pinned reference models, 16 topology fields, and 30 cable archives in a separate empty working directory. Re-sliced all six projects in Bambu Studio. Physical tolerances and prints not tested.",
+  "measurement": "Same transform and plate checked for every part. For differing XML geometry inspect each vertex, centroid and edge midpoint to the opposite triangle surface, both directions. Discrete metric in mm. Slicing time and material estimates may vary with software scheduling.",
+  "tasks": [
+    {
+      "job": "inputs",
+      "cmd": "cache_step.py",
+      "exit": 0,
+      "seconds": 133.703
+    },
+    {
+      "job": "datumF",
+      "cmd": "packet.py F T",
+      "exit": 0,
+      "seconds": 259.938
+    },
+    {
+      "job": "datumL",
+      "cmd": "packet.py L T",
+      "exit": 0,
+      "seconds": 296.938
+    },
+    {
+      "job": "sculpt",
+      "cmd": "finish.py",
+      "exit": 4294967295,
+      "seconds": 3725.64
+    },
+    {
+      "job": "sculpt",
+      "cmd": "finish.py --keep",
+      "exit": 0,
+      "seconds": 184.453
+    },
+    {
+      "job": "F",
+      "cmd": "packet.py F",
+      "exit": 0,
+      "seconds": 177.907
+    },
+    {
+      "job": "L",
+      "cmd": "packet.py L",
+      "exit": 0,
+      "seconds": 151.782
+    },
+    {
+      "job": "kit",
+      "cmd": "installation.py",
+      "exit": 0,
+      "seconds": 23.234
+    },
+    {
+      "job": "fit",
+      "cmd": "coupons.py",
+      "exit": 0,
+      "seconds": 64.343
+    },
+    {
+      "job": "model",
+      "cmd": "build.py stage final_studio",
+      "exit": 0,
+      "seconds": 67.359
+    },
+    {
+      "job": "primary",
+      "cmd": "build.py all final_studio",
+      "exit": 0,
+      "seconds": 436.063
+    },
+    {
+      "job": "main",
+      "cmd": "inspect_studio.py final_studio export",
+      "exit": 0,
+      "seconds": 46.797
+    },
+    {
+      "job": "tools",
+      "cmd": "jig.py",
+      "exit": 0,
+      "seconds": 79.422
+    },
+    {
+      "job": "blocks",
+      "cmd": "blocks.py",
+      "exit": 0,
+      "seconds": 45.531
+    },
+    {
+      "job": "witness",
+      "cmd": "proof_fixture.py",
+      "exit": 0,
+      "seconds": 44.86
+    },
+    {
+      "job": "options",
+      "cmd": "variants.py",
+      "exit": 0,
+      "seconds": 792.484
+    },
+    {
+      "job": "lids",
+      "cmd": "soft_lids.py",
+      "exit": 0,
+      "seconds": 180.406
+    },
+    {
+      "job": "settings",
+      "cmd": "project_settings.py",
+      "exit": 0,
+      "seconds": 0.594
+    },
+    {
+      "job": "parts",
+      "cmd": "deliver.py parts",
+      "exit": 0,
+      "seconds": 263.704
+    },
+    {
+      "job": "leader",
+      "cmd": "deliver.py L",
+      "exit": 0,
+      "seconds": 42.609
+    },
+    {
+      "job": "follower",
+      "cmd": "deliver.py F",
+      "exit": 0,
+      "seconds": 51.703
+    },
+    {
+      "job": "readback",
+      "cmd": "deliver.py check",
+      "exit": 0,
+      "seconds": 158.594
+    },
+    {
+      "job": "loom",
+      "cmd": "loom.py",
+      "exit": 0,
+      "seconds": 13.938
+    },
+    {
+      "job": "layers",
+      "cmd": "islands.py final_studio",
+      "exit": 0,
+      "seconds": 163.734
+    },
+    {
+      "job": "alt_layers",
+      "cmd": "islands.py fit_studio",
+      "exit": 0,
+      "seconds": 29.657
+    }
+  ],
+  "assembly_item_counts": {
+    "Leader": 125,
+    "Follower": 146,
+    "ParallelTool": 35
+  },
+  "main_parts_with_same_orientations": 84,
+  "max_abs_CAD_volume_difference_mm3": 7.552444003522396e-09,
+  "groups": {
+    "main": {
+      "release": {
+        "filename": "UnseenHand_SO101x102_PETG_X1C_04_v02H.3mf",
+        "sha256": "0aaaa63c51cfe8047490d4c1a2c8cd0d4db0fd880dde6b8aef000764b8c48068",
+        "objects": 84,
+        "plates": 11,
+        "settings": 583,
+        "object_overrides": 1437,
+        "layer_components": 34432,
+        "warnings": 0
+      },
+      "rebuild": {
+        "filename": "UnseenHand_SO101x102_PETG_X1C_04_v02H.3mf",
+        "sha256": "7e673c80d461fcb4877d0272974f5aac270fb55d61d2ae429aabcecd4fe58903",
+        "objects": 84,
+        "plates": 11,
+        "settings": 583,
+        "object_overrides": 1437,
+        "layer_components": 34432,
+        "warnings": 0
+      },
+      "identical_build_and_component_transforms": true,
+      "identical_583_settings_and_per_part_options": true,
+      "identical_object_files": 83,
+      "other_tessellations": {
+        "L30 - Forearm": {
+          "item": "3D/Objects/object_21.model",
+          "before_triangles": 386718,
+          "after_triangles": 386718,
+          "volume_delta_mm3": 0.0,
+          "forward": {
+            "samples": 1740097,
+            "max_mm": 1.7852164652153515e-14,
+            "rms_mm": 1.1055772606677035e-15
+          },
+          "reverse": {
+            "samples": 1740097,
+            "max_mm": 1.7852164652153515e-14,
+            "rms_mm": 1.1055772606677035e-15
+          }
+        }
+      },
+      "rebuild_minus_release": {
+        "all": {
+          "net_g": 8.055264947870455e-05,
+          "plate_g": -0.0045566558837890625,
+          "time_s": -19.4130859375
+        },
+        "production": {
+          "net_g": 7.810888314452313e-05,
+          "plate_g": -0.004611968994140625,
+          "time_s": -17.6083984375
+        },
+        "samples": {
+          "net_g": 2.4437663910248375e-06,
+          "plate_g": 5.53131103515625e-05,
+          "time_s": -1.8046875
+        },
+        "violet": {
+          "net_g": 6.860874128733485e-05,
+          "plate_g": -0.00103759765625,
+          "time_s": -13.9912109375
+        },
+        "mint": {
+          "net_g": 6.353792628033261e-06,
+          "plate_g": -0.003383636474609375,
+          "time_s": -3.2578125
+        },
+        "orange": {
+          "net_g": 3.146349229155021e-06,
+          "plate_g": -0.00019073486328125,
+          "time_s": -0.359375
+        }
+      }
+    },
+    "tools": {
+      "release": {
+        "filename": "UnseenHand_Assembly_Tools_X1C_PETG_v02.3mf",
+        "sha256": "44ee01435d465f4fbde4e65b94b81965bede56b058087cc9688dfaf805f654ad",
+        "objects": 4,
+        "plates": 2,
+        "settings": 583,
+        "object_overrides": 56,
+        "layer_components": 1076,
+        "warnings": 0
+      },
+      "rebuild": {
+        "filename": "UnseenHand_Assembly_Tools_X1C_PETG_v02.3mf",
+        "sha256": "055dd4bce393a5abfd1b99f8ec38d1976b9d819a1d414d00a3541cd511eccea1",
+        "objects": 4,
+        "plates": 2,
+        "settings": 583,
+        "object_overrides": 56,
+        "layer_components": 1076,
+        "warnings": 0
+      },
+      "identical_build_and_component_transforms": true,
+      "identical_583_settings_and_per_part_options": true,
+      "identical_object_files": 3,
+      "other_tessellations": {
+        "T20 - Lift fork trial": {
+          "item": "3D/Objects/object_3.model",
+          "before_triangles": 22006,
+          "after_triangles": 22006,
+          "volume_delta_mm3": 0.0,
+          "forward": {
+            "samples": 99011,
+            "max_mm": 5.329070518200751e-15,
+            "rms_mm": 7.599285788212004e-16
+          },
+          "reverse": {
+            "samples": 99011,
+            "max_mm": 5.329070518200751e-15,
+            "rms_mm": 7.599285788212004e-16
+          }
+        }
+      },
+      "rebuild_minus_release": {
+        "tools": {
+          "net_g": 0.0,
+          "plate_g": 0.0,
+          "time_s": 0.0
+        },
+        "fork_trials": {
+          "net_g": -0.00010599836696556508,
+          "plate_g": -0.00012969970703125,
+          "time_s": 0.541015625
+        }
+      }
+    },
+    "options": {
+      "release": {
+        "filename": "UnseenHand_Fit_Options_X1C_PETG_v02.3mf",
+        "sha256": "935e2ee9867697e1ff7f2857b5cba8c70673ce16fdb515487da745cdb145ef76",
+        "objects": 24,
+        "plates": 12,
+        "settings": 583,
+        "object_overrides": 448,
+        "layer_components": 6406,
+        "warnings": 0
+      },
+      "rebuild": {
+        "filename": "UnseenHand_Fit_Options_X1C_PETG_v02.3mf",
+        "sha256": "0b249cdd499b3fc88e8cb47f725cdcd1ecf31a3c9d3396de252e332e177db14c",
+        "objects": 24,
+        "plates": 12,
+        "settings": 583,
+        "object_overrides": 448,
+        "layer_components": 6406,
+        "warnings": 0
+      },
+      "identical_build_and_component_transforms": true,
+      "identical_583_settings_and_per_part_options": true,
+      "identical_object_files": 24,
+      "other_tessellations": {},
+      "rebuild_minus_release": {
+        "options_if_all": {
+          "net_g": -3.574008337636769e-05,
+          "plate_g": -0.0001850128173828125,
+          "time_s": 4.30029296875
+        }
+      }
+    },
+    "blocks": {
+      "release": {
+        "filename": "UnseenHand_Test_Blocks_X1C_PETG_v02.3mf",
+        "sha256": "34f21748e2cf4ad4f13de7fc8f56043385d6e5de23b7c645220dcaa84d3fbd34",
+        "objects": 2,
+        "plates": 2,
+        "settings": 583,
+        "object_overrides": 28,
+        "layer_components": 340,
+        "warnings": 0
+      },
+      "rebuild": {
+        "filename": "UnseenHand_Test_Blocks_X1C_PETG_v02.3mf",
+        "sha256": "ef65192278334bc777b038c729fd417d288e359bbf062978e66a425efdff1cc3",
+        "objects": 2,
+        "plates": 2,
+        "settings": 583,
+        "object_overrides": 28,
+        "layer_components": 340,
+        "warnings": 0
+      },
+      "identical_build_and_component_transforms": true,
+      "identical_583_settings_and_per_part_options": true,
+      "identical_object_files": 2,
+      "other_tessellations": {},
+      "rebuild_minus_release": {
+        "light": {
+          "net_g": 3.054707775618226e-08,
+          "plate_g": 0.0,
+          "time_s": -0.0009765625
+        },
+        "heavy": {
+          "net_g": 0.0,
+          "plate_g": 0.0,
+          "time_s": 0.0
+        }
+      }
+    },
+    "bench": {
+      "release": {
+        "filename": "UnseenHand_F61_Bench_X1C_PETG_v02.3mf",
+        "sha256": "5f5dddfd2a9d00a6cf1266db04a7dcb6b819be6de5043c1e667395cd72940d84",
+        "objects": 5,
+        "plates": 2,
+        "settings": 583,
+        "object_overrides": 71,
+        "layer_components": 887,
+        "warnings": 0
+      },
+      "rebuild": {
+        "filename": "UnseenHand_F61_Bench_X1C_PETG_v02.3mf",
+        "sha256": "46b3d067e34a886e812265a2facfafb66081bf07b10e5afa3550f899247be4e9",
+        "objects": 5,
+        "plates": 2,
+        "settings": 583,
+        "object_overrides": 71,
+        "layer_components": 887,
+        "warnings": 0
+      },
+      "identical_build_and_component_transforms": true,
+      "identical_583_settings_and_per_part_options": true,
+      "identical_object_files": 5,
+      "other_tessellations": {},
+      "rebuild_minus_release": {
+        "fixture": {
+          "net_g": 0.0,
+          "plate_g": 0.0,
+          "time_s": 0.0
+        },
+        "witness": {
+          "net_g": 0.0,
+          "plate_g": 0.0,
+          "time_s": 0.23681640625
+        }
+      }
+    },
+    "lids": {
+      "release": {
+        "filename": "UnseenHand_Hidden_Lids_J016_X1C_PETG_v02H.3mf",
+        "sha256": "366d900f476a5e064d5e6a1baf3332f5fcd3b82806120fc509d3c80eded72659",
+        "objects": 24,
+        "plates": 3,
+        "settings": 583,
+        "object_overrides": 504,
+        "layer_components": 9602,
+        "warnings": 0
+      },
+      "rebuild": {
+        "filename": "UnseenHand_Hidden_Lids_J016_X1C_PETG_v02H.3mf",
+        "sha256": "5804c6aea87f1bce431fcfab1be33ae1e3686c4eefb5580caa161e93cf7a83cb",
+        "objects": 24,
+        "plates": 3,
+        "settings": 583,
+        "object_overrides": 504,
+        "layer_components": 9602,
+        "warnings": 0
+      },
+      "identical_build_and_component_transforms": true,
+      "identical_583_settings_and_per_part_options": true,
+      "identical_object_files": 24,
+      "other_tessellations": {},
+      "rebuild_minus_release": {
+        "lids_if_all": {
+          "net_g": -4.582062018698707e-07,
+          "plate_g": 0.0,
+          "time_s": -2.296142578125
+        }
+      }
+    }
+  },
+  "passed": true
+}

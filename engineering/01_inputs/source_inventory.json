@@ -1,0 +1,170 @@
+{
+  "參考目錄": null,
+  "範圍": "本機 STL 和 3MF 的 SHA256。物件數來自 model_settings.config，未套用實例、可列印狀態或逐件覆寫。",
+  "檔案": [
+    {
+      "檔案": "so-arm_101/Ender_Follower_SO101.3mf",
+      "SHA256": "fe89832307d21bf8793f5c7a2b992d017665db1a7eb6b4675aeb5eabaae7c670",
+      "物件定義數": {
+        "Ender_Follower_SO101.stl": 1
+      },
+      "舊專案全域設定_不可當成已校正值": {
+        "printer_settings_id": "Bambu Lab X1 Carbon 0.4 nozzle",
+        "curr_bed_type": "Textured PEI Plate",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL X1C"
+        ],
+        "layer_height": "0.2",
+        "wall_loops": "2",
+        "sparse_infill_density": "15%",
+        "enable_support": "0"
+      }
+    },
+    {
+      "檔案": "so-arm_101/Ender_Follower_SO101.stl",
+      "SHA256": "f39e984d51f5ffd716bc7af5fbce31d7ef02bcd067ad6308ef597a7999f0a086"
+    },
+    {
+      "檔案": "so-arm_101/Ender_Leader_SO101.stl",
+      "SHA256": "b6d7599f0c326e3a3707530196629c2aa8d9768239dcd141d394e96fda103c85"
+    },
+    {
+      "檔案": "so-arm_101/Final_Webcam_Tripod_Mount.3mf",
+      "SHA256": "7b75edd05103a14706d57428a8c356083dc891da37f4d3790cbb192d922cf4a0",
+      "物件定義數": {
+        "Gauge_0.STL": 1
+      },
+      "舊專案全域設定_不可當成已校正值": {
+        "printer_settings_id": "Bambu Lab X1 Carbon 0.4 nozzle",
+        "curr_bed_type": "Textured PEI Plate",
+        "filament_settings_id": [
+          "Generic PETG"
+        ],
+        "layer_height": "0.2",
+        "wall_loops": "2",
+        "sparse_infill_density": "15%",
+        "enable_support": "0"
+      }
+    },
+    {
+      "檔案": "so-arm_101/Final_Webcam_Tripod_Mount.stl",
+      "SHA256": "a4fe8781dbfe92ca2b69c4e0a84e4fcb093579440bb73e3df2eb9550368c3acf"
+    },
+    {
+      "檔案": "so-arm_101/Gauge_0.STL",
+      "SHA256": "ba5b60f80ac9a47b1ba92c8c7d28e3128717e9497f6cc289f8d1e31a0243eb41"
+    },
+    {
+      "檔案": "so-arm_101/Lego_Size_Test_02_zero.3mf",
+      "SHA256": "9b35ffcbee7422dd1ea994ab1b951bcc08a2a50778bc0e81e598dd2f9dc45358",
+      "物件定義數": {
+        "Lego_Size_Test_02_zero.STL": 1
+      },
+      "舊專案全域設定_不可當成已校正值": {
+        "printer_settings_id": "Bambu Lab X1 Carbon 0.4 nozzle",
+        "curr_bed_type": "Textured PEI Plate",
+        "filament_settings_id": [
+          "Bambu PETG Basic @BBL X1C"
+        ],
+        "layer_height": "0.2",
+        "wall_loops": "2",
+        "sparse_infill_density": "15%",
+        "enable_support": "0"
+      }
+    },
+    {
+      "檔案": "so-arm_101/Lego_Size_Test_02_zero.STL",
+      "SHA256": "f4e77c8e872fc7b20f014c53c0d9064ab70f76a5125cdee19e79e282d575a12d"
+    },
+    {
+      "檔案": "so-arm_101/SO102.2.01_Follower_table_base_PETG-CF_(D6.0).3mf",
+      "SHA256": "6c5cfdd612a9f94f11e251556e0a287543c65722c70fc3e51d465982a4a0b201",
+      "物件定義數": {
+        "RB9.01.062.090 Camera spacer": 1,
+        "RB9.01.062.025 Clamp (D6.0).STL": 2,
+        "RB9.01.062.012 Main frame (D6.1)": 1,
+        "RB9.01.062.030 Gear rack": 2,
+        "RB9.01.062.100 Nail.stl": 2,
+        "RB9.01.062.075 Camera holder": 1,
+        "RB9.01.062.040 Gear for gripper": 1,
+        "RB9.01.062.050 Washer": 2,
+        "SO102.02.130 Cable snap": 1
+      },
+      "舊專案全域設定_不可當成已校正值": {
+        "printer_settings_id": "Bambu Lab X1 Carbon 0.4 nozzle",
+        "curr_bed_type": "Textured PEI Plate",
+        "filament_settings_id": [
+          "Generic PETG"
+        ],
+        "layer_height": "0.1",
+        "wall_loops": "6",
+        "sparse_infill_density": "30%",
+        "enable_support": "1"
+      }
+    },
+    {
+      "檔案": "so-arm_101/SO102.2.01_Follower_table_base_PETG-CF_(D6.1).3mf",
+      "SHA256": "2a06bc42a8ae1d8c2a514eec59a16014a973d5b297afaf26e637ca32eb65796c",
+      "物件定義數": {
+        "Final_Webcam_Tripod_Mount.stl": 1
+      },
+      "舊專案全域設定_不可當成已校正值": {
+        "printer_settings_id": "Bambu Lab X1 Carbon 0.4 nozzle",
+        "curr_bed_type": "Textured PEI Plate",
+        "filament_settings_id": [
+          "Generic PETG"
+        ],
+        "layer_height": "0.1",
+        "wall_loops": "6",
+        "sparse_infill_density": "30%",
+        "enable_support": "1"
+      }
+    },
+    {
+      "檔案": "so-arm_101/WaveShare_Mounting_Plate_SO101.stl",
+      "SHA256": "6275f05ef28cd407be13ea882735282c4a8b2ef64930c77a9e7b5a3811740be1"
+    },
+    {
+      "檔案": "so_arm_102/RB9.01.062.025 Clamp (D6.2).3mf",
+      "SHA256": "5bd538367f357bba61974a41202bb891ff4b7865f08836ad0e2a489a98164c00",
+      "物件定義數": {
+        "RB9.01.062.030 Gear rack.stl": 4,
+        "RB9.01.062.100 Nail.stl": 1,
+        "RB9.01.062.040 Gear for gripper.stl": 2,
+        "RB9.01.062.100 Nail (1).stl": 3
+      },
+      "舊專案全域設定_不可當成已校正值": {
+        "printer_settings_id": "Bambu Lab X1 Carbon 0.4 nozzle",
+        "curr_bed_type": "Textured PEI Plate",
+        "filament_settings_id": [
+          "Generic PETG"
+        ],
+        "layer_height": "0.1",
+        "wall_loops": "6",
+        "sparse_infill_density": "25%",
+        "enable_support": "1"
+      }
+    },
+    {
+      "檔案": "so_arm_102/RB9.01.062.025 Clamp (D6.2).STL",
+      "SHA256": "8156c5f2fb96a0d4a96c3bdc36ae8ad632c6fc42feb62b423222077951243902"
+    },
+    {
+      "檔案": "so_arm_102/RB9.01.062.030 Gear rack.stl",
+      "SHA256": "d6db64abc9dec68dd8aaf93cea04e8eb35d540f6b8106d91fba9ef81d66c023e"
+    },
+    {
+      "檔案": "so_arm_102/RB9.01.062.040 Gear for gripper.stl",
+      "SHA256": "125cb75a667b321c93ac38b0c16d92a93fb5d258dc2ab27aff8bea0379f613a8"
+    },
+    {
+      "檔案": "so_arm_102/RB9.01.062.100 Nail (1).stl",
+      "SHA256": "9db3e33b65cc0b7888bcbccfed25b5ab6bd6f126c86d9b3bcdc6572b04bf7679"
+    },
+    {
+      "檔案": "so_arm_102/RB9.01.062.100 Nail.stl",
+      "SHA256": "9db3e33b65cc0b7888bcbccfed25b5ab6bd6f126c86d9b3bcdc6572b04bf7679"
+    }
+  ],
+  "重新核對": "離線交付版省略本機路徑。將 UH_REFERENCE_ROOT 設為同時含有 so-arm_101 與 so_arm_102 的資料夾再核對。"
+}

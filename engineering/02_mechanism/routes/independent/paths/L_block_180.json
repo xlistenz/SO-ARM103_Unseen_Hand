@@ -1,0 +1,251 @@
+{
+ "stamp": "bbf73d38f3412808b4c98b15e5e852981705221dc5afe0c42c9e10dfadd2728f",
+ "frames": 2761,
+ "segments": 3565819,
+ "sha256": "2e612c05caa25de1c41afb8a1fa6fb11c74dde237942e43a5cbd2f4cae03fb56",
+ "arm": "L",
+ "case": "block_180",
+ "all": {
+  "count": 2761,
+  "body": [
+   0.5026488296591995,
+   "45b",
+   "LM4",
+   220
+  ],
+  "cross": [
+   3.0,
+   "cap",
+   0
+  ],
+  "extra": null
+ },
+ "loaded": {
+  "count": 1180,
+  "body": [
+   0.5026488296591995,
+   "45b",
+   "LM4",
+   720
+  ],
+  "cross": [
+   3.0,
+   "cap",
+   540
+  ],
+  "extra": null
+ },
+ "stages": {
+  "approach": {
+   "count": 220,
+   "body": [
+    0.5026488413032104,
+    "45b",
+    "LM4",
+    219
+   ],
+   "cross": [
+    3.0,
+    "cap",
+    0
+   ],
+   "extra": null
+  },
+  "descend": {
+   "count": 120,
+   "body": [
+    0.5026488296591995,
+    "45b",
+    "LM4",
+    220
+   ],
+   "cross": [
+    3.0,
+    "cap",
+    220
+   ],
+   "extra": null
+  },
+  "grip": {
+   "count": 200,
+   "body": [
+    0.5047044183392972,
+    "45b",
+    "LM4",
+    340
+   ],
+   "cross": [
+    3.0,
+    "cap",
+    340
+   ],
+   "extra": null
+  },
+  "hold": {
+   "count": 60,
+   "body": [
+    0.5047044183392972,
+    "45b",
+    "LM4",
+    540
+   ],
+   "cross": [
+    3.0,
+    "cap",
+    540
+   ],
+   "extra": null
+  },
+  "lift": {
+   "count": 120,
+   "body": [
+    0.5026490613138885,
+    "45b",
+    "LM4",
+    719
+   ],
+   "cross": [
+    3.0,
+    "cap",
+    600
+   ],
+   "extra": null
+  },
+  "raise": {
+   "count": 220,
+   "body": [
+    0.5026488296591995,
+    "45b",
+    "LM4",
+    720
+   ],
+   "cross": [
+    3.0,
+    "cap",
+    720
+   ],
+   "extra": null
+  },
+  "transfer": {
+   "count": 440,
+   "body": [
+    0.5061229627411912,
+    "45b",
+    "LM4",
+    1094
+   ],
+   "cross": [
+    3.0,
+    "cap",
+    940
+   ],
+   "extra": null
+  },
+  "lower": {
+   "count": 220,
+   "body": [
+    0.5026488413032331,
+    "45b",
+    "LM4",
+    1599
+   ],
+   "cross": [
+    3.0,
+    "cap",
+    1380
+   ],
+   "extra": null
+  },
+  "land": {
+   "count": 120,
+   "body": [
+    0.5026488296592051,
+    "45b",
+    "LM4",
+    1600
+   ],
+   "cross": [
+    3.0,
+    "cap",
+    1600
+   ],
+   "extra": null
+  },
+  "settle": {
+   "count": 60,
+   "body": [
+    0.5047044183393425,
+    "45b",
+    "LM4",
+    1720
+   ],
+   "cross": [
+    3.0,
+    "cap",
+    1720
+   ],
+   "extra": null
+  },
+  "release": {
+   "count": 200,
+   "body": [
+    0.5047044183393425,
+    "45b",
+    "LM4",
+    1780
+   ],
+   "cross": [
+    3.0,
+    "cap",
+    1780
+   ],
+   "extra": null
+  },
+  "retract": {
+   "count": 120,
+   "body": [
+    0.5026490613138721,
+    "45b",
+    "LM4",
+    2099
+   ],
+   "cross": [
+    3.0,
+    "cap",
+    1980
+   ],
+   "extra": null
+  },
+  "clear": {
+   "count": 220,
+   "body": [
+    0.5026488296592051,
+    "45b",
+    "LM4",
+    2100
+   ],
+   "cross": [
+    3.0,
+    "cap",
+    2100
+   ],
+   "extra": null
+  },
+  "return": {
+   "count": 441,
+   "body": [
+    0.5061229627411912,
+    "45b",
+    "LM4",
+    2606
+   ],
+   "cross": [
+    3.0,
+    "cap",
+    2320
+   ],
+   "extra": null
+  }
+ },
+ "clear": true
+}

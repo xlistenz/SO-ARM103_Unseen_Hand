@@ -1,0 +1,162 @@
+{
+  "N": 841,
+  "step": 0.1,
+  "distance_cap": 1.25,
+  "total_dynamic_pairs": 50,
+  "minima": {
+    "F60 vs F62R": {
+      "at": 84.0,
+      "gap": 0.0,
+      "contact_count": 1,
+      "contact_openings": [
+        84.0
+      ]
+    },
+    "F60 vs F63R": {
+      "at": 84.0,
+      "gap": 0.0,
+      "contact_count": 1,
+      "contact_openings": [
+        84.0
+      ]
+    },
+    "F60 vs F64R": {
+      "at": 84.0,
+      "gap": 0.9918224659331337,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F60 vs F62L": {
+      "at": 84.0,
+      "gap": 0.0,
+      "contact_count": 1,
+      "contact_openings": [
+        84.0
+      ]
+    },
+    "F60 vs F63L": {
+      "at": 84.0,
+      "gap": 0.0,
+      "contact_count": 1,
+      "contact_openings": [
+        84.0
+      ]
+    },
+    "F60 vs F64L": {
+      "at": 84.0,
+      "gap": 0.9918224659331341,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F60 vs F6horn": {
+      "at": 58.2,
+      "gap": 0.7421265351027916,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F61 vs F62R": {
+      "at": 0.0,
+      "gap": 0.6122531579722358,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F61 vs F63R": {
+      "at": 79.9,
+      "gap": 0.12450927279910669,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F61 vs F62L": {
+      "at": 0.0,
+      "gap": 0.6122531579722342,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F61 vs F63L": {
+      "at": 79.9,
+      "gap": 0.12450927279910626,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F62R vs F62L": {
+      "at": 0.0,
+      "gap": 0.0,
+      "contact_count": 1,
+      "contact_openings": [
+        0.0
+      ]
+    },
+    "F62R vs F63L": {
+      "at": 0.0,
+      "gap": 0.9999999999999747,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F62R vs rail1": {
+      "at": 0.0,
+      "gap": 0.0985646237008118,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F62R vs rail2": {
+      "at": 0.0,
+      "gap": 0.09856462370084026,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F62R vs bearing_bolt-18": {
+      "at": 0.0,
+      "gap": 0.8899999999993558,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F62R vs bearing_bolt18": {
+      "at": 0.0,
+      "gap": 0.8899999999993593,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F63R vs F62L": {
+      "at": 0.0,
+      "gap": 0.9999999999999747,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F63R vs bearing1": {
+      "at": 0.0,
+      "gap": 0.06501980763485093,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F62L vs rail1": {
+      "at": 0.0,
+      "gap": 0.09856462370079923,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F62L vs rail2": {
+      "at": 0.0,
+      "gap": 0.09856462370084888,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F62L vs bearing_bolt-18": {
+      "at": 0.0,
+      "gap": 0.889999999999354,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F62L vs bearing_bolt18": {
+      "at": 0.30000000000000004,
+      "gap": 0.8899999999993504,
+      "contact_count": 0,
+      "contact_openings": []
+    },
+    "F63L vs bearing2": {
+      "at": 0.0,
+      "gap": 0.06501980763547444,
+      "contact_count": 0,
+      "contact_openings": []
+    }
+  }
+}

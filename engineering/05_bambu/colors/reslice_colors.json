@@ -1,0 +1,1096 @@
+{
+ "summary": {
+  "files": 7,
+  "plates": 16,
+  "objects": 108,
+  "layers": 7814,
+  "worst_delta_g": 0.04509162902832031,
+  "worst_delta_s": 19.2353515625,
+  "physical_print": false,
+  "non_ascii_path": true,
+  "spaces": true
+ },
+ "projects": {
+  "LP": {
+   "file": "01_Leader_Purple_X1C_PETG_04_UH02H.3mf",
+   "sha256": "a76f8dee000068f5eb1e1ea0958167cd54d11394e6ea09194590704692dc003a",
+   "plates": [
+    {
+     "plate": 1,
+     "items": [
+      "L11",
+      "L20",
+      "L30",
+      "L31",
+      "L40",
+      "L50",
+      "L60"
+     ],
+     "layers": 915,
+     "first_pass_layers": 915,
+     "height_counts": {
+      "L40": 311,
+      "L11": 140,
+      "L31": 128,
+      "L50": 326,
+      "L60": 160,
+      "L30": 174,
+      "L20": 174
+     },
+     "height_digests": {
+      "L40": "36ae7c24056690b3997d40ccfb3956411d3e3f408976eab122e4b25ad671086e",
+      "L11": "00dffade346b352ede604e6b6e8dc66066e8e3b6a099446bf6fcdcf5f1d4b7ce",
+      "L31": "e1dbe8cc49983e1fc55e77c042484e7de1623ee9c3db66f4cd38b9add72d9495",
+      "L50": "6de2481391edcec587a1943ef9c260eec1588cd47d9b8873be02a449fdb3b5c1",
+      "L60": "d5fe7d5935a0ab849d4f8a8cb7bb56cb9f64fbf51d1d60bdd9d7ab30e9a8141d",
+      "L30": "7543913e2270a18d4cc2824111bd5f325c0ba5217575b75e6887b9387c824954",
+      "L20": "7543913e2270a18d4cc2824111bd5f325c0ba5217575b75e6887b9387c824954"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#8664CC",
+     "mass_g": 264.3178405761719,
+     "seconds": 103397.375,
+     "delta_g": -6.103515625e-05,
+     "delta_s": -0.234375,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "afebecda8890d161d17b269b279d7554f5993389d651cd0715366bbb32176206"
+    },
+    {
+     "plate": 2,
+     "items": [
+      "L00",
+      "L01",
+      "L02",
+      "L10"
+     ],
+     "layers": 1187,
+     "first_pass_layers": 1185,
+     "height_counts": {
+      "L00": 435,
+      "L02": 255,
+      "L10": 299,
+      "L01": 158
+     },
+     "height_digests": {
+      "L00": "1867d4d7a7586d6234ef20fc30e4cb2bb0040047e20442edd275d935101f5902",
+      "L02": "5a7ef7b35014d2615c87fe8934770f0a73a01717fc6e79629799ac75a02d03d3",
+      "L10": "a067a16a12120eeb5ffb3c28e2f472ebf775e032bfe16596cf6f29750f5f7163",
+      "L01": "8815dfd721ea06cedea8d5a4635825845a0ed0a48d722600e57a382850d482be"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#8664CC",
+     "mass_g": 177.9571533203125,
+     "seconds": 55396.625,
+     "delta_g": -0.0058135986328125,
+     "delta_s": -10.96484375,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "520e3aeab788a2bc89b32b369b466423151d7cdfd5e434bfdc000dd26c8f60cd"
+    }
+   ]
+  },
+  "LG": {
+   "file": "02_Leader_Green_X1C_PETG_04_UH02H.3mf",
+   "sha256": "cf17b1c76122f152d0634ca9cf4539f279f69a4a6d4e49d37f3c696667f17619",
+   "plates": [
+    {
+     "plate": 1,
+     "items": [
+      "L51"
+     ],
+     "layers": 205,
+     "first_pass_layers": 205,
+     "height_counts": {
+      "L51": 125
+     },
+     "height_digests": {
+      "L51": "69500d4af0fc51c68686d33616308679426759bcefde9204b1650f042b843a04"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#49BF8E",
+     "mass_g": 37.17721176147461,
+     "seconds": 10046.1416015625,
+     "delta_g": -0.011516571044921875,
+     "delta_s": -6.4453125,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "b16bd23adb813c9665fa9ee28f89de7aed450daa5e030b5d6ca946d60394499b"
+    },
+    {
+     "plate": 2,
+     "items": [
+      "L03",
+      "L04",
+      "L22",
+      "L23",
+      "L32",
+      "L33",
+      "L42",
+      "L43"
+     ],
+     "layers": 519,
+     "first_pass_layers": 519,
+     "height_counts": {
+      "L43": 77,
+      "L23": 99,
+      "L33": 74,
+      "L22": 58,
+      "L42": 61,
+      "L03": 291,
+      "L04": 56,
+      "L32": 70
+     },
+     "height_digests": {
+      "L43": "3b35f16606b1af284ce29513024b34fb36b67c1719e40c8ac8ffcb7e3d505041",
+      "L23": "cb40edab4013895ac3e505f7fd2ffb7091ea9338710567f831fb52219e69ffac",
+      "L33": "9aa08abbaf775dc044f4fdf2166e18d1c18d454af4f05f8b7b8997870152c5a9",
+      "L22": "45082c19c2a5cec09082b4c900d8ac0fc24bb8ab4db278968030ea20dac47cb9",
+      "L42": "e97ebd5a2c55208936349e2eca6433de564d7009eeb3dca8699c4a014a2fbb0f",
+      "L03": "4271463c1bfee75936e1ec1cfe9eba6970e598dc32f079357906307dbd8781f5",
+      "L04": "1cf071ca8539e566fcf38a2d4d856f418bad398dcbef0f2478bc8339372ef3aa",
+      "L32": "38b2dac8c7c992b1d3936b68d418338c5150763467720cbeed720d727c9062ba"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#49BF8E",
+     "mass_g": 24.375965118408203,
+     "seconds": 16116.68359375,
+     "delta_g": 0.04509162902832031,
+     "delta_s": 19.2353515625,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "9698860ef0750984dd7bb145d0320975268a05d02384ad53b12c2a720cba6720"
+    }
+   ]
+  },
+  "FO": {
+   "file": "03_Follower_Orange_X1C_PETG_04_UH02H.3mf",
+   "sha256": "a2ea9a75c376929723bacdaf12a40c25cf0a75f47635a6a3427e72b753846afb",
+   "plates": [
+    {
+     "plate": 1,
+     "items": [
+      "F11",
+      "F20",
+      "F30",
+      "F31",
+      "F40"
+     ],
+     "layers": 740,
+     "first_pass_layers": 740,
+     "height_counts": {
+      "F40": 329,
+      "F11": 140,
+      "F31": 128,
+      "F30": 174,
+      "F20": 171
+     },
+     "height_digests": {
+      "F40": "a689da863f3d91afeb48737317ef1f310d4ae0280231a7abffa10e9b5444ce00",
+      "F11": "00dffade346b352ede604e6b6e8dc66066e8e3b6a099446bf6fcdcf5f1d4b7ce",
+      "F31": "e1dbe8cc49983e1fc55e77c042484e7de1623ee9c3db66f4cd38b9add72d9495",
+      "F30": "7543913e2270a18d4cc2824111bd5f325c0ba5217575b75e6887b9387c824954",
+      "F20": "3e19f7cfac5c0ec5035ecd4320612fcdf8dc4dee39ba548de54d55167aa3ab91"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#FC913A",
+     "mass_g": 233.8604736328125,
+     "seconds": 88467.15625,
+     "delta_g": 0.00079345703125,
+     "delta_s": 0.296875,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "e0c2d69527a70f6942fda348e2aa515b0f2f9f8bba01ed8f6f40e565bb7a1095"
+    },
+    {
+     "plate": 2,
+     "items": [
+      "F00",
+      "F01",
+      "F02",
+      "F10"
+     ],
+     "layers": 1189,
+     "first_pass_layers": 1188,
+     "height_counts": {
+      "F00": 435,
+      "F02": 255,
+      "F10": 299,
+      "F01": 158
+     },
+     "height_digests": {
+      "F00": "1867d4d7a7586d6234ef20fc30e4cb2bb0040047e20442edd275d935101f5902",
+      "F02": "5a7ef7b35014d2615c87fe8934770f0a73a01717fc6e79629799ac75a02d03d3",
+      "F10": "a067a16a12120eeb5ffb3c28e2f472ebf775e032bfe16596cf6f29750f5f7163",
+      "F01": "8815dfd721ea06cedea8d5a4635825845a0ed0a48d722600e57a382850d482be"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#FC913A",
+     "mass_g": 179.1235809326172,
+     "seconds": 55766.66015625,
+     "delta_g": 0.028289794921875,
+     "delta_s": 9.078125,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "f00942d795d13cb68bebfaa5e37d49cea3519b714d2d6c3e7e82fd66af7510d1"
+    },
+    {
+     "plate": 3,
+     "items": [
+      "F50",
+      "F60"
+     ],
+     "layers": 282,
+     "first_pass_layers": 282,
+     "height_counts": {
+      "F50": 180,
+      "F60": 150
+     },
+     "height_digests": {
+      "F50": "3097115f8d8e746b388a7ed900acc23711cb5e6059f9f275f0bbe9fe600a8b05",
+      "F60": "a318182e94fc318365d7cf35cfe5f810721246c767a3944934ceb5b2513b81ae"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#FC913A",
+     "mass_g": 47.21782684326172,
+     "seconds": 21999.015625,
+     "delta_g": -0.000186920166015625,
+     "delta_s": -0.130859375,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "4be863cc8afb9fba7c146f35546b3f9862fe109ca7509fab882f217744bb72d6"
+    },
+    {
+     "plate": 4,
+     "items": [
+      "F61",
+      "F63L",
+      "F63R",
+      "F64L",
+      "F64R",
+      "F65L",
+      "F65R"
+     ],
+     "layers": 82,
+     "first_pass_layers": 82,
+     "height_counts": {
+      "F65L": 13,
+      "F64L": 34,
+      "F63R": 36,
+      "F61": 82,
+      "F63L": 36,
+      "F65R": 13,
+      "F64R": 34
+     },
+     "height_digests": {
+      "F65L": "5a52be5a1a87bdacb8804d3f051560fbeaa279a950b1104570dec79dfd06fff7",
+      "F64L": "7baf9eb8dc665a5e4e3049c852da99c5ef67977988554fe87dae8991960bf068",
+      "F63R": "6fcbc8c1912263322040e41b57826708eaef173f49bbf6c017275d86077722c4",
+      "F61": "82373900f551f3f3bdd2e7e9d6bdea3cd0168c18b10691c7d67a60a23d20cb0d",
+      "F63L": "6fcbc8c1912263322040e41b57826708eaef173f49bbf6c017275d86077722c4",
+      "F65R": "5a52be5a1a87bdacb8804d3f051560fbeaa279a950b1104570dec79dfd06fff7",
+      "F64R": "7baf9eb8dc665a5e4e3049c852da99c5ef67977988554fe87dae8991960bf068"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#FC913A",
+     "mass_g": 5.409247875213623,
+     "seconds": 5162.3505859375,
+     "delta_g": 0.0,
+     "delta_s": 0.0,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "27bdd73b2a4e7813272c5ff3778f5125e6cd5f2cc1f29230a64ff533a72f6fa6"
+    }
+   ]
+  },
+  "FR": {
+   "file": "04_Follower_Red_X1C_PETG_04_UH02H.3mf",
+   "sha256": "129f705f88bb449c92d720496d0c45838a163268c65c7301bae72c32c92f63bb",
+   "plates": [
+    {
+     "plate": 1,
+     "items": [
+      "F52",
+      "F62L",
+      "F62R"
+     ],
+     "layers": 169,
+     "first_pass_layers": 169,
+     "height_counts": {
+      "F52": 70,
+      "F62L": 100,
+      "F62R": 100
+     },
+     "height_digests": {
+      "F52": "38b2dac8c7c992b1d3936b68d418338c5150763467720cbeed720d727c9062ba",
+      "F62L": "ba77b835b8d19438e7a01fbd8352a60d38c23101f7ff14c413661a7f166a4507",
+      "F62R": "ba77b835b8d19438e7a01fbd8352a60d38c23101f7ff14c413661a7f166a4507"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#DC3942",
+     "mass_g": 32.093482971191406,
+     "seconds": 20530.2265625,
+     "delta_g": -3.814697265625e-06,
+     "delta_s": 0.201171875,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "cdfcb7894f0480231f9cfa579fb90760e58cc4667d9913898d023f076ca34e74"
+    },
+    {
+     "plate": 2,
+     "items": [
+      "F03",
+      "F04",
+      "F05",
+      "F13",
+      "F22",
+      "F23",
+      "F24",
+      "F25",
+      "F32",
+      "F33",
+      "F34",
+      "F35",
+      "F41",
+      "F42",
+      "F43"
+     ],
+     "layers": 649,
+     "first_pass_layers": 649,
+     "height_counts": {
+      "F43": 229,
+      "F23": 99,
+      "F05": 73,
+      "F25": 62,
+      "F41": 95,
+      "F34": 91,
+      "F35": 60,
+      "F24": 74,
+      "F33": 74,
+      "F22": 58,
+      "F42": 61,
+      "F03": 291,
+      "F04": 56,
+      "F32": 70,
+      "F13": 67
+     },
+     "height_digests": {
+      "F43": "120fecc4b1d524a2182115528e21a07e45145162887c8d58c739a5a077cbd11d",
+      "F23": "cb40edab4013895ac3e505f7fd2ffb7091ea9338710567f831fb52219e69ffac",
+      "F05": "585582e6f1e173f1e28515a367b0cc8bbe7d1e7e8287e744f8f11be1023a2587",
+      "F25": "71e566445af09acc87d16e5e9f77540683a064514375dcc1ec2af4eaaf17f6c3",
+      "F41": "f2236aa98b44e73f0e303880714a5d77b3032df69fb701aa7812bf3ec958ceb6",
+      "F34": "c3efdf520191754206c3ccd8aae3a42794ac58af259d9eebd47d2131cb1705b1",
+      "F35": "00b73eb9eb6ebb6ed1a170a814694f9250ad9334459e256be57889c6ae0bb290",
+      "F24": "9aa08abbaf775dc044f4fdf2166e18d1c18d454af4f05f8b7b8997870152c5a9",
+      "F33": "9aa08abbaf775dc044f4fdf2166e18d1c18d454af4f05f8b7b8997870152c5a9",
+      "F22": "45082c19c2a5cec09082b4c900d8ac0fc24bb8ab4db278968030ea20dac47cb9",
+      "F42": "e97ebd5a2c55208936349e2eca6433de564d7009eeb3dca8699c4a014a2fbb0f",
+      "F03": "4271463c1bfee75936e1ec1cfe9eba6970e598dc32f079357906307dbd8781f5",
+      "F04": "1cf071ca8539e566fcf38a2d4d856f418bad398dcbef0f2478bc8339372ef3aa",
+      "F32": "38b2dac8c7c992b1d3936b68d418338c5150763467720cbeed720d727c9062ba",
+      "F13": "4365c940a322b654598e24da4b9add54a904f934fc7aaf1b2d98da33a3caf1ca"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#DC3942",
+     "mass_g": 42.628173828125,
+     "seconds": 26927.14453125,
+     "delta_g": -3.814697265625e-06,
+     "delta_s": 0.9140625,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "0bd05c81a8d917e2b1e35fb46beac095c9a1e40cb60c9504e19a2da33e3116b2"
+    }
+   ]
+  },
+  "Q": {
+   "file": "00_Calibration_X1C_PETG_04_UH02H.3mf",
+   "sha256": "34400076da891e42576c05447d1248318f5ad6bd86d72342a48cdaaa1e5d739e",
+   "plates": [
+    {
+     "plate": 1,
+     "items": [
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q12",
+      "Q13",
+      "Q14",
+      "Q15"
+     ],
+     "layers": 321,
+     "first_pass_layers": 321,
+     "height_counts": {
+      "Q13": 48,
+      "Q15": 100,
+      "Q14": 18,
+      "Q07": 57,
+      "Q06": 59,
+      "Q05": 150,
+      "Q01": 100,
+      "Q02": 100,
+      "Q03": 100,
+      "Q04": 100,
+      "Q12": 101
+     },
+     "height_digests": {
+      "Q13": "3181225b9184216dced3b988b7d1ed2b6ef70d16e9cfb1c08b157d75382dddd0",
+      "Q15": "ba77b835b8d19438e7a01fbd8352a60d38c23101f7ff14c413661a7f166a4507",
+      "Q14": "8ccb5cee58de7dd9f171169e4d7f1a70f76a7fb9893da92f72bf463b26d68fe3",
+      "Q07": "74fc45ea2ce0706fdbb7a292722e7327608b15f95bea49a125ab3061b53e49e2",
+      "Q06": "423e67a04f02f2b7fb2ba1833f392b460450f427b6f3e0e2d1f2bf46831f8f55",
+      "Q05": "a318182e94fc318365d7cf35cfe5f810721246c767a3944934ceb5b2513b81ae",
+      "Q01": "ba77b835b8d19438e7a01fbd8352a60d38c23101f7ff14c413661a7f166a4507",
+      "Q02": "ba77b835b8d19438e7a01fbd8352a60d38c23101f7ff14c413661a7f166a4507",
+      "Q03": "ba77b835b8d19438e7a01fbd8352a60d38c23101f7ff14c413661a7f166a4507",
+      "Q04": "ba77b835b8d19438e7a01fbd8352a60d38c23101f7ff14c413661a7f166a4507",
+      "Q12": "cfaf8099c4d947a7eb14805691132ef406106b07b6c515f65c3b6843347882f9"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#9AABB9",
+     "mass_g": 62.937767028808594,
+     "seconds": 34350.8359375,
+     "delta_g": 0.0,
+     "delta_s": 1.3828125,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "bb040f002aa3dcfcde33407276034c6d8bea7ec7a24e7a6b81ace40feaca064c"
+    },
+    {
+     "plate": 2,
+     "items": [
+      "Q08",
+      "Q09A",
+      "Q09B",
+      "Q10A",
+      "Q10B",
+      "Q11A",
+      "Q11B",
+      "Q16"
+     ],
+     "layers": 82,
+     "first_pass_layers": 82,
+     "height_counts": {
+      "Q11A": 34,
+      "Q09A": 36,
+      "Q10A": 13,
+      "Q08": 82,
+      "Q10B": 13,
+      "Q09B": 36,
+      "Q11B": 34,
+      "Q16": 36
+     },
+     "height_digests": {
+      "Q11A": "7baf9eb8dc665a5e4e3049c852da99c5ef67977988554fe87dae8991960bf068",
+      "Q09A": "6fcbc8c1912263322040e41b57826708eaef173f49bbf6c017275d86077722c4",
+      "Q10A": "5a52be5a1a87bdacb8804d3f051560fbeaa279a950b1104570dec79dfd06fff7",
+      "Q08": "82373900f551f3f3bdd2e7e9d6bdea3cd0168c18b10691c7d67a60a23d20cb0d",
+      "Q10B": "5a52be5a1a87bdacb8804d3f051560fbeaa279a950b1104570dec79dfd06fff7",
+      "Q09B": "6fcbc8c1912263322040e41b57826708eaef173f49bbf6c017275d86077722c4",
+      "Q11B": "7baf9eb8dc665a5e4e3049c852da99c5ef67977988554fe87dae8991960bf068",
+      "Q16": "6fcbc8c1912263322040e41b57826708eaef173f49bbf6c017275d86077722c4"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#9AABB9",
+     "mass_g": 4.0629682540893555,
+     "seconds": 4958.73681640625,
+     "delta_g": 0.0,
+     "delta_s": 0.0,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "a1ac00f363450cd82037b79ba7ef7d63b1d4bb942caf71a9bbd0ea51376721dc"
+    },
+    {
+     "plate": 3,
+     "items": [
+      "Q17A",
+      "Q17B",
+      "Q17C",
+      "Q18A",
+      "Q18B",
+      "Q18C",
+      "Q19",
+      "Q20",
+      "Q21"
+     ],
+     "layers": 219,
+     "first_pass_layers": 219,
+     "height_counts": {
+      "Q19": 96,
+      "Q20": 69,
+      "Q21": 65,
+      "Q18C": 63,
+      "Q17C": 22,
+      "Q17B": 22,
+      "Q18B": 59,
+      "Q18A": 54,
+      "Q17A": 22
+     },
+     "height_digests": {
+      "Q19": "888eab4abba6fb116ece2ecb9643a43a0c46fcbeee61c020a139331c600e3d2d",
+      "Q20": "95542645fca211956b83f227f99ece313b3c95323268b29cceb50f349c5dffc2",
+      "Q21": "303eb794c4c9edeca70009fed00cf307c0e7d2b39822451953c60e3a0d21a6fa",
+      "Q18C": "a279b685a6ed0e68d308a54355615397e03f63970582a507051806cd6e6a2661",
+      "Q17C": "e5bafaa205799903faeb41d703781d8e8fb15a3c032dafb2812a8bd4a50d8c1c",
+      "Q17B": "e5bafaa205799903faeb41d703781d8e8fb15a3c032dafb2812a8bd4a50d8c1c",
+      "Q18B": "ed023f503858d22b8ad4d96521204f5a9bae59a069a389b89257b8dac0e7eb67",
+      "Q18A": "2be93232d1d7159c918d8ee8a0a7c6050e69050f07db92c14cd9165e90e18e72",
+      "Q17A": "e5bafaa205799903faeb41d703781d8e8fb15a3c032dafb2812a8bd4a50d8c1c"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#9AABB9",
+     "mass_g": 30.7833309173584,
+     "seconds": 14262.763671875,
+     "delta_g": -1.9073486328125e-06,
+     "delta_s": 0.9580078125,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "f31ec72a727b9a05c43e966344d936fb36efda038d1764a91feb3e41adb38ad9"
+    }
+   ]
+  },
+  "JLG": {
+   "file": "J016_02_Leader_Green_X1C_PETG_04_UH02H.3mf",
+   "sha256": "fd0f752334a471e872ca6cab249bdb4edd7d2226e220eabccfba55b02853cc6f",
+   "plates": [
+    {
+     "plate": 1,
+     "items": [
+      "JL03",
+      "JL04",
+      "JL22",
+      "JL23",
+      "JL32",
+      "JL33",
+      "JL42",
+      "JL43"
+     ],
+     "layers": 519,
+     "first_pass_layers": 519,
+     "height_counts": {
+      "JL43": 77,
+      "JL23": 99,
+      "JL33": 74,
+      "JL22": 58,
+      "JL42": 61,
+      "JL03": 291,
+      "JL04": 56,
+      "JL32": 70
+     },
+     "height_digests": {
+      "JL43": "3b35f16606b1af284ce29513024b34fb36b67c1719e40c8ac8ffcb7e3d505041",
+      "JL23": "cb40edab4013895ac3e505f7fd2ffb7091ea9338710567f831fb52219e69ffac",
+      "JL33": "9aa08abbaf775dc044f4fdf2166e18d1c18d454af4f05f8b7b8997870152c5a9",
+      "JL22": "45082c19c2a5cec09082b4c900d8ac0fc24bb8ab4db278968030ea20dac47cb9",
+      "JL42": "e97ebd5a2c55208936349e2eca6433de564d7009eeb3dca8699c4a014a2fbb0f",
+      "JL03": "4271463c1bfee75936e1ec1cfe9eba6970e598dc32f079357906307dbd8781f5",
+      "JL04": "1cf071ca8539e566fcf38a2d4d856f418bad398dcbef0f2478bc8339372ef3aa",
+      "JL32": "38b2dac8c7c992b1d3936b68d418338c5150763467720cbeed720d727c9062ba"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#49BF8E",
+     "mass_g": 24.369359970092773,
+     "seconds": 16136.373046875,
+     "delta_g": 0.0,
+     "delta_s": 0.103515625,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "d0994f68fd947e24fbc1ddc1b9c1a545aa99f6b675f809bbdb26dc2b4b3515ba"
+    }
+   ]
+  },
+  "JFR": {
+   "file": "J016_04_Follower_Red_X1C_PETG_04_UH02H.3mf",
+   "sha256": "0165f5b961cdb632d2d7c6a25e2f2e939ab5354f13c2c255e4d2013fc8eaf69a",
+   "plates": [
+    {
+     "plate": 1,
+     "items": [
+      "JF03",
+      "JF04",
+      "JF05",
+      "JF13",
+      "JF22",
+      "JF23",
+      "JF24",
+      "JF25",
+      "JF32",
+      "JF33",
+      "JF34",
+      "JF35",
+      "JF41",
+      "JF42",
+      "JF43"
+     ],
+     "layers": 649,
+     "first_pass_layers": 649,
+     "height_counts": {
+      "JF43": 229,
+      "JF23": 99,
+      "JF05": 73,
+      "JF25": 62,
+      "JF41": 95,
+      "JF35": 60,
+      "JF24": 74,
+      "JF33": 74,
+      "JF22": 58,
+      "JF42": 61,
+      "JF03": 291,
+      "JF04": 56,
+      "JF32": 70,
+      "JF13": 67,
+      "JF34": 91
+     },
+     "height_digests": {
+      "JF43": "120fecc4b1d524a2182115528e21a07e45145162887c8d58c739a5a077cbd11d",
+      "JF23": "cb40edab4013895ac3e505f7fd2ffb7091ea9338710567f831fb52219e69ffac",
+      "JF05": "585582e6f1e173f1e28515a367b0cc8bbe7d1e7e8287e744f8f11be1023a2587",
+      "JF25": "71e566445af09acc87d16e5e9f77540683a064514375dcc1ec2af4eaaf17f6c3",
+      "JF41": "f2236aa98b44e73f0e303880714a5d77b3032df69fb701aa7812bf3ec958ceb6",
+      "JF35": "00b73eb9eb6ebb6ed1a170a814694f9250ad9334459e256be57889c6ae0bb290",
+      "JF24": "9aa08abbaf775dc044f4fdf2166e18d1c18d454af4f05f8b7b8997870152c5a9",
+      "JF33": "9aa08abbaf775dc044f4fdf2166e18d1c18d454af4f05f8b7b8997870152c5a9",
+      "JF22": "45082c19c2a5cec09082b4c900d8ac0fc24bb8ab4db278968030ea20dac47cb9",
+      "JF42": "e97ebd5a2c55208936349e2eca6433de564d7009eeb3dca8699c4a014a2fbb0f",
+      "JF03": "4271463c1bfee75936e1ec1cfe9eba6970e598dc32f079357906307dbd8781f5",
+      "JF04": "1cf071ca8539e566fcf38a2d4d856f418bad398dcbef0f2478bc8339372ef3aa",
+      "JF32": "38b2dac8c7c992b1d3936b68d418338c5150763467720cbeed720d727c9062ba",
+      "JF13": "4365c940a322b654598e24da4b9add54a904f934fc7aaf1b2d98da33a3caf1ca",
+      "JF34": "c3efdf520191754206c3ccd8aae3a42794ac58af259d9eebd47d2131cb1705b1"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#DC3942",
+     "mass_g": 42.63517761230469,
+     "seconds": 26937.123046875,
+     "delta_g": 0.0,
+     "delta_s": -1.759765625,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "e08b2c1845463e1d1dcbf7ac0b8e2f88270c0a2ffac759beefe57b9ef228a1b1"
+    },
+    {
+     "plate": 2,
+     "items": [
+      "JF52"
+     ],
+     "layers": 87,
+     "first_pass_layers": 87,
+     "height_counts": {
+      "JF52": 69
+     },
+     "height_digests": {
+      "JF52": "9cd795e63454a82421f719b8a080283dbea78397ee6bf68c0112f944d2cd17ed"
+     },
+     "printer": "Bambu Lab X1 Carbon 0.4 nozzle",
+     "hue": "#DC3942",
+     "mass_g": 2.4955670833587646,
+     "seconds": 2062.382568359375,
+     "delta_g": 0.0,
+     "delta_s": 0.123046875,
+     "changes": 0,
+     "cached": 0,
+     "warnings": "",
+     "script_sha256": "2a719fbd4c502538350b1b091193543e9d6ae1be8480071f2cae5b8f4d6744cd"
+    }
+   ]
+  }
+ },
+ "height_check": {
+  "first": {
+   "LP": [
+    {
+     "plate": 1,
+     "plate_changes": 915,
+     "model_layers": {
+      "L40": 311,
+      "L11": 140,
+      "L31": 128,
+      "L50": 326,
+      "L60": 160,
+      "L30": 174,
+      "L20": 174
+     },
+     "schedule_sha256": {
+      "L40": "36ae7c24056690b3997d40ccfb3956411d3e3f408976eab122e4b25ad671086e",
+      "L11": "00dffade346b352ede604e6b6e8dc66066e8e3b6a099446bf6fcdcf5f1d4b7ce",
+      "L31": "e1dbe8cc49983e1fc55e77c042484e7de1623ee9c3db66f4cd38b9add72d9495",
+      "L50": "6de2481391edcec587a1943ef9c260eec1588cd47d9b8873be02a449fdb3b5c1",
+      "L60": "d5fe7d5935a0ab849d4f8a8cb7bb56cb9f64fbf51d1d60bdd9d7ab30e9a8141d",
+      "L30": "7543913e2270a18d4cc2824111bd5f325c0ba5217575b75e6887b9387c824954",
+      "L20": "7543913e2270a18d4cc2824111bd5f325c0ba5217575b75e6887b9387c824954"
+     }
+    },
+    {
+     "plate": 2,
+     "plate_changes": 1185,
+     "model_layers": {
+      "L00": 435,
+      "L02": 255,
+      "L10": 299,
+      "L01": 158
+     },
+     "schedule_sha256": {
+      "L00": "1867d4d7a7586d6234ef20fc30e4cb2bb0040047e20442edd275d935101f5902",
+      "L02": "5a7ef7b35014d2615c87fe8934770f0a73a01717fc6e79629799ac75a02d03d3",
+      "L10": "a067a16a12120eeb5ffb3c28e2f472ebf775e032bfe16596cf6f29750f5f7163",
+      "L01": "8815dfd721ea06cedea8d5a4635825845a0ed0a48d722600e57a382850d482be"
+     }
+    }
+   ],
+   "LG": [
+    {
+     "plate": 1,
+     "plate_changes": 205,
+     "model_layers": {
+      "L51": 125
+     },
+     "schedule_sha256": {
+      "L51": "69500d4af0fc51c68686d33616308679426759bcefde9204b1650f042b843a04"
+     }
+    },
+    {
+     "plate": 2,
+     "plate_changes": 519,
+     "model_layers": {
+      "L43": 77,
+      "L23": 99,
+      "L33": 74,
+      "L22": 58,
+      "L42": 61,
+      "L03": 291,
+      "L04": 56,
+      "L32": 70
+     },
+     "schedule_sha256": {
+      "L43": "3b35f16606b1af284ce29513024b34fb36b67c1719e40c8ac8ffcb7e3d505041",
+      "L23": "cb40edab4013895ac3e505f7fd2ffb7091ea9338710567f831fb52219e69ffac",
+      "L33": "9aa08abbaf775dc044f4fdf2166e18d1c18d454af4f05f8b7b8997870152c5a9",
+      "L22": "45082c19c2a5cec09082b4c900d8ac0fc24bb8ab4db278968030ea20dac47cb9",
+      "L42": "e97ebd5a2c55208936349e2eca6433de564d7009eeb3dca8699c4a014a2fbb0f",
+      "L03": "4271463c1bfee75936e1ec1cfe9eba6970e598dc32f079357906307dbd8781f5",
+      "L04": "1cf071ca8539e566fcf38a2d4d856f418bad398dcbef0f2478bc8339372ef3aa",
+      "L32": "38b2dac8c7c992b1d3936b68d418338c5150763467720cbeed720d727c9062ba"
+     }
+    }
+   ],
+   "FO": [
+    {
+     "plate": 1,
+     "plate_changes": 740,
+     "model_layers": {
+      "F40": 329,
+      "F11": 140,
+      "F31": 128,
+      "F30": 174,
+      "F20": 171
+     },
+     "schedule_sha256": {
+      "F40": "a689da863f3d91afeb48737317ef1f310d4ae0280231a7abffa10e9b5444ce00",
+      "F11": "00dffade346b352ede604e6b6e8dc66066e8e3b6a099446bf6fcdcf5f1d4b7ce",
+      "F31": "e1dbe8cc49983e1fc55e77c042484e7de1623ee9c3db66f4cd38b9add72d9495",
+      "F30": "7543913e2270a18d4cc2824111bd5f325c0ba5217575b75e6887b9387c824954",
+      "F20": "3e19f7cfac5c0ec5035ecd4320612fcdf8dc4dee39ba548de54d55167aa3ab91"
+     }
+    },
+    {
+     "plate": 2,
+     "plate_changes": 1188,
+     "model_layers": {
+      "F00": 435,
+      "F02": 255,
+      "F10": 299,
+      "F01": 158
+     },
+     "schedule_sha256": {
+      "F00": "1867d4d7a7586d6234ef20fc30e4cb2bb0040047e20442edd275d935101f5902",
+      "F02": "5a7ef7b35014d2615c87fe8934770f0a73a01717fc6e79629799ac75a02d03d3",
+      "F10": "a067a16a12120eeb5ffb3c28e2f472ebf775e032bfe16596cf6f29750f5f7163",
+      "F01": "8815dfd721ea06cedea8d5a4635825845a0ed0a48d722600e57a382850d482be"
+     }
+    },
+    {
+     "plate": 3,
+     "plate_changes": 282,
+     "model_layers": {
+      "F50": 180,
+      "F60": 150
+     },
+     "schedule_sha256": {
+      "F50": "3097115f8d8e746b388a7ed900acc23711cb5e6059f9f275f0bbe9fe600a8b05",
+      "F60": "a318182e94fc318365d7cf35cfe5f810721246c767a3944934ceb5b2513b81ae"
+     }
+    },
+    {
+     "plate": 4,
+     "plate_changes": 82,
+     "model_layers": {
+      "F65L": 13,
+      "F64L": 34,
+      "F63R": 36,
+      "F61": 82,
+      "F63L": 36,
+      "F65R": 13,
+      "F64R": 34
+     },
+     "schedule_sha256": {
+      "F65L": "5a52be5a1a87bdacb8804d3f051560fbeaa279a950b1104570dec79dfd06fff7",
+      "F64L": "7baf9eb8dc665a5e4e3049c852da99c5ef67977988554fe87dae8991960bf068",
+      "F63R": "6fcbc8c1912263322040e41b57826708eaef173f49bbf6c017275d86077722c4",
+      "F61": "82373900f551f3f3bdd2e7e9d6bdea3cd0168c18b10691c7d67a60a23d20cb0d",
+      "F63L": "6fcbc8c1912263322040e41b57826708eaef173f49bbf6c017275d86077722c4",
+      "F65R": "5a52be5a1a87bdacb8804d3f051560fbeaa279a950b1104570dec79dfd06fff7",
+      "F64R": "7baf9eb8dc665a5e4e3049c852da99c5ef67977988554fe87dae8991960bf068"
+     }
+    }
+   ],
+   "FR": [
+    {
+     "plate": 1,
+     "plate_changes": 169,
+     "model_layers": {
+      "F52": 70,
+      "F62L": 100,
+      "F62R": 100
+     },
+     "schedule_sha256": {
+      "F52": "38b2dac8c7c992b1d3936b68d418338c5150763467720cbeed720d727c9062ba",
+      "F62L": "ba77b835b8d19438e7a01fbd8352a60d38c23101f7ff14c413661a7f166a4507",
+      "F62R": "ba77b835b8d19438e7a01fbd8352a60d38c23101f7ff14c413661a7f166a4507"
+     }
+    },
+    {
+     "plate": 2,
+     "plate_changes": 649,
+     "model_layers": {
+      "F43": 229,
+      "F23": 99,
+      "F05": 73,
+      "F25": 62,
+      "F41": 95,
+      "F34": 91,
+      "F35": 60,
+      "F24": 74,
+      "F33": 74,
+      "F22": 58,
+      "F42": 61,
+      "F03": 291,
+      "F04": 56,
+      "F32": 70,
+      "F13": 67
+     },
+     "schedule_sha256": {
+      "F43": "120fecc4b1d524a2182115528e21a07e45145162887c8d58c739a5a077cbd11d",
+      "F23": "cb40edab4013895ac3e505f7fd2ffb7091ea9338710567f831fb52219e69ffac",
+      "F05": "585582e6f1e173f1e28515a367b0cc8bbe7d1e7e8287e744f8f11be1023a2587",
+      "F25": "71e566445af09acc87d16e5e9f77540683a064514375dcc1ec2af4eaaf17f6c3",
+      "F41": "f2236aa98b44e73f0e303880714a5d77b3032df69fb701aa7812bf3ec958ceb6",
+      "F34": "c3efdf520191754206c3ccd8aae3a42794ac58af259d9eebd47d2131cb1705b1",
+      "F35": "00b73eb9eb6ebb6ed1a170a814694f9250ad9334459e256be57889c6ae0bb290",
+      "F24": "9aa08abbaf775dc044f4fdf2166e18d1c18d454af4f05f8b7b8997870152c5a9",
+      "F33": "9aa08abbaf775dc044f4fdf2166e18d1c18d454af4f05f8b7b8997870152c5a9",
+      "F22": "45082c19c2a5cec09082b4c900d8ac0fc24bb8ab4db278968030ea20dac47cb9",
+      "F42": "e97ebd5a2c55208936349e2eca6433de564d7009eeb3dca8699c4a014a2fbb0f",
+      "F03": "4271463c1bfee75936e1ec1cfe9eba6970e598dc32f079357906307dbd8781f5",
+      "F04": "1cf071ca8539e566fcf38a2d4d856f418bad398dcbef0f2478bc8339372ef3aa",
+      "F32": "38b2dac8c7c992b1d3936b68d418338c5150763467720cbeed720d727c9062ba",
+      "F13": "4365c940a322b654598e24da4b9add54a904f934fc7aaf1b2d98da33a3caf1ca"
+     }
+    }
+   ],
+   "Q": [
+    {
+     "plate": 1,
+     "plate_changes": 321,
+     "model_layers": {
+      "Q13": 48,
+      "Q15": 100,
+      "Q14": 18,
+      "Q07": 57,
+      "Q06": 59,
+      "Q05": 150,
+      "Q01": 100,
+      "Q02": 100,
+      "Q03": 100,
+      "Q04": 100,
+      "Q12": 101
+     },
+     "schedule_sha256": {
+      "Q13": "3181225b9184216dced3b988b7d1ed2b6ef70d16e9cfb1c08b157d75382dddd0",
+      "Q15": "ba77b835b8d19438e7a01fbd8352a60d38c23101f7ff14c413661a7f166a4507",
+      "Q14": "8ccb5cee58de7dd9f171169e4d7f1a70f76a7fb9893da92f72bf463b26d68fe3",
+      "Q07": "74fc45ea2ce0706fdbb7a292722e7327608b15f95bea49a125ab3061b53e49e2",
+      "Q06": "423e67a04f02f2b7fb2ba1833f392b460450f427b6f3e0e2d1f2bf46831f8f55",
+      "Q05": "a318182e94fc318365d7cf35cfe5f810721246c767a3944934ceb5b2513b81ae",
+      "Q01": "ba77b835b8d19438e7a01fbd8352a60d38c23101f7ff14c413661a7f166a4507",
+      "Q02": "ba77b835b8d19438e7a01fbd8352a60d38c23101f7ff14c413661a7f166a4507",
+      "Q03": "ba77b835b8d19438e7a01fbd8352a60d38c23101f7ff14c413661a7f166a4507",
+      "Q04": "ba77b835b8d19438e7a01fbd8352a60d38c23101f7ff14c413661a7f166a4507",
+      "Q12": "cfaf8099c4d947a7eb14805691132ef406106b07b6c515f65c3b6843347882f9"
+     }
+    },
+    {
+     "plate": 2,
+     "plate_changes": 82,
+     "model_layers": {
+      "Q11A": 34,
+      "Q09A": 36,
+      "Q10A": 13,
+      "Q08": 82,
+      "Q10B": 13,
+      "Q09B": 36,
+      "Q11B": 34,
+      "Q16": 36
+     },
+     "schedule_sha256": {
+      "Q11A": "7baf9eb8dc665a5e4e3049c852da99c5ef67977988554fe87dae8991960bf068",
+      "Q09A": "6fcbc8c1912263322040e41b57826708eaef173f49bbf6c017275d86077722c4",
+      "Q10A": "5a52be5a1a87bdacb8804d3f051560fbeaa279a950b1104570dec79dfd06fff7",
+      "Q08": "82373900f551f3f3bdd2e7e9d6bdea3cd0168c18b10691c7d67a60a23d20cb0d",
+      "Q10B": "5a52be5a1a87bdacb8804d3f051560fbeaa279a950b1104570dec79dfd06fff7",
+      "Q09B": "6fcbc8c1912263322040e41b57826708eaef173f49bbf6c017275d86077722c4",
+      "Q11B": "7baf9eb8dc665a5e4e3049c852da99c5ef67977988554fe87dae8991960bf068",
+      "Q16": "6fcbc8c1912263322040e41b57826708eaef173f49bbf6c017275d86077722c4"
+     }
+    },
+    {
+     "plate": 3,
+     "plate_changes": 219,
+     "model_layers": {
+      "Q19": 96,
+      "Q20": 69,
+      "Q21": 65,
+      "Q18C": 63,
+      "Q17C": 22,
+      "Q17B": 22,
+      "Q18B": 59,
+      "Q18A": 54,
+      "Q17A": 22
+     },
+     "schedule_sha256": {
+      "Q19": "888eab4abba6fb116ece2ecb9643a43a0c46fcbeee61c020a139331c600e3d2d",
+      "Q20": "95542645fca211956b83f227f99ece313b3c95323268b29cceb50f349c5dffc2",
+      "Q21": "303eb794c4c9edeca70009fed00cf307c0e7d2b39822451953c60e3a0d21a6fa",
+      "Q18C": "a279b685a6ed0e68d308a54355615397e03f63970582a507051806cd6e6a2661",
+      "Q17C": "e5bafaa205799903faeb41d703781d8e8fb15a3c032dafb2812a8bd4a50d8c1c",
+      "Q17B": "e5bafaa205799903faeb41d703781d8e8fb15a3c032dafb2812a8bd4a50d8c1c",
+      "Q18B": "ed023f503858d22b8ad4d96521204f5a9bae59a069a389b89257b8dac0e7eb67",
+      "Q18A": "2be93232d1d7159c918d8ee8a0a7c6050e69050f07db92c14cd9165e90e18e72",
+      "Q17A": "e5bafaa205799903faeb41d703781d8e8fb15a3c032dafb2812a8bd4a50d8c1c"
+     }
+    }
+   ],
+   "JLG": [
+    {
+     "plate": 1,
+     "plate_changes": 519,
+     "model_layers": {
+      "JL43": 77,
+      "JL23": 99,
+      "JL33": 74,
+      "JL22": 58,
+      "JL42": 61,
+      "JL03": 291,
+      "JL04": 56,
+      "JL32": 70
+     },
+     "schedule_sha256": {
+      "JL43": "3b35f16606b1af284ce29513024b34fb36b67c1719e40c8ac8ffcb7e3d505041",
+      "JL23": "cb40edab4013895ac3e505f7fd2ffb7091ea9338710567f831fb52219e69ffac",
+      "JL33": "9aa08abbaf775dc044f4fdf2166e18d1c18d454af4f05f8b7b8997870152c5a9",
+      "JL22": "45082c19c2a5cec09082b4c900d8ac0fc24bb8ab4db278968030ea20dac47cb9",
+      "JL42": "e97ebd5a2c55208936349e2eca6433de564d7009eeb3dca8699c4a014a2fbb0f",
+      "JL03": "4271463c1bfee75936e1ec1cfe9eba6970e598dc32f079357906307dbd8781f5",
+      "JL04": "1cf071ca8539e566fcf38a2d4d856f418bad398dcbef0f2478bc8339372ef3aa",
+      "JL32": "38b2dac8c7c992b1d3936b68d418338c5150763467720cbeed720d727c9062ba"
+     }
+    }
+   ],
+   "JFR": [
+    {
+     "plate": 1,
+     "plate_changes": 649,
+     "model_layers": {
+      "JF43": 229,
+      "JF23": 99,
+      "JF05": 73,
+      "JF25": 62,
+      "JF41": 95,
+      "JF35": 60,
+      "JF24": 74,
+      "JF33": 74,
+      "JF22": 58,
+      "JF42": 61,
+      "JF03": 291,
+      "JF04": 56,
+      "JF32": 70,
+      "JF13": 67,
+      "JF34": 91
+     },
+     "schedule_sha256": {
+      "JF43": "120fecc4b1d524a2182115528e21a07e45145162887c8d58c739a5a077cbd11d",
+      "JF23": "cb40edab4013895ac3e505f7fd2ffb7091ea9338710567f831fb52219e69ffac",
+      "JF05": "585582e6f1e173f1e28515a367b0cc8bbe7d1e7e8287e744f8f11be1023a2587",
+      "JF25": "71e566445af09acc87d16e5e9f77540683a064514375dcc1ec2af4eaaf17f6c3",
+      "JF41": "f2236aa98b44e73f0e303880714a5d77b3032df69fb701aa7812bf3ec958ceb6",
+      "JF35": "00b73eb9eb6ebb6ed1a170a814694f9250ad9334459e256be57889c6ae0bb290",
+      "JF24": "9aa08abbaf775dc044f4fdf2166e18d1c18d454af4f05f8b7b8997870152c5a9",
+      "JF33": "9aa08abbaf775dc044f4fdf2166e18d1c18d454af4f05f8b7b8997870152c5a9",
+      "JF22": "45082c19c2a5cec09082b4c900d8ac0fc24bb8ab4db278968030ea20dac47cb9",
+      "JF42": "e97ebd5a2c55208936349e2eca6433de564d7009eeb3dca8699c4a014a2fbb0f",
+      "JF03": "4271463c1bfee75936e1ec1cfe9eba6970e598dc32f079357906307dbd8781f5",
+      "JF04": "1cf071ca8539e566fcf38a2d4d856f418bad398dcbef0f2478bc8339372ef3aa",
+      "JF32": "38b2dac8c7c992b1d3936b68d418338c5150763467720cbeed720d727c9062ba",
+      "JF13": "4365c940a322b654598e24da4b9add54a904f934fc7aaf1b2d98da33a3caf1ca",
+      "JF34": "c3efdf520191754206c3ccd8aae3a42794ac58af259d9eebd47d2131cb1705b1"
+     }
+    },
+    {
+     "plate": 2,
+     "plate_changes": 87,
+     "model_layers": {
+      "JF52": 69
+     },
+     "schedule_sha256": {
+      "JF52": "9cd795e63454a82421f719b8a080283dbea78397ee6bf68c0112f944d2cd17ed"
+     }
+    }
+   ]
+  },
+  "identical_object_schedules": 108,
+  "changed_object_schedules": [],
+  "changed_plate_schedules": [
+   [
+    "LP",
+    2,
+    1185,
+    1187
+   ],
+   [
+    "FO",
+    2,
+    1188,
+    1189
+   ]
+  ],
+  "method": "Model feature Z positions, excluding support, brim and custom machine actions. Global plate changes include support and mixed layer heights."
+ }
+}

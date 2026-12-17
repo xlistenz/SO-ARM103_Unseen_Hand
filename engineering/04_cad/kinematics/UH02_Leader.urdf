@@ -1,0 +1,339 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="UH02_Leader">
+  <!-- Kinematics and visual verification only. Zero effort and velocity are placeholders: never send this model to hardware. See README.md and NOTICE.md. -->
+  <material name="LG">
+    <color rgba="0.28627450980392 0.74901960784314 0.55686274509804 1" />
+  </material>
+  <material name="LP">
+    <color rgba="0.52549019607843 0.3921568627451 0.8 1" />
+  </material>
+  <material name="cap">
+    <color rgba="0.87843137254902 0.77254901960784 0.53333333333333 1" />
+  </material>
+  <material name="circuit">
+    <color rgba="0.086274509803922 0.49019607843137 0.44705882352941 1" />
+  </material>
+  <material name="dark">
+    <color rgba="0.086274509803922 0.11764705882353 0.16862745098039 1" />
+  </material>
+  <material name="housing">
+    <color rgba="0.14901960784314 0.18823529411765 0.24705882352941 1" />
+  </material>
+  <material name="idler">
+    <color rgba="0.28627450980392 0.34509803921569 0.40392156862745 1" />
+  </material>
+  <material name="metal">
+    <color rgba="0.73333333333333 0.77254901960784 0.80392156862745 1" />
+  </material>
+  <material name="plug">
+    <color rgba="0.89803921568627 0.90588235294118 0.91764705882353 1" />
+  </material>
+  <material name="power">
+    <color rgba="0.47058823529412 0.52156862745098 0.56862745098039 1" />
+  </material>
+  <material name="screw">
+    <color rgba="0.32156862745098 0.37254901960784 0.43137254901961 1" />
+  </material>
+  <link name="table_origin" />
+  <link name="base_link">
+    <visual name="L_base_link_LP">
+      <geometry>
+        <mesh filename="meshes/L_base_link_LP.obj" scale="1 1 1" />
+      </geometry>
+      <material name="LP" />
+    </visual>
+    <visual name="L_base_link_housing">
+      <geometry>
+        <mesh filename="meshes/L_base_link_housing.obj" scale="1 1 1" />
+      </geometry>
+      <material name="housing" />
+    </visual>
+    <visual name="L_base_link_LG">
+      <geometry>
+        <mesh filename="meshes/L_base_link_LG.obj" scale="1 1 1" />
+      </geometry>
+      <material name="LG" />
+    </visual>
+    <visual name="L_base_link_circuit">
+      <geometry>
+        <mesh filename="meshes/L_base_link_circuit.obj" scale="1 1 1" />
+      </geometry>
+      <material name="circuit" />
+    </visual>
+    <visual name="L_base_link_plug">
+      <geometry>
+        <mesh filename="meshes/L_base_link_plug.obj" scale="1 1 1" />
+      </geometry>
+      <material name="plug" />
+    </visual>
+    <visual name="L_base_link_metal">
+      <geometry>
+        <mesh filename="meshes/L_base_link_metal.obj" scale="1 1 1" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual name="L_base_link_dark">
+      <geometry>
+        <mesh filename="meshes/L_base_link_dark.obj" scale="1 1 1" />
+      </geometry>
+      <material name="dark" />
+    </visual>
+    <visual name="L_base_link_cap">
+      <geometry>
+        <mesh filename="meshes/L_base_link_cap.obj" scale="1 1 1" />
+      </geometry>
+      <material name="cap" />
+    </visual>
+    <visual name="L_base_link_screw">
+      <geometry>
+        <mesh filename="meshes/L_base_link_screw.obj" scale="1 1 1" />
+      </geometry>
+      <material name="screw" />
+    </visual>
+  </link>
+  <joint name="mount" type="fixed">
+    <parent link="table_origin" />
+    <child link="base_link" />
+    <origin xyz="-0.0388353 0 0.0024" rpy="0 0 0" />
+  </joint>
+  <link name="shoulder_link">
+    <visual name="L_shoulder_link_LP">
+      <geometry>
+        <mesh filename="meshes/L_shoulder_link_LP.obj" scale="1 1 1" />
+      </geometry>
+      <material name="LP" />
+    </visual>
+    <visual name="L_shoulder_link_housing">
+      <geometry>
+        <mesh filename="meshes/L_shoulder_link_housing.obj" scale="1 1 1" />
+      </geometry>
+      <material name="housing" />
+    </visual>
+    <visual name="L_shoulder_link_power">
+      <geometry>
+        <mesh filename="meshes/L_shoulder_link_power.obj" scale="1 1 1" />
+      </geometry>
+      <material name="power" />
+    </visual>
+    <visual name="L_shoulder_link_idler">
+      <geometry>
+        <mesh filename="meshes/L_shoulder_link_idler.obj" scale="1 1 1" />
+      </geometry>
+      <material name="idler" />
+    </visual>
+    <visual name="L_shoulder_link_screw">
+      <geometry>
+        <mesh filename="meshes/L_shoulder_link_screw.obj" scale="1 1 1" />
+      </geometry>
+      <material name="screw" />
+    </visual>
+  </link>
+  <joint name="shoulder_pan" type="revolute">
+    <parent link="base_link" />
+    <child link="shoulder_link" />
+    <origin xyz="0.0388353 0 0.0624" rpy="3.1415926535898 0 3.1415926535898" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.221730476396" upper="1.221730476396" effort="0" velocity="0" />
+  </joint>
+  <link name="upper_arm_link">
+    <visual name="L_upper_arm_link_LP">
+      <geometry>
+        <mesh filename="meshes/L_upper_arm_link_LP.obj" scale="1 1 1" />
+      </geometry>
+      <material name="LP" />
+    </visual>
+    <visual name="L_upper_arm_link_housing">
+      <geometry>
+        <mesh filename="meshes/L_upper_arm_link_housing.obj" scale="1 1 1" />
+      </geometry>
+      <material name="housing" />
+    </visual>
+    <visual name="L_upper_arm_link_LG">
+      <geometry>
+        <mesh filename="meshes/L_upper_arm_link_LG.obj" scale="1 1 1" />
+      </geometry>
+      <material name="LG" />
+    </visual>
+    <visual name="L_upper_arm_link_power">
+      <geometry>
+        <mesh filename="meshes/L_upper_arm_link_power.obj" scale="1 1 1" />
+      </geometry>
+      <material name="power" />
+    </visual>
+    <visual name="L_upper_arm_link_idler">
+      <geometry>
+        <mesh filename="meshes/L_upper_arm_link_idler.obj" scale="1 1 1" />
+      </geometry>
+      <material name="idler" />
+    </visual>
+    <visual name="L_upper_arm_link_screw">
+      <geometry>
+        <mesh filename="meshes/L_upper_arm_link_screw.obj" scale="1 1 1" />
+      </geometry>
+      <material name="screw" />
+    </visual>
+  </link>
+  <joint name="shoulder_lift" type="revolute">
+    <parent link="shoulder_link" />
+    <child link="upper_arm_link" />
+    <origin xyz="-0.0303992 -0.0182778 -0.0542" rpy="-1.5707963267949 -1.5707963267949 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.4311699866354" upper="1.3613568165556" effort="0" velocity="0" />
+  </joint>
+  <link name="lower_arm_link">
+    <visual name="L_lower_arm_link_LP">
+      <geometry>
+        <mesh filename="meshes/L_lower_arm_link_LP.obj" scale="1 1 1" />
+      </geometry>
+      <material name="LP" />
+    </visual>
+    <visual name="L_lower_arm_link_housing">
+      <geometry>
+        <mesh filename="meshes/L_lower_arm_link_housing.obj" scale="1 1 1" />
+      </geometry>
+      <material name="housing" />
+    </visual>
+    <visual name="L_lower_arm_link_LG">
+      <geometry>
+        <mesh filename="meshes/L_lower_arm_link_LG.obj" scale="1 1 1" />
+      </geometry>
+      <material name="LG" />
+    </visual>
+    <visual name="L_lower_arm_link_power">
+      <geometry>
+        <mesh filename="meshes/L_lower_arm_link_power.obj" scale="1 1 1" />
+      </geometry>
+      <material name="power" />
+    </visual>
+    <visual name="L_lower_arm_link_idler">
+      <geometry>
+        <mesh filename="meshes/L_lower_arm_link_idler.obj" scale="1 1 1" />
+      </geometry>
+      <material name="idler" />
+    </visual>
+    <visual name="L_lower_arm_link_screw">
+      <geometry>
+        <mesh filename="meshes/L_lower_arm_link_screw.obj" scale="1 1 1" />
+      </geometry>
+      <material name="screw" />
+    </visual>
+  </link>
+  <joint name="elbow_flex" type="revolute">
+    <parent link="upper_arm_link" />
+    <child link="lower_arm_link" />
+    <origin xyz="-0.11257 -0.028 0" rpy="0 0 1.5707963267949" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.3439035240356" upper="1.3962634015955" effort="0" velocity="0" />
+  </joint>
+  <link name="wrist_link">
+    <visual name="L_wrist_link_LP">
+      <geometry>
+        <mesh filename="meshes/L_wrist_link_LP.obj" scale="1 1 1" />
+      </geometry>
+      <material name="LP" />
+    </visual>
+    <visual name="L_wrist_link_housing">
+      <geometry>
+        <mesh filename="meshes/L_wrist_link_housing.obj" scale="1 1 1" />
+      </geometry>
+      <material name="housing" />
+    </visual>
+    <visual name="L_wrist_link_LG">
+      <geometry>
+        <mesh filename="meshes/L_wrist_link_LG.obj" scale="1 1 1" />
+      </geometry>
+      <material name="LG" />
+    </visual>
+    <visual name="L_wrist_link_power">
+      <geometry>
+        <mesh filename="meshes/L_wrist_link_power.obj" scale="1 1 1" />
+      </geometry>
+      <material name="power" />
+    </visual>
+    <visual name="L_wrist_link_idler">
+      <geometry>
+        <mesh filename="meshes/L_wrist_link_idler.obj" scale="1 1 1" />
+      </geometry>
+      <material name="idler" />
+    </visual>
+    <visual name="L_wrist_link_screw">
+      <geometry>
+        <mesh filename="meshes/L_wrist_link_screw.obj" scale="1 1 1" />
+      </geometry>
+      <material name="screw" />
+    </visual>
+  </link>
+  <joint name="wrist_flex" type="revolute">
+    <parent link="lower_arm_link" />
+    <child link="wrist_link" />
+    <origin xyz="-0.1349 0.0052 0" rpy="0 0 -1.5707963267949" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.4486232791553" upper="1.4660765716752" effort="0" velocity="0" />
+  </joint>
+  <link name="gripper_link">
+    <visual name="L_gripper_link_LP">
+      <geometry>
+        <mesh filename="meshes/L_gripper_link_LP.obj" scale="1 1 1" />
+      </geometry>
+      <material name="LP" />
+    </visual>
+    <visual name="L_gripper_link_LG">
+      <geometry>
+        <mesh filename="meshes/L_gripper_link_LG.obj" scale="1 1 1" />
+      </geometry>
+      <material name="LG" />
+    </visual>
+    <visual name="L_gripper_link_housing">
+      <geometry>
+        <mesh filename="meshes/L_gripper_link_housing.obj" scale="1 1 1" />
+      </geometry>
+      <material name="housing" />
+    </visual>
+    <visual name="L_gripper_link_power">
+      <geometry>
+        <mesh filename="meshes/L_gripper_link_power.obj" scale="1 1 1" />
+      </geometry>
+      <material name="power" />
+    </visual>
+    <visual name="L_gripper_link_screw">
+      <geometry>
+        <mesh filename="meshes/L_gripper_link_screw.obj" scale="1 1 1" />
+      </geometry>
+      <material name="screw" />
+    </visual>
+  </link>
+  <joint name="wrist_roll" type="revolute">
+    <parent link="wrist_link" />
+    <child link="gripper_link" />
+    <origin xyz="0 -0.0611 0.0181" rpy="1.5707963267949 0.0486795 3.1415926535898" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.3962634015955" upper="1.4835298641952" effort="0" velocity="0" />
+  </joint>
+  <link name="trigger_link">
+    <visual name="L_trigger_link_LP">
+      <geometry>
+        <mesh filename="meshes/L_trigger_link_LP.obj" scale="1 1 1" />
+      </geometry>
+      <material name="LP" />
+    </visual>
+    <visual name="L_trigger_link_power">
+      <geometry>
+        <mesh filename="meshes/L_trigger_link_power.obj" scale="1 1 1" />
+      </geometry>
+      <material name="power" />
+    </visual>
+    <visual name="L_trigger_link_screw">
+      <geometry>
+        <mesh filename="meshes/L_trigger_link_screw.obj" scale="1 1 1" />
+      </geometry>
+      <material name="screw" />
+    </visual>
+  </link>
+  <joint name="gripper" type="revolute">
+    <parent link="gripper_link" />
+    <child link="trigger_link" />
+    <origin xyz="0.0202 0.0188 -0.0234" rpy="1.5707963267949 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="0.05235987755983" upper="1.4660765716752" effort="0" velocity="0" />
+  </joint>
+</robot>

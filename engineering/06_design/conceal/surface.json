@@ -1,0 +1,241 @@
+{
+  "measure": "visible orthographic projected area of cable triangles, mm2, sampled at pixel centres",
+  "unit_pixel_mm": 0.21,
+  "angles": [
+    [
+      0,
+      16
+    ],
+    [
+      30,
+      16
+    ],
+    [
+      60,
+      16
+    ],
+    [
+      90,
+      16
+    ],
+    [
+      120,
+      16
+    ],
+    [
+      150,
+      16
+    ],
+    [
+      180,
+      16
+    ],
+    [
+      210,
+      16
+    ],
+    [
+      240,
+      16
+    ],
+    [
+      270,
+      16
+    ],
+    [
+      300,
+      16
+    ],
+    [
+      330,
+      16
+    ]
+  ],
+  "pose": [
+    0.0,
+    -17.0,
+    18.0,
+    30.0,
+    2.789,
+    41.475
+  ],
+  "jaw": 40.0,
+  "product_L": [
+    0,
+    -13,
+    5,
+    40,
+    38,
+    57
+  ],
+  "product_F": [
+    0,
+    -13,
+    5,
+    40,
+    -53,
+    57
+  ],
+  "product_jaw": 57.0,
+  "product_has_camera": false,
+  "results": {
+    "orbit": {
+      "L": {
+        "views": 12,
+        "bare": 1323.253575,
+        "short": 1062.5490750000001,
+        "extended": 631.7361749999999,
+        "reduction_percent": 40.54522375825326
+      },
+      "F": {
+        "views": 12,
+        "bare": 1293.5412000000001,
+        "short": 1035.28425,
+        "extended": 589.348725,
+        "reduction_percent": 43.07372830215469
+      },
+      "CAM": {
+        "views": 12,
+        "bare": 1331.5701,
+        "short": 941.795925,
+        "extended": 647.413725,
+        "reduction_percent": 31.25753596778411
+      },
+      "both": {
+        "views": 12,
+        "bare": 2616.7947750000008,
+        "short": 2097.833325,
+        "extended": 1221.0849,
+        "reduction_percent": 41.79304497415208
+      },
+      "all": {
+        "views": 12,
+        "bare": 3948.3648749999993,
+        "short": 3039.62925,
+        "extended": 1868.4986250000002,
+        "reduction_percent": 38.52873257486912
+      },
+      "01": {
+        "views": 12,
+        "bare": 373.567425,
+        "short": 355.12995,
+        "extended": 60.115649999999995,
+        "reduction_percent": 83.0722106091024
+      },
+      "12": {
+        "views": 12,
+        "bare": 480.0799499999998,
+        "short": 437.90564999999987,
+        "extended": 371.90265000000005,
+        "reduction_percent": 15.072424847681187
+      },
+      "23": {
+        "views": 12,
+        "bare": 508.94707500000004,
+        "short": 300.265875,
+        "extended": 100.12170000000002,
+        "reduction_percent": 66.65565142892112
+      },
+      "34": {
+        "views": 12,
+        "bare": 345.17805,
+        "short": 190.23270000000002,
+        "extended": 37.113825,
+        "reduction_percent": 80.49030214048373
+      },
+      "45": {
+        "views": 12,
+        "bare": 314.17942500000004,
+        "short": 289.093875,
+        "extended": 268.4514,
+        "reduction_percent": 7.140405517066051
+      },
+      "56": {
+        "views": 12,
+        "bare": 594.84285,
+        "short": 525.2052749999999,
+        "extended": 383.37967499999996,
+        "reduction_percent": 27.00384149797429
+      }
+    },
+    "product": {
+      "L": {
+        "views": 1,
+        "bare": 631.8207,
+        "short": 572.9912999999999,
+        "extended": 303.0552,
+        "reduction_percent": 47.10998229816054
+      },
+      "F": {
+        "views": 1,
+        "bare": 2029.4379000000001,
+        "short": 1532.7395999999999,
+        "extended": 737.0874,
+        "reduction_percent": 51.91046150304983
+      },
+      "CAM": {
+        "views": 1,
+        "bare": 0.0,
+        "short": 0.0,
+        "extended": 0.0,
+        "reduction_percent": null
+      },
+      "both": {
+        "views": 1,
+        "bare": 2661.2585999999997,
+        "short": 2105.7309,
+        "extended": 1040.1426000000001,
+        "reduction_percent": 50.6042011351023
+      },
+      "all": {
+        "views": 1,
+        "bare": 2661.2585999999997,
+        "short": 2105.7309,
+        "extended": 1040.1426000000001,
+        "reduction_percent": 50.6042011351023
+      },
+      "01": {
+        "views": 1,
+        "bare": 492.9498,
+        "short": 466.5339,
+        "extended": 85.4217,
+        "reduction_percent": 81.69014084507043
+      },
+      "12": {
+        "views": 1,
+        "bare": 347.5962,
+        "short": 302.4819,
+        "extended": 223.9839,
+        "reduction_percent": 25.95130485493512
+      },
+      "23": {
+        "views": 1,
+        "bare": 461.727,
+        "short": 255.4713,
+        "extended": 41.101200000000006,
+        "reduction_percent": 83.91161746935957
+      },
+      "34": {
+        "views": 1,
+        "bare": 395.0478,
+        "short": 208.4166,
+        "extended": 8.8641,
+        "reduction_percent": 95.7469318662717
+      },
+      "45": {
+        "views": 1,
+        "bare": 245.9898,
+        "short": 245.9898,
+        "extended": 245.9898,
+        "reduction_percent": 0.0
+      },
+      "56": {
+        "views": 1,
+        "bare": 717.948,
+        "short": 626.8374,
+        "extended": 434.7819,
+        "reduction_percent": 30.638806810187134
+      }
+    }
+  }
+}

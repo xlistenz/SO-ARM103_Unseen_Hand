@@ -1,0 +1,2201 @@
+{
+  "z8_a0": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z8_a15": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z8_a30": {
+    "geometry": [
+      [
+        264.0,
+        455.0
+      ]
+    ],
+    "empty": [
+      [
+        264.0,
+        370.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        264.0,
+        344.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        264.0,
+        312.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        264.0,
+        289.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        264.0,
+        278.0
+      ]
+    ]
+  },
+  "z8_a45": {
+    "geometry": [
+      [
+        224.0,
+        421.0
+      ]
+    ],
+    "empty": [
+      [
+        224.0,
+        353.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        224.0,
+        329.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        224.0,
+        302.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z8_a60": {
+    "geometry": [
+      [
+        158.0,
+        373.0
+      ]
+    ],
+    "empty": [
+      [
+        158.0,
+        325.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        158.0,
+        301.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        158.0,
+        279.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z8_a70": {
+    "geometry": [
+      [
+        123.0,
+        337.0
+      ]
+    ],
+    "empty": [
+      [
+        123.0,
+        302.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        123.0,
+        278.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        123.0,
+        260.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        123.0,
+        238.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z8_a75": {
+    "geometry": [
+      [
+        115.0,
+        315.0
+      ]
+    ],
+    "empty": [
+      [
+        115.0,
+        289.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        115.0,
+        266.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        115.0,
+        249.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        115.0,
+        228.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        183.0,
+        217.0
+      ]
+    ]
+  },
+  "z8_a80": {
+    "geometry": [
+      [
+        110.0,
+        289.0
+      ]
+    ],
+    "empty": [
+      [
+        110.0,
+        276.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        110.0,
+        253.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        110.0,
+        238.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        110.0,
+        217.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        110.0,
+        206.0
+      ]
+    ]
+  },
+  "z8_a85": {
+    "geometry": [
+      [
+        106.0,
+        259.0
+      ]
+    ],
+    "empty": [
+      [
+        106.0,
+        259.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        106.0,
+        240.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        106.0,
+        227.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        106.0,
+        206.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        106.0,
+        195.0
+      ]
+    ]
+  },
+  "z8_a90": {
+    "geometry": [
+      [
+        106.0,
+        225.0
+      ]
+    ],
+    "empty": [
+      [
+        106.0,
+        225.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        106.0,
+        225.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        106.0,
+        216.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        106.0,
+        194.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        106.0,
+        184.0
+      ]
+    ]
+  },
+  "z15_a0": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z15_a15": {
+    "geometry": [
+      [
+        293.0,
+        467.0
+      ]
+    ],
+    "empty": [
+      [
+        293.0,
+        376.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        293.0,
+        347.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        293.0,
+        310.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z15_a30": {
+    "geometry": [
+      [
+        265.0,
+        455.0
+      ]
+    ],
+    "empty": [
+      [
+        265.0,
+        371.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        265.0,
+        346.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        265.0,
+        314.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        265.0,
+        291.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        265.0,
+        281.0
+      ]
+    ]
+  },
+  "z15_a45": {
+    "geometry": [
+      [
+        219.0,
+        420.0
+      ]
+    ],
+    "empty": [
+      [
+        219.0,
+        354.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        219.0,
+        330.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        219.0,
+        303.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z15_a60": {
+    "geometry": [
+      [
+        156.0,
+        372.0
+      ]
+    ],
+    "empty": [
+      [
+        156.0,
+        325.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        156.0,
+        302.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        156.0,
+        280.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z15_a70": {
+    "geometry": [
+      [
+        124.0,
+        334.0
+      ]
+    ],
+    "empty": [
+      [
+        124.0,
+        302.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        124.0,
+        279.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        124.0,
+        260.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        124.0,
+        239.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z15_a75": {
+    "geometry": [
+      [
+        119.0,
+        311.0
+      ]
+    ],
+    "empty": [
+      [
+        119.0,
+        289.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        119.0,
+        266.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        119.0,
+        250.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        119.0,
+        228.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z15_a80": {
+    "geometry": [
+      [
+        116.0,
+        283.0
+      ]
+    ],
+    "empty": [
+      [
+        116.0,
+        276.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        116.0,
+        253.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        116.0,
+        239.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        116.0,
+        217.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        116.0,
+        206.0
+      ]
+    ]
+  },
+  "z15_a85": {
+    "geometry": [
+      [
+        115.0,
+        251.0
+      ]
+    ],
+    "empty": [
+      [
+        115.0,
+        251.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        115.0,
+        240.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        115.0,
+        227.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        115.0,
+        206.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        115.0,
+        195.0
+      ]
+    ]
+  },
+  "z15_a90": {
+    "geometry": [
+      [
+        119.0,
+        211.0
+      ]
+    ],
+    "empty": [
+      [
+        119.0,
+        211.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        119.0,
+        211.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        119.0,
+        211.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        119.0,
+        195.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        119.0,
+        184.0
+      ]
+    ]
+  },
+  "z25_a0": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z25_a15": {
+    "geometry": [
+      [
+        282.0,
+        470.0
+      ]
+    ],
+    "empty": [
+      [
+        282.0,
+        378.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        282.0,
+        350.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        282.0,
+        314.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        282.0,
+        286.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z25_a30": {
+    "geometry": [
+      [
+        265.0,
+        455.0
+      ]
+    ],
+    "empty": [
+      [
+        265.0,
+        373.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        265.0,
+        348.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        265.0,
+        317.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        265.0,
+        295.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z25_a45": {
+    "geometry": [
+      [
+        208.0,
+        419.0
+      ]
+    ],
+    "empty": [
+      [
+        208.0,
+        355.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        208.0,
+        331.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        216.0,
+        304.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z25_a60": {
+    "geometry": [
+      [
+        154.0,
+        368.0
+      ]
+    ],
+    "empty": [
+      [
+        154.0,
+        326.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        154.0,
+        303.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        154.0,
+        280.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z25_a70": {
+    "geometry": [
+      [
+        129.0,
+        329.0
+      ]
+    ],
+    "empty": [
+      [
+        129.0,
+        302.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        129.0,
+        279.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        129.0,
+        261.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        129.0,
+        239.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z25_a75": {
+    "geometry": [
+      [
+        126.0,
+        304.0
+      ]
+    ],
+    "empty": [
+      [
+        126.0,
+        289.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        126.0,
+        266.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        126.0,
+        250.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        126.0,
+        228.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z25_a80": {
+    "geometry": [
+      [
+        127.0,
+        273.0
+      ]
+    ],
+    "empty": [
+      [
+        127.0,
+        273.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        127.0,
+        253.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        127.0,
+        239.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        127.0,
+        217.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        127.0,
+        206.0
+      ]
+    ]
+  },
+  "z25_a85": {
+    "geometry": [
+      [
+        132.0,
+        234.0
+      ]
+    ],
+    "empty": [
+      [
+        132.0,
+        234.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        132.0,
+        234.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        132.0,
+        228.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        132.0,
+        206.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        132.0,
+        195.0
+      ]
+    ]
+  },
+  "z25_a90": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z40_a0": {
+    "geometry": [
+      [
+        356.0,
+        459.0
+      ]
+    ],
+    "empty": [
+      [
+        356.0,
+        375.0
+      ]
+    ],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z40_a15": {
+    "geometry": [
+      [
+        279.0,
+        473.0
+      ]
+    ],
+    "empty": [
+      [
+        279.0,
+        382.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        279.0,
+        354.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        279.0,
+        319.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        279.0,
+        294.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        279.0,
+        283.0
+      ]
+    ]
+  },
+  "z40_a30": {
+    "geometry": [
+      [
+        261.0,
+        454.0
+      ]
+    ],
+    "empty": [
+      [
+        261.0,
+        376.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        261.0,
+        351.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        261.0,
+        321.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z40_a45": {
+    "geometry": [
+      [
+        199.0,
+        415.0
+      ]
+    ],
+    "empty": [
+      [
+        199.0,
+        357.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        199.0,
+        333.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        230.0,
+        306.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z40_a60": {
+    "geometry": [
+      [
+        149.0,
+        363.0
+      ]
+    ],
+    "empty": [
+      [
+        149.0,
+        326.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        149.0,
+        303.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        149.0,
+        281.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z40_a70": {
+    "geometry": [
+      [
+        139.0,
+        319.0
+      ]
+    ],
+    "empty": [
+      [
+        139.0,
+        301.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        139.0,
+        279.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        139.0,
+        261.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        139.0,
+        239.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z40_a75": {
+    "geometry": [
+      [
+        141.0,
+        288.0
+      ]
+    ],
+    "empty": [
+      [
+        141.0,
+        288.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        141.0,
+        266.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        141.0,
+        250.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        141.0,
+        229.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z40_a80": {
+    "geometry": [
+      [
+        150.0,
+        249.0
+      ]
+    ],
+    "empty": [
+      [
+        150.0,
+        249.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        150.0,
+        249.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        150.0,
+        239.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        150.0,
+        217.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        150.0,
+        206.0
+      ]
+    ]
+  },
+  "z40_a85": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z40_a90": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z60_a0": {
+    "geometry": [
+      [
+        343.0,
+        471.0
+      ]
+    ],
+    "empty": [
+      [
+        343.0,
+        380.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        343.0,
+        350.0
+      ]
+    ],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z60_a15": {
+    "geometry": [
+      [
+        285.0,
+        475.0
+      ]
+    ],
+    "empty": [
+      [
+        285.0,
+        386.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        285.0,
+        360.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        285.0,
+        326.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        285.0,
+        303.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        285.0,
+        293.0
+      ]
+    ]
+  },
+  "z60_a30": {
+    "geometry": [
+      [
+        248.0,
+        452.0
+      ]
+    ],
+    "empty": [
+      [
+        248.0,
+        379.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        248.0,
+        355.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        279.0,
+        324.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z60_a45": {
+    "geometry": [
+      [
+        195.0,
+        409.0
+      ]
+    ],
+    "empty": [
+      [
+        195.0,
+        358.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        195.0,
+        335.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        195.0,
+        205.0
+      ],
+      [
+        262.0,
+        308.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z60_a60": {
+    "geometry": [
+      [
+        151.0,
+        353.0
+      ]
+    ],
+    "empty": [
+      [
+        151.0,
+        326.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        151.0,
+        304.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        151.0,
+        281.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        151.0,
+        156.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z60_a70": {
+    "geometry": [
+      [
+        160.0,
+        298.0
+      ]
+    ],
+    "empty": [
+      [
+        160.0,
+        298.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        160.0,
+        279.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        160.0,
+        261.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        160.0,
+        239.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z60_a75": {
+    "geometry": [
+      [
+        177.0,
+        253.0
+      ]
+    ],
+    "empty": [
+      [
+        177.0,
+        253.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        177.0,
+        253.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        177.0,
+        249.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        177.0,
+        228.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z60_a80": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z60_a85": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z60_a90": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z100_a0": {
+    "geometry": [
+      [
+        289.0,
+        481.0
+      ]
+    ],
+    "empty": [
+      [
+        289.0,
+        389.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        289.0,
+        362.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        289.0,
+        327.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        289.0,
+        302.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        289.0,
+        293.0
+      ]
+    ]
+  },
+  "z100_a15": {
+    "geometry": [
+      [
+        275.0,
+        473.0
+      ]
+    ],
+    "empty": [
+      [
+        275.0,
+        393.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        275.0,
+        369.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        306.0,
+        336.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z100_a30": {
+    "geometry": [
+      [
+        227.0,
+        442.0
+      ]
+    ],
+    "empty": [
+      [
+        227.0,
+        382.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        227.0,
+        359.0
+      ]
+    ],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z100_a45": {
+    "geometry": [
+      [
+        174.0,
+        391.0
+      ]
+    ],
+    "empty": [
+      [
+        174.0,
+        358.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        174.0,
+        335.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        174.0,
+        245.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z100_a60": {
+    "geometry": [
+      [
+        187.0,
+        317.0
+      ]
+    ],
+    "empty": [
+      [
+        187.0,
+        317.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        187.0,
+        301.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        187.0,
+        280.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        187.0,
+        198.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z100_a70": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z100_a75": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z100_a80": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z100_a85": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z100_a90": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z119_a0": {
+    "geometry": [
+      [
+        292.0,
+        482.0
+      ]
+    ],
+    "empty": [
+      [
+        292.0,
+        393.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        292.0,
+        367.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        292.0,
+        333.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        292.0,
+        310.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z119_a15": {
+    "geometry": [
+      [
+        255.0,
+        470.0
+      ]
+    ],
+    "empty": [
+      [
+        255.0,
+        396.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        255.0,
+        372.0
+      ]
+    ],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z119_a30": {
+    "geometry": [
+      [
+        220.0,
+        434.0
+      ]
+    ],
+    "empty": [
+      [
+        220.0,
+        383.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        220.0,
+        360.0
+      ]
+    ],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z119_a45": {
+    "geometry": [
+      [
+        172.0,
+        379.0
+      ]
+    ],
+    "empty": [
+      [
+        172.0,
+        356.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        172.0,
+        335.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        172.0,
+        308.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        172.0,
+        175.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z119_a60": {
+    "geometry": [
+      [
+        236.0,
+        268.0
+      ]
+    ],
+    "empty": [
+      [
+        236.0,
+        268.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        236.0,
+        268.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        236.0,
+        268.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        236.0,
+        257.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z119_a70": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z119_a75": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z119_a80": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z119_a85": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z119_a90": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z140_a0": {
+    "geometry": [
+      [
+        288.0,
+        481.0
+      ]
+    ],
+    "empty": [
+      [
+        288.0,
+        397.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        288.0,
+        372.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        288.0,
+        338.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z140_a15": {
+    "geometry": [
+      [
+        250.0,
+        465.0
+      ]
+    ],
+    "empty": [
+      [
+        250.0,
+        398.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        250.0,
+        374.0
+      ]
+    ],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z140_a30": {
+    "geometry": [
+      [
+        208.0,
+        424.0
+      ]
+    ],
+    "empty": [
+      [
+        208.0,
+        383.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        208.0,
+        360.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        208.0,
+        221.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z140_a45": {
+    "geometry": [
+      [
+        186.0,
+        363.0
+      ]
+    ],
+    "empty": [
+      [
+        186.0,
+        353.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        186.0,
+        332.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        186.0,
+        306.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        186.0,
+        190.0
+      ]
+    ],
+    "100_camera_reserved": []
+  },
+  "z140_a60": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z140_a70": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z140_a75": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z140_a80": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z140_a85": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z140_a90": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z200_a0": {
+    "geometry": [
+      [
+        254.0,
+        469.0
+      ]
+    ],
+    "empty": [
+      [
+        254.0,
+        404.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        254.0,
+        380.0
+      ]
+    ],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z200_a15": {
+    "geometry": [
+      [
+        219.0,
+        437.0
+      ]
+    ],
+    "empty": [
+      [
+        219.0,
+        398.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        219.0,
+        376.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        219.0,
+        231.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z200_a30": {
+    "geometry": [
+      [
+        188.0,
+        377.0
+      ]
+    ],
+    "empty": [
+      [
+        188.0,
+        374.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        188.0,
+        354.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        188.0,
+        325.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        188.0,
+        211.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        188.0,
+        189.0
+      ]
+    ]
+  },
+  "z200_a45": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z200_a60": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z200_a70": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z200_a75": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z200_a80": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z200_a85": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z200_a90": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z260_a0": {
+    "geometry": [
+      [
+        218.0,
+        439.0
+      ]
+    ],
+    "empty": [
+      [
+        218.0,
+        403.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        218.0,
+        381.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        218.0,
+        237.0
+      ]
+    ],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z260_a15": {
+    "geometry": [
+      [
+        173.0,
+        385.0
+      ]
+    ],
+    "empty": [
+      [
+        173.0,
+        385.0
+      ]
+    ],
+    "empty_reserve": [
+      [
+        173.0,
+        368.0
+      ]
+    ],
+    "100_nominal": [
+      [
+        173.0,
+        310.0
+      ]
+    ],
+    "100_reserved": [
+      [
+        173.0,
+        226.0
+      ]
+    ],
+    "100_camera_reserved": [
+      [
+        173.0,
+        206.0
+      ]
+    ]
+  },
+  "z260_a30": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z260_a45": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z260_a60": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z260_a70": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z260_a75": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z260_a80": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z260_a85": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  },
+  "z260_a90": {
+    "geometry": [],
+    "empty": [],
+    "empty_reserve": [],
+    "100_nominal": [],
+    "100_reserved": [],
+    "100_camera_reserved": []
+  }
+}

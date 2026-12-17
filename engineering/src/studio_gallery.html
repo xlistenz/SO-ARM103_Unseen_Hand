@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: file:">
+<title>不可視之手 · 雙臂設計圖集</title>
+<style>
+*{box-sizing:border-box}body{--ink:#122d3b;--paper:#f4f6f8;--sub:#536779;--rule:#ccd7dd;--g:#076c60;--accent:#09665f;--tint:#deefe9;background:var(--paper);font:15px/1.65 system-ui,"Microsoft JhengHei",sans-serif;color:var(--ink);margin:0}
+[hidden]{display:none!important}button,a,select{font:inherit;font-weight:600;color:var(--ink);text-decoration:none;cursor:pointer}button,a.pill,select{border:1px solid #c7d2dc;padding:8px 15px;background:white;border-radius:10px}a{color:var(--g)}a:hover{text-decoration:underline}button:hover,button[aria-pressed=true],a.pill:hover{background:#ecf5f3;border-color:var(--g);text-decoration:none}button:focus-visible,a:focus-visible{outline:3px solid #da8c33;outline-offset:2px}
+main,header>div{width:min(1460px,94vw);margin:auto}header{border-bottom:1px solid var(--rule);background:white}header>div,.row,nav,.brand,.tags,.switch,.rail,.arrows,.leg{display:flex;align-items:center;flex-wrap:wrap;gap:12px}header>div,.row{justify-content:space-between}header>div{padding:16px 0}nav{gap:28px}nav a{font-size:14px}.brand{gap:12px;font-size:17px;letter-spacing:.08em}.brand svg{color:var(--g);width:34px;height:34px}h1,h2,p,figure{margin:0}
+main{padding:22px 0 45px}h1{font-size:clamp(24px,2.3vw,32px);letter-spacing:.05em}.mono,.chap{font:600 13px/1.4 Consolas,monospace;letter-spacing:.075em}.mono{color:#526c7b}.chap{color:var(--accent)}
+.arrows{gap:7px}.arrows button{font-size:20px;line-height:1;padding:8px 15px}.shell{display:grid;grid-template-columns:minmax(0,2.27fr) minmax(342px,1fr);margin-top:15px;background:white;border-radius:19px;overflow:hidden;box-shadow:0 4px 30px #243f4b08;border:1px solid #dbe3e6}
+figure{position:relative;min-width:0;min-height:clamp(470px,38.6vw,684px);display:grid;place-items:center;background:radial-gradient(ellipse 82% 116% at 41% 33%,#fff,#dce4ef);overflow:hidden}
+figure.live{background:#e0e6ef}figure.mask{background:#fff}#photo,#section{display:block;width:100%;height:100%;object-fit:contain;position:absolute;inset:0}figure.live #photo{object-fit:cover}figure.live.wide #photo{object-fit:contain}figure.mask #photo{padding:7% 3%}
+#section{height:86%;top:6%}.float{position:absolute;z-index:3;top:15px;left:15px;background:#ffffffed;border-radius:7px;font-size:12px;padding:6px 11px;font-weight:650}#full{left:auto;right:15px}.leg{position:absolute;bottom:15px;background:#fffe;padding:7px 13px;box-shadow:0 2px 12px #00131d0c;border-radius:8px;font-size:12px;line-height:1.5;font-weight:600;gap:10px;max-width:95%;justify-content:center}
+.leg span:before{content:"";display:inline-block;width:9px;height:9px;background:var(--chip);margin-right:6px;border-radius:50%}
+aside{padding:clamp(21px,2.5vw,39px);min-width:0;display:flex;flex-direction:column}h2{font-size:clamp(20px,1.85vw,29px);line-height:1.45;margin:8px 0 13px;letter-spacing:.025em;text-wrap:balance}
+p{color:var(--sub);line-height:1.8}hr{border:0;border-top:1px solid #d9e2e7;width:100%;margin:19px 0}
+.detail{font-size:13px;color:var(--sub);margin:7px 0;line-height:1.64}.measure{font-size:14px;color:var(--accent);font-weight:700;line-height:1.6;margin-top:12px}
+.switch{gap:6px;margin:13px 0 1px}.switch button{border-radius:7px;padding:5px 11px;font-size:14px}.switch button[aria-pressed=true]{color:white;background:var(--accent);border-color:var(--accent)}
+.extra{margin-top:auto;padding-top:16px;font-size:14px;display:flex;gap:16px;flex-wrap:wrap}
+.rail{margin:18px 0 7px;padding:4px 3px 10px;display:flex;gap:9px;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin;scrollbar-color:#95adb3 transparent}
+.rail button{flex:0 0 clamp(98px,9vw,142px);padding:0;background:white;overflow:hidden;border:1px solid #d5dee3;text-align:left;color:var(--sub);font-size:13px;border-radius:10px;display:flex;flex-direction:column}
+.rail button span{display:flex;width:100%;align-items:baseline;gap:7px;white-space:nowrap;padding:8px 9px}.rail button small{color:var(--shade);font:600 11px Consolas,monospace}.rail button[aria-pressed=true]{outline:2px solid var(--accent);border-color:white;color:var(--ink);background:var(--tint)}
+.rail button:hover{border-color:var(--ink)}.rail img{display:block;width:100%;aspect-ratio:1.63;object-fit:cover;background:#e8edf3}
+.tags{gap:6px}.tags button{font-size:14px;border-radius:20px;padding:6px 15px}.tags button[aria-pressed=true]{background:#152f40;color:white;border-color:transparent}
+#number{padding:0 7px;color:var(--ink)}.guide{margin-top:8px;font-size:13px}.guide p,.guide a{font-size:13px}
+@media(max-width:1050px){.shell{grid-template-columns:minmax(0,1fr) 308px}aside{padding:20px 19px}.detail{font-size:13px}.switch button{font-size:13px}.extra{padding-top:13px}figure{min-height:390px}figure.live #photo{object-fit:contain}hr{margin:13px 0}.row.heading{gap:10px}nav{gap:14px}.tags{order:3;flex-basis:100%}}
+@media(max-width:800px){main{padding-top:14px}.shell{grid-template-columns:1fr;margin-top:10px}figure{aspect-ratio:1.6;min-height:0;width:100%}.float{top:8px;left:8px;padding:4px 7px;font-size:11px}#full{right:8px}.leg{bottom:6px;gap:7px;padding:4px 10px;font-size:11px}aside{padding:17px 20px}h2{font-size:22px;margin:6px 0}.switch{margin-top:8px}.extra{padding-top:8px}header>div{gap:6px;padding:10px 0}nav a{font-size:13px}.rail{margin-top:9px}.tags button{padding:4px 9px;font-size:13px}.arrows button{padding:5px 11px}.brand svg{width:28px;height:28px}.detail{margin:3px 0}.measure{margin-top:8px}.rail button span{padding:7px 6px}.mono,.chap{font-size:12px}.guide p,.guide a{font-size:12px}}
+@media(max-width:410px){.arrows button{padding:5px 7px}.arrows{gap:5px}#number{padding:0 4px}.tags{gap:5px}.tags button{padding:5px 7px;font-size:12px}.leg{font-size:10px}.float{font-size:10px}h1{font-size:21px}#caption{font-size:14px}}
+</style>
+<header><div><div class="brand"><svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round"><path d="M3 34H34M9 33L14 27L20 24L12 13L16 8L30 12L32 17L27 22M30 12L35 10M14 27L7 13L15 4L30 8"/><circle cx="11.5" cy="11" r="3.5" fill="white"/><circle cx="17.8" cy="25.2" r="3.2" fill="white"/></svg><strong>不可視之手</strong><span class="mono">UH02H</span></div>
+<nav><a href="../START.html">總覽</a><a href="../UnseenHand.html">旋轉 3D</a><a href="conceal/paths.html">動作藏線</a><a href="../Guide_zh-TW.pdf">製作手冊</a></nav></div></header>
+<main>
+<div class="row heading"><h1>雙臂設計圖集</h1><div id="groups" class="tags" aria-label="快速跳到章節"></div>
+<div class="arrows"><span id="number" class="mono"></span><button id="prev" aria-label="上一張">←</button><button id="next" aria-label="下一張">→</button></div></div>
+<div class="shell">
+<figure id="hero"><img id="photo" alt=""><svg id="section" role="img" aria-label="CAD 截面，以同一比例繪製" viewBox="-47 -30 94 60" hidden></svg>
+<span id="stamp" class="float"></span><a class="float" id="full" href="conceal/extended.png" target="_blank" rel="noopener">原圖 ↗</a><div class="leg" id="key"></div>
+</figure>
+<aside aria-live="polite">
+<div class="chap" id="id"></div><h2 id="title"></h2><p id="caption"></p>
+<div id="switchArea"><hr><strong id="swHeading"></strong><div class="switch" id="modes"></div><div id="measure" class="measure"></div><p class="detail" id="help"></p></div>
+<div class="extra"><a href="Topology.html">三維拓樸切面 ↗</a><a id="visit" href="conceal/index.html">藏線前後對照 ↗</a></div>
+</aside></div>
+<div id="rail" class="rail" aria-label="全部圖像"></div>
+<div class="row guide"><p>按 ← → 逐張瀏覽，或滑動縮圖列。組裝圖由本版 CAD 生成，顏色供分件參考。實際強度、配合與負載仍待試製。</p>
+<a href="projection/summary.csv">透空與分岔數據 CSV</a></div>
+</main>
+<script>
+'use strict';
+const items=@@ITEMS@@;
+const $=k=>document.getElementById(k),text=(id,s)=>$(id).textContent=s,pad=i=>String(i).padStart(2,'0');
+const palette={'全貌':['#116859','#dceee8'],'主動臂':['#6947a7','#e9e4f4'],'從動臂':['#04705c','#dcefe9'],'平行夾爪':['#994708','#ffeedf'],'藏線':['#19688a','#e0eef4']};
+let current=0,mode=0;
+function button(parent,id,label,fn){
+ let b=document.createElement('button');b.textContent=label;b.onclick=fn;b.dataset.id=id;$(parent).append(b);return b
+}
+function active(parent,id){for(const b of $(parent).children)b.setAttribute('aria-pressed',String(id)===b.dataset.id)}
+function legend(colors){
+ const k=$('key');k.replaceChildren();
+ colors.forEach(([c,t])=>{const s=document.createElement('span');s.textContent=t;s.style.setProperty('--chip',c);k.append(s)});k.hidden=colors.length===0;
+}
+function cutView(v,a){
+ const svg=$('section');svg.setAttribute('aria-label',a.part+' 於跨距 '+v.label.slice(3)+' 的剖面');
+ const colors={core:a.part[0]==='L'?'#9776d2':'#5ac9a9',cover:'#2f4858',bus:'#e36a25',cam:'#097dbc'},labels={core:'本體',cover:'延伸蓋',bus:'伺服線',cam:'相機線預留'},used=[];
+ let out='<defs><pattern id="mesh" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M5 0 H0 V5" fill="none" stroke="#c1d6d9" stroke-width=".09"/></pattern></defs><rect x="-45" y="-23" width="90" height="46" rx="2" fill="url(#mesh)"/>';
+ for(const [k,profiles] of Object.entries(v.data.profiles)){
+  if(!profiles.length)continue;
+  used.push([colors[k],labels[k]]);
+  for(const loops of profiles){
+   let path=loops.map(ring=>'M'+ring.map(([x,y])=>x.toFixed(3)+' '+(17.5-y).toFixed(3)).join(' L')+' Z').join(' ');
+   out+='<path d="'+path+'" fill="'+colors[k]+'" fill-rule="evenodd" stroke="#163746" stroke-width=".13"/>'
+  }
+ }
+ out+='<path d="M-42 23.6H-32 M-42 22.9V24.3M-32 22.9V24.3" fill="none" stroke="#213755" stroke-width=".28"/><text x="-30.4" y="24.35" font-family="Consolas,monospace" font-size="2.3" fill="#213755">10 mm</text>';
+ svg.innerHTML=out;legend(used)
+}
+function select(j,write=true){
+ const a=items[current],m=a.modes[j];mode=j;
+ active('modes',j);
+ $('photo').hidden=!m.file;$('full').hidden=!m.file;$('section').toggleAttribute('hidden',!!m.file);
+ $('hero').className=m.data?.mask?'mask':a.group==='全貌'?'live wide':'';
+ text('stamp',a.group+'　/　'+(a.part.length>1?a.part+'　':'')+(j?m.label:a.label));
+ if(m.file){
+  $('photo').alt=a.title+'，'+m.label;$('photo').src=m.file;$('full').href=m.file;
+  if(m.data?.mask)legend([['#223548','本體'],['#c8edec','透空'],['#fcbb72','分岔']]);
+  else if(a.group==='全貌')legend([['#9274cd','主動臂'],['#51c7a6','從動臂'],['#fa974f','平行夾爪']]);
+  else if(a.group==='藏線')legend(a.id==='FC'?[['#1681b4','相機預留線']]:[['#eb633a','伺服線']]);
+  else legend([])
+ }else cutView(m,a);
+ text('measure',m.note);$('measure').hidden=!m.note;
+ const hint=m.data?.mask?'淺綠色為指定區內的可見背景，橘點標出投影上的分岔群。排除螺絲孔與原有功能孔。視角會影響數值。':!m.file?'在自由跨距的指定位置截切。深色蓋片與線束分開顯示，截面積只計本體。四段臂共用同一比例。':a.group==='藏線'?'兩張圖使用相同視點、姿勢和線長。對照時只移除所選線路的蓋片。':a.id==='cover'?'主臂握把和扳機保持紫色。兩側各有一組控制板和六顆伺服馬達。':a.modes.length>4?'單件、裝蓋和卸蓋使用相同的正投影量測區。「切面」可看各段厚度與線路位置。':'比較 v01 與本版的透空分布，量測輪廓與裝配近照使用不同視角。';
+ text('help',hint);
+ if(write&&location.hash!=='#'+a.id+'-'+j)location.replace('#'+a.id+'-'+j)
+}
+function show(i,j=0,write=true){
+ current=(items.length+i)%items.length;
+ const a=items[current],c=palette[a.group];document.body.style.setProperty('--accent',c[0]);document.body.style.setProperty('--tint',c[1]);
+ text('number',pad(current+1)+' / '+items.length);text('id','UH02H　/　'+(a.part||'SO-101 × SO-102'));text('title',a.title);text('caption',a.body);
+ active('groups',a.group);active('rail',current);
+ const b=$('rail').children[current],r=$('rail');
+ r.scrollTo({left:b.offsetLeft-r.offsetLeft-(r.clientWidth-b.offsetWidth)/2,behavior:'instant'});
+ $('switchArea').hidden=a.modes.length<2;$('modes').replaceChildren();
+ text('swHeading',a.group==='藏線'?'線蓋狀態':a.group==='全貌'?'切換視角':'看輪廓'+(a.modes.length>4?'與剖面':''));
+ a.modes.forEach((v,m)=>button('modes',m,v.label,()=>select(m)));
+ $('visit').href=a.group==='藏線'?'../Service.html':a.group==='全貌'?'conceal/index.html':'../04_cad/comparison/index.html';
+ text('visit',a.group==='藏線'?'逐片拆裝 ↗':a.group==='全貌'?'藏線前後對照 ↗':'造型方案對照 ↗');
+ select(Math.min(j,a.modes.length-1),write)
+}
+Object.keys(palette).forEach(n=>button('groups',n,n,()=>show(items.findIndex(e=>e.group===n))));
+items.forEach((a,i)=>{
+ const b=button('rail',i,'',()=>show(i));b.style.setProperty('--shade',palette[a.group][0]);b.title=a.group+'　'+a.label;
+ const im=document.createElement('img');im.src=a.modes[0].file;im.alt='';
+ const name=document.createElement('span'),index=document.createElement('small');index.textContent=pad(i+1);
+ name.append(index,a.label);b.append(im,name)
+});
+$('prev').onclick=()=>show(current-1);$('next').onclick=()=>show(current+1);
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(current+(e.key==='ArrowLeft'?-1:1))}
+});
+function apply(){
+ const [id,n]=location.hash.slice(1).split('-');let i=items.findIndex(t=>t.id===id);if(i===-1)i=0;
+ const m=/^\d$/.test(n)&&items[i].modes[+n]?+n:0;
+ if(current!==i||mode!==m||!$('photo').getAttribute('src'))show(i,m,false)
+}
+window.addEventListener('hashchange',apply);apply();
+</script></html>

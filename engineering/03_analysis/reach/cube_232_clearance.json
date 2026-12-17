@@ -1,0 +1,87 @@
+{
+  "rows": 861,
+  "Hz": 25,
+  "minima": {
+    "table_F": 18.59999999999998,
+    "table_L": 18.59999999999998,
+    "nonadjacent_F_cap4": 4.0,
+    "nonadjacent_L_cap4": 4.0,
+    "fixture_F_cap12": 12.0,
+    "fixture_L_cap12": 12.0,
+    "cable_F": 0.5451402619595949,
+    "cable_L": 0.5451126496627157,
+    "interarm_y_bound": 292.37251679434377,
+    "interarm_body_cap85": 85.0,
+    "environment_cap14": 14.0,
+    "item_nonjaw_cap20": 5.5290664052996075,
+    "jaw_to_item_cap25": 0.0,
+    "item_to_furniture_cap40": 25.32287351656854,
+    "item_bottom": 7.232064290718654e-05,
+    "wire_external_F_cap6": 1.6500000000092103,
+    "wire_external_L_cap6": 6.0
+  },
+  "while_turning": {
+    "table_F": 18.59999999999998,
+    "table_L": 18.59999999999998,
+    "nonadjacent_F_cap4": 4.0,
+    "nonadjacent_L_cap4": 4.0,
+    "fixture_F_cap12": 12.0,
+    "fixture_L_cap12": 12.0,
+    "cable_F": 0.548616152580768,
+    "cable_L": 0.5486091560231894,
+    "interarm_y_bound": 296.7400299852224,
+    "interarm_body_cap85": 85.0,
+    "environment_cap14": 14.0,
+    "item_nonjaw_cap20": 5.529066405299641,
+    "jaw_to_item_cap25": 0.0,
+    "item_to_furniture_cap40": 25.32287351656854,
+    "item_bottom": 51.32287351656841,
+    "wire_external_F_cap6": 1.6500000000092103,
+    "wire_external_L_cap6": 6.0
+  },
+  "bounds_F": [
+    [
+      -116.28797255004838,
+      -155.82687288515953,
+      0.0
+    ],
+    [
+      236.84946644760555,
+      155.5046113508423,
+      297.9383862770726
+    ]
+  ],
+  "bounds_L": [
+    [
+      -116.28797255004838,
+      -127.41360019903314,
+      0.0
+    ],
+    [
+      256.8704526093059,
+      124.54142863518308,
+      297.9383862770726
+    ]
+  ],
+  "total_seconds": 34.4,
+  "placement_delta_y": 500.0,
+  "stages": [
+    "ready",
+    "approach",
+    "descend",
+    "grip",
+    "hold",
+    "lift",
+    "raise",
+    "transfer",
+    "lower",
+    "land",
+    "settle",
+    "release",
+    "retract",
+    "clear",
+    "exit",
+    "return",
+    "home"
+  ]
+}
