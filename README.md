@@ -8,6 +8,8 @@ Guide the **leader** by hand and squeeze the trigger. The **follower** is design
 
 ![Front view · SO-ARM103 · UH02H J](./engineering/06_design/colors/J_cover.png)
 
+The purple and green leader carries the grip and trigger. The orange and red follower carries the parallel gripper.　[**Gallery · 18 PNG**](docs/en/GALLERY.md)
+
 **[Build and test a pair](docs/en/BUILD.md)** · [Bill of materials](./engineering/01_inputs/BOM.csv) · [Open the CAD](./engineering/04_cad/) · [Design source](./engineering/src/) · [Contribute](./CONTRIBUTING.md)
 
 > **Digital prototype · UH02H · colourway J.** CAD, slicing and selected motion paths have been checked digitally. Physical assembly, grip, fatigue life and the **100 g** payload goal remain unverified. Avoid full extension even when empty. Confirm the leader's supply voltage before applying power. This release contains mechanical designs and offline simulations. Firmware and motor control are separate work.
@@ -40,17 +42,23 @@ Estimates include brims and supports. Allow extra for the [fit samples](./engine
 
 The design uses the joint layout and teaching arrangement of [TheRobotStudio's SO-101](https://github.com/TheRobotStudio/SO-ARM100) and adapts the parallel gripper from [Robonine's SO-102](https://github.com/roboninecom/SO-ARM102). It is an independent design. The reference hardware is **one SO-ARM101 Pro Kit**, two uncut **Ø6 × 125 mm** rods and two **MF106 6 × 10 × 3 mm** flanged bearings. Verify the actual fastener assortment, servo variants and cable lengths before printing.
 
-<p align="center">
-  <img src="./engineering/06_design/colors/J_G1.png" width="30%" alt="L51 / L60">
-  <img src="./engineering/06_design/colors/J_J1.png" width="30%" alt="F60 / F61 / F62">
-  <img src="./engineering/06_design/colors/J_J2.png" width="30%" alt="F62L / F62R">
-</p>
-
-![Rear view · Grip, parallel jaws and hidden wiring](./engineering/06_design/colors/J_back.png)
-
 - **Frame.** Sixteen volumetric optimization runs informed the branches of four long links. Rounded solids were rebuilt around joint interfaces, fastener access and cable channels. The grip, trigger and fingers use complementary open profiles. Explore [the density fields](./engineering/06_design/Topology.html) and [the shape generators](./engineering/src/grove.py).
 - **Parallel motion.** An 18-tooth pinion drives two opposing racks. Both fingers ride on both rods. The two bearings back the racks. The model spans **0–84 mm**, with operating margins to be set during commissioning. See [the gripper STEP](./engineering/04_cad/UH02H_ParallelTool.step).
 - **Wiring.** Across [840 paired views](./engineering/06_design/conceal/paths.html), the extended covers reduced projected visible servo-wire area by **44.1%** against the short covers, or **40.9%** with the camera route included. These estimates exclude connectors, shadows and mutual occlusion. Exposed service loops allow joint motion. No camera or camera mount is supplied.
+
+## Mechanisms and motion
+
+These CAD views show the intended motion. The simulated grasps do not establish how much weight the physical gripper can hold.
+
+| ![Open ribs on the L30 forearm](./docs/images/j/02_Branch_frame.png) | ![Removable green cable covers](./docs/images/j/04_Cable_covers.png) |
+|---|---|
+| **Open ribs on the L30 forearm**  <br>The ribs branch around the openings and merge into solid mounting points at both ends. | **Removable green cable covers**  <br>The covers lift away to expose the servo wiring. The loose loops let the joints turn. |
+| ![Gripper drive, exploded view](./docs/images/j/06_Parallel_gripper.png) | ![Simulated grip on block B1](./docs/images/j/07_Grip_simulation.png) |
+| **Gripper drive, exploded view**  <br>Pinion F61 moves the two racks in opposite directions. Both jaws slide on the same two rods. | **Simulated grip on block B1**  <br>The jaws close symmetrically across the 40 mm width of B1. The centre of the opening stays fixed. |
+| ![Mirrored poses in simulation](./docs/images/j/01_Teleoperation.png) | ![Simulated transfer over a low barrier](./docs/images/j/08_Transfer_simulation.png) |
+| **Mirrored poses in simulation**  <br>The purple arm sets the pose. The orange arm follows it while holding the blue block in the model. | **Simulated transfer over a low barrier**  <br>The 75 mm cube illustrates the clearance between the load and the barrier along the path. |
+
+[Gallery · 18 PNG](docs/en/GALLERY.md)
 
 ## Inspect and reproduce
 

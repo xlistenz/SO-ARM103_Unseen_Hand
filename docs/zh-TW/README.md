@@ -8,6 +8,8 @@
 
 ![正面 · SO-ARM103 · UH02H J](../../engineering/06_design/colors/J_cover.png)
 
+紫綠色主動臂配有握把和扳機，橘紅色從動臂搭載平行夾爪。　[**圖庫 · 18 PNG**](GALLERY.md)
+
 **[組裝與驗收指南](BUILD.md)** · [五金清單](../../engineering/01_inputs/BOM.csv) · [可編輯 CAD](../../engineering/04_cad/) · [建模程式](../../engineering/src/) · [參與改良](../../CONTRIBUTING.md)
 
 > **UH02H 數位樣機 · J 配色。** 已檢查數位幾何、切片與部分動作路徑。實物裝配、夾持、疲勞壽命和 **100 g** 負載仍待驗收。空載也請避免全伸。上電前務必核對主動臂供電。本版提供機構與離線模擬，未包含實機控制程式或韌體。
@@ -40,17 +42,23 @@
 
 沿用 [TheRobotStudio SO-101](https://github.com/TheRobotStudio/SO-ARM100) 的關節布局與示教方式，改造 [Robonine SO-102](https://github.com/roboninecom/SO-ARM102) 的平行夾爪。這是獨立衍生設計。硬體以一套 SO-ARM101 Pro Kit、兩根完整的 **Ø6 × 125 mm** 光軸及兩顆 **6 × 10 × 3 mm MF106** 法蘭軸承為目標。列印前請先核對實收的螺絲、伺服型號與線長。
 
-<p align="center">
-  <img src="../../engineering/06_design/colors/J_G1.png" width="30%" alt="L51 / L60">
-  <img src="../../engineering/06_design/colors/J_J1.png" width="30%" alt="F60 / F61 / F62">
-  <img src="../../engineering/06_design/colors/J_J2.png" width="30%" alt="F62L / F62R">
-</p>
-
-![背面 · 握把、平行夾爪與隱藏式走線](../../engineering/06_design/colors/J_back.png)
-
 - **骨架**　以 16 組三維拓樸最佳化結果指引四支長臂的分岔與粗細，保留關節、鎖點和走線空間，再重建圓角實體。握把、扳機與夾指也採透空造型。可查閱 [密度場](../../engineering/06_design/Topology.html) 與 [建模程式](../../engineering/src/grove.py)。
 - **夾爪**　18 齒小齒輪帶動兩條反向齒條，兩指共同滑行於雙光軸，兩顆軸承支撐齒條背面。幾何開口 **0–84 mm**，實際軟限位必須另留餘量。[夾爪組立 STEP](../../engineering/04_cad/UH02H_ParallelTool.step)
 - **藏線**　[840 組對照](../../engineering/06_design/conceal/paths.html) 顯示，延長線蓋後伺服線可見投影面積較短蓋降低約 **44.1%**，含相機預留線時降低約 **40.9%**。計算不含接頭、陰影與雙臂互遮。關節旁保留自然活動彎。相機、相機線和支架另計。
+
+## 機構與動作示意
+
+以下為 CAD 渲染和動作模擬。實機夾持力與可搬運重量仍待量測。
+
+| ![前臂 L30 的鏤空骨架](../images/j/02_Branch_frame.png) | ![可拆式綠色線蓋](../images/j/04_Cable_covers.png) |
+|---|---|
+| **前臂 L30 的鏤空骨架**  <br>肋條沿孔洞邊緣分岔，在兩端匯入實心的關節固定座。 | **可拆式綠色線蓋**  <br>拆蓋後可檢查伺服線。關節旁的線材留有餘量，方便手臂轉動。 |
+| ![平行夾爪分解圖](../images/j/06_Parallel_gripper.png) | ![B1 試塊夾取模擬](../images/j/07_Grip_simulation.png) |
+| **平行夾爪分解圖**  <br>小齒輪 F61 帶動兩條齒條反向移動，兩支夾指共用同一對光軸。 | **B1 試塊夾取模擬**  <br>夾指沿試塊 40 mm 寬的方向對稱閉合，開口中心保持不動。 |
+| ![雙臂同步模擬](../images/j/01_Teleoperation.png) | ![低障礙搬運模擬](../images/j/08_Transfer_simulation.png) |
+| **雙臂同步模擬**  <br>紫色主動臂示範姿態，橘色從動臂跟隨，夾住藍色方塊。 | **低障礙搬運模擬**  <br>搬運邊長 75 mm 的立方體時，可觀察方塊底面與障礙物之間的間隙。 |
+
+[圖庫 · 18 PNG](GALLERY.md)
 
 ## 工程資料與重建
 

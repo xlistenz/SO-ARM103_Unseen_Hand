@@ -10,6 +10,8 @@
 
 ![Tampak depan · SO-ARM103 · UH02H J](../../engineering/06_design/colors/J_cover.png)
 
+Lengan pemandu berwarna ungu dan hijau dilengkapi pegangan. Lengan pengikut berwarna oranye dan merah dilengkapi penjepit sejajar.　[**Galeri · 18 PNG**](GALLERY.md)
+
 Unseen Hand terdiri atas dua lengan robot untuk meja kerja. Operator menggerakkan pegangan pada lengan pemandu (*leader*, L) dan menekan tuas dengan jari. Lengan pengikut (*follower*, F) dirancang untuk meniru gerakan tersebut dan mengatur jarak antara dua rahang sejajar. Kedua rahang bergerak sama jauh ke arah berlawanan sehingga titik tengah bukaan tetap di tempat.
 
 Desain ini mengadaptasi urutan sendi dan antarmuka servo [SO-101](https://github.com/TheRobotStudio/SO-ARM100) serta mekanisme penjepit paralel [SO-ARM 102](https://github.com/roboninecom/SO-ARM102). Proyek komunitas ini menyediakan desain mekanis, berkas produksi dan simulasi luring. Anda perlu menyiapkan perangkat lunak kendali serta mengalibrasi robot secara terpisah.
@@ -39,19 +41,25 @@ PDF teknis dan antarmuka asli menggunakan bahasa Tionghoa Tradisional. Kode Lati
 
 Total **56 komponen, 10 baki, 1.044,10 g, 112 jam 10 menit** menurut hasil pengirisan. Angka mencakup struktur penyangga dan tepi pelekat, di luar sampel, alat bantu dan cetak ulang. Satu warna per proyek memungkinkan penggunaan satu gulung pada satu waktu tanpa AMS.
 
-<p align="center">
-  <img src="../../engineering/06_design/colors/J_G1.png" width="30%" alt="L51 / L60">
-  <img src="../../engineering/06_design/colors/J_J1.png" width="30%" alt="F60 / F61 / F62">
-  <img src="../../engineering/06_design/colors/J_J2.png" width="30%" alt="F62L / F62R">
-</p>
-
-![Tampak belakang · Pegangan, rahang sejajar dan kabel tersembunyi](../../engineering/06_design/colors/J_back.png)
-
 ## Mengapa rangkanya bercabang?
 
 Hasil 16 perhitungan optimasi topologi tiga dimensi dengan 2.234 iterasi dipakai untuk menentukan letak cabang. Saat cabang dibentuk kembali menjadi model padat yang bisa dicetak, permukaan kontak, lubang pemasangan, dudukan poros dan ruang kabel tetap dipertahankan. Bandingkan [sebaran material](../../engineering/06_design/Topology.html) dan [hasil desain](../../engineering/06_design/Studio.html).
 
 Sebanyak 24 penutup dapat dibuka dari samping. Ada delapan untuk tiap rangkaian servo dan delapan untuk jalur kamera opsional pada F. Dibanding penutup pendek, luas proyeksi kabel servo yang terlihat turun sekitar 44,1% dalam 840 perbandingan. Dengan jalur kamera, penurunannya sekitar 40,9%. [Perbandingan per posisi](../../engineering/06_design/conceal/paths.html) mengukur keterlihatan, bukan panjang kabel. Lengkung bebas di dekat sendi sengaja dipertahankan.
+
+## Mekanisme dan gerak
+
+Gambar ini berasal dari model CAD dan simulasi gerak. Gaya jepit dan kapasitas beban masih perlu diukur pada prototipe fisik.
+
+| ![Rangka bercabang pada lengan bawah L30](../images/j/02_Branch_frame.png) | ![Penutup kabel hijau yang dapat dilepas](../images/j/04_Cable_covers.png) |
+|---|---|
+| **Rangka bercabang pada lengan bawah L30**  <br>Rusuk rangka bercabang mengelilingi bukaan lalu menyatu di dudukan padat pada kedua ujungnya. | **Penutup kabel hijau yang dapat dilepas**  <br>Penutup bisa dilepas untuk memeriksa kabel servo. Kabel diberi kelonggaran agar sendi dapat berputar. |
+| ![Komponen penjepit sejajar](../images/j/06_Parallel_gripper.png) | ![Simulasi penjepitan balok B1](../images/j/07_Grip_simulation.png) |
+| **Komponen penjepit sejajar**  <br>Roda gigi F61 menggerakkan dua batang bergigi ke arah berlawanan. Kedua rahang meluncur pada pasangan batang pemandu yang sama. | **Simulasi penjepitan balok B1**  <br>Kedua rahang menutup secara simetris pada sisi selebar 40 mm sehingga titik tengah bukaan tetap di tempat. |
+| ![Simulasi gerak kedua lengan](../images/j/01_Teleoperation.png) | ![Simulasi pemindahan melewati penghalang rendah](../images/j/08_Transfer_simulation.png) |
+| **Simulasi gerak kedua lengan**  <br>Lengan oranye mengikuti posisi lengan ungu sambil menjepit balok biru. | **Simulasi pemindahan melewati penghalang rendah**  <br>Kubus dengan panjang rusuk 75 mm memperlihatkan celah antara permukaan bawah kubus dan penghalang selama pemindahan. |
+
+[Galeri · 18 PNG](GALLERY.md)
 
 Gunakan [simulasi gerakan](../../engineering/UnseenHand.html) dan [analisis beban](../../engineering/Engineering.html) untuk memilih posisi uji. Tinjau [ketentuan lisensi](../../LICENSING.md) dan pertahankan [atribusi serta catatan modifikasi](../../engineering/NOTICE.md) ketika menyebarluaskan hasil.
 

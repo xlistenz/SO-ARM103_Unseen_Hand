@@ -10,6 +10,8 @@ Dois braços para ensinar um movimento à mão. O operador guia a empunhadura do
 
 ![Vista frontal · SO-ARM103 · UH02H J](../../engineering/06_design/colors/J_cover.png)
 
+O braço de comando, roxo e verde, tem uma empunhadura. O braço seguidor, laranja e vermelho, tem uma garra paralela.　[**Galeria · 18 PNG**](GALLERY.md)
+
 > **UH02H · edição J · protótipo digital.** A geometria e o fatiamento foram verificados. O desempenho do conjunto físico ainda precisa ser medido. A carga de 100 g é uma meta de teste. Evite a extensão máxima mesmo sem carga. O projeto inclui simulações locais e arquivos de fabricação. O controle dos motores exige uma implementação independente.
 
 ## Por onde começar
@@ -34,19 +36,25 @@ A interface de engenharia e os PDFs originais estão em chinês tradicional. Os 
 
 A estimativa inclui suportes e bordas de adesão. Reserve material extra para corpos de prova, gabaritos e reimpressões. Cada arquivo usa um único filamento e dispensa AMS. Antes de reservar mais de quatro dias de impressão para o conjunto, comece pelos [corpos de prova 00](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf).
 
-<p align="center">
-  <img src="../../engineering/06_design/colors/J_G1.png" width="30%" alt="L51 / L60">
-  <img src="../../engineering/06_design/colors/J_J1.png" width="30%" alt="F60 / F61 / F62">
-  <img src="../../engineering/06_design/colors/J_J2.png" width="30%" alt="F62L / F62R">
-</p>
-
-![Vista traseira · Empunhadura, dedos paralelos e cabeamento oculto](../../engineering/06_design/colors/J_back.png)
-
 ## Como surgiram as ramificações
 
 A [otimização topológica](../../engineering/06_design/Topology.html) reuniu 16 estudos tridimensionais e 2 234 iterações. Os mapas de densidade e energia de deformação orientaram a reconstrução das nervuras arredondadas e imprimíveis. Foram preservadas as superfícies de apoio, as guias, os dentes, os acessos aos parafusos e as passagens de cabos. Compare as [variantes pelo mesmo ângulo](../../engineering/04_cad/comparison/index.html) e examine a [repetibilidade do cálculo](../../engineering/03_analysis/volume/repeatability.json).
 
 Em [840 comparações visuais](../../engineering/06_design/conceal/paths.html), as tampas longas reduziram em 44,1% a área visível projetada dos cabos dos servos em relação às curtas. Incluindo o trajeto da câmera, a redução foi de 40,9%. A comparação exclui conectores, sombras e sobreposição entre os braços. Curvas livres junto aos eixos permitem que os cabos acompanhem o movimento.
+
+## Mecanismos e movimentos
+
+As imagens vêm do modelo CAD e de simulações. A força de preensão e a capacidade de carga ainda precisam ser medidas no protótipo físico.
+
+| ![Estrutura vazada do antebraço L30](../images/j/02_Branch_frame.png) | ![Tampas verdes removíveis](../images/j/04_Cable_covers.png) |
+|---|---|
+| **Estrutura vazada do antebraço L30**  <br>As nervuras se ramificam ao redor das aberturas e se unem nos pontos de fixação maciços das duas extremidades. | **Tampas verdes removíveis**  <br>A remoção das tampas dá acesso aos cabos dos servos. A folga nos cabos permite a rotação das articulações. |
+| ![Vista explodida da garra paralela](../images/j/06_Parallel_gripper.png) | ![Simulação de preensão do bloco B1](../images/j/07_Grip_simulation.png) |
+| **Vista explodida da garra paralela**  <br>O pinhão F61 move as duas cremalheiras em sentidos opostos. Os dois dedos deslizam sobre o mesmo par de hastes. | **Simulação de preensão do bloco B1**  <br>Os dedos se fecham de forma simétrica sobre a largura de 40 mm do bloco, mantendo fixo o centro da abertura. |
+| ![Simulação de acompanhamento](../images/j/01_Teleoperation.png) | ![Simulação de transporte sobre um obstáculo baixo](../images/j/08_Transfer_simulation.png) |
+| **Simulação de acompanhamento**  <br>O braço laranja reproduz a postura do braço roxo enquanto segura o bloco azul. | **Simulação de transporte sobre um obstáculo baixo**  <br>O cubo de 75 mm de aresta permite visualizar a folga entre sua base e o obstáculo durante o trajeto. |
+
+[Galeria · 18 PNG](GALLERY.md)
 
 ## Arquivos de engenharia e origem
 

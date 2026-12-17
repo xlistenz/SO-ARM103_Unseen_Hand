@@ -10,6 +10,8 @@ Dos brazos para enseñar un movimiento con la mano. El operador guía la empuña
 
 ![Vista frontal · SO-ARM103 · UH02H J](../../engineering/06_design/colors/J_cover.png)
 
+El brazo de mando, morado y verde, lleva la empuñadura. El seguidor, naranja y rojo, lleva la pinza paralela.　[**Galería · 18 PNG**](GALLERY.md)
+
 > **UH02H · edición J · prototipo digital.** Se han comprobado los modelos y el laminado. Queda por medir el comportamiento del conjunto físico. La carga de 100 g es un objetivo de ensayo. Evita la extensión máxima incluso en vacío. El proyecto contiene simulaciones locales y archivos de fabricación. El control de motores requiere una implementación independiente.
 
 ## Por dónde empezar
@@ -34,19 +36,25 @@ La interfaz de ingeniería y los PDF originales están en chino tradicional. Las
 
 El cálculo incluye soportes y bordes de adhesión. Suma aparte las probetas, los útiles y las reimpresiones. Cada archivo usa un solo filamento y se puede imprimir sin AMS. Antes de dedicar más de cuatro días de máquina al juego completo, empieza por las [probetas 00](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf).
 
-<p align="center">
-  <img src="../../engineering/06_design/colors/J_G1.png" width="30%" alt="L51 / L60">
-  <img src="../../engineering/06_design/colors/J_J1.png" width="30%" alt="F60 / F61 / F62">
-  <img src="../../engineering/06_design/colors/J_J2.png" width="30%" alt="F62L / F62R">
-</p>
-
-![Vista posterior · Empuñadura, dedos paralelos y cableado oculto](../../engineering/06_design/colors/J_back.png)
-
 ## Cómo se diseñaron las ramas
 
 La [optimización topológica](../../engineering/06_design/Topology.html) reunió 16 estudios tridimensionales y 2 234 iteraciones. Los mapas de densidad y energía de deformación guiaron la reconstrucción de nervios redondeados e imprimibles. Se reservaron superficies de apoyo, guías, dentado, accesos de tornillo y pasos de cable. Puedes comparar los [diseños desde el mismo ángulo](../../engineering/04_cad/comparison/index.html) y examinar la [repetibilidad del cálculo](../../engineering/03_analysis/volume/repeatability.json).
 
 En [840 comparaciones visuales](../../engineering/06_design/conceal/paths.html), las tapas largas redujeron el área visible proyectada de los cables de los servos en un 44,1 % frente a las cortas. Al incluir la ruta de cámara, la reducción fue del 40,9 %. La comparación excluye conectores, sombras y ocultación entre brazos. Se mantienen curvas libres junto a los ejes para que el cable pueda moverse.
+
+## Mecanismos y movimiento
+
+Las imágenes proceden del modelo CAD y de simulaciones. La fuerza de agarre y la carga útil aún deben medirse en el prototipo físico.
+
+| ![Estructura abierta del antebrazo L30](../images/j/02_Branch_frame.png) | ![Tapas verdes desmontables](../images/j/04_Cable_covers.png) |
+|---|---|
+| **Estructura abierta del antebrazo L30**  <br>Los nervios se bifurcan alrededor de los huecos y se unen en los anclajes macizos de ambos extremos. | **Tapas verdes desmontables**  <br>Al retirar las tapas se accede al cableado de los servos. La holgura del cable permite que giren las articulaciones. |
+| ![Despiece de la pinza paralela](../images/j/06_Parallel_gripper.png) | ![Simulación de agarre del bloque B1](../images/j/07_Grip_simulation.png) |
+| **Despiece de la pinza paralela**  <br>El piñón F61 mueve las dos cremalleras en sentidos opuestos. Ambos dedos se deslizan sobre las mismas dos varillas. | **Simulación de agarre del bloque B1**  <br>Los dedos se cierran simétricamente sobre los 40 mm de ancho del bloque sin desplazar el centro de la abertura. |
+| ![Simulación de seguimiento](../images/j/01_Teleoperation.png) | ![Simulación de traslado sobre un obstáculo bajo](../images/j/08_Transfer_simulation.png) |
+| **Simulación de seguimiento**  <br>El brazo naranja reproduce la postura del morado mientras sujeta el bloque azul. | **Simulación de traslado sobre un obstáculo bajo**  <br>El cubo de 75 mm de arista permite ver el espacio que queda entre su base y el obstáculo durante el recorrido. |
+
+[Galería · 18 PNG](GALLERY.md)
 
 ## Archivos de ingeniería y procedencia
 
