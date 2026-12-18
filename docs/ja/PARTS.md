@@ -2,7 +2,11 @@
 
 [English](../en/PARTS.md) · [繁體中文](../zh-TW/PARTS.md) · [हिन्दी](../hi/PARTS.md) · [Español](../es/PARTS.md) · [Français](../fr/PARTS.md) · [العربية](../ar/PARTS.md) · [বাংলা](../bn/PARTS.md) · [Русский](../ru/PARTS.md) · [Português](../pt/PARTS.md) · [Bahasa Indonesia](../id/PARTS.md) · **日本語**
 
-[概要](README.md) · [組み立てと検証](BUILD.md) · [対話式チェックリスト](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#ja) · [3D 表示](../../workshop/Service.html) · [図解マニュアル](../../engineering/Guide_zh-TW.pdf)
+[概要](README.md) · [組み立てと検証](BUILD.md) · [対話式チェックリスト](../../print/v0.2.1/Checklist.html#ja) · [3D 表示](../../workshop/Service.html) · [図解マニュアル](../../engineering/Guide_zh-TW.pdf)
+
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　両方の旋回台で中央のリブを下側の横桟につなぎました。v0.2.0 のアーカイブを使う場合は、印刷前に 01 と 03 を差し替えてください。他の部品が印刷済みなら、L10 と F10 だけを再印刷できます。
+>
+> [01 紫](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 オレンジ](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
 全 56 点を各 1 個印刷します。プレート番号は色ごとに 1 から始まります。カバー 24 枚もこの点数に含まれます。図は取り付け位置を示します。取り外す順序とは異なります。
 
@@ -12,7 +16,7 @@
 
 ## 01 · リーダー · 紫
 
-[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
+[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
 
 ### プレート 1 · サポート込みの PETG 使用量 264.32 g · 印刷時間 28 h 43 min
 
@@ -28,7 +32,7 @@
 | `L50` | グリップ基部 | 29.776 g | [STEP](../../engineering/04_cad/STEP/01/L50%20-%20Handle%20root.step) | [STL](../../engineering/04_cad/STL/01/L50%20-%20Handle%20root.stl) |
 | `L60` | レバー | 11.901 g | [STEP](../../engineering/04_cad/STEP/01/L60%20-%20Trigger.step) | [STL](../../engineering/04_cad/STL/01/L60%20-%20Trigger.stl) |
 
-### プレート 2 · サポート込みの PETG 使用量 177.96 g · 印刷時間 15 h 23 min
+### プレート 2 · サポート込みの PETG 使用量 178.18 g · 印刷時間 15 h 24 min
 
 **サポートを使う部品**　L00, L01, L02, L10
 
@@ -37,13 +41,13 @@
 | `L00` | 卓上ベース | 85.097 g | [STEP](../../engineering/04_cad/STEP/03L/L00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03L/L00%20-%20Table%20base.stl) |
 | `L01` | ベース支持部 | 23.104 g | [STEP](../../engineering/04_cad/STEP/03L/L01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03L/L01%20-%20Yaw%20support.stl) |
 | `L02` | 制御基板台 | 9.965 g | [STEP](../../engineering/04_cad/STEP/03L/L02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03L/L02%20-%20XIAO%20plate.stl) |
-| `L10` | 旋回台 | 47.163 g | [STEP](../../engineering/04_cad/STEP/03L/L10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03L/L10%20-%20Turret.stl) |
+| `L10` | 旋回台 | 47.419 g | [STEP](../../print/v0.2.1/cad/L10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/L10%20-%20Turret.stl) |
 
 ## 02 · リーダー · 緑
 
-[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
+[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
 
-### プレート 1 · サポート込みの PETG 使用量 37.19 g · 印刷時間 2 h 48 min
+### プレート 1 · サポート込みの PETG 使用量 37.18 g · 印刷時間 2 h 47 min
 
 **サポートを使う部品**　L51
 
@@ -51,7 +55,7 @@
 |---|---|---:|---|---|
 | `L51` | 操作用グリップ | 35.225 g | [STEP](../../engineering/04_cad/STEP/01/L51%20-%20Teaching%20grip.step) | [STL](../../engineering/04_cad/STL/01/L51%20-%20Teaching%20grip.stl) |
 
-### プレート 2 · サポート込みの PETG 使用量 24.33 g · 印刷時間 4 h 28 min
+### プレート 2 · サポート込みの PETG 使用量 24.38 g · 印刷時間 4 h 29 min
 
 **サポートを使う部品**　L03, L04, L22, L23, L32, L33, L42, L43
 
@@ -68,7 +72,7 @@
 
 ## 03 · フォロワー · オレンジ
 
-[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
+[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
 
 ### プレート 1 · サポート込みの PETG 使用量 233.86 g · 印刷時間 24 h 34 min
 
@@ -82,7 +86,7 @@
 | `F31` | 手首支持部 | 13.514 g | [STEP](../../engineering/04_cad/STEP/02/F31%20-%20Wrist%20saddle.step) | [STL](../../engineering/04_cad/STL/02/F31%20-%20Wrist%20saddle.stl) |
 | `F40` | 手首のピッチ・ロール軸取付部 | 33.498 g | [STEP](../../engineering/04_cad/STEP/02/F40%20-%20Pitch%20and%20roll%20mount.step) | [STL](../../engineering/04_cad/STL/02/F40%20-%20Pitch%20and%20roll%20mount.stl) |
 
-### プレート 2 · サポート込みの PETG 使用量 179.10 g · 印刷時間 15 h 29 min
+### プレート 2 · サポート込みの PETG 使用量 179.37 g · 印刷時間 15 h 30 min
 
 **サポートを使う部品**　F00, F01, F02, F10
 
@@ -91,7 +95,7 @@
 | `F00` | 卓上ベース | 85.097 g | [STEP](../../engineering/04_cad/STEP/03F/F00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03F/F00%20-%20Table%20base.stl) |
 | `F01` | ベース支持部 | 23.861 g | [STEP](../../engineering/04_cad/STEP/03F/F01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03F/F01%20-%20Yaw%20support.stl) |
 | `F02` | 制御基板台 | 9.966 g | [STEP](../../engineering/04_cad/STEP/03F/F02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03F/F02%20-%20XIAO%20plate.stl) |
-| `F10` | 旋回台 | 47.164 g | [STEP](../../engineering/04_cad/STEP/03F/F10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03F/F10%20-%20Turret.stl) |
+| `F10` | 旋回台 | 47.419 g | [STEP](../../print/v0.2.1/cad/F10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/F10%20-%20Turret.stl) |
 
 ### プレート 3 · サポート込みの PETG 使用量 47.22 g · 印刷時間 6 h 07 min
 
@@ -118,7 +122,7 @@
 
 ## 04 · フォロワー · 赤
 
-[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
+[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
 
 ### プレート 1 · サポート込みの PETG 使用量 32.09 g · 印刷時間 5 h 42 min
 
@@ -156,4 +160,4 @@
 
 ![配線カバー](../../workshop/cable-map.png)
 
-[概要](README.md) · [組み立てと検証](BUILD.md) · [対話式チェックリスト](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#ja) · [3D 表示](../../workshop/Service.html) · [図解マニュアル](../../engineering/Guide_zh-TW.pdf)
+[概要](README.md) · [組み立てと検証](BUILD.md) · [対話式チェックリスト](../../print/v0.2.1/Checklist.html#ja) · [3D 表示](../../workshop/Service.html) · [図解マニュアル](../../engineering/Guide_zh-TW.pdf)

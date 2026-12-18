@@ -2,7 +2,11 @@
 
 [English](../en/PARTS.md) · [繁體中文](../zh-TW/PARTS.md) · **हिन्दी** · [Español](../es/PARTS.md) · [Français](../fr/PARTS.md) · [العربية](../ar/PARTS.md) · [বাংলা](../bn/PARTS.md) · [Русский](../ru/PARTS.md) · [Português](../pt/PARTS.md) · [Bahasa Indonesia](../id/PARTS.md) · [日本語](../ja/PARTS.md)
 
-[परिचय](README.md) · [संयोजन और परीक्षण](BUILD.md) · [इंटरैक्टिव जाँच सूची](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#hi) · [3D दृश्य](../../workshop/Service.html) · [सचित्र पुस्तिका](../../engineering/Guide_zh-TW.pdf)
+[परिचय](README.md) · [संयोजन और परीक्षण](BUILD.md) · [इंटरैक्टिव जाँच सूची](../../print/v0.2.1/Checklist.html#hi) · [3D दृश्य](../../workshop/Service.html) · [सचित्र पुस्तिका](../../engineering/Guide_zh-TW.pdf)
+
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　दोनों घूर्णन आधारों की बीच वाली पसली अब नीचे की पट्टी से जुड़ी है। प्रिंट करने से पहले v0.2.0 के संग्रह की 01 और 03 फ़ाइलें बदलें। बाकी पुर्ज़े बन चुके हैं तो केवल L10 और F10 प्रिंट करें।
+>
+> [01 बैंगनी](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 नारंगी](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
 56 पुर्जों में से हर एक को एक बार छापें। हर रंग में प्लेटों की गिनती 1 से शुरू होती है। 24 कवर इन 56 में शामिल हैं। चित्र पुर्जों की जगह दिखाते हैं। खोलने का क्रम अलग हो सकता है।
 
@@ -12,7 +16,7 @@
 
 ## 01 · पहली भुजा · बैंगनी
 
-[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
+[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
 
 ### प्लेट 1 · सपोर्ट सहित PETG 264.32 g · छपाई का समय 28 h 43 min
 
@@ -28,7 +32,7 @@
 | `L50` | हैंडल का आधार | 29.776 g | [STEP](../../engineering/04_cad/STEP/01/L50%20-%20Handle%20root.step) | [STL](../../engineering/04_cad/STL/01/L50%20-%20Handle%20root.stl) |
 | `L60` | ट्रिगर | 11.901 g | [STEP](../../engineering/04_cad/STEP/01/L60%20-%20Trigger.step) | [STL](../../engineering/04_cad/STL/01/L60%20-%20Trigger.stl) |
 
-### प्लेट 2 · सपोर्ट सहित PETG 177.96 g · छपाई का समय 15 h 23 min
+### प्लेट 2 · सपोर्ट सहित PETG 178.18 g · छपाई का समय 15 h 24 min
 
 **सपोर्ट वाले पुर्जे**　L00, L01, L02, L10
 
@@ -37,13 +41,13 @@
 | `L00` | मेज़ का आधार | 85.097 g | [STEP](../../engineering/04_cad/STEP/03L/L00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03L/L00%20-%20Table%20base.stl) |
 | `L01` | आधार का सहारा | 23.104 g | [STEP](../../engineering/04_cad/STEP/03L/L01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03L/L01%20-%20Yaw%20support.stl) |
 | `L02` | नियंत्रक बोर्ड का आसन | 9.965 g | [STEP](../../engineering/04_cad/STEP/03L/L02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03L/L02%20-%20XIAO%20plate.stl) |
-| `L10` | घूर्णन आधार | 47.163 g | [STEP](../../engineering/04_cad/STEP/03L/L10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03L/L10%20-%20Turret.stl) |
+| `L10` | घूर्णन आधार | 47.419 g | [STEP](../../print/v0.2.1/cad/L10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/L10%20-%20Turret.stl) |
 
 ## 02 · पहली भुजा · हरा
 
-[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
+[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
 
-### प्लेट 1 · सपोर्ट सहित PETG 37.19 g · छपाई का समय 2 h 48 min
+### प्लेट 1 · सपोर्ट सहित PETG 37.18 g · छपाई का समय 2 h 47 min
 
 **सपोर्ट वाले पुर्जे**　L51
 
@@ -51,7 +55,7 @@
 |---|---|---:|---|---|
 | `L51` | सिखाने का हैंडल | 35.225 g | [STEP](../../engineering/04_cad/STEP/01/L51%20-%20Teaching%20grip.step) | [STL](../../engineering/04_cad/STL/01/L51%20-%20Teaching%20grip.stl) |
 
-### प्लेट 2 · सपोर्ट सहित PETG 24.33 g · छपाई का समय 4 h 28 min
+### प्लेट 2 · सपोर्ट सहित PETG 24.38 g · छपाई का समय 4 h 29 min
 
 **सपोर्ट वाले पुर्जे**　L03, L04, L22, L23, L32, L33, L42, L43
 
@@ -68,7 +72,7 @@
 
 ## 03 · दूसरी भुजा · नारंगी
 
-[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
+[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
 
 ### प्लेट 1 · सपोर्ट सहित PETG 233.86 g · छपाई का समय 24 h 34 min
 
@@ -82,7 +86,7 @@
 | `F31` | कलाई का सहारा | 13.514 g | [STEP](../../engineering/04_cad/STEP/02/F31%20-%20Wrist%20saddle.step) | [STL](../../engineering/04_cad/STL/02/F31%20-%20Wrist%20saddle.stl) |
 | `F40` | कलाई झुकाने और घुमाने का आसन | 33.498 g | [STEP](../../engineering/04_cad/STEP/02/F40%20-%20Pitch%20and%20roll%20mount.step) | [STL](../../engineering/04_cad/STL/02/F40%20-%20Pitch%20and%20roll%20mount.stl) |
 
-### प्लेट 2 · सपोर्ट सहित PETG 179.10 g · छपाई का समय 15 h 29 min
+### प्लेट 2 · सपोर्ट सहित PETG 179.37 g · छपाई का समय 15 h 30 min
 
 **सपोर्ट वाले पुर्जे**　F00, F01, F02, F10
 
@@ -91,7 +95,7 @@
 | `F00` | मेज़ का आधार | 85.097 g | [STEP](../../engineering/04_cad/STEP/03F/F00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03F/F00%20-%20Table%20base.stl) |
 | `F01` | आधार का सहारा | 23.861 g | [STEP](../../engineering/04_cad/STEP/03F/F01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03F/F01%20-%20Yaw%20support.stl) |
 | `F02` | नियंत्रक बोर्ड का आसन | 9.966 g | [STEP](../../engineering/04_cad/STEP/03F/F02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03F/F02%20-%20XIAO%20plate.stl) |
-| `F10` | घूर्णन आधार | 47.164 g | [STEP](../../engineering/04_cad/STEP/03F/F10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03F/F10%20-%20Turret.stl) |
+| `F10` | घूर्णन आधार | 47.419 g | [STEP](../../print/v0.2.1/cad/F10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/F10%20-%20Turret.stl) |
 
 ### प्लेट 3 · सपोर्ट सहित PETG 47.22 g · छपाई का समय 6 h 07 min
 
@@ -118,7 +122,7 @@
 
 ## 04 · दूसरी भुजा · लाल
 
-[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
+[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
 
 ### प्लेट 1 · सपोर्ट सहित PETG 32.09 g · छपाई का समय 5 h 42 min
 
@@ -156,4 +160,4 @@
 
 ![तार के कवर](../../workshop/cable-map.png)
 
-[परिचय](README.md) · [संयोजन और परीक्षण](BUILD.md) · [इंटरैक्टिव जाँच सूची](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#hi) · [3D दृश्य](../../workshop/Service.html) · [सचित्र पुस्तिका](../../engineering/Guide_zh-TW.pdf)
+[परिचय](README.md) · [संयोजन और परीक्षण](BUILD.md) · [इंटरैक्टिव जाँच सूची](../../print/v0.2.1/Checklist.html#hi) · [3D दृश्य](../../workshop/Service.html) · [सचित्र पुस्तिका](../../engineering/Guide_zh-TW.pdf)

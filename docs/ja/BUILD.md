@@ -2,13 +2,17 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · **日本語**
 
-[概要](README.md) · [部品カタログ](PARTS.md) · [対話式チェックリスト](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#ja) · [図解マニュアル](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　両方の旋回台で中央のリブを下側の横桟につなぎました。v0.2.0 のアーカイブを使う場合は、印刷前に 01 と 03 を差し替えてください。他の部品が印刷済みなら、L10 と F10 だけを再印刷できます。
+>
+> [01 紫](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 オレンジ](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[概要](README.md) · [部品カタログ](PARTS.md) · [対話式チェックリスト](../../print/v0.2.1/Checklist.html#ja) · [図解マニュアル](../../engineering/Guide_zh-TW.pdf)
 
 [プロジェクト概要](README.md) ・ [図解マニュアル](../../engineering/Guide_zh-TW.pdf) ・ [測定記録](../../engineering/Fit_Check.html)
 
-UH02H、配色 J 用の手引きです。繁体字中国語の原本では、7～10 ページに色とプレートの対応表、45～67 ページに配線とカバーの手順、104～105 ページに再スライスとトルクの検証結果があります。[印刷一覧](../../engineering/05_bambu/colors/inventory.csv) の英数字で部品を探してください。原寸図は拡大縮小せず 100% で印刷し、基準寸法を測ってから使います。
+UH02H、配色 J 用の手引きです。繁体字中国語の原本では、7～10 ページに色とプレートの対応表、45～67 ページに配線とカバーの手順、104～105 ページに再スライスとトルクの検証結果があります。[印刷一覧](../../print/v0.2.1/checks/parts.csv) の英数字で部品を探してください。原寸図は拡大縮小せず 100% で印刷し、基準寸法を測ってから使います。
 
-**[製作用パッケージ · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[技術資料一式 · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[チェックサム](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[製作用パッケージ · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[技術資料一式 · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[チェックサム](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · はめあい試験片](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -97,4 +101,4 @@ _組立図の色は部品識別用です。印刷時は J 版のプレート一�
 
 ![配線カバー · BUS / CAM](../../workshop/cable-map.png)
 
-[概要](README.md) · [部品カタログ](PARTS.md) · [対話式チェックリスト](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#ja) · [図解マニュアル](../../engineering/Guide_zh-TW.pdf)
+[概要](README.md) · [部品カタログ](PARTS.md) · [対話式チェックリスト](../../print/v0.2.1/Checklist.html#ja) · [図解マニュアル](../../engineering/Guide_zh-TW.pdf)

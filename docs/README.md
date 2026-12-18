@@ -1,6 +1,8 @@
 # SO-ARM103 · Unseen Hand
-**UH02H · J**　/　[3MF · STEP · STL · URDF](../engineering/)　/　[Releases](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/tag/v0.2.0)　/　[SHA-256](SHA256SUMS.txt)
+**UH02H · J**　/　[3MF · STEP · STL · v0.2.1](../print/v0.2.1/README.md)　/　[Engineering archive · v0.2.0](../engineering/)　/　[SHA-256](../print/v0.2.1/SHA256SUMS.txt)
 ![SO-ARM103](../engineering/06_design/colors/J_high.png)
+
+> **[Print revision v0.2.1](../print/v0.2.1/README.md)** includes the repaired L10 and F10 centre ribs. Use the current 01 and 03 projects or the two individual reprints. The engineering tree, v0.2.0 downloads, assembly views and their checksums preserve the original geometry.
 
 | 11 | 01 | 02 | 03 | 04 · PNG |
 |---|---|---|---|---|
@@ -16,4 +18,4 @@
 | Bahasa Indonesia | [Ikhtisar](id/README.md) | [Perakitan dan pengujian](id/BUILD.md) | [Katalog komponen](id/PARTS.md) | [Galeri](id/GALLERY.md) |
 | 日本語 | [概要](ja/README.md) | [組み立てと検証](ja/BUILD.md) | [部品カタログ](ja/PARTS.md) | [画像集](ja/GALLERY.md) |
 
-[Interactive checklist · 11 languages](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html) · [Reproduction](ENGINEERING.md) · [Contributing](../CONTRIBUTING.md) · [Licence map](../LICENSING.md)
+[Interactive checklist · 11 languages](../print/v0.2.1/Checklist.html) · [Reproduction](ENGINEERING.md) · [Contributing](../CONTRIBUTING.md) · [Licence map](../LICENSING.md)

@@ -2,13 +2,17 @@
 
 **English** · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-[Overview](README.md) · [Parts catalogue](PARTS.md) · [Interactive checklist](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#en) · [Illustrated guide](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　The centre rib now joins the lower rail on both turrets. Replace 01 and 03 from the v0.2.0 archives before printing. Already printed the rest? Use the two single-part files.
+>
+> [01 Purple](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Orange](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[Overview](README.md) · [Parts catalogue](PARTS.md) · [Interactive checklist](../../print/v0.2.1/Checklist.html#en) · [Illustrated guide](../../engineering/Guide_zh-TW.pdf)
 
 [Overview](README.md) · [Illustrated production guide](../../engineering/Guide_zh-TW.pdf) · [Fit and acceptance form](../../engineering/Fit_Check.html)
 
 This guide describes the **UH02H** mechanical revision and the **J** colour split. The naming of the optional J016 covers refers to the latch geometry. Part numbers stay the same between views and across languages. Original engineering interfaces and drawings are in Traditional Chinese. Use pages 7–10 for the colour split, section C for the arms, D for the gripper, pages 45–67 for cable service and pages 104–105 for slicing and torque.
 
-**[Workshop kit · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Full engineering archive · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Checksums](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[Workshop kit · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Full engineering archive · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Checksums](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · Fit samples](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -97,4 +101,4 @@ Run `python -B engineering/src/verify.py` on the unchanged checkout. The [rebuil
 
 ![Cable covers · BUS / CAM](../../workshop/cable-map.png)
 
-[Overview](README.md) · [Parts catalogue](PARTS.md) · [Interactive checklist](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#en) · [Illustrated guide](../../engineering/Guide_zh-TW.pdf)
+[Overview](README.md) · [Parts catalogue](PARTS.md) · [Interactive checklist](../../print/v0.2.1/Checklist.html#en) · [Illustrated guide](../../engineering/Guide_zh-TW.pdf)

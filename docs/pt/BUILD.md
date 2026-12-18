@@ -2,13 +2,17 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · **Português** · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-[Visão geral](README.md) · [Catálogo de peças](PARTS.md) · [Lista de verificação interativa](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#pt) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　A nervura central das duas bases giratórias agora se une à travessa inferior. Antes de imprimir, substitua os projetos 01 e 03 dos pacotes v0.2.0. Se já imprimiu as outras peças, reimprima apenas L10 e F10.
+>
+> [01 Roxo](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Laranja](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[Visão geral](README.md) · [Catálogo de peças](PARTS.md) · [Lista de verificação interativa](../../print/v0.2.1/Checklist.html#pt) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf)
 
 ## Montagem, ajuste e validação
 
 [Voltar aos quatro projetos 3MF](README.md) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf) · [Ficha A4](../../workshop/FieldCard_zh-TW.pdf)
 
-**[Pacote de oficina · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Arquivo completo de engenharia · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Somas de verificação](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[Pacote de oficina · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Arquivo completo de engenharia · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Somas de verificação](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · Corpos de prova de encaixe](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -30,7 +34,7 @@ Compare o conteúdo real de um [Pro Kit](https://robotkingdom.com.tw/product/so-
 1. Abra [00](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf) como projeto no Bambu Studio. Confira o [perfil](../../engineering/05_bambu/saved_parameters.json) para X1 Carbon, bico de 0,4 mm, mesa de PEI texturizada e Generic PETG. Valores iniciais de 255 °C no bico e 70 °C na mesa, primeira camada de 0,20 mm, vazão volumétrica máxima de 10 mm³/s e fator de fluxo de 0,95. Verifique a secagem e a calibração de cada bobina.
 2. Imprima primeiro 00A para conferir os encaixes, depois 00B para a transmissão e 00C para os ramos finos. São 28 amostras, 97,78 g e 14 h 53 por conjunto. Meça a flange do MF106 e teste Q06, Q07 e Q10. O modelo pressupõe Ø11,2 mm e espessura de 0,6 mm. Confira se os dois cursores deslizam sem travar.
 3. A lingueta H avança 0,21 mm de cada lado. Se Q12 e Q13 continuarem apertadas após esfriar e limpar, teste a [amostra curta VJ](../../engineering/05_bambu/options/UnseenHand_Fit_Options_X1C_PETG_v02.3mf) de 0,16 mm. Se passar, substitua só as tampas necessárias pelas [variantes J016](../../engineering/05_bambu/colors/J016/). Não sobreponha as tampas. Examine as marcas após dez ciclos de montagem e desmontagem.
-4. Imprima os quatro projetos J uma única vez. Preserve as orientações, os suportes, os modificadores e os ajustes por peça. A numeração das mesas começa em 1 em cada arquivo. Consulte o [inventário](../../engineering/05_bambu/colors/inventory.csv) e as [seções dos suportes](../../engineering/Supports.html). Limpe bem L02, F02 e a parte traseira dos elos longos. Imprima os [gabaritos](../../engineering/Templates_1to1_zh-TW.pdf) em escala de 100% e meça a régua de controle.
+4. Imprima os quatro projetos J uma única vez. Preserve as orientações, os suportes, os modificadores e os ajustes por peça. A numeração das mesas começa em 1 em cada arquivo. Consulte o [inventário](../../print/v0.2.1/checks/parts.csv) e as [seções dos suportes](../../engineering/Supports.html). Limpe bem L02, F02 e a parte traseira dos elos longos. Imprima os [gabaritos](../../engineering/Templates_1to1_zh-TW.pdf) em escala de 100% e meça a régua de controle.
 
 ## 3 · Monte os braços por subconjuntos
 
@@ -99,4 +103,4 @@ Para modificar o projeto, siga as [instruções de reconstrução](../../enginee
 
 ![Tampas dos cabos · BUS / CAM](../../workshop/cable-map.png)
 
-[Visão geral](README.md) · [Catálogo de peças](PARTS.md) · [Lista de verificação interativa](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#pt) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf)
+[Visão geral](README.md) · [Catálogo de peças](PARTS.md) · [Lista de verificação interativa](../../print/v0.2.1/Checklist.html#pt) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf)

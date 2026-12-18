@@ -2,7 +2,11 @@
 
 [English](../en/PARTS.md) · [繁體中文](../zh-TW/PARTS.md) · [हिन्दी](../hi/PARTS.md) · [Español](../es/PARTS.md) · [Français](../fr/PARTS.md) · [العربية](../ar/PARTS.md) · [বাংলা](../bn/PARTS.md) · [Русский](../ru/PARTS.md) · [Português](../pt/PARTS.md) · **Bahasa Indonesia** · [日本語](../ja/PARTS.md)
 
-[Ikhtisar](README.md) · [Perakitan dan pengujian](BUILD.md) · [Daftar periksa interaktif](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#id) · [Tampilan 3D](../../workshop/Service.html) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
+[Ikhtisar](README.md) · [Perakitan dan pengujian](BUILD.md) · [Daftar periksa interaktif](../../print/v0.2.1/Checklist.html#id) · [Tampilan 3D](../../workshop/Service.html) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
+
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　Rusuk tengah pada kedua dudukan putar kini menyatu dengan palang bawah. Ganti proyek 01 dan 03 dari arsip v0.2.0 sebelum mencetak. Jika komponen lain sudah dicetak, cukup cetak ulang L10 dan F10.
+>
+> [01 Ungu](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Oranye](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
 Cetak masing-masing dari 56 komponen satu kali. Nomor pelat dimulai dari 1 untuk setiap warna. Jumlah ini sudah termasuk 24 penutup. Gambar menunjukkan letak penutup. Urutan pelepasan dapat berbeda.
 
@@ -12,7 +16,7 @@ Cetak masing-masing dari 56 komponen satu kali. Nomor pelat dimulai dari 1 untuk
 
 ## 01 · Pemandu · Ungu
 
-[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
+[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
 
 ### Pelat 1 · PETG termasuk penyangga 264.32 g · Waktu cetak 28 h 43 min
 
@@ -28,7 +32,7 @@ Cetak masing-masing dari 56 komponen satu kali. Nomor pelat dimulai dari 1 untuk
 | `L50` | Pangkal pegangan | 29.776 g | [STEP](../../engineering/04_cad/STEP/01/L50%20-%20Handle%20root.step) | [STL](../../engineering/04_cad/STL/01/L50%20-%20Handle%20root.stl) |
 | `L60` | Tuas | 11.901 g | [STEP](../../engineering/04_cad/STEP/01/L60%20-%20Trigger.step) | [STL](../../engineering/04_cad/STL/01/L60%20-%20Trigger.stl) |
 
-### Pelat 2 · PETG termasuk penyangga 177.96 g · Waktu cetak 15 h 23 min
+### Pelat 2 · PETG termasuk penyangga 178.18 g · Waktu cetak 15 h 24 min
 
 **Komponen dengan penyangga**　L00, L01, L02, L10
 
@@ -37,13 +41,13 @@ Cetak masing-masing dari 56 komponen satu kali. Nomor pelat dimulai dari 1 untuk
 | `L00` | Alas meja | 85.097 g | [STEP](../../engineering/04_cad/STEP/03L/L00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03L/L00%20-%20Table%20base.stl) |
 | `L01` | Penyangga alas | 23.104 g | [STEP](../../engineering/04_cad/STEP/03L/L01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03L/L01%20-%20Yaw%20support.stl) |
 | `L02` | Dudukan papan kendali | 9.965 g | [STEP](../../engineering/04_cad/STEP/03L/L02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03L/L02%20-%20XIAO%20plate.stl) |
-| `L10` | Meja putar | 47.163 g | [STEP](../../engineering/04_cad/STEP/03L/L10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03L/L10%20-%20Turret.stl) |
+| `L10` | Meja putar | 47.419 g | [STEP](../../print/v0.2.1/cad/L10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/L10%20-%20Turret.stl) |
 
 ## 02 · Pemandu · Hijau
 
-[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
+[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
 
-### Pelat 1 · PETG termasuk penyangga 37.19 g · Waktu cetak 2 h 48 min
+### Pelat 1 · PETG termasuk penyangga 37.18 g · Waktu cetak 2 h 47 min
 
 **Komponen dengan penyangga**　L51
 
@@ -51,7 +55,7 @@ Cetak masing-masing dari 56 komponen satu kali. Nomor pelat dimulai dari 1 untuk
 |---|---|---:|---|---|
 | `L51` | Pegangan pemandu | 35.225 g | [STEP](../../engineering/04_cad/STEP/01/L51%20-%20Teaching%20grip.step) | [STL](../../engineering/04_cad/STL/01/L51%20-%20Teaching%20grip.stl) |
 
-### Pelat 2 · PETG termasuk penyangga 24.33 g · Waktu cetak 4 h 28 min
+### Pelat 2 · PETG termasuk penyangga 24.38 g · Waktu cetak 4 h 29 min
 
 **Komponen dengan penyangga**　L03, L04, L22, L23, L32, L33, L42, L43
 
@@ -68,7 +72,7 @@ Cetak masing-masing dari 56 komponen satu kali. Nomor pelat dimulai dari 1 untuk
 
 ## 03 · Pengikut · Oranye
 
-[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
+[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
 
 ### Pelat 1 · PETG termasuk penyangga 233.86 g · Waktu cetak 24 h 34 min
 
@@ -82,7 +86,7 @@ Cetak masing-masing dari 56 komponen satu kali. Nomor pelat dimulai dari 1 untuk
 | `F31` | Penyangga pergelangan | 13.514 g | [STEP](../../engineering/04_cad/STEP/02/F31%20-%20Wrist%20saddle.step) | [STL](../../engineering/04_cad/STL/02/F31%20-%20Wrist%20saddle.stl) |
 | `F40` | Dudukan sumbu tekuk dan putar pergelangan | 33.498 g | [STEP](../../engineering/04_cad/STEP/02/F40%20-%20Pitch%20and%20roll%20mount.step) | [STL](../../engineering/04_cad/STL/02/F40%20-%20Pitch%20and%20roll%20mount.stl) |
 
-### Pelat 2 · PETG termasuk penyangga 179.10 g · Waktu cetak 15 h 29 min
+### Pelat 2 · PETG termasuk penyangga 179.37 g · Waktu cetak 15 h 30 min
 
 **Komponen dengan penyangga**　F00, F01, F02, F10
 
@@ -91,7 +95,7 @@ Cetak masing-masing dari 56 komponen satu kali. Nomor pelat dimulai dari 1 untuk
 | `F00` | Alas meja | 85.097 g | [STEP](../../engineering/04_cad/STEP/03F/F00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03F/F00%20-%20Table%20base.stl) |
 | `F01` | Penyangga alas | 23.861 g | [STEP](../../engineering/04_cad/STEP/03F/F01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03F/F01%20-%20Yaw%20support.stl) |
 | `F02` | Dudukan papan kendali | 9.966 g | [STEP](../../engineering/04_cad/STEP/03F/F02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03F/F02%20-%20XIAO%20plate.stl) |
-| `F10` | Meja putar | 47.164 g | [STEP](../../engineering/04_cad/STEP/03F/F10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03F/F10%20-%20Turret.stl) |
+| `F10` | Meja putar | 47.419 g | [STEP](../../print/v0.2.1/cad/F10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/F10%20-%20Turret.stl) |
 
 ### Pelat 3 · PETG termasuk penyangga 47.22 g · Waktu cetak 6 h 07 min
 
@@ -118,7 +122,7 @@ Cetak masing-masing dari 56 komponen satu kali. Nomor pelat dimulai dari 1 untuk
 
 ## 04 · Pengikut · Merah
 
-[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
+[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
 
 ### Pelat 1 · PETG termasuk penyangga 32.09 g · Waktu cetak 5 h 42 min
 
@@ -156,4 +160,4 @@ Cetak masing-masing dari 56 komponen satu kali. Nomor pelat dimulai dari 1 untuk
 
 ![Penutup kabel](../../workshop/cable-map.png)
 
-[Ikhtisar](README.md) · [Perakitan dan pengujian](BUILD.md) · [Daftar periksa interaktif](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#id) · [Tampilan 3D](../../workshop/Service.html) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
+[Ikhtisar](README.md) · [Perakitan dan pengujian](BUILD.md) · [Daftar periksa interaktif](../../print/v0.2.1/Checklist.html#id) · [Tampilan 3D](../../workshop/Service.html) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)

@@ -2,7 +2,11 @@
 
 [English](../en/PARTS.md) · **繁體中文** · [हिन्दी](../hi/PARTS.md) · [Español](../es/PARTS.md) · [Français](../fr/PARTS.md) · [العربية](../ar/PARTS.md) · [বাংলা](../bn/PARTS.md) · [Русский](../ru/PARTS.md) · [Português](../pt/PARTS.md) · [Bahasa Indonesia](../id/PARTS.md) · [日本語](../ja/PARTS.md)
 
-[專案簡介](README.md) · [組裝與驗收](BUILD.md) · [互動清點表](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#zh-TW) · [3D 檢視](../../workshop/Service.html) · [圖解製作手冊](../../engineering/Guide_zh-TW.pdf)
+[專案簡介](README.md) · [組裝與驗收](BUILD.md) · [互動清點表](../../print/v0.2.1/Checklist.html#zh-TW) · [3D 檢視](../../workshop/Service.html) · [圖解製作手冊](../../engineering/Guide_zh-TW.pdf)
+
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　兩座轉台的中央支肋已接回下橫肋。使用 v0.2.0 壓縮包時，請先換成下方新版 01 和 03。其餘零件已印好的話，只需補印 L10 和 F10。
+>
+> [01 紫色](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 橘色](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
 56 件各印一份，已包含 24 片線蓋。每個色檔都從第 1 盤起算。圖示用來定位，拆卸順序請參閱手冊。
 
@@ -12,7 +16,7 @@
 
 ## 01 · 主動臂 · 紫色
 
-[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
+[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
 
 ### 列印盤 1 · 含支撐耗材 264.32 g · 列印時間 28 h 43 min
 
@@ -28,7 +32,7 @@
 | `L50` | 握把根座 | 29.776 g | [STEP](../../engineering/04_cad/STEP/01/L50%20-%20Handle%20root.step) | [STL](../../engineering/04_cad/STL/01/L50%20-%20Handle%20root.stl) |
 | `L60` | 扳機 | 11.901 g | [STEP](../../engineering/04_cad/STEP/01/L60%20-%20Trigger.step) | [STL](../../engineering/04_cad/STL/01/L60%20-%20Trigger.stl) |
 
-### 列印盤 2 · 含支撐耗材 177.96 g · 列印時間 15 h 23 min
+### 列印盤 2 · 含支撐耗材 178.18 g · 列印時間 15 h 24 min
 
 **有支撐的零件**　L00, L01, L02, L10
 
@@ -37,13 +41,13 @@
 | `L00` | 桌面底座 | 85.097 g | [STEP](../../engineering/04_cad/STEP/03L/L00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03L/L00%20-%20Table%20base.stl) |
 | `L01` | 底座支架 | 23.104 g | [STEP](../../engineering/04_cad/STEP/03L/L01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03L/L01%20-%20Yaw%20support.stl) |
 | `L02` | 控制板座 | 9.965 g | [STEP](../../engineering/04_cad/STEP/03L/L02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03L/L02%20-%20XIAO%20plate.stl) |
-| `L10` | 轉台 | 47.163 g | [STEP](../../engineering/04_cad/STEP/03L/L10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03L/L10%20-%20Turret.stl) |
+| `L10` | 轉台 | 47.419 g | [STEP](../../print/v0.2.1/cad/L10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/L10%20-%20Turret.stl) |
 
 ## 02 · 主動臂 · 綠色
 
-[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
+[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
 
-### 列印盤 1 · 含支撐耗材 37.19 g · 列印時間 2 h 48 min
+### 列印盤 1 · 含支撐耗材 37.18 g · 列印時間 2 h 47 min
 
 **有支撐的零件**　L51
 
@@ -51,7 +55,7 @@
 |---|---|---:|---|---|
 | `L51` | 握把 | 35.225 g | [STEP](../../engineering/04_cad/STEP/01/L51%20-%20Teaching%20grip.step) | [STL](../../engineering/04_cad/STL/01/L51%20-%20Teaching%20grip.stl) |
 
-### 列印盤 2 · 含支撐耗材 24.33 g · 列印時間 4 h 28 min
+### 列印盤 2 · 含支撐耗材 24.38 g · 列印時間 4 h 29 min
 
 **有支撐的零件**　L03, L04, L22, L23, L32, L33, L42, L43
 
@@ -68,7 +72,7 @@
 
 ## 03 · 從動臂 · 橘色
 
-[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
+[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
 
 ### 列印盤 1 · 含支撐耗材 233.86 g · 列印時間 24 h 34 min
 
@@ -82,7 +86,7 @@
 | `F31` | 腕座 | 13.514 g | [STEP](../../engineering/04_cad/STEP/02/F31%20-%20Wrist%20saddle.step) | [STL](../../engineering/04_cad/STL/02/F31%20-%20Wrist%20saddle.stl) |
 | `F40` | 腕部轉接座 | 33.498 g | [STEP](../../engineering/04_cad/STEP/02/F40%20-%20Pitch%20and%20roll%20mount.step) | [STL](../../engineering/04_cad/STL/02/F40%20-%20Pitch%20and%20roll%20mount.stl) |
 
-### 列印盤 2 · 含支撐耗材 179.10 g · 列印時間 15 h 29 min
+### 列印盤 2 · 含支撐耗材 179.37 g · 列印時間 15 h 30 min
 
 **有支撐的零件**　F00, F01, F02, F10
 
@@ -91,7 +95,7 @@
 | `F00` | 桌面底座 | 85.097 g | [STEP](../../engineering/04_cad/STEP/03F/F00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03F/F00%20-%20Table%20base.stl) |
 | `F01` | 底座支架 | 23.861 g | [STEP](../../engineering/04_cad/STEP/03F/F01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03F/F01%20-%20Yaw%20support.stl) |
 | `F02` | 控制板座 | 9.966 g | [STEP](../../engineering/04_cad/STEP/03F/F02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03F/F02%20-%20XIAO%20plate.stl) |
-| `F10` | 轉台 | 47.164 g | [STEP](../../engineering/04_cad/STEP/03F/F10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03F/F10%20-%20Turret.stl) |
+| `F10` | 轉台 | 47.419 g | [STEP](../../print/v0.2.1/cad/F10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/F10%20-%20Turret.stl) |
 
 ### 列印盤 3 · 含支撐耗材 47.22 g · 列印時間 6 h 07 min
 
@@ -118,7 +122,7 @@
 
 ## 04 · 從動臂 · 紅色
 
-[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
+[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
 
 ### 列印盤 1 · 含支撐耗材 32.09 g · 列印時間 5 h 42 min
 
@@ -156,4 +160,4 @@
 
 ![藏線蓋](../../workshop/cable-map.png)
 
-[專案簡介](README.md) · [組裝與驗收](BUILD.md) · [互動清點表](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#zh-TW) · [3D 檢視](../../workshop/Service.html) · [圖解製作手冊](../../engineering/Guide_zh-TW.pdf)
+[專案簡介](README.md) · [組裝與驗收](BUILD.md) · [互動清點表](../../print/v0.2.1/Checklist.html#zh-TW) · [3D 檢視](../../workshop/Service.html) · [圖解製作手冊](../../engineering/Guide_zh-TW.pdf)

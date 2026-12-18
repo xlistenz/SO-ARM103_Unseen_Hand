@@ -2,7 +2,11 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · [Português](../pt/README.md) · **Bahasa Indonesia** · [日本語](../ja/README.md)
 
-[Perakitan dan pengujian](BUILD.md) · [Katalog komponen](PARTS.md) · [Daftar periksa interaktif](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#id) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　Rusuk tengah pada kedua dudukan putar kini menyatu dengan palang bawah. Ganti proyek 01 dan 03 dari arsip v0.2.0 sebelum mencetak. Jika komponen lain sudah dicetak, cukup cetak ulang L10 dan F10.
+>
+> [01 Ungu](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Oranye](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[Perakitan dan pengujian](BUILD.md) · [Katalog komponen](PARTS.md) · [Daftar periksa interaktif](../../print/v0.2.1/Checklist.html#id) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
 
 **UH02H · Skema warna J · Prototipe digital**
 
@@ -18,7 +22,7 @@ Desain ini mengadaptasi urutan sendi dan antarmuka servo [SO-101](https://github
 
 > **Batas pengujian.** Model sudah diperiksa secara digital. Keandalan cetakan, kekuatan kait dan kemampuan mengangkat 100 g masih perlu dibuktikan pada perangkat fisik. Hindari posisi terulur penuh, bahkan tanpa muatan. Konfirmasikan catu daya pemandu sebelum menghubungkannya.
 
-**[Paket kerja · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Arsip teknik lengkap · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Nilai pemeriksaan berkas](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[Paket kerja · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Arsip teknik lengkap · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Nilai pemeriksaan berkas](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · Sampel uji suaian](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -34,12 +38,12 @@ PDF teknis dan antarmuka asli menggunakan bahasa Tionghoa Tradisional. Kode Lati
 
 | Proyek Bambu Studio | Isi | Komponen | Baki | Filamen | Waktu |
 |---|---|---:|---:|---:|---:|
-| [01 Ungu](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | Rangka L, pangkal pegangan, tuas | 11 | 2 | 442,28 g | 44 j 07 m |
-| [02 Hijau](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | Pegangan L51 dan penutup | 9 | 2 | 61,52 g | 7 j 16 m |
-| [03 Oranye](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | Rangka F, dudukan penjepit dan transmisi | 18 | 4 | 465,58 g | 47 j 36 m |
-| [04 Merah](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | Rahang F62L/R dan penutup | 18 | 2 | 74,72 g | 13 j 11 m |
+| [01 Ungu](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | Rangka L, pangkal pegangan, tuas | 11 | 2 | 442,50 g | 44 j 08 m |
+| [02 Hijau](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | Pegangan L51 dan penutup | 9 | 2 | 61,55 g | 7 j 16 m |
+| [03 Oranye](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | Rangka F, dudukan penjepit dan transmisi | 18 | 4 | 465,86 g | 47 j 38 m |
+| [04 Merah](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | Rahang F62L/R dan penutup | 18 | 2 | 74,72 g | 13 j 11 m |
 
-Total **56 komponen, 10 baki, 1.044,10 g, 112 jam 10 menit** menurut hasil pengirisan. Angka mencakup struktur penyangga dan tepi pelekat, di luar sampel, alat bantu dan cetak ulang. Satu warna per proyek memungkinkan penggunaan satu gulung pada satu waktu tanpa AMS.
+Total **56 komponen, 10 baki, 1.044,63 g, 112 jam 12 menit** menurut hasil pengirisan. Angka mencakup struktur penyangga dan tepi pelekat, di luar sampel, alat bantu dan cetak ulang. Satu warna per proyek memungkinkan penggunaan satu gulung pada satu waktu tanpa AMS.
 
 ## Mengapa rangkanya bercabang?
 

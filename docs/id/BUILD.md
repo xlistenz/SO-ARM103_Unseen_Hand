@@ -2,13 +2,17 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · **Bahasa Indonesia** · [日本語](../ja/BUILD.md)
 
-[Ikhtisar](README.md) · [Katalog komponen](PARTS.md) · [Daftar periksa interaktif](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#id) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　Rusuk tengah pada kedua dudukan putar kini menyatu dengan palang bawah. Ganti proyek 01 dan 03 dari arsip v0.2.0 sebelum mencetak. Jika komponen lain sudah dicetak, cukup cetak ulang L10 dan F10.
+>
+> [01 Ungu](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Oranye](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[Ikhtisar](README.md) · [Katalog komponen](PARTS.md) · [Daftar periksa interaktif](../../print/v0.2.1/Checklist.html#id) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
 
 [Ikhtisar proyek](README.md) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf) · [Lembar pengujian](../../engineering/Fit_Check.html)
 
-Gunakan panduan ini untuk UH02H, warna J. Cetak formulir dan gambar ukuran asli pada skala 100%. Ukur garis acuan sebelum menggunakan gambar sebagai mal. Dalam PDF asli berbahasa Tionghoa Tradisional, halaman 7–10 mencantumkan warna dan nomor baki, 45–67 membahas kabel dan kait, sedangkan 104–105 memuat pemeriksaan pengirisan dan torsi. Nomor komponen mengikuti huruf Latin pada [daftar cetak](../../engineering/05_bambu/colors/inventory.csv).
+Gunakan panduan ini untuk UH02H, warna J. Cetak formulir dan gambar ukuran asli pada skala 100%. Ukur garis acuan sebelum menggunakan gambar sebagai mal. Dalam PDF asli berbahasa Tionghoa Tradisional, halaman 7–10 mencantumkan warna dan nomor baki, 45–67 membahas kabel dan kait, sedangkan 104–105 memuat pemeriksaan pengirisan dan torsi. Nomor komponen mengikuti huruf Latin pada [daftar cetak](../../print/v0.2.1/checks/parts.csv).
 
-**[Paket kerja · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Arsip teknik lengkap · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Nilai pemeriksaan berkas](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[Paket kerja · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Arsip teknik lengkap · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Nilai pemeriksaan berkas](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · Sampel uji suaian](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -97,4 +101,4 @@ Di direktori `engineering/` jalankan `python src/verify.py` dengan Python 3.12 t
 
 ![Penutup kabel · BUS / CAM](../../workshop/cable-map.png)
 
-[Ikhtisar](README.md) · [Katalog komponen](PARTS.md) · [Daftar periksa interaktif](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#id) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
+[Ikhtisar](README.md) · [Katalog komponen](PARTS.md) · [Daftar periksa interaktif](../../print/v0.2.1/Checklist.html#id) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)

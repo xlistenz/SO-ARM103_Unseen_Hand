@@ -1,0 +1,30 @@
+{
+  "L": {
+    "yaw_count": 561,
+    "range_deg": [
+      -70,
+      70
+    ],
+    "step_deg": 0.25,
+    "minimum_mm": 6.292104590039661,
+    "at_deg": -50.5,
+    "nearest": "L_base_link_LP",
+    "collisions": 0,
+    "shoulder_hardware_mm": 15.656557709150208,
+    "nearest_hardware": "L_shoulder_link_idler"
+  },
+  "F": {
+    "yaw_count": 561,
+    "range_deg": [
+      -70,
+      70
+    ],
+    "step_deg": 0.25,
+    "minimum_mm": 6.292104590039661,
+    "at_deg": -50.5,
+    "nearest": "F_base_link_FO",
+    "collisions": 0,
+    "shoulder_hardware_mm": 15.656557709150208,
+    "nearest_hardware": "F_shoulder_link_idler"
+  }
+}

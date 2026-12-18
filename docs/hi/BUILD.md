@@ -2,17 +2,21 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · **हिन्दी** · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-[परिचय](README.md) · [पुर्जों की सूची](PARTS.md) · [इंटरैक्टिव जाँच सूची](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#hi) · [सचित्र पुस्तिका](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　दोनों घूर्णन आधारों की बीच वाली पसली अब नीचे की पट्टी से जुड़ी है। प्रिंट करने से पहले v0.2.0 के संग्रह की 01 और 03 फ़ाइलें बदलें। बाकी पुर्ज़े बन चुके हैं तो केवल L10 और F10 प्रिंट करें।
+>
+> [01 बैंगनी](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 नारंगी](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[परिचय](README.md) · [पुर्जों की सूची](PARTS.md) · [इंटरैक्टिव जाँच सूची](../../print/v0.2.1/Checklist.html#hi) · [सचित्र पुस्तिका](../../engineering/Guide_zh-TW.pdf)
 
 ## निर्माण और परीक्षण की विधि
 
 [परियोजना और चार रंगों की फ़ाइलें](README.md) · [विस्तृत चित्र](../../engineering/Guide_zh-TW.pdf) · [परीक्षण अभिलेख](../../engineering/Fit_Check.html)
 
-**[कार्यशाला पैकेज · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[पूरा इंजीनियरिंग संग्रह · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[जाँच योग](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[कार्यशाला पैकेज · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[पूरा इंजीनियरिंग संग्रह · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[जाँच योग](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · फ़िट की जाँच के नमूने](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
-काम की मेज़ पर मूल पुस्तिका और [3D संयोजन](../../engineering/UnseenHand.html) साथ खोलें। पारंपरिक चीनी पाठ में भी `L20` या `F61` जैसे कोड समान हैं। चित्रों में रंग बदल सकते हैं। पहचान कोड और [प्लेट तालिका](../../engineering/05_bambu/colors/inventory.csv) से करें।
+काम की मेज़ पर मूल पुस्तिका और [3D संयोजन](../../engineering/UnseenHand.html) साथ खोलें। पारंपरिक चीनी पाठ में भी `L20` या `F61` जैसे कोड समान हैं। चित्रों में रंग बदल सकते हैं। पहचान कोड और [प्लेट तालिका](../../print/v0.2.1/checks/parts.csv) से करें।
 
 ### 1. सामान और बिजली की जाँच
 
@@ -94,4 +98,4 @@ _चित्रों में रंग पुर्ज़ों की प�
 
 ![तार के कवर · BUS / CAM](../../workshop/cable-map.png)
 
-[परिचय](README.md) · [पुर्जों की सूची](PARTS.md) · [इंटरैक्टिव जाँच सूची](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#hi) · [सचित्र पुस्तिका](../../engineering/Guide_zh-TW.pdf)
+[परिचय](README.md) · [पुर्जों की सूची](PARTS.md) · [इंटरैक्टिव जाँच सूची](../../print/v0.2.1/Checklist.html#hi) · [सचित्र पुस्तिका](../../engineering/Guide_zh-TW.pdf)

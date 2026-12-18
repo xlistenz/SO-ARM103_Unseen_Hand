@@ -2,7 +2,11 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · **हिन्दी** · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · [Português](../pt/README.md) · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
-[संयोजन और परीक्षण](BUILD.md) · [पुर्जों की सूची](PARTS.md) · [इंटरैक्टिव जाँच सूची](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#hi) · [सचित्र पुस्तिका](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　दोनों घूर्णन आधारों की बीच वाली पसली अब नीचे की पट्टी से जुड़ी है। प्रिंट करने से पहले v0.2.0 के संग्रह की 01 और 03 फ़ाइलें बदलें। बाकी पुर्ज़े बन चुके हैं तो केवल L10 और F10 प्रिंट करें।
+>
+> [01 बैंगनी](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 नारंगी](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[संयोजन और परीक्षण](BUILD.md) · [पुर्जों की सूची](PARTS.md) · [इंटरैक्टिव जाँच सूची](../../print/v0.2.1/Checklist.html#hi) · [सचित्र पुस्तिका](../../engineering/Guide_zh-TW.pdf)
 
 **हाथ से सिखाने के लिए दो रोबोटिक भुजाएँ · UH02H · रंग योजना J**
 
@@ -18,7 +22,7 @@
 
 ## पहले क्या खोलें
 
-**[कार्यशाला पैकेज · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[पूरा इंजीनियरिंग संग्रह · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[जाँच योग](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[कार्यशाला पैकेज · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[पूरा इंजीनियरिंग संग्रह · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[जाँच योग](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · फ़िट की जाँच के नमूने](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -32,12 +36,12 @@
 
 | Bambu Studio प्रोजेक्ट | मुख्य पुर्जे | संख्या | प्लेटें | PETG | अनुमानित समय |
 |---|---|---:|---:|---:|---:|
-| [01 बैंगनी](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | आधार, दोनों खंड, कलाई और ट्रिगर | 11 | 2 | 442.28 g | 44 घंटे 07 मिनट |
-| [02 हरा](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | हैंडल L51 और आठ कवर | 9 | 2 | 61.52 g | 7 घंटे 16 मिनट |
-| [03 नारंगी](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | दूसरी भुजा, ग्रिपर का ढाँचा और संचरण | 18 | 4 | 465.58 g | 47 घंटे 36 मिनट |
-| [04 लाल](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | जबड़े F62L और F62R तथा सोलह कवर | 18 | 2 | 74.72 g | 13 घंटे 11 मिनट |
+| [01 बैंगनी](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | आधार, दोनों खंड, कलाई और ट्रिगर | 11 | 2 | 442.50 g | 44 घंटे 08 मिनट |
+| [02 हरा](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | हैंडल L51 और आठ कवर | 9 | 2 | 61.55 g | 7 घंटे 16 मिनट |
+| [03 नारंगी](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | दूसरी भुजा, ग्रिपर का ढाँचा और संचरण | 18 | 4 | 465.86 g | 47 घंटे 38 मिनट |
+| [04 लाल](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | जबड़े F62L और F62R तथा सोलह कवर | 18 | 2 | 74.72 g | 13 घंटे 11 मिनट |
 
-**कुल 56 पुर्जे, 1,044.10 g और 112 घंटे 10 मिनट।** सपोर्ट शामिल हैं। नमूने, जिग और दोबारा छपाई अलग हैं। रंगवार 10% अतिरिक्त रखकर क्रमशः 487, 68, 513 और 83 ग्राम तैयार रखें। हर फ़ाइल एक रंग में छपती है, इसलिए AMS की आवश्यकता नहीं है।
+**कुल 56 पुर्जे, 1,044.63 g और 112 घंटे 12 मिनट।** सपोर्ट शामिल हैं। नमूने, जिग और दोबारा छपाई अलग हैं। रंगवार 10% अतिरिक्त रखकर क्रमशः 487, 68, 513 और 83 ग्राम तैयार रखें। हर फ़ाइल एक रंग में छपती है, इसलिए AMS की आवश्यकता नहीं है।
 
 ## शाखाओं जैसी बनावट क्यों है
 

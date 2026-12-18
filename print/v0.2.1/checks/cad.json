@@ -1,0 +1,10 @@
+{
+  "source_volume": 53543.688709525726,
+  "solid_volume": 53759.20111093945,
+  "step_volume": 53759.20111211738,
+  "added_mm3": 215.51240141372546,
+  "mesh_volume": 53750.722968312,
+  "triangles": 129958,
+  "self_intersections": 0,
+  "shells": 1
+}

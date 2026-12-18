@@ -2,7 +2,11 @@
 
 **English** · [繁體中文](../zh-TW/PARTS.md) · [हिन्दी](../hi/PARTS.md) · [Español](../es/PARTS.md) · [Français](../fr/PARTS.md) · [العربية](../ar/PARTS.md) · [বাংলা](../bn/PARTS.md) · [Русский](../ru/PARTS.md) · [Português](../pt/PARTS.md) · [Bahasa Indonesia](../id/PARTS.md) · [日本語](../ja/PARTS.md)
 
-[Overview](README.md) · [Assembly and tests](BUILD.md) · [Interactive checklist](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#en) · [3D view](../../workshop/Service.html) · [Illustrated guide](../../engineering/Guide_zh-TW.pdf)
+[Overview](README.md) · [Assembly and tests](BUILD.md) · [Interactive checklist](../../print/v0.2.1/Checklist.html#en) · [3D view](../../workshop/Service.html) · [Illustrated guide](../../engineering/Guide_zh-TW.pdf)
+
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　The centre rib now joins the lower rail on both turrets. Replace 01 and 03 from the v0.2.0 archives before printing. Already printed the rest? Use the two single-part files.
+>
+> [01 Purple](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Orange](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
 Print one of each of the 56 parts. Plate numbers restart at 1 for each colour. The 24 covers belong to this count. The diagrams show positions, not the order of removal.
 
@@ -12,7 +16,7 @@ Print one of each of the 56 parts. Plate numbers restart at 1 for each colour. T
 
 ## 01 · Leader · Purple
 
-[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
+[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
 
 ### Plate 1 · PETG with supports 264.32 g · Print time 28 h 43 min
 
@@ -28,7 +32,7 @@ Print one of each of the 56 parts. Plate numbers restart at 1 for each colour. T
 | `L50` | Handle base | 29.776 g | [STEP](../../engineering/04_cad/STEP/01/L50%20-%20Handle%20root.step) | [STL](../../engineering/04_cad/STL/01/L50%20-%20Handle%20root.stl) |
 | `L60` | Trigger | 11.901 g | [STEP](../../engineering/04_cad/STEP/01/L60%20-%20Trigger.step) | [STL](../../engineering/04_cad/STL/01/L60%20-%20Trigger.stl) |
 
-### Plate 2 · PETG with supports 177.96 g · Print time 15 h 23 min
+### Plate 2 · PETG with supports 178.18 g · Print time 15 h 24 min
 
 **Parts with supports**　L00, L01, L02, L10
 
@@ -37,13 +41,13 @@ Print one of each of the 56 parts. Plate numbers restart at 1 for each colour. T
 | `L00` | Table base | 85.097 g | [STEP](../../engineering/04_cad/STEP/03L/L00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03L/L00%20-%20Table%20base.stl) |
 | `L01` | Base bracket | 23.104 g | [STEP](../../engineering/04_cad/STEP/03L/L01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03L/L01%20-%20Yaw%20support.stl) |
 | `L02` | Control board mount | 9.965 g | [STEP](../../engineering/04_cad/STEP/03L/L02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03L/L02%20-%20XIAO%20plate.stl) |
-| `L10` | Turntable | 47.163 g | [STEP](../../engineering/04_cad/STEP/03L/L10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03L/L10%20-%20Turret.stl) |
+| `L10` | Turntable | 47.419 g | [STEP](../../print/v0.2.1/cad/L10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/L10%20-%20Turret.stl) |
 
 ## 02 · Leader · Green
 
-[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
+[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
 
-### Plate 1 · PETG with supports 37.19 g · Print time 2 h 48 min
+### Plate 1 · PETG with supports 37.18 g · Print time 2 h 47 min
 
 **Parts with supports**　L51
 
@@ -51,7 +55,7 @@ Print one of each of the 56 parts. Plate numbers restart at 1 for each colour. T
 |---|---|---:|---|---|
 | `L51` | Teaching grip | 35.225 g | [STEP](../../engineering/04_cad/STEP/01/L51%20-%20Teaching%20grip.step) | [STL](../../engineering/04_cad/STL/01/L51%20-%20Teaching%20grip.stl) |
 
-### Plate 2 · PETG with supports 24.33 g · Print time 4 h 28 min
+### Plate 2 · PETG with supports 24.38 g · Print time 4 h 29 min
 
 **Parts with supports**　L03, L04, L22, L23, L32, L33, L42, L43
 
@@ -68,7 +72,7 @@ Print one of each of the 56 parts. Plate numbers restart at 1 for each colour. T
 
 ## 03 · Follower · Orange
 
-[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
+[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
 
 ### Plate 1 · PETG with supports 233.86 g · Print time 24 h 34 min
 
@@ -82,7 +86,7 @@ Print one of each of the 56 parts. Plate numbers restart at 1 for each colour. T
 | `F31` | Wrist bracket | 13.514 g | [STEP](../../engineering/04_cad/STEP/02/F31%20-%20Wrist%20saddle.step) | [STL](../../engineering/04_cad/STL/02/F31%20-%20Wrist%20saddle.stl) |
 | `F40` | Wrist pitch and roll mount | 33.498 g | [STEP](../../engineering/04_cad/STEP/02/F40%20-%20Pitch%20and%20roll%20mount.step) | [STL](../../engineering/04_cad/STL/02/F40%20-%20Pitch%20and%20roll%20mount.stl) |
 
-### Plate 2 · PETG with supports 179.10 g · Print time 15 h 29 min
+### Plate 2 · PETG with supports 179.37 g · Print time 15 h 30 min
 
 **Parts with supports**　F00, F01, F02, F10
 
@@ -91,7 +95,7 @@ Print one of each of the 56 parts. Plate numbers restart at 1 for each colour. T
 | `F00` | Table base | 85.097 g | [STEP](../../engineering/04_cad/STEP/03F/F00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03F/F00%20-%20Table%20base.stl) |
 | `F01` | Base bracket | 23.861 g | [STEP](../../engineering/04_cad/STEP/03F/F01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03F/F01%20-%20Yaw%20support.stl) |
 | `F02` | Control board mount | 9.966 g | [STEP](../../engineering/04_cad/STEP/03F/F02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03F/F02%20-%20XIAO%20plate.stl) |
-| `F10` | Turntable | 47.164 g | [STEP](../../engineering/04_cad/STEP/03F/F10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03F/F10%20-%20Turret.stl) |
+| `F10` | Turntable | 47.419 g | [STEP](../../print/v0.2.1/cad/F10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/F10%20-%20Turret.stl) |
 
 ### Plate 3 · PETG with supports 47.22 g · Print time 6 h 07 min
 
@@ -118,7 +122,7 @@ Print one of each of the 56 parts. Plate numbers restart at 1 for each colour. T
 
 ## 04 · Follower · Red
 
-[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
+[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
 
 ### Plate 1 · PETG with supports 32.09 g · Print time 5 h 42 min
 
@@ -156,4 +160,4 @@ Print one of each of the 56 parts. Plate numbers restart at 1 for each colour. T
 
 ![Cable covers](../../workshop/cable-map.png)
 
-[Overview](README.md) · [Assembly and tests](BUILD.md) · [Interactive checklist](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#en) · [3D view](../../workshop/Service.html) · [Illustrated guide](../../engineering/Guide_zh-TW.pdf)
+[Overview](README.md) · [Assembly and tests](BUILD.md) · [Interactive checklist](../../print/v0.2.1/Checklist.html#en) · [3D view](../../workshop/Service.html) · [Illustrated guide](../../engineering/Guide_zh-TW.pdf)

@@ -2,7 +2,11 @@
 
 **English** · [繁體中文](docs/zh-TW/README.md) · [हिन्दी](docs/hi/README.md) · [Español](docs/es/README.md) · [Français](docs/fr/README.md) · [العربية](docs/ar/README.md) · [বাংলা](docs/bn/README.md) · [Русский](docs/ru/README.md) · [Português](docs/pt/README.md) · [Bahasa Indonesia](docs/id/README.md) · [日本語](docs/ja/README.md)
 
-[Assembly and tests](docs/en/BUILD.md) · [Parts catalogue](docs/en/PARTS.md) · [Interactive checklist](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#en) · [Illustrated guide](./engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](./print/v0.2.1/README.md)**　The centre rib now joins the lower rail on both turrets. Replace 01 and 03 from the v0.2.0 archives before printing. Already printed the rest? Use the two single-part files.
+>
+> [01 Purple](./print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Orange](./print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](./print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](./print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[Assembly and tests](docs/en/BUILD.md) · [Parts catalogue](docs/en/PARTS.md) · [Interactive checklist](./print/v0.2.1/Checklist.html#en) · [Illustrated guide](./engineering/Guide_zh-TW.pdf)
 
 Guide the **leader** by hand and squeeze the trigger. The **follower** is designed to mirror the pose and move two parallel fingers on a pair of steel rods. The branching PETG frame leaves the joints accessible, while 24 removable covers hide the servo wiring and reserve a separate path to a wrist camera.
 
@@ -10,13 +14,13 @@ Guide the **leader** by hand and squeeze the trigger. The **follower** is design
 
 The purple and green leader carries the grip and trigger. The orange and red follower carries the parallel gripper.　[**Gallery · 18 PNG**](docs/en/GALLERY.md)
 
-**[Build and test a pair](docs/en/BUILD.md)** · [Bill of materials](./engineering/01_inputs/BOM.csv) · [Open the CAD](./engineering/04_cad/) · [Design source](./engineering/src/) · [Contribute](./CONTRIBUTING.md)
+**[Build and test a pair](docs/en/BUILD.md)** · [Bill of materials](./engineering/01_inputs/BOM.csv) · [Open the CAD](./print/v0.2.1/README.md) · [Design source](./engineering/src/) · [Contribute](./CONTRIBUTING.md)
 
 > **Digital prototype · UH02H · colourway J.** CAD, slicing and selected motion paths have been checked digitally. Physical assembly, grip, fatigue life and the **100 g** payload goal remain unverified. Avoid full extension even when empty. Confirm the leader's supply voltage before applying power. This release contains mechanical designs and offline simulations. Firmware and motor control are separate work.
 
 ## Start here
 
-**[Workshop kit · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Full engineering archive · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Checksums](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[Workshop kit · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Full engineering archive · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Checksums](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · Fit samples](./engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](./workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](./workshop/Service.html)
 
@@ -30,13 +34,13 @@ The original drawings, PDFs and engineering interfaces use Traditional Chinese. 
 
 | Bambu Studio project | Printed parts | Pieces | Plates | PETG | Time |
 |---|---|---:|---:|---:|---:|
-| [01 Purple](./engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | Leader frame, wrist, handle base and trigger | 11 | 2 | 442.28 g | 44 h 07 |
-| [02 Green](./engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | Grip L51 and eight covers | 9 | 2 | 61.52 g | 7 h 16 |
-| [03 Orange](./engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | Follower frame, wrist, gripper frame and drive | 18 | 4 | 465.58 g | 47 h 36 |
-| [04 Red](./engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | Two sliding fingers and sixteen covers | 18 | 2 | 74.72 g | 13 h 11 |
-| **Total** | **One pair** | **56** | **10** | **1,044.10 g** | **112 h 10** |
+| [01 Purple](./print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | Leader frame, wrist, handle base and trigger | 11 | 2 | 442.50 g | 44 h 08 |
+| [02 Green](./print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | Grip L51 and eight covers | 9 | 2 | 61.55 g | 7 h 16 |
+| [03 Orange](./print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | Follower frame, wrist, gripper frame and drive | 18 | 4 | 465.86 g | 47 h 38 |
+| [04 Red](./print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | Two sliding fingers and sixteen covers | 18 | 2 | 74.72 g | 13 h 11 |
+| **Total** | **One pair** | **56** | **10** | **1,044.63 g** | **112 h 12** |
 
-Estimates include brims and supports. Allow extra for the [fit samples](./engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf), gauges and repeat prints. The projects target an X1 Carbon with a 0.4 mm nozzle, textured PEI and Generic PETG. No AMS is needed. Keep the object overrides and plate orientations. Check [the plate list](./engineering/05_bambu/colors/inventory.csv) before printing. Plate numbers restart in each project.
+Estimates include brims and supports. Allow extra for the [fit samples](./engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf), gauges and repeat prints. The projects target an X1 Carbon with a 0.4 mm nozzle, textured PEI and Generic PETG. No AMS is needed. Keep the object overrides and plate orientations. Check [the plate list](./print/v0.2.1/checks/parts.csv) before printing. Plate numbers restart in each project.
 
 ## What changed
 

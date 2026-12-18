@@ -2,7 +2,11 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · **العربية** · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · [Português](../pt/README.md) · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
-[التجميع والاختبارات](BUILD.md) · [فهرس القطع](PARTS.md) · [قائمة تحقق تفاعلية](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#ar) · [الدليل المصوّر](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　يتصل الضلع الأوسط في كلتا القاعدتين الدوارتين الآن بالعارضة السفلية. استبدل الملفين 01 و03 من أرشيف الإصدار v0.2.0 قبل الطباعة. إذا طبعت بقية القطع، فأعد طباعة L10 وF10 فقط.
+>
+> [01 بنفسجي](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 برتقالي](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[التجميع والاختبارات](BUILD.md) · [فهرس القطع](PARTS.md) · [قائمة تحقق تفاعلية](../../print/v0.2.1/Checklist.html#ar) · [الدليل المصوّر](../../engineering/Guide_zh-TW.pdf)
 
 <div dir="rtl">
 
@@ -30,7 +34,7 @@
 
 </div>
 
-**[حزمة الورشة · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[الأرشيف الهندسي الكامل · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[قيم التحقق](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[حزمة الورشة · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[الأرشيف الهندسي الكامل · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[قيم التحقق](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · عينات اختبار الملاءمة](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -46,12 +50,12 @@
 
 | مشروع Bambu Studio | الأجزاء الرئيسية | عدد القطع | الألواح | استهلاك PETG | الزمن التقديري |
 |---|---|---:|---:|---:|---:|
-| [01 بنفسجي](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | القاعدة والعضد والساعد والرسغ والزناد | 11 | 2 | 442.28 غ | 44 ساعة و7 دقائق |
-| [02 أخضر](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | المقبض L51 وثمانية أغطية | 9 | 2 | 61.52 غ | 7 ساعات و16 دقيقة |
-| [03 برتقالي](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | هيكل التابعة وإطار القابض وآلية نقل الحركة | 18 | 4 | 465.58 غ | 47 ساعة و36 دقيقة |
-| [04 أحمر](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | الفكّان F62L وF62R وستة عشر غطاءً | 18 | 2 | 74.72 غ | 13 ساعة و11 دقيقة |
+| [01 بنفسجي](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | القاعدة والعضد والساعد والرسغ والزناد | 11 | 2 | 442.50 غ | 44 ساعة و8 دقائق |
+| [02 أخضر](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | المقبض L51 وثمانية أغطية | 9 | 2 | 61.55 غ | 7 ساعات و16 دقيقة |
+| [03 برتقالي](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | هيكل التابعة وإطار القابض وآلية نقل الحركة | 18 | 4 | 465.86 غ | 47 ساعة و38 دقيقة |
+| [04 أحمر](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | الفكّان F62L وF62R وستة عشر غطاءً | 18 | 2 | 74.72 غ | 13 ساعة و11 دقيقة |
 
-**الإجمالي 56 قطعة و1,044.10 غرام و112 ساعة و10 دقائق.** يشمل التقدير الدعامات. تُحسب العينات وأدوات التثبيت وإعادة الطباعة بصورة منفصلة. لتوفير احتياطي 10% جهّز 487 غرامًا من البنفسجي و68 من الأخضر و513 من البرتقالي و83 من الأحمر. يُطبع كل ملف بلون واحد، ويمكن استخدام الطابعة دون نظام AMS.
+**الإجمالي 56 قطعة و1,044.63 غرام و112 ساعة و12 دقيقة.** يشمل التقدير الدعامات. تُحسب العينات وأدوات التثبيت وإعادة الطباعة بصورة منفصلة. لتوفير احتياطي 10% جهّز 487 غرامًا من البنفسجي و68 من الأخضر و513 من البرتقالي و83 من الأحمر. يُطبع كل ملف بلون واحد، ويمكن استخدام الطابعة دون نظام AMS.
 
 ## كيف نشأ شكل الأغصان؟
 

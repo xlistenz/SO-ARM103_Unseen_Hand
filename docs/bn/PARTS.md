@@ -2,7 +2,11 @@
 
 [English](../en/PARTS.md) · [繁體中文](../zh-TW/PARTS.md) · [हिन्दी](../hi/PARTS.md) · [Español](../es/PARTS.md) · [Français](../fr/PARTS.md) · [العربية](../ar/PARTS.md) · **বাংলা** · [Русский](../ru/PARTS.md) · [Português](../pt/PARTS.md) · [Bahasa Indonesia](../id/PARTS.md) · [日本語](../ja/PARTS.md)
 
-[পরিচিতি](README.md) · [সংযোজন ও পরীক্ষা](BUILD.md) · [ইন্টারঅ্যাক্টিভ যাচাই তালিকা](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#bn) · [ত্রিমাত্রিক দৃশ্য](../../workshop/Service.html) · [সচিত্র নির্দেশিকা](../../engineering/Guide_zh-TW.pdf)
+[পরিচিতি](README.md) · [সংযোজন ও পরীক্ষা](BUILD.md) · [ইন্টারঅ্যাক্টিভ যাচাই তালিকা](../../print/v0.2.1/Checklist.html#bn) · [ত্রিমাত্রিক দৃশ্য](../../workshop/Service.html) · [সচিত্র নির্দেশিকা](../../engineering/Guide_zh-TW.pdf)
+
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　দুই ঘূর্ণায়মান বেসের মাঝের পাঁজর এখন নিচের আড়ার সঙ্গে যুক্ত। ছাপার আগে v0.2.0 আর্কাইভের 01 ও 03 ফাইল দুটি বদলে নিন। বাকি অংশ ছাপা হয়ে গেলে শুধু L10 ও F10 আবার ছাপুন।
+>
+> [01 বেগুনি](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 কমলা](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
 56টি যন্ত্রাংশের প্রত্যেকটি একবার করে ছাপুন। প্রতি রঙে প্লেট নম্বর 1 থেকে শুরু। 24টি ঢাকনা এই সংখ্যার মধ্যেই আছে। চিত্রে অংশের অবস্থান দেখানো হয়েছে। খোলার ক্রম আলাদা হতে পারে।
 
@@ -12,7 +16,7 @@
 
 ## 01 · প্রথম বাহু · বেগুনি
 
-[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
+[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
 
 ### প্লেট 1 · সাপোর্টসহ PETG 264.32 g · ছাপার সময় 28 h 43 min
 
@@ -28,7 +32,7 @@
 | `L50` | হাতলের ভিত্তি | 29.776 g | [STEP](../../engineering/04_cad/STEP/01/L50%20-%20Handle%20root.step) | [STL](../../engineering/04_cad/STL/01/L50%20-%20Handle%20root.stl) |
 | `L60` | ট্রিগার | 11.901 g | [STEP](../../engineering/04_cad/STEP/01/L60%20-%20Trigger.step) | [STL](../../engineering/04_cad/STL/01/L60%20-%20Trigger.stl) |
 
-### প্লেট 2 · সাপোর্টসহ PETG 177.96 g · ছাপার সময় 15 h 23 min
+### প্লেট 2 · সাপোর্টসহ PETG 178.18 g · ছাপার সময় 15 h 24 min
 
 **সাপোর্টযুক্ত অংশ**　L00, L01, L02, L10
 
@@ -37,13 +41,13 @@
 | `L00` | টেবিলের ভিত্তি | 85.097 g | [STEP](../../engineering/04_cad/STEP/03L/L00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03L/L00%20-%20Table%20base.stl) |
 | `L01` | ভিত্তির ধারক | 23.104 g | [STEP](../../engineering/04_cad/STEP/03L/L01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03L/L01%20-%20Yaw%20support.stl) |
 | `L02` | নিয়ন্ত্রক বোর্ডের আসন | 9.965 g | [STEP](../../engineering/04_cad/STEP/03L/L02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03L/L02%20-%20XIAO%20plate.stl) |
-| `L10` | ঘূর্ণনভিত্তি | 47.163 g | [STEP](../../engineering/04_cad/STEP/03L/L10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03L/L10%20-%20Turret.stl) |
+| `L10` | ঘূর্ণনভিত্তি | 47.419 g | [STEP](../../print/v0.2.1/cad/L10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/L10%20-%20Turret.stl) |
 
 ## 02 · প্রথম বাহু · সবুজ
 
-[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
+[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
 
-### প্লেট 1 · সাপোর্টসহ PETG 37.19 g · ছাপার সময় 2 h 48 min
+### প্লেট 1 · সাপোর্টসহ PETG 37.18 g · ছাপার সময় 2 h 47 min
 
 **সাপোর্টযুক্ত অংশ**　L51
 
@@ -51,7 +55,7 @@
 |---|---|---:|---|---|
 | `L51` | গতি শেখানোর হাতল | 35.225 g | [STEP](../../engineering/04_cad/STEP/01/L51%20-%20Teaching%20grip.step) | [STL](../../engineering/04_cad/STL/01/L51%20-%20Teaching%20grip.stl) |
 
-### প্লেট 2 · সাপোর্টসহ PETG 24.33 g · ছাপার সময় 4 h 28 min
+### প্লেট 2 · সাপোর্টসহ PETG 24.38 g · ছাপার সময় 4 h 29 min
 
 **সাপোর্টযুক্ত অংশ**　L03, L04, L22, L23, L32, L33, L42, L43
 
@@ -68,7 +72,7 @@
 
 ## 03 · দ্বিতীয় বাহু · কমলা
 
-[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
+[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
 
 ### প্লেট 1 · সাপোর্টসহ PETG 233.86 g · ছাপার সময় 24 h 34 min
 
@@ -82,7 +86,7 @@
 | `F31` | কবজির ধারক | 13.514 g | [STEP](../../engineering/04_cad/STEP/02/F31%20-%20Wrist%20saddle.step) | [STL](../../engineering/04_cad/STL/02/F31%20-%20Wrist%20saddle.stl) |
 | `F40` | কবজি কাত ও ঘোরানোর আসন | 33.498 g | [STEP](../../engineering/04_cad/STEP/02/F40%20-%20Pitch%20and%20roll%20mount.step) | [STL](../../engineering/04_cad/STL/02/F40%20-%20Pitch%20and%20roll%20mount.stl) |
 
-### প্লেট 2 · সাপোর্টসহ PETG 179.10 g · ছাপার সময় 15 h 29 min
+### প্লেট 2 · সাপোর্টসহ PETG 179.37 g · ছাপার সময় 15 h 30 min
 
 **সাপোর্টযুক্ত অংশ**　F00, F01, F02, F10
 
@@ -91,7 +95,7 @@
 | `F00` | টেবিলের ভিত্তি | 85.097 g | [STEP](../../engineering/04_cad/STEP/03F/F00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03F/F00%20-%20Table%20base.stl) |
 | `F01` | ভিত্তির ধারক | 23.861 g | [STEP](../../engineering/04_cad/STEP/03F/F01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03F/F01%20-%20Yaw%20support.stl) |
 | `F02` | নিয়ন্ত্রক বোর্ডের আসন | 9.966 g | [STEP](../../engineering/04_cad/STEP/03F/F02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03F/F02%20-%20XIAO%20plate.stl) |
-| `F10` | ঘূর্ণনভিত্তি | 47.164 g | [STEP](../../engineering/04_cad/STEP/03F/F10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03F/F10%20-%20Turret.stl) |
+| `F10` | ঘূর্ণনভিত্তি | 47.419 g | [STEP](../../print/v0.2.1/cad/F10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/F10%20-%20Turret.stl) |
 
 ### প্লেট 3 · সাপোর্টসহ PETG 47.22 g · ছাপার সময় 6 h 07 min
 
@@ -118,7 +122,7 @@
 
 ## 04 · দ্বিতীয় বাহু · লাল
 
-[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
+[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
 
 ### প্লেট 1 · সাপোর্টসহ PETG 32.09 g · ছাপার সময় 5 h 42 min
 
@@ -156,4 +160,4 @@
 
 ![তারের ঢাকনা](../../workshop/cable-map.png)
 
-[পরিচিতি](README.md) · [সংযোজন ও পরীক্ষা](BUILD.md) · [ইন্টারঅ্যাক্টিভ যাচাই তালিকা](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#bn) · [ত্রিমাত্রিক দৃশ্য](../../workshop/Service.html) · [সচিত্র নির্দেশিকা](../../engineering/Guide_zh-TW.pdf)
+[পরিচিতি](README.md) · [সংযোজন ও পরীক্ষা](BUILD.md) · [ইন্টারঅ্যাক্টিভ যাচাই তালিকা](../../print/v0.2.1/Checklist.html#bn) · [ত্রিমাত্রিক দৃশ্য](../../workshop/Service.html) · [সচিত্র নির্দেশিকা](../../engineering/Guide_zh-TW.pdf)

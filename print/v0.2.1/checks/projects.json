@@ -1,0 +1,370 @@
+{
+  "01": {
+    "file": "01_Leader_Purple_X1C_PETG_04_UH02H.3mf",
+    "plates": [
+      {
+        "plate": 1,
+        "codes": [
+          "L11",
+          "L20",
+          "L30",
+          "L31",
+          "L40",
+          "L50",
+          "L60"
+        ],
+        "grams": 264.31778,
+        "seconds": 103394.125,
+        "warnings": ""
+      },
+      {
+        "plate": 2,
+        "codes": [
+          "L00",
+          "L01",
+          "L02",
+          "L10"
+        ],
+        "grams": 178.182449,
+        "seconds": 55455.90625,
+        "warnings": ""
+      }
+    ],
+    "sha256": "a0dc35c2bdb1e8ec6e9175cf4443273b678573e8e9029a011725fe8c2e42173f"
+  },
+  "02": {
+    "file": "02_Leader_Green_X1C_PETG_04_UH02H.3mf",
+    "plates": [
+      {
+        "plate": 1,
+        "codes": [
+          "L51"
+        ],
+        "grams": 37.177212,
+        "seconds": 10046.1416,
+        "warnings": ""
+      },
+      {
+        "plate": 2,
+        "codes": [
+          "L03",
+          "L04",
+          "L22",
+          "L23",
+          "L32",
+          "L33",
+          "L42",
+          "L43"
+        ],
+        "grams": 24.375965,
+        "seconds": 16117.1582,
+        "warnings": ""
+      }
+    ],
+    "sha256": "cf17b1c76122f152d0634ca9cf4539f279f69a4a6d4e49d37f3c696667f17619"
+  },
+  "03": {
+    "file": "03_Follower_Orange_X1C_PETG_04_UH02H.3mf",
+    "plates": [
+      {
+        "plate": 1,
+        "codes": [
+          "F11",
+          "F20",
+          "F30",
+          "F31",
+          "F40"
+        ],
+        "grams": 233.860458,
+        "seconds": 88466.42969,
+        "warnings": ""
+      },
+      {
+        "plate": 2,
+        "codes": [
+          "F00",
+          "F01",
+          "F02",
+          "F10"
+        ],
+        "grams": 179.370544,
+        "seconds": 55828.51953,
+        "warnings": ""
+      },
+      {
+        "plate": 3,
+        "codes": [
+          "F50",
+          "F60"
+        ],
+        "grams": 47.218014,
+        "seconds": 21999.14648,
+        "warnings": ""
+      },
+      {
+        "plate": 4,
+        "codes": [
+          "F61",
+          "F63L",
+          "F63R",
+          "F64L",
+          "F64R",
+          "F65L",
+          "F65R"
+        ],
+        "grams": 5.409248,
+        "seconds": 5162.35059,
+        "warnings": ""
+      }
+    ],
+    "sha256": "a586169ce6c661223c0bd65243da398cd7491d1fd4d83b5882634ead805c2927"
+  },
+  "04": {
+    "file": "04_Follower_Red_X1C_PETG_04_UH02H.3mf",
+    "plates": [
+      {
+        "plate": 1,
+        "codes": [
+          "F52",
+          "F62L",
+          "F62R"
+        ],
+        "grams": 32.093487,
+        "seconds": 20529.45312,
+        "warnings": ""
+      },
+      {
+        "plate": 2,
+        "codes": [
+          "F03",
+          "F04",
+          "F05",
+          "F13",
+          "F22",
+          "F23",
+          "F24",
+          "F25",
+          "F32",
+          "F33",
+          "F34",
+          "F35",
+          "F41",
+          "F42",
+          "F43"
+        ],
+        "grams": 42.628178,
+        "seconds": 26927.9668,
+        "warnings": ""
+      }
+    ],
+    "sha256": "129f705f88bb449c92d720496d0c45838a163268c65c7301bae72c32c92f63bb"
+  },
+  "L10": {
+    "file": "reprint/L10_Leader_Purple_X1C_PETG.3mf",
+    "plates": [
+      {
+        "plate": 1,
+        "codes": [
+          "L10"
+        ],
+        "grams": 49.567459,
+        "seconds": 16842.47852,
+        "warnings": ""
+      }
+    ],
+    "sha256": "f444de630705a4299ede4b6e77076213d6bebe2e8c10297143a85df793118649"
+  },
+  "F10": {
+    "file": "reprint/F10_Follower_Orange_X1C_PETG.3mf",
+    "plates": [
+      {
+        "plate": 1,
+        "codes": [
+          "F10"
+        ],
+        "grams": 49.567459,
+        "seconds": 16842.00977,
+        "warnings": ""
+      }
+    ],
+    "sha256": "443aa5082ca6913ace796764c046ed62b9f0243e83ab310526bf261b108a3630"
+  },
+  "all": {
+    "file": "combined/UnseenHand_SO101x102_PETG_X1C_04_v02H.3mf",
+    "plates": [
+      {
+        "plate": 1,
+        "codes": [
+          "Q01",
+          "Q02",
+          "Q03",
+          "Q04",
+          "Q05",
+          "Q06",
+          "Q07",
+          "Q12",
+          "Q13",
+          "Q14",
+          "Q15"
+        ],
+        "grams": 62.937767,
+        "seconds": 34351.89844,
+        "warnings": ""
+      },
+      {
+        "plate": 2,
+        "codes": [
+          "Q08",
+          "Q09A",
+          "Q09B",
+          "Q10A",
+          "Q10B",
+          "Q11A",
+          "Q11B",
+          "Q16"
+        ],
+        "grams": 4.062968,
+        "seconds": 4958.73682,
+        "warnings": ""
+      },
+      {
+        "plate": 3,
+        "codes": [
+          "L11",
+          "L20",
+          "L30",
+          "L31",
+          "L40",
+          "L50",
+          "L51",
+          "L60"
+        ],
+        "grams": 301.171448,
+        "seconds": 112869.21094,
+        "warnings": ""
+      },
+      {
+        "plate": 4,
+        "codes": [
+          "F11",
+          "F20",
+          "F30",
+          "F31",
+          "F40"
+        ],
+        "grams": 233.859283,
+        "seconds": 88465.61719,
+        "warnings": ""
+      },
+      {
+        "plate": 5,
+        "codes": [
+          "L00",
+          "L01",
+          "L02",
+          "L10"
+        ],
+        "grams": 178.177567,
+        "seconds": 55452.24609,
+        "warnings": ""
+      },
+      {
+        "plate": 6,
+        "codes": [
+          "F00",
+          "F01",
+          "F02",
+          "F10"
+        ],
+        "grams": 179.371002,
+        "seconds": 55838.55078,
+        "warnings": ""
+      },
+      {
+        "plate": 7,
+        "codes": [
+          "F50",
+          "F52",
+          "F60",
+          "F62L",
+          "F62R"
+        ],
+        "grams": 78.905998,
+        "seconds": 41951.28125,
+        "warnings": ""
+      },
+      {
+        "plate": 8,
+        "codes": [
+          "F61",
+          "F63L",
+          "F63R",
+          "F64L",
+          "F64R",
+          "F65L",
+          "F65R"
+        ],
+        "grams": 5.409248,
+        "seconds": 5162.29199,
+        "warnings": ""
+      },
+      {
+        "plate": 9,
+        "codes": [
+          "L03",
+          "L04",
+          "L22",
+          "L23",
+          "L32",
+          "L33",
+          "L42",
+          "L43"
+        ],
+        "grams": 24.319208,
+        "seconds": 16095.4541,
+        "warnings": ""
+      },
+      {
+        "plate": 10,
+        "codes": [
+          "F03",
+          "F04",
+          "F05",
+          "F13",
+          "F22",
+          "F23",
+          "F24",
+          "F25",
+          "F32",
+          "F33",
+          "F34",
+          "F35",
+          "F41",
+          "F42",
+          "F43"
+        ],
+        "grams": 42.529442,
+        "seconds": 26895.5625,
+        "warnings": ""
+      },
+      {
+        "plate": 11,
+        "codes": [
+          "Q17A",
+          "Q17B",
+          "Q17C",
+          "Q18A",
+          "Q18B",
+          "Q18C",
+          "Q19",
+          "Q20",
+          "Q21"
+        ],
+        "grams": 30.783333,
+        "seconds": 14261.36523,
+        "warnings": ""
+      }
+    ],
+    "sha256": "33dd6c336061f0196a042f0c005f20c6f01a13756b57df41ce0feaaf78b74d57"
+  }
+}

@@ -2,7 +2,11 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · **বাংলা** · [Русский](../ru/README.md) · [Português](../pt/README.md) · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
-[সংযোজন ও পরীক্ষা](BUILD.md) · [যন্ত্রাংশের তালিকা](PARTS.md) · [ইন্টারঅ্যাক্টিভ যাচাই তালিকা](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#bn) · [সচিত্র নির্দেশিকা](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　দুই ঘূর্ণায়মান বেসের মাঝের পাঁজর এখন নিচের আড়ার সঙ্গে যুক্ত। ছাপার আগে v0.2.0 আর্কাইভের 01 ও 03 ফাইল দুটি বদলে নিন। বাকি অংশ ছাপা হয়ে গেলে শুধু L10 ও F10 আবার ছাপুন।
+>
+> [01 বেগুনি](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 কমলা](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[সংযোজন ও পরীক্ষা](BUILD.md) · [যন্ত্রাংশের তালিকা](PARTS.md) · [ইন্টারঅ্যাক্টিভ যাচাই তালিকা](../../print/v0.2.1/Checklist.html#bn) · [সচিত্র নির্দেশিকা](../../engineering/Guide_zh-TW.pdf)
 
 **হাতে চালিয়ে গতি শেখানোর জন্য এক জোড়া রোবট বাহু · UH02H · রঙের বিন্যাস J**
 
@@ -18,7 +22,7 @@
 
 ## কোথা থেকে শুরু করবেন
 
-**[কর্মশালার প্যাকেজ · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[সম্পূর্ণ প্রকৌশল সংগ্রহ · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[চেকসাম](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[কর্মশালার প্যাকেজ · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[সম্পূর্ণ প্রকৌশল সংগ্রহ · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[চেকসাম](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · মাপ মেলানোর নমুনা](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -32,12 +36,12 @@
 
 | Bambu Studio ফাইল | প্রধান অংশ | সংখ্যা | প্লেট | PETG | আনুমানিক সময় |
 |---|---|---:|---:|---:|---:|
-| [01 বেগুনি](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | ভিত্তি, বাহুর দুই খণ্ড, কবজি ও ট্রিগার | 11 | 2 | 442.28 g | 44 ঘণ্টা 07 মিনিট |
-| [02 সবুজ](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | হাতল L51 ও আটটি ঢাকনা | 9 | 2 | 61.52 g | 7 ঘণ্টা 16 মিনিট |
-| [03 কমলা](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | দ্বিতীয় বাহু, গ্রিপারের ফ্রেম ও চালক যন্ত্রাংশ | 18 | 4 | 465.58 g | 47 ঘণ্টা 36 মিনিট |
-| [04 লাল](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | F62L ও F62R চোয়াল এবং ষোলোটি ঢাকনা | 18 | 2 | 74.72 g | 13 ঘণ্টা 11 মিনিট |
+| [01 বেগুনি](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | ভিত্তি, বাহুর দুই খণ্ড, কবজি ও ট্রিগার | 11 | 2 | 442.50 g | 44 ঘণ্টা 08 মিনিট |
+| [02 সবুজ](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | হাতল L51 ও আটটি ঢাকনা | 9 | 2 | 61.55 g | 7 ঘণ্টা 16 মিনিট |
+| [03 কমলা](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | দ্বিতীয় বাহু, গ্রিপারের ফ্রেম ও চালক যন্ত্রাংশ | 18 | 4 | 465.86 g | 47 ঘণ্টা 38 মিনিট |
+| [04 লাল](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | F62L ও F62R চোয়াল এবং ষোলোটি ঢাকনা | 18 | 2 | 74.72 g | 13 ঘণ্টা 11 মিনিট |
 
-**মোট 56টি অংশ, 1,044.10 g এবং 112 ঘণ্টা 10 মিনিট।** সাপোর্টের উপাদান ধরা হয়েছে। নমুনা, জিগ ও পুনর্মুদ্রণ আলাদা। 10% বাড়তি রেখে রং অনুযায়ী যথাক্রমে 487, 68, 513 ও 83 গ্রাম রাখুন। প্রতিটি ফাইলে এক রং ব্যবহার করা হয় বলে AMS লাগবে না।
+**মোট 56টি অংশ, 1,044.63 g এবং 112 ঘণ্টা 12 মিনিট।** সাপোর্টের উপাদান ধরা হয়েছে। নমুনা, জিগ ও পুনর্মুদ্রণ আলাদা। 10% বাড়তি রেখে রং অনুযায়ী যথাক্রমে 487, 68, 513 ও 83 গ্রাম রাখুন। প্রতিটি ফাইলে এক রং ব্যবহার করা হয় বলে AMS লাগবে না।
 
 ## গাছের ডালের মতো কাঠামো কেন
 

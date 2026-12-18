@@ -40,19 +40,51 @@ def data():
     assert len(items)==56 and len(plates)==10 and set(items)==set(mass)
     assert len([v for v in items.values() if v['t'] in (3,4)])==24
     return items,plates
+ACTIVE='print/v0.2.1'
+PACK=ROOT/ACTIVE
+UPDATES=json.loads((ROOT/'tools/i18n/turret-update.json').read_text('utf8'))
+def notice(code,root='../../'):
+    link=root+ACTIVE+'/'
+    p=' · '.join(f"[{i+1:02d} {T[code]['color'][i]}]({link}{a['filename']})" for i,a in enumerate(DATA['items']) if i in (0,2))
+    return f"> **[v0.2.1 · L10 / F10]({link}README.md)**　{UPDATES[code]}\n>\n> {p} · [L10]({link}reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10]({link}reprint/F10_Follower_Orange_X1C_PETG.3mf)"
+def current():
+    items,plates=data()
+    masses=json.loads((PACK/'checks/net_g.json').read_bytes())
+    projects=json.loads((PACK/'checks/projects.json').read_bytes())
+    for k,v in items.items():
+        v['m']=round(masses[k],3)
+        if k in ('L10','F10'):
+            for ext in ('step','stl'):
+                v[ext]=quote(f'{ACTIVE}/cad/{k} - Turret.{ext}')
+    for p in plates:
+        file=projects[f"{p['i']+1:02d}"]
+        r=file['plates'][p['p']-1]
+        assert file['file']==p['name'] and r['plate']==p['p'] and set(r['codes'])==set(p['ids'])
+        p.update(grams=round(r['grams'],2),minutes=round(r['seconds']/60))
+    return items,plates
+def current_checklist(template,items,plates):
+    payload=json.dumps(dict(items=items,plates=plates,lang=LANG,t=T,base=URL,release=REL),ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
+    path=f'{URL}/raw/refs/heads/main/{ACTIVE}/'
+    result=template.replace('@@DATA@@',payload).replace('/blob/v0.2.0/','/blob/main/')
+    result=result.replace('D.release+p.name',f'"{path}"+p.name')
+    result=result.replace('link(l,D.release+u)',f'link(l,u.endsWith(".zip")?D.base+"/tree/main/{ACTIVE}":u.endsWith(".txt")?"{path}"+u:D.release+u)')
+    result=result.replace('<title>','<title>v0.2.1 · ')
+    assert 'D.release+p.name' not in result and '@@' not in result
+    return result
+
 def name(t,k,o):
     part=t['types'][o['t']]
     return part+(' · '+t['left' if k.endswith('L') else 'right'] if k.endswith(('L','R')) else '')
 def groups(code,root='../../'):
     t=T[code]
-    return ' · '.join(f'[{t[x]}]({href})' for x,href in [('home','README.md'),('build','BUILD.md'),('web',REL+'UnseenHand_J_Checklist.html#'+code),('view',root+'workshop/Service.html'),('guide',root+'engineering/Guide_zh-TW.pdf')])
+    return ' · '.join(f'[{t[x]}]({href})' for x,href in [('home','README.md'),('build','BUILD.md'),('web',root+ACTIVE+'/Checklist.html#'+code),('view',root+'workshop/Service.html'),('guide',root+'engineering/Guide_zh-TW.pdf')])
 def render(code,items,plates):
     t=T[code]; s=[f"# SO-ARM103 · {t['parts']}",nav(code,'PARTS.md'),groups(code)]
     if code=='ar':s+=['<div dir="rtl">']
-    s += [t['intro'],'> '+t['axis'],f"![{t['back']}](../../engineering/06_design/colors/J_back.png)"]
+    s += [notice(code),t['intro'],'> '+t['axis'],f"![{t['back']}](../../engineering/06_design/colors/J_back.png)"]
     for i,a in enumerate(DATA['items']):
         s.append(f"## 0{i+1} · {t['arm'][i//2]} · {t['color'][i]}")
-        s.append(f"[{a['filename']}](../../engineering/05_bambu/colors/{a['filename']})")
+        s.append(f"[{a['filename']}](../../{ACTIVE}/{a['filename']})")
         for p in [p for p in plates if p['i']==i]:
             m=p['minutes']
             s.append(f"### {t['plate']} {p['p']} · {t['mass']} {p['grams']:.2f} g · {t['time']} {m//60} h {m%60:02d} min")
@@ -67,6 +99,7 @@ def render(code,items,plates):
     return '\n\n'.join(s)+'\n'
 def generate(check=False):
     items,plates=data()
+    current_parts,current_plates=current()
     def emit(f,x):
         p=ROOT/f
         if check:assert p.read_bytes()==x.encode('utf8'),str(p)
@@ -76,12 +109,14 @@ def generate(check=False):
     for code in LANG:
         t=T[code]
         assert set(t)==set(T['en']) and len(t['types'])==21 and len(t['arm'])==2 and len(t['color'])==4
-        emit('docs/'+code+'/PARTS.md',render(code,items,plates))
+        emit('docs/'+code+'/PARTS.md',render(code,current_parts,current_plates))
     f=(ROOT/'tools/checklist.template.html').read_text('utf8')
     payload=json.dumps(dict(items=items,plates=plates,lang=LANG,t=T,base=URL,release=REL),ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')
-    f=f.replace('@@DATA@@',payload)
+    archived_payload=payload
     for id,path in [('COVER',E/'06_design/colors/J_cover.png'),('REAR',E/'06_design/colors/J_back.png'),('CABLE',ROOT/'workshop/cable-map.png')]:
         f=f.replace('@@'+id+'@@','data:image/png;base64,'+base64.b64encode(path.read_bytes()).decode())
+    emit(ACTIVE+'/Checklist.html',current_checklist(f,current_parts,current_plates))
+    f=f.replace('@@DATA@@',archived_payload)
     assert '@@' not in f
     emit('workshop/UnseenHand_J_Checklist.html',f)
     print(f"{len(T)} locales, {len(items)} parts, {len(plates)} plates, {len(f.encode())} bytes")

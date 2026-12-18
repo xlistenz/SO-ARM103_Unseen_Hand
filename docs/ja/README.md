@@ -2,7 +2,11 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · [Português](../pt/README.md) · [Bahasa Indonesia](../id/README.md) · **日本語**
 
-[組み立てと検証](BUILD.md) · [部品カタログ](PARTS.md) · [対話式チェックリスト](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#ja) · [図解マニュアル](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　両方の旋回台で中央のリブを下側の横桟につなぎました。v0.2.0 のアーカイブを使う場合は、印刷前に 01 と 03 を差し替えてください。他の部品が印刷済みなら、L10 と F10 だけを再印刷できます。
+>
+> [01 紫](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 オレンジ](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[組み立てと検証](BUILD.md) · [部品カタログ](PARTS.md) · [対話式チェックリスト](../../print/v0.2.1/Checklist.html#ja) · [図解マニュアル](../../engineering/Guide_zh-TW.pdf)
 
 **UH02H ・ 配色 J ・ デジタル試作版**
 
@@ -18,7 +22,7 @@ Unseen Hand は、卓上で使う操作側と作業側のロボットアーム�
 
 > **製作前にご確認ください。** 検証はデジタル上で行いました。実機での造形精度、爪や留め具の耐久性、100 g の把持性能は未確認です。最大まで伸ばした姿勢は無負荷でも定格トルクを超える計算です。リーダー側の電源仕様も確認が済むまで通電しないでください。
 
-**[製作用パッケージ · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[技術資料一式 · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[チェックサム](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[製作用パッケージ · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[技術資料一式 · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[チェックサム](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · はめあい試験片](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -34,12 +38,12 @@ Unseen Hand は、卓上で使う操作側と作業側のロボットアーム�
 
 | Bambu Studio | 主な部品 | 点数 | プレート数 | 材料 | 時間 |
 |---|---|---:|---:|---:|---:|
-| [01 紫](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | L のフレーム、グリップ基部、レバー | 11 | 2 | 442.28 g | 44 時間 07 分 |
-| [02 緑](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | グリップ L51、配線カバー | 9 | 2 | 61.52 g | 7 時間 16 分 |
-| [03 オレンジ](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | F のフレーム、グリッパー支持部、駆動部 | 18 | 4 | 465.58 g | 47 時間 36 分 |
-| [04 赤](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | 左右の爪 F62L/R、配線カバー | 18 | 2 | 74.72 g | 13 時間 11 分 |
+| [01 紫](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | L のフレーム、グリップ基部、レバー | 11 | 2 | 442.50 g | 44 時間 08 分 |
+| [02 緑](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | グリップ L51、配線カバー | 9 | 2 | 61.55 g | 7 時間 16 分 |
+| [03 オレンジ](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | F のフレーム、グリッパー支持部、駆動部 | 18 | 4 | 465.86 g | 47 時間 38 分 |
+| [04 赤](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | 左右の爪 F62L/R、配線カバー | 18 | 2 | 74.72 g | 13 時間 11 分 |
 
-合計 **56 点、10 プレート、1,044.10 g、112 時間 10 分**。サポートとブリムを含むスライス結果です。試験片、治具、再印刷分は含みません。各プロジェクトは単色なので、AMS がなくても造形できます。
+合計 **56 点、10 プレート、1,044.63 g、112 時間 12 分**。サポートとブリムを含むスライス結果です。試験片、治具、再印刷分は含みません。各プロジェクトは単色なので、AMS がなくても造形できます。
 
 ## 枝分かれしたフレームと内部配線
 

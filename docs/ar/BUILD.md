@@ -2,7 +2,11 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · **العربية** · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-[نظرة عامة](README.md) · [فهرس القطع](PARTS.md) · [قائمة تحقق تفاعلية](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#ar) · [الدليل المصوّر](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　يتصل الضلع الأوسط في كلتا القاعدتين الدوارتين الآن بالعارضة السفلية. استبدل الملفين 01 و03 من أرشيف الإصدار v0.2.0 قبل الطباعة. إذا طبعت بقية القطع، فأعد طباعة L10 وF10 فقط.
+>
+> [01 بنفسجي](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 برتقالي](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[نظرة عامة](README.md) · [فهرس القطع](PARTS.md) · [قائمة تحقق تفاعلية](../../print/v0.2.1/Checklist.html#ar) · [الدليل المصوّر](../../engineering/Guide_zh-TW.pdf)
 
 <div dir="rtl">
 
@@ -12,13 +16,13 @@
 
 </div>
 
-**[حزمة الورشة · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[الأرشيف الهندسي الكامل · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[قيم التحقق](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[حزمة الورشة · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[الأرشيف الهندسي الكامل · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[قيم التحقق](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · عينات اختبار الملاءمة](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
 <div dir="rtl">
 
-افتح [مشهد التجميع](../../engineering/UnseenHand.html) إلى جانب الدليل المصوّر. تحتفظ الرسوم الصينية بالرموز نفسها مثل `L20` و`F61`. إن اختلف لون القطعة في رسم قديم، اعتمد رمزها و[جدول الألواح](../../engineering/05_bambu/colors/inventory.csv).
+افتح [مشهد التجميع](../../engineering/UnseenHand.html) إلى جانب الدليل المصوّر. تحتفظ الرسوم الصينية بالرموز نفسها مثل `L20` و`F61`. إن اختلف لون القطعة في رسم قديم، اعتمد رمزها و[جدول الألواح](../../print/v0.2.1/checks/parts.csv).
 
 ### 1. فرز العتاد ومراجعة التغذية
 
@@ -102,4 +106,4 @@ _ألوان الرسومات لتوضيح الأجزاء. اتبع قائمة أ
 
 ![أغطية الأسلاك · BUS / CAM](../../workshop/cable-map.png)
 
-[نظرة عامة](README.md) · [فهرس القطع](PARTS.md) · [قائمة تحقق تفاعلية](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#ar) · [الدليل المصوّر](../../engineering/Guide_zh-TW.pdf)
+[نظرة عامة](README.md) · [فهرس القطع](PARTS.md) · [قائمة تحقق تفاعلية](../../print/v0.2.1/Checklist.html#ar) · [الدليل المصوّر](../../engineering/Guide_zh-TW.pdf)

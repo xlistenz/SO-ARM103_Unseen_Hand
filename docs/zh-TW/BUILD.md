@@ -2,13 +2,17 @@
 
 [English](../en/BUILD.md) · **繁體中文** · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-[專案簡介](README.md) · [零件目錄](PARTS.md) · [互動清點表](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#zh-TW) · [圖解製作手冊](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　兩座轉台的中央支肋已接回下橫肋。使用 v0.2.0 壓縮包時，請先換成下方新版 01 和 03。其餘零件已印好的話，只需補印 L10 和 F10。
+>
+> [01 紫色](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 橘色](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[專案簡介](README.md) · [零件目錄](PARTS.md) · [互動清點表](../../print/v0.2.1/Checklist.html#zh-TW) · [圖解製作手冊](../../engineering/Guide_zh-TW.pdf)
 
 [專案簡介](README.md) · [109 頁製作手冊](../../engineering/Guide_zh-TW.pdf) · [配合與驗收紀錄](../../engineering/Fit_Check.html)
 
 這份指南適用於 UH02H 機構、J 分色。J016 是另一種卡扣尺寸。製作手冊第 7–10 頁核對分色，C 章裝兩臂，D 章裝夾爪，第 45–67 頁處理藏線，第 104–105 頁核對切片與力矩。原始圖面、手冊和工程頁採用繁體中文，11 種語言均使用相同件號。
 
-**[整合工作包 · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[完整工程包 · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[校驗碼](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[整合工作包 · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[完整工程包 · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[校驗碼](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · 配合試片](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -97,4 +101,4 @@ _組裝示意圖以識別色區分零件。列印請依 J 版分色盤表。_
 
 ![藏線蓋 · BUS / CAM](../../workshop/cable-map.png)
 
-[專案簡介](README.md) · [零件目錄](PARTS.md) · [互動清點表](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#zh-TW) · [圖解製作手冊](../../engineering/Guide_zh-TW.pdf)
+[專案簡介](README.md) · [零件目錄](PARTS.md) · [互動清點表](../../print/v0.2.1/Checklist.html#zh-TW) · [圖解製作手冊](../../engineering/Guide_zh-TW.pdf)

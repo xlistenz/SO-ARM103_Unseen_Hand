@@ -2,9 +2,13 @@
 
 [English](../en/PARTS.md) · [繁體中文](../zh-TW/PARTS.md) · [हिन्दी](../hi/PARTS.md) · [Español](../es/PARTS.md) · [Français](../fr/PARTS.md) · **العربية** · [বাংলা](../bn/PARTS.md) · [Русский](../ru/PARTS.md) · [Português](../pt/PARTS.md) · [Bahasa Indonesia](../id/PARTS.md) · [日本語](../ja/PARTS.md)
 
-[نظرة عامة](README.md) · [التجميع والاختبارات](BUILD.md) · [قائمة تحقق تفاعلية](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#ar) · [عرض ثلاثي الأبعاد](../../workshop/Service.html) · [الدليل المصوّر](../../engineering/Guide_zh-TW.pdf)
+[نظرة عامة](README.md) · [التجميع والاختبارات](BUILD.md) · [قائمة تحقق تفاعلية](../../print/v0.2.1/Checklist.html#ar) · [عرض ثلاثي الأبعاد](../../workshop/Service.html) · [الدليل المصوّر](../../engineering/Guide_zh-TW.pdf)
 
 <div dir="rtl">
+
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　يتصل الضلع الأوسط في كلتا القاعدتين الدوارتين الآن بالعارضة السفلية. استبدل الملفين 01 و03 من أرشيف الإصدار v0.2.0 قبل الطباعة. إذا طبعت بقية القطع، فأعد طباعة L10 وF10 فقط.
+>
+> [01 بنفسجي](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 برتقالي](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
 اطبع نسخة واحدة من كل قطعة من القطع الـ56. يبدأ ترقيم الألواح من 1 لكل لون. يشمل العدد الأغطية الأربعة والعشرين. تبيّن الرسوم مواقع القطع وقد يختلف ترتيب الفك.
 
@@ -14,7 +18,7 @@
 
 ## 01 · القائدة · بنفسجي
 
-[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
+[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
 
 ### اللوح 1 · كمية PETG مع الدعامات 264.32 g · مدة الطباعة 28 h 43 min
 
@@ -30,7 +34,7 @@
 | `L50` | قاعدة المقبض | 29.776 g | [STEP](../../engineering/04_cad/STEP/01/L50%20-%20Handle%20root.step) | [STL](../../engineering/04_cad/STL/01/L50%20-%20Handle%20root.stl) |
 | `L60` | الزناد | 11.901 g | [STEP](../../engineering/04_cad/STEP/01/L60%20-%20Trigger.step) | [STL](../../engineering/04_cad/STL/01/L60%20-%20Trigger.stl) |
 
-### اللوح 2 · كمية PETG مع الدعامات 177.96 g · مدة الطباعة 15 h 23 min
+### اللوح 2 · كمية PETG مع الدعامات 178.18 g · مدة الطباعة 15 h 24 min
 
 **قطع بدعامات**　L00, L01, L02, L10
 
@@ -39,13 +43,13 @@
 | `L00` | قاعدة الطاولة | 85.097 g | [STEP](../../engineering/04_cad/STEP/03L/L00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03L/L00%20-%20Table%20base.stl) |
 | `L01` | حامل القاعدة | 23.104 g | [STEP](../../engineering/04_cad/STEP/03L/L01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03L/L01%20-%20Yaw%20support.stl) |
 | `L02` | حامل لوحة التحكم | 9.965 g | [STEP](../../engineering/04_cad/STEP/03L/L02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03L/L02%20-%20XIAO%20plate.stl) |
-| `L10` | القاعدة الدوارة | 47.163 g | [STEP](../../engineering/04_cad/STEP/03L/L10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03L/L10%20-%20Turret.stl) |
+| `L10` | القاعدة الدوارة | 47.419 g | [STEP](../../print/v0.2.1/cad/L10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/L10%20-%20Turret.stl) |
 
 ## 02 · القائدة · أخضر
 
-[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
+[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
 
-### اللوح 1 · كمية PETG مع الدعامات 37.19 g · مدة الطباعة 2 h 48 min
+### اللوح 1 · كمية PETG مع الدعامات 37.18 g · مدة الطباعة 2 h 47 min
 
 **قطع بدعامات**　L51
 
@@ -53,7 +57,7 @@
 |---|---|---:|---|---|
 | `L51` | مقبض التعليم اليدوي | 35.225 g | [STEP](../../engineering/04_cad/STEP/01/L51%20-%20Teaching%20grip.step) | [STL](../../engineering/04_cad/STL/01/L51%20-%20Teaching%20grip.stl) |
 
-### اللوح 2 · كمية PETG مع الدعامات 24.33 g · مدة الطباعة 4 h 28 min
+### اللوح 2 · كمية PETG مع الدعامات 24.38 g · مدة الطباعة 4 h 29 min
 
 **قطع بدعامات**　L03, L04, L22, L23, L32, L33, L42, L43
 
@@ -70,7 +74,7 @@
 
 ## 03 · التابعة · برتقالي
 
-[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
+[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
 
 ### اللوح 1 · كمية PETG مع الدعامات 233.86 g · مدة الطباعة 24 h 34 min
 
@@ -84,7 +88,7 @@
 | `F31` | حامل الرسغ | 13.514 g | [STEP](../../engineering/04_cad/STEP/02/F31%20-%20Wrist%20saddle.step) | [STL](../../engineering/04_cad/STL/02/F31%20-%20Wrist%20saddle.stl) |
 | `F40` | حامل إمالة الرسغ وتدويره | 33.498 g | [STEP](../../engineering/04_cad/STEP/02/F40%20-%20Pitch%20and%20roll%20mount.step) | [STL](../../engineering/04_cad/STL/02/F40%20-%20Pitch%20and%20roll%20mount.stl) |
 
-### اللوح 2 · كمية PETG مع الدعامات 179.10 g · مدة الطباعة 15 h 29 min
+### اللوح 2 · كمية PETG مع الدعامات 179.37 g · مدة الطباعة 15 h 30 min
 
 **قطع بدعامات**　F00, F01, F02, F10
 
@@ -93,7 +97,7 @@
 | `F00` | قاعدة الطاولة | 85.097 g | [STEP](../../engineering/04_cad/STEP/03F/F00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03F/F00%20-%20Table%20base.stl) |
 | `F01` | حامل القاعدة | 23.861 g | [STEP](../../engineering/04_cad/STEP/03F/F01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03F/F01%20-%20Yaw%20support.stl) |
 | `F02` | حامل لوحة التحكم | 9.966 g | [STEP](../../engineering/04_cad/STEP/03F/F02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03F/F02%20-%20XIAO%20plate.stl) |
-| `F10` | القاعدة الدوارة | 47.164 g | [STEP](../../engineering/04_cad/STEP/03F/F10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03F/F10%20-%20Turret.stl) |
+| `F10` | القاعدة الدوارة | 47.419 g | [STEP](../../print/v0.2.1/cad/F10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/F10%20-%20Turret.stl) |
 
 ### اللوح 3 · كمية PETG مع الدعامات 47.22 g · مدة الطباعة 6 h 07 min
 
@@ -120,7 +124,7 @@
 
 ## 04 · التابعة · أحمر
 
-[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
+[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
 
 ### اللوح 1 · كمية PETG مع الدعامات 32.09 g · مدة الطباعة 5 h 42 min
 
@@ -158,6 +162,6 @@
 
 ![أغطية الأسلاك](../../workshop/cable-map.png)
 
-[نظرة عامة](README.md) · [التجميع والاختبارات](BUILD.md) · [قائمة تحقق تفاعلية](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#ar) · [عرض ثلاثي الأبعاد](../../workshop/Service.html) · [الدليل المصوّر](../../engineering/Guide_zh-TW.pdf)
+[نظرة عامة](README.md) · [التجميع والاختبارات](BUILD.md) · [قائمة تحقق تفاعلية](../../print/v0.2.1/Checklist.html#ar) · [عرض ثلاثي الأبعاد](../../workshop/Service.html) · [الدليل المصوّر](../../engineering/Guide_zh-TW.pdf)
 
 </div>

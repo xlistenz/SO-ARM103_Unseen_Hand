@@ -2,17 +2,21 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · **বাংলা** · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-[পরিচিতি](README.md) · [যন্ত্রাংশের তালিকা](PARTS.md) · [ইন্টারঅ্যাক্টিভ যাচাই তালিকা](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#bn) · [সচিত্র নির্দেশিকা](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　দুই ঘূর্ণায়মান বেসের মাঝের পাঁজর এখন নিচের আড়ার সঙ্গে যুক্ত। ছাপার আগে v0.2.0 আর্কাইভের 01 ও 03 ফাইল দুটি বদলে নিন। বাকি অংশ ছাপা হয়ে গেলে শুধু L10 ও F10 আবার ছাপুন।
+>
+> [01 বেগুনি](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 কমলা](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[পরিচিতি](README.md) · [যন্ত্রাংশের তালিকা](PARTS.md) · [ইন্টারঅ্যাক্টিভ যাচাই তালিকা](../../print/v0.2.1/Checklist.html#bn) · [সচিত্র নির্দেশিকা](../../engineering/Guide_zh-TW.pdf)
 
 ## তৈরি ও পরীক্ষার ধাপ
 
 [প্রকল্প ও চার রঙের ফাইল](README.md) · [সচিত্র নির্দেশিকা](../../engineering/Guide_zh-TW.pdf) · [পরীক্ষার নথি](../../engineering/Fit_Check.html)
 
-**[কর্মশালার প্যাকেজ · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[সম্পূর্ণ প্রকৌশল সংগ্রহ · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[চেকসাম](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[কর্মশালার প্যাকেজ · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[সম্পূর্ণ প্রকৌশল সংগ্রহ · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[চেকসাম](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · মাপ মেলানোর নমুনা](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
-কাজের সময় [ত্রিমাত্রিক সংযোজনচিত্র](../../engineering/UnseenHand.html) ও মূল নির্দেশিকা পাশাপাশি রাখুন। চীনা লেখার মধ্যেও `L20` বা `F61` কোড অপরিবর্তিত থাকে। পুরোনো চিত্রের রঙের সঙ্গে অমিল হলে [প্লেটের তালিকা](../../engineering/05_bambu/colors/inventory.csv) ও অংশের কোড অনুসরণ করুন।
+কাজের সময় [ত্রিমাত্রিক সংযোজনচিত্র](../../engineering/UnseenHand.html) ও মূল নির্দেশিকা পাশাপাশি রাখুন। চীনা লেখার মধ্যেও `L20` বা `F61` কোড অপরিবর্তিত থাকে। পুরোনো চিত্রের রঙের সঙ্গে অমিল হলে [প্লেটের তালিকা](../../print/v0.2.1/checks/parts.csv) ও অংশের কোড অনুসরণ করুন।
 
 ### 1. যন্ত্রাংশ ও বিদ্যুৎ সরবরাহ
 
@@ -94,4 +98,4 @@ _চিত্রের রং যন্ত্রাংশ চেনার জন
 
 ![তারের ঢাকনা · BUS / CAM](../../workshop/cable-map.png)
 
-[পরিচিতি](README.md) · [যন্ত্রাংশের তালিকা](PARTS.md) · [ইন্টারঅ্যাক্টিভ যাচাই তালিকা](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#bn) · [সচিত্র নির্দেশিকা](../../engineering/Guide_zh-TW.pdf)
+[পরিচিতি](README.md) · [যন্ত্রাংশের তালিকা](PARTS.md) · [ইন্টারঅ্যাক্টিভ যাচাই তালিকা](../../print/v0.2.1/Checklist.html#bn) · [সচিত্র নির্দেশিকা](../../engineering/Guide_zh-TW.pdf)

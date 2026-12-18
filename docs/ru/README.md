@@ -2,7 +2,11 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · **Русский** · [Português](../pt/README.md) · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
-[Сборка и испытания](BUILD.md) · [Каталог деталей](PARTS.md) · [Интерактивный список](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#ru) · [Иллюстрированное руководство](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　Центральное ребро обеих поворотных опор теперь соединено с нижней перемычкой. Перед печатью замените проекты 01 и 03 из архивов v0.2.0. Если остальные детали уже готовы, перепечатайте только L10 и F10.
+>
+> [01 Фиолетовый](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Оранжевый](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[Сборка и испытания](BUILD.md) · [Каталог деталей](PARTS.md) · [Интерактивный список](../../print/v0.2.1/Checklist.html#ru) · [Иллюстрированное руководство](../../engineering/Guide_zh-TW.pdf)
 
 **UH02H · Расцветка J · Цифровой прототип**
 
@@ -18,7 +22,7 @@ Unseen Hand состоит из двух настольных манипулят
 
 > **Что проверено.** Выполнены расчёты и цифровая проверка. Точность печати, ресурс защёлок и способность удерживать 100 г ещё предстоит подтвердить на собранном устройстве. При полном вылете расчётный момент превышает номинальный даже без груза. До проверки совместимости блока питания не подавайте напряжение на ведущий манипулятор.
 
-**[Рабочий комплект · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Полный архив проекта · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Контрольные суммы](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[Рабочий комплект · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Полный архив проекта · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Контрольные суммы](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · Образцы для проверки посадок](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -34,12 +38,12 @@ Unseen Hand состоит из двух настольных манипулят
 
 | Bambu Studio | Состав | Деталей | Пластин | Пластик | Время |
 |---|---|---:|---:|---:|---:|
-| [01 Фиолетовый](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | Каркас L, основание рукоятки, рычаг | 11 | 2 | 442,28 г | 44 ч 07 мин |
-| [02 Зелёный](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | Рукоятка L51 и крышки | 9 | 2 | 61,52 г | 7 ч 16 мин |
-| [03 Оранжевый](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | Каркас F, крепление захвата и передача | 18 | 4 | 465,58 г | 47 ч 36 мин |
-| [04 Красный](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | Губки F62L/R и крышки | 18 | 2 | 74,72 г | 13 ч 11 мин |
+| [01 Фиолетовый](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | Каркас L, основание рукоятки, рычаг | 11 | 2 | 442,50 г | 44 ч 08 мин |
+| [02 Зелёный](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | Рукоятка L51 и крышки | 9 | 2 | 61,55 г | 7 ч 16 мин |
+| [03 Оранжевый](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | Каркас F, крепление захвата и передача | 18 | 4 | 465,86 г | 47 ч 38 мин |
+| [04 Красный](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | Губки F62L/R и крышки | 18 | 2 | 74,72 г | 13 ч 11 мин |
 
-По оценке слайсера, на **56 деталей и 10 пластин** уйдут **1 044,10 г и 112 ч 10 мин**. Поддержки и поля для прилипания учтены. Образцы, оснастку и повторную печать следует рассчитать отдельно. Для каждого проекта нужна одна катушка. AMS не требуется.
+По оценке слайсера, на **56 деталей и 10 пластин** уйдут **1 044,63 г и 112 ч 12 мин**. Поддержки и поля для прилипания учтены. Образцы, оснастку и повторную печать следует рассчитать отдельно. Для каждого проекта нужна одна катушка. AMS не требуется.
 
 ## Почему каркас ветвится
 

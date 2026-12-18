@@ -1,5 +1,7 @@
 # Reproducing UH02H
 
+> **[Print revision v0.2.1](../print/v0.2.1/README.md)** includes the repaired L10 and F10 centre ribs. Use the current 01 and 03 projects or the two individual reprints. The engineering tree, v0.2.0 downloads, assembly views and their checksums preserve the original geometry.
+
 [Project](../README.md) · [Build a pair](en/BUILD.md) · [Detailed reconstruction notes in Traditional Chinese](../engineering/src/README.md) · [Release checksums](SHA256SUMS.txt)
 
 ## Which directory is which?

@@ -1,5 +1,7 @@
 # Publication tools
 
+> **[Print revision v0.2.1](../print/v0.2.1/README.md)** includes the repaired L10 and F10 centre ribs. Use the current 01 and 03 projects or the two individual reprints. The engineering tree, v0.2.0 downloads, assembly views and their checksums preserve the original geometry. The generator reads the revision reports and writes the current catalogues and checklist alongside the frozen v0.2.0 checklist. The current download page and proof files are in the print directory.
+
 The documentation is organized by locale in [docs](../docs/). Each locale has an overview, a build and acceptance guide and a generated parts catalogue. The [root overview](../README.md) follows the English page with relative links adapted for the repository root.
 
 ## Regenerate the parts listings

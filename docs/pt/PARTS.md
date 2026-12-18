@@ -2,7 +2,11 @@
 
 [English](../en/PARTS.md) · [繁體中文](../zh-TW/PARTS.md) · [हिन्दी](../hi/PARTS.md) · [Español](../es/PARTS.md) · [Français](../fr/PARTS.md) · [العربية](../ar/PARTS.md) · [বাংলা](../bn/PARTS.md) · [Русский](../ru/PARTS.md) · **Português** · [Bahasa Indonesia](../id/PARTS.md) · [日本語](../ja/PARTS.md)
 
-[Visão geral](README.md) · [Montagem e testes](BUILD.md) · [Lista de verificação interativa](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#pt) · [Vista 3D](../../workshop/Service.html) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf)
+[Visão geral](README.md) · [Montagem e testes](BUILD.md) · [Lista de verificação interativa](../../print/v0.2.1/Checklist.html#pt) · [Vista 3D](../../workshop/Service.html) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf)
+
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　A nervura central das duas bases giratórias agora se une à travessa inferior. Antes de imprimir, substitua os projetos 01 e 03 dos pacotes v0.2.0. Se já imprimiu as outras peças, reimprima apenas L10 e F10.
+>
+> [01 Roxo](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Laranja](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
 Imprima uma unidade de cada uma das 56 peças. A numeração das mesas começa em 1 para cada cor. As 24 tampas estão incluídas no total. Os diagramas indicam as posições. Consulte o manual para conferir a ordem de desmontagem.
 
@@ -12,7 +16,7 @@ Imprima uma unidade de cada uma das 56 peças. A numeração das mesas começa e
 
 ## 01 · Comando · Roxo
 
-[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
+[01_Leader_Purple_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf)
 
 ### Mesa 1 · PETG com suportes 264.32 g · Tempo de impressão 28 h 43 min
 
@@ -28,7 +32,7 @@ Imprima uma unidade de cada uma das 56 peças. A numeração das mesas começa e
 | `L50` | Base da empunhadura | 29.776 g | [STEP](../../engineering/04_cad/STEP/01/L50%20-%20Handle%20root.step) | [STL](../../engineering/04_cad/STL/01/L50%20-%20Handle%20root.stl) |
 | `L60` | Gatilho | 11.901 g | [STEP](../../engineering/04_cad/STEP/01/L60%20-%20Trigger.step) | [STL](../../engineering/04_cad/STL/01/L60%20-%20Trigger.stl) |
 
-### Mesa 2 · PETG com suportes 177.96 g · Tempo de impressão 15 h 23 min
+### Mesa 2 · PETG com suportes 178.18 g · Tempo de impressão 15 h 24 min
 
 **Peças com suportes**　L00, L01, L02, L10
 
@@ -37,13 +41,13 @@ Imprima uma unidade de cada uma das 56 peças. A numeração das mesas começa e
 | `L00` | Base de bancada | 85.097 g | [STEP](../../engineering/04_cad/STEP/03L/L00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03L/L00%20-%20Table%20base.stl) |
 | `L01` | Suporte da base | 23.104 g | [STEP](../../engineering/04_cad/STEP/03L/L01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03L/L01%20-%20Yaw%20support.stl) |
 | `L02` | Suporte da placa de controle | 9.965 g | [STEP](../../engineering/04_cad/STEP/03L/L02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03L/L02%20-%20XIAO%20plate.stl) |
-| `L10` | Plataforma giratória | 47.163 g | [STEP](../../engineering/04_cad/STEP/03L/L10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03L/L10%20-%20Turret.stl) |
+| `L10` | Plataforma giratória | 47.419 g | [STEP](../../print/v0.2.1/cad/L10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/L10%20-%20Turret.stl) |
 
 ## 02 · Comando · Verde
 
-[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
+[02_Leader_Green_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf)
 
-### Mesa 1 · PETG com suportes 37.19 g · Tempo de impressão 2 h 48 min
+### Mesa 1 · PETG com suportes 37.18 g · Tempo de impressão 2 h 47 min
 
 **Peças com suportes**　L51
 
@@ -51,7 +55,7 @@ Imprima uma unidade de cada uma das 56 peças. A numeração das mesas começa e
 |---|---|---:|---|---|
 | `L51` | Empunhadura de ensino | 35.225 g | [STEP](../../engineering/04_cad/STEP/01/L51%20-%20Teaching%20grip.step) | [STL](../../engineering/04_cad/STL/01/L51%20-%20Teaching%20grip.stl) |
 
-### Mesa 2 · PETG com suportes 24.33 g · Tempo de impressão 4 h 28 min
+### Mesa 2 · PETG com suportes 24.38 g · Tempo de impressão 4 h 29 min
 
 **Peças com suportes**　L03, L04, L22, L23, L32, L33, L42, L43
 
@@ -68,7 +72,7 @@ Imprima uma unidade de cada uma das 56 peças. A numeração das mesas começa e
 
 ## 03 · Seguidor · Laranja
 
-[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
+[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
 
 ### Mesa 1 · PETG com suportes 233.86 g · Tempo de impressão 24 h 34 min
 
@@ -82,7 +86,7 @@ Imprima uma unidade de cada uma das 56 peças. A numeração das mesas começa e
 | `F31` | Suporte do punho | 13.514 g | [STEP](../../engineering/04_cad/STEP/02/F31%20-%20Wrist%20saddle.step) | [STL](../../engineering/04_cad/STL/02/F31%20-%20Wrist%20saddle.stl) |
 | `F40` | Suporte de inclinação e rotação do punho | 33.498 g | [STEP](../../engineering/04_cad/STEP/02/F40%20-%20Pitch%20and%20roll%20mount.step) | [STL](../../engineering/04_cad/STL/02/F40%20-%20Pitch%20and%20roll%20mount.stl) |
 
-### Mesa 2 · PETG com suportes 179.10 g · Tempo de impressão 15 h 29 min
+### Mesa 2 · PETG com suportes 179.37 g · Tempo de impressão 15 h 30 min
 
 **Peças com suportes**　F00, F01, F02, F10
 
@@ -91,7 +95,7 @@ Imprima uma unidade de cada uma das 56 peças. A numeração das mesas começa e
 | `F00` | Base de bancada | 85.097 g | [STEP](../../engineering/04_cad/STEP/03F/F00%20-%20Table%20base.step) | [STL](../../engineering/04_cad/STL/03F/F00%20-%20Table%20base.stl) |
 | `F01` | Suporte da base | 23.861 g | [STEP](../../engineering/04_cad/STEP/03F/F01%20-%20Yaw%20support.step) | [STL](../../engineering/04_cad/STL/03F/F01%20-%20Yaw%20support.stl) |
 | `F02` | Suporte da placa de controle | 9.966 g | [STEP](../../engineering/04_cad/STEP/03F/F02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03F/F02%20-%20XIAO%20plate.stl) |
-| `F10` | Plataforma giratória | 47.164 g | [STEP](../../engineering/04_cad/STEP/03F/F10%20-%20Turret.step) | [STL](../../engineering/04_cad/STL/03F/F10%20-%20Turret.stl) |
+| `F10` | Plataforma giratória | 47.419 g | [STEP](../../print/v0.2.1/cad/F10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/F10%20-%20Turret.stl) |
 
 ### Mesa 3 · PETG com suportes 47.22 g · Tempo de impressão 6 h 07 min
 
@@ -118,7 +122,7 @@ Imprima uma unidade de cada uma das 56 peças. A numeração das mesas começa e
 
 ## 04 · Seguidor · Vermelho
 
-[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
+[04_Follower_Red_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf)
 
 ### Mesa 1 · PETG com suportes 32.09 g · Tempo de impressão 5 h 42 min
 
@@ -156,4 +160,4 @@ Imprima uma unidade de cada uma das 56 peças. A numeração das mesas começa e
 
 ![Tampas dos cabos](../../workshop/cable-map.png)
 
-[Visão geral](README.md) · [Montagem e testes](BUILD.md) · [Lista de verificação interativa](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#pt) · [Vista 3D](../../workshop/Service.html) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf)
+[Visão geral](README.md) · [Montagem e testes](BUILD.md) · [Lista de verificação interativa](../../print/v0.2.1/Checklist.html#pt) · [Vista 3D](../../workshop/Service.html) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf)

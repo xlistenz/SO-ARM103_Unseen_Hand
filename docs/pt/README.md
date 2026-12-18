@@ -2,7 +2,11 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · **Português** · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
-[Montagem e testes](BUILD.md) · [Catálogo de peças](PARTS.md) · [Lista de verificação interativa](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#pt) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　A nervura central das duas bases giratórias agora se une à travessa inferior. Antes de imprimir, substitua os projetos 01 e 03 dos pacotes v0.2.0. Se já imprimiu as outras peças, reimprima apenas L10 e F10.
+>
+> [01 Roxo](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Laranja](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[Montagem e testes](BUILD.md) · [Catálogo de peças](PARTS.md) · [Lista de verificação interativa](../../print/v0.2.1/Checklist.html#pt) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf)
 
 Dois braços para ensinar um movimento à mão. O operador guia a empunhadura do braço de comando e aciona um gatilho. O braço seguidor foi projetado para reproduzir o gesto e mover dois dedos paralelos por meio de um pinhão e duas cremalheiras opostas.
 
@@ -16,7 +20,7 @@ O braço de comando, roxo e verde, tem uma empunhadura. O braço seguidor, laran
 
 ## Por onde começar
 
-**[Pacote de oficina · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Arquivo completo de engenharia · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Somas de verificação](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[Pacote de oficina · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Arquivo completo de engenharia · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Somas de verificação](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · Corpos de prova de encaixe](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -28,11 +32,11 @@ A interface de engenharia e os PDFs originais estão em chinês tradicional. Os 
 
 | Projeto 3MF | Conteúdo | Peças | Mesas | PETG | Tempo |
 |---|---|---:|---:|---:|---:|
-| [01 Roxo](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | Comando, estrutura e gatilho | 11 | 2 | 442,28 g | 44 h 07 |
-| [02 Verde](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | Empunhadura L51 e oito tampas | 9 | 2 | 61,52 g | 7 h 16 |
-| [03 Laranja](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | Seguidor, estrutura e transmissão | 18 | 4 | 465,58 g | 47 h 36 |
-| [04 Vermelho](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | Dois dedos e 16 tampas | 18 | 2 | 74,72 g | 13 h 11 |
-| **Total** | **J** | **56** | **10** | **1 044,10 g** | **112 h 10** |
+| [01 Roxo](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | Comando, estrutura e gatilho | 11 | 2 | 442,50 g | 44 h 08 |
+| [02 Verde](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | Empunhadura L51 e oito tampas | 9 | 2 | 61,55 g | 7 h 16 |
+| [03 Laranja](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | Seguidor, estrutura e transmissão | 18 | 4 | 465,86 g | 47 h 38 |
+| [04 Vermelho](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | Dois dedos e 16 tampas | 18 | 2 | 74,72 g | 13 h 11 |
+| **Total** | **J** | **56** | **10** | **1 044,63 g** | **112 h 12** |
 
 A estimativa inclui suportes e bordas de adesão. Reserve material extra para corpos de prova, gabaritos e reimpressões. Cada arquivo usa um único filamento e dispensa AMS. Antes de reservar mais de quatro dias de impressão para o conjunto, comece pelos [corpos de prova 00](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf).
 

@@ -10,6 +10,19 @@ def digest(p):
     with p.open('rb') as f:return file_digest(f,'sha256').hexdigest()
 def main():
     generate(True)
+    import catalogue as cat
+    active=cat.PACK
+    for line in (active/'SHA256SUMS.txt').read_text('utf8').splitlines():
+        checksum,key=line.split('  ',1)
+        dest=(active/key).resolve()
+        assert dest.is_relative_to(active.resolve()) and digest(dest)==checksum,key
+    for part in ('L10','F10'):
+        assert cat.current()[0][part]['step'].startswith(cat.ACTIVE+'/cad/')
+    for code in LANG:
+        for doc in ('README','PARTS','BUILD'):
+            body=(ROOT/'docs'/code/(doc+'.md')).read_text('utf8')
+            assert cat.notice(code) in body
+            assert 'engineering/05_bambu/colors/01_' not in body and 'engineering/05_bambu/colors/03_' not in body
     assets={}
     for line in (ROOT/'docs/SHA256SUMS.txt').read_text('utf8').splitlines():
         h,k=line.split('  ',1)
@@ -26,7 +39,7 @@ def main():
         paths.add(p.name)
         if p.is_dir():
             for f in p.rglob('*'):paths.add(f.relative_to(ROOT).as_posix())
-    files=[p for folder in (ROOT/'docs',ROOT/'tools',ROOT/'workshop')for p in folder.rglob('*.md')]+list(ROOT.glob('*.md'))
+    files=[p for folder in (ROOT/'docs',ROOT/'tools',ROOT/'workshop',active)for p in folder.rglob('*.md')]+list(ROOT.glob('*.md'))
     links=Counter();errors=[]
     for page in files:
         s=page.read_text('utf8')

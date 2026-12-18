@@ -2,7 +2,11 @@
 
 [English](../en/README.md) · **繁體中文** · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · [Português](../pt/README.md) · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
-[組裝與驗收](BUILD.md) · [零件目錄](PARTS.md) · [互動清點表](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#zh-TW) · [圖解製作手冊](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　兩座轉台的中央支肋已接回下橫肋。使用 v0.2.0 壓縮包時，請先換成下方新版 01 和 03。其餘零件已印好的話，只需補印 L10 和 F10。
+>
+> [01 紫色](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 橘色](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[組裝與驗收](BUILD.md) · [零件目錄](PARTS.md) · [互動清點表](../../print/v0.2.1/Checklist.html#zh-TW) · [圖解製作手冊](../../engineering/Guide_zh-TW.pdf)
 
 握住主動臂帶它移動，再以食指操作扳機。設計目標是讓從動臂跟隨示教姿態，透過齒輪和兩條齒條讓夾指平行開合。兩臂的 PETG 骨架採用圓滑分岔的樹枝造型，24 片可拆線蓋遮住伺服線，也為腕部相機預留獨立通道。
 
@@ -10,13 +14,13 @@
 
 紫綠色主動臂配有握把和扳機，橘紅色從動臂搭載平行夾爪。　[**圖庫 · 18 PNG**](GALLERY.md)
 
-**[組裝與驗收指南](BUILD.md)** · [五金清單](../../engineering/01_inputs/BOM.csv) · [可編輯 CAD](../../engineering/04_cad/) · [建模程式](../../engineering/src/) · [參與改良](../../CONTRIBUTING.md)
+**[組裝與驗收指南](BUILD.md)** · [五金清單](../../engineering/01_inputs/BOM.csv) · [可編輯 CAD](../../print/v0.2.1/README.md) · [建模程式](../../engineering/src/) · [參與改良](../../CONTRIBUTING.md)
 
 > **UH02H 數位樣機 · J 配色。** 已檢查數位幾何、切片與部分動作路徑。實物裝配、夾持、疲勞壽命和 **100 g** 負載仍待驗收。空載也請避免全伸。上電前務必核對主動臂供電。本版提供機構與離線模擬，未包含實機控制程式或韌體。
 
 ## 從哪裡開始
 
-**[整合工作包 · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[完整工程包 · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[校驗碼](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[整合工作包 · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[完整工程包 · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[校驗碼](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · 配合試片](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -30,13 +34,13 @@
 
 | Bambu Studio 工程 | 內容 | 件數 | 盤數 | PETG | 預估時間 |
 |---|---|---:|---:|---:|---:|
-| [01 紫](../../engineering/05_bambu/colors/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | 主動臂骨架、腕組、握把根座和扳機 | 11 | 2 | 442.28 g | 44 時 07 分 |
-| [02 綠](../../engineering/05_bambu/colors/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | 握把 L51 和 8 片線蓋 | 9 | 2 | 61.52 g | 7 時 16 分 |
-| [03 橘](../../engineering/05_bambu/colors/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | 從動臂骨架、腕組、夾爪框與傳動 | 18 | 4 | 465.58 g | 47 時 36 分 |
-| [04 紅](../../engineering/05_bambu/colors/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | 左右兩指和 16 片線蓋 | 18 | 2 | 74.72 g | 13 時 11 分 |
-| **合計** | **一主一從** | **56** | **10** | **1,044.10 g** | **112 時 10 分** |
+| [01 紫](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | 主動臂骨架、腕組、握把根座和扳機 | 11 | 2 | 442.50 g | 44 時 08 分 |
+| [02 綠](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | 握把 L51 和 8 片線蓋 | 9 | 2 | 61.55 g | 7 時 16 分 |
+| [03 橘](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | 從動臂骨架、腕組、夾爪框與傳動 | 18 | 4 | 465.86 g | 47 時 38 分 |
+| [04 紅](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | 左右兩指和 16 片線蓋 | 18 | 2 | 74.72 g | 13 時 11 分 |
+| **合計** | **一主一從** | **56** | **10** | **1,044.63 g** | **112 時 12 分** |
 
-含支撐與邊緣，[試片](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)、治具和重印另計。列印條件為 X1 Carbon、0.4 mm 噴嘴、紋理 PEI、Generic PETG。每個專案使用一色，無須 AMS。保留原擺向與逐件設定。各色檔盤號重新起算，請核對 [逐盤清單](../../engineering/05_bambu/colors/inventory.csv)。
+含支撐與邊緣，[試片](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)、治具和重印另計。列印條件為 X1 Carbon、0.4 mm 噴嘴、紋理 PEI、Generic PETG。每個專案使用一色，無須 AMS。保留原擺向與逐件設定。各色檔盤號重新起算，請核對 [逐盤清單](../../print/v0.2.1/checks/parts.csv)。
 
 ## 設計特色
 

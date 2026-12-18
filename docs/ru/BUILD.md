@@ -2,13 +2,17 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · **Русский** · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-[Обзор](README.md) · [Каталог деталей](PARTS.md) · [Интерактивный список](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#ru) · [Иллюстрированное руководство](../../engineering/Guide_zh-TW.pdf)
+> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　Центральное ребро обеих поворотных опор теперь соединено с нижней перемычкой. Перед печатью замените проекты 01 и 03 из архивов v0.2.0. Если остальные детали уже готовы, перепечатайте только L10 и F10.
+>
+> [01 Фиолетовый](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Оранжевый](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+
+[Обзор](README.md) · [Каталог деталей](PARTS.md) · [Интерактивный список](../../print/v0.2.1/Checklist.html#ru) · [Иллюстрированное руководство](../../engineering/Guide_zh-TW.pdf)
 
 [Обзор проекта](README.md) · [Иллюстрированное руководство](../../engineering/Guide_zh-TW.pdf) · [Журнал испытаний](../../engineering/Fit_Check.html)
 
-Руководство относится к версии UH02H в расцветке J. В оригинале на традиционном китайском языке страницы 7–10 посвящены цветам и пластинам, 45–67 — проводке и защёлкам, 104–105 — повторной нарезке и расчёту момента. Для поиска используйте латинские коды из [перечня деталей](../../engineering/05_bambu/colors/inventory.csv). Шаблоны печатайте в масштабе 100% и перед применением измеряйте контрольную линейку.
+Руководство относится к версии UH02H в расцветке J. В оригинале на традиционном китайском языке страницы 7–10 посвящены цветам и пластинам, 45–67 — проводке и защёлкам, 104–105 — повторной нарезке и расчёту момента. Для поиска используйте латинские коды из [перечня деталей](../../print/v0.2.1/checks/parts.csv). Шаблоны печатайте в масштабе 100% и перед применением измеряйте контрольную линейку.
 
-**[Рабочий комплект · 141 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Полный архив проекта · 738 MB](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Контрольные суммы](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+**[Рабочий комплект · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Полный архив проекта · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Контрольные суммы](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
 [00 · Образцы для проверки посадок](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -97,4 +101,4 @@ _Цвета на схемах помогают различать детали. 
 
 ![Крышки кабельных каналов · BUS / CAM](../../workshop/cable-map.png)
 
-[Обзор](README.md) · [Каталог деталей](PARTS.md) · [Интерактивный список](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Checklist.html#ru) · [Иллюстрированное руководство](../../engineering/Guide_zh-TW.pdf)
+[Обзор](README.md) · [Каталог деталей](PARTS.md) · [Интерактивный список](../../print/v0.2.1/Checklist.html#ru) · [Иллюстрированное руководство](../../engineering/Guide_zh-TW.pdf)
