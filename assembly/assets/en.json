@@ -1,0 +1,1150 @@
+{
+  "L": [
+    {
+      "id": "prep",
+      "title": "Sort and calibrate the servos",
+      "chapter": "Preparation",
+      "add": [],
+      "focus": [],
+      "parts": "20 prints · 46 low-profile M3 × 6 and 29 PA2 × 6 screws",
+      "actions": [
+        "Check STS3215 variants. Use C044 for L1 and L3, C001 for L2, and C046 for L4–L6. Clear supports from holes and channels.",
+        "Confirm supply compatibility and polarity before setting each ID and center position. Disconnect power and USB before fitting horns.",
+        "Test the fit first. Tighten by hand. Follow existing threads when reinstalling PA2 screws. Stop if resistance rises."
+      ],
+      "check": "Ask the supplier to confirm the 5 V supply and C001 combination before use. Keep the follower’s 12 V supply away. M3 and PA2 screws are 6 mm long.",
+      "wires": []
+    },
+    {
+      "id": "base",
+      "title": "Seat J1 and fit the support",
+      "chapter": "Base",
+      "add": [
+        "L00",
+        "L01"
+      ],
+      "focus": [
+        "L00",
+        "L01"
+      ],
+      "parts": "L1, horn, idler disc · 1 M3, 6 PA2",
+      "actions": [
+        "Fit the horn on top and idler below. Install the center M3 and slide both discs into L00 from the front (+X).",
+        "Tilt the base to reach the four PA2 case screws. Lower L01 over the horn and fit one PA2 per side."
+      ],
+      "check": "Both discs should sit in their slots. Keep the rear cable exit open and the underside accessible until the covers are on.",
+      "wires": []
+    },
+    {
+      "id": "board",
+      "title": "Mount the controller from behind",
+      "chapter": "Base",
+      "add": [
+        "L02"
+      ],
+      "focus": [
+        "L02",
+        "L00"
+      ],
+      "parts": "1 XIAO servo controller · 4 PA2",
+      "actions": [
+        "Face the posts toward the rear. Slide L02 fully in from +Y. The slots hold the plate.",
+        "Align the board with the posts from behind. Start all four screws, then tighten lightly in a cross pattern. Clear the pins and solder joints."
+      ],
+      "check": "The board should sit flat. USB-C data and DC power exit separately at the rear. Leave both unplugged and outside the servo channel.",
+      "wires": []
+    },
+    {
+      "id": "turret",
+      "title": "Slide the turret onto J1",
+      "chapter": "Base",
+      "add": [
+        "L10"
+      ],
+      "focus": [
+        "L10",
+        "L01",
+        "L00"
+      ],
+      "parts": "8 M3 · 4 per disc",
+      "actions": [
+        "Keep the fork arms parallel. Slide L10 in from +X so both discs enter together.",
+        "Support and tilt the base to check the lower holes. Tighten opposite corners in stages, alternating sides."
+      ],
+      "check": "Check that both faces sit flush, the idler turns freely and no screw head protrudes below the base.",
+      "wires": []
+    },
+    {
+      "id": "shoulder",
+      "title": "Seat J2 in the shoulder",
+      "chapter": "Shoulder and elbow",
+      "add": [
+        "L11"
+      ],
+      "focus": [
+        "L11",
+        "L10"
+      ],
+      "parts": "L2, horn, idler disc · 1 M3, 4 PA2",
+      "actions": [
+        "Lower L11 into L10 and leave it loose. Fit both J2 discs and the center M3.",
+        "Lower J2 into the saddle. Seat the mounting ears and install two PA2 screws each through L10 and L11."
+      ],
+      "check": "Both sockets should be accessible. Connect J2 before fitting the upper arm.",
+      "wires": []
+    },
+    {
+      "id": "busbase",
+      "title": "Connect the board, J1 and J2",
+      "chapter": "Shoulder and elbow",
+      "add": [],
+      "focus": [
+        "L02",
+        "L01",
+        "L10",
+        "L11"
+      ],
+      "parts": "3-wire leads 01, 12, 23 · 150 mm flexible length each in the model",
+      "actions": [
+        "Measure between plug exits, excluding hard shells. Check polarity. Connect 01 from the board to J1 and lay it sideways under L02.",
+        "Run 12 from J1 through L01 to J2. Leave a loop at the pivot. Plug 23 into J2 and leave its free end outside."
+      ],
+      "check": "Seat each plug by its shell. J2 has little clearance. Stop if the upper arm touches the plug. Leave covers off.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "upper",
+      "title": "Fit the upper arm and elbow",
+      "chapter": "Shoulder and elbow",
+      "add": [
+        "L20"
+      ],
+      "focus": [
+        "L20",
+        "L11"
+      ],
+      "parts": "L3, horn, idler disc · 9 M3, 4 PA2",
+      "actions": [
+        "Move leads clear. Lower L20 over both J2 discs. Tighten four M3 screws per side in a cross pattern.",
+        "Fit both J3 discs and the center M3. Slide J3 into the arm from +X. Secure the case with four PA2 screws."
+      ],
+      "check": "Check for straight fork arms, a clear J2 plug and an open J3 socket window.",
+      "wires": []
+    },
+    {
+      "id": "fore",
+      "title": "Fit the forearm and pitch servo",
+      "chapter": "Shoulder and elbow",
+      "add": [
+        "L30",
+        "L31"
+      ],
+      "focus": [
+        "L20",
+        "L30",
+        "L31"
+      ],
+      "parts": "L4, horn, idler disc · 9 M3, 4 PA2",
+      "actions": [
+        "Support the elbow. Slide L30 onto J3 from +X. Use four M3 screws per disc. Slide L31 in from the same side and leave it loose.",
+        "Fit both J4 discs and the center M3. Insert J4 from +X. Fit two PA2 screws each through L30 and L31."
+      ],
+      "check": "Both J4 discs should remain exposed and the seam flush. Support the arm and keep the sockets accessible.",
+      "wires": []
+    },
+    {
+      "id": "buslinks",
+      "title": "Lay leads 23 and 34",
+      "chapter": "Arm wiring",
+      "add": [],
+      "focus": [
+        "L20",
+        "L30"
+      ],
+      "parts": "3-wire leads 23 and 34 · reserve 150 mm of flexible cable for 34",
+      "actions": [
+        "Lay 23 sideways into the +Y channel of L20 from shoulder to elbow. Connect J3. Leave a bend at each end.",
+        "Run 34 from J3 along the same side of L30 to J4. Seat the middle first, then distribute slack between elbow and wrist."
+      ],
+      "check": "Even the shortened model for 34 needs about 145.6 mm before any safety margin. Move gently and check for plug tension.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "wrist",
+      "title": "Build the roll unit separately",
+      "chapter": "Wrist roll",
+      "add": [
+        "L40"
+      ],
+      "focus": [
+        "L40"
+      ],
+      "parts": "L5, horn · 2 PA2, 1 M3",
+      "actions": [
+        "Work with L40 off the arm. Remove the J5 horn, insert the servo from +Y past the fork and secure with two PA2 screws.",
+        "Align to the calibrated center. Fit the single horn from +X and secure with the center M3."
+      ],
+      "check": "The spline should seat flush and both rear sockets remain accessible. Leave J5 unplugged and the wrist off J4.",
+      "wires": []
+    },
+    {
+      "id": "root",
+      "title": "Secure the grip mount first",
+      "chapter": "Wrist roll",
+      "add": [
+        "L50"
+      ],
+      "focus": [
+        "L50",
+        "L40"
+      ],
+      "parts": "4 M3 · outer J5 horn holes",
+      "actions": [
+        "Slide L50 onto J5 from +X. Align the four outer holes from the front.",
+        "Tighten all four in a cross pattern before the grip blocks L50H2 and L50H3."
+      ],
+      "check": "L50 should sit flush and turn clear of L40.",
+      "wires": []
+    },
+    {
+      "id": "grip",
+      "title": "Slide the grip up and fit L6",
+      "chapter": "Grip",
+      "add": [
+        "L51"
+      ],
+      "focus": [
+        "L51",
+        "L50"
+      ],
+      "parts": "L6 · 5 PA2",
+      "actions": [
+        "Verify all four L50 screws. Slide L51 up from below until flush. Fit one PA2 at L51D1.",
+        "Lower L6 without its horn into L50. Install two PA2 screws per side."
+      ],
+      "check": "The grip should feel firm. Keep the socket exposed and the cable exit clear of your palm.",
+      "wires": []
+    },
+    {
+      "id": "trigger",
+      "title": "Align the trigger to center",
+      "chapter": "Grip",
+      "add": [
+        "L60"
+      ],
+      "focus": [
+        "L60",
+        "L51",
+        "L50"
+      ],
+      "parts": "L6 horn · 5 M3",
+      "actions": [
+        "Fit the horn from +Y. Check center and direction, then secure with the center M3.",
+        "Slide L60 on from the same side. Check center clearance and tighten four outer M3 screws in a cross pattern."
+      ],
+      "check": "Keep fingers out and check both ends of travel with power off. Calibrate on the actual hardware before commanding angles.",
+      "wires": []
+    },
+    {
+      "id": "plugs",
+      "title": "Plug both leads into J5 first",
+      "chapter": "Wrist joint",
+      "add": [],
+      "focus": [
+        "L40"
+      ],
+      "parts": "One each of leads 56 and 45",
+      "actions": [
+        "Keep the wrist separate. Hold the connector shell and insert the J6 lead 56 into J5 from behind (−X).",
+        "Plug the incoming J4 lead 45 into the other J5 socket. Leave both far ends free and outside the fork."
+      ],
+      "check": "Seat both plugs without twisting the leads. Once joined, J4 obstructs straight extraction of the J5 plugs.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "join",
+      "title": "Slide the wrist onto J4",
+      "chapter": "Wrist joint",
+      "add": [],
+      "focus": [
+        "L31",
+        "L40"
+      ],
+      "parts": "8 M3 · 4 per side of J4",
+      "actions": [
+        "Support the wrist and slide it on from +X. Keep cables outside the fork. Align both faces before tightening diagonally.",
+        "Check rear screws clear the case. Connect the free end of 45 to J4 and 56 to J6."
+      ],
+      "check": "Check slack through pitch travel. To service J5, disconnect power and USB, remove covers and unplug far ends. Support the wrist and remove these eight screws first.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "buswrist",
+      "title": "Separate the two wrist leads",
+      "chapter": "Servo wiring",
+      "add": [],
+      "focus": [
+        "L30",
+        "L40",
+        "L50"
+      ],
+      "parts": "45 below, 56 above · modeled diameter 3.2 mm",
+      "actions": [
+        "Lay 45 sideways into the lower channel of L40. Keep its pitch loop outside the hinge and clear of L32.",
+        "Lay 56 in the upper channel. Loop slack around the outside of the wrist, clear of the grip window and trigger."
+      ],
+      "check": "With power off, support the arm and gently check each joint before fitting covers. Stop if a loop pulls straight or rubs. Never force a locked joint.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "basecaps",
+      "title": "Cover the base loop and pivot",
+      "chapter": "Servo wiring",
+      "add": [
+        "L03",
+        "L04"
+      ],
+      "focus": [
+        "L03",
+        "L04",
+        "L02",
+        "L01"
+      ],
+      "parts": "L03 and L04 · snap fit",
+      "actions": [
+        "Support the raised base. Face the opening of L03 toward lead 01. Wrap the loop from behind, then arc forward to snap under L02.",
+        "Keep 12 beside the pivot. Press L04 onto the side of L01 and seat both tabs."
+      ],
+      "check": "Check the rear plug and flat base. Turn the turret both ways and watch for wrapping.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "uppercaps",
+      "title": "Cover the upper arm from shoulder to elbow",
+      "chapter": "Servo wiring",
+      "add": [
+        "L23",
+        "L22"
+      ],
+      "focus": [
+        "L23",
+        "L22",
+        "L20"
+      ],
+      "parts": "L23 and L22 · snap fit",
+      "actions": [
+        "Seat lead 23 in the channel. Place L23 by the shoulder and L22 by the elbow.",
+        "Support the channel. Press from the middle outward. Move the J1–J2 loop clear of the extension on L23."
+      ],
+      "check": "Raise and turn the shoulder gently. Check for rubbing. Release and inspect any raised cover or whitened tab.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "forecaps",
+      "title": "Cover the forearm from elbow to wrist",
+      "chapter": "Servo wiring",
+      "add": [
+        "L33",
+        "L32"
+      ],
+      "focus": [
+        "L33",
+        "L32",
+        "L30"
+      ],
+      "parts": "L33 and L32 · snap fit",
+      "actions": [
+        "Seat lead 34. Place L33 by the elbow and L32 by the wrist. Press from the middle outward.",
+        "Check the elbow loop and make sure lead 45 stays clear of the edge of L32."
+      ],
+      "check": "Flex the elbow and wrist without pulling the plugs. Remove L22 and L33 to service J3, and L32 before unplugging J4.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "wristcaps",
+      "title": "Cover the lower and upper wrist leads",
+      "chapter": "Servo wiring",
+      "add": [
+        "L42",
+        "L43"
+      ],
+      "focus": [
+        "L42",
+        "L43",
+        "L40"
+      ],
+      "parts": "L42 and L43 · snap fit",
+      "actions": [
+        "Support the wrist and snap L42 over lead 45 from below.",
+        "Align L43 from above. Leave the loop of 56 outside and press straight down."
+      ],
+      "check": "Check your thumb cannot push the lead into the trigger. Recheck the full trigger travel.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "test",
+      "title": "Clamp and test one joint at a time",
+      "chapter": "Final checks",
+      "add": [],
+      "focus": [],
+      "parts": "2 desk clamps · USB-C data cable · matching supply and DC lead",
+      "actions": [
+        "Seat the base flat on a sturdy desk edge with one clamp per side. Check for loose covers, stress whitening, trapped leads and plug clearance. Clear the workspace.",
+        "Verify the supply, polarity and connections before powering up. Check IDs, centers, direction and soft limits. Start unloaded with slow, short moves near the desk.",
+        "Record trigger travel in both directions and calibrate the opening map. Avoid copying L6 angles directly to F6."
+      ],
+      "check": "Stop for binding, taut leads, loose covers or abnormal heating. Use measured travel limits on the hardware. The model is a positioning guide.",
+      "wires": []
+    }
+  ],
+  "F": [
+    {
+      "id": "prep",
+      "title": "Sort and calibrate the servos",
+      "chapter": "Preparation",
+      "add": [],
+      "focus": [],
+      "parts": "36 prints · 44 low-profile M3 × 6 and 31 PA2 × 6 screws",
+      "actions": [
+        "Use STS3215-C018 for F1–F6. Check for the updated orange F50I and clear supports from access holes and channels.",
+        "Confirm supply compatibility and polarity before setting each ID and center position. Disconnect power and USB before fitting horns.",
+        "Test the fit first. Tighten by hand. Follow existing threads when reinstalling PA2 screws. Stop if resistance rises."
+      ],
+      "check": "Label all six servos. Totals include center screws. All M3 and PA2 screws are 6 mm long.",
+      "wires": []
+    },
+    {
+      "id": "base",
+      "title": "Seat J1 and fit the support",
+      "chapter": "Base",
+      "add": [
+        "F00",
+        "F01"
+      ],
+      "focus": [
+        "F00",
+        "F01"
+      ],
+      "parts": "F1, horn, idler disc · 1 M3, 6 PA2",
+      "actions": [
+        "Fit the horn on top and idler below. Install the center M3 and slide both discs into F00 from the front (+X).",
+        "Tilt the base to reach the four PA2 case screws. Lower F01 over the horn and fit one PA2 per side."
+      ],
+      "check": "Both discs should sit in their slots. Keep the rear cable exit open and the underside accessible until the covers are on.",
+      "wires": []
+    },
+    {
+      "id": "board",
+      "title": "Mount the controller from behind",
+      "chapter": "Base",
+      "add": [
+        "F02"
+      ],
+      "focus": [
+        "F02",
+        "F00"
+      ],
+      "parts": "1 XIAO servo controller · 4 PA2",
+      "actions": [
+        "Face the posts toward the rear. Slide F02 fully in from +Y. The slots hold the plate.",
+        "Align the board with the posts from behind. Start all four screws, then tighten lightly in a cross pattern. Clear the pins and solder joints."
+      ],
+      "check": "The board should sit flat. USB-C data and DC power exit separately at the rear. Leave both unplugged and outside the servo channel.",
+      "wires": []
+    },
+    {
+      "id": "turret",
+      "title": "Slide the turret onto J1",
+      "chapter": "Base",
+      "add": [
+        "F10"
+      ],
+      "focus": [
+        "F10",
+        "F01",
+        "F00"
+      ],
+      "parts": "8 M3 · 4 per disc",
+      "actions": [
+        "Keep the fork arms parallel. Slide F10 in from +X so both discs enter together.",
+        "Support and tilt the base to check the lower holes. Tighten opposite corners in stages, alternating sides."
+      ],
+      "check": "Check that both faces sit flush, the idler turns freely and no screw head protrudes below the base.",
+      "wires": []
+    },
+    {
+      "id": "shoulder",
+      "title": "Seat J2 in the shoulder",
+      "chapter": "Shoulder and elbow",
+      "add": [
+        "F11"
+      ],
+      "focus": [
+        "F11",
+        "F10"
+      ],
+      "parts": "F2, horn, idler disc · 1 M3, 4 PA2",
+      "actions": [
+        "Lower F11 into F10 and leave it loose. Fit both J2 discs and the center M3.",
+        "Lower J2 into the saddle. Seat the mounting ears and install two PA2 screws each through F10 and F11."
+      ],
+      "check": "Both sockets should be accessible. Connect J2 before fitting the upper arm.",
+      "wires": []
+    },
+    {
+      "id": "busbase",
+      "title": "Connect the board, J1 and J2",
+      "chapter": "Shoulder and elbow",
+      "add": [],
+      "focus": [
+        "F02",
+        "F01",
+        "F10",
+        "F11"
+      ],
+      "parts": "3-wire leads 01, 12, 23 · 150 mm flexible length each in the model",
+      "actions": [
+        "Measure between plug exits, excluding hard shells. Check polarity. Connect 01 from the board to J1 and lay it sideways under F02.",
+        "Run 12 from J1 through F01 to J2. Leave a loop at the pivot. Plug 23 into J2 and leave its free end outside."
+      ],
+      "check": "Seat each plug by its shell. J2 has little clearance. Stop if the upper arm touches the plug. Leave covers off.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "upper",
+      "title": "Fit the upper arm and elbow",
+      "chapter": "Shoulder and elbow",
+      "add": [
+        "F20"
+      ],
+      "focus": [
+        "F20",
+        "F11"
+      ],
+      "parts": "F3, horn, idler disc · 9 M3, 4 PA2",
+      "actions": [
+        "Move leads clear. Lower F20 over both J2 discs. Tighten four M3 screws per side in a cross pattern.",
+        "Fit both J3 discs and the center M3. Slide J3 into the arm from +X. Secure the case with four PA2 screws."
+      ],
+      "check": "Check for straight fork arms, a clear J2 plug and an open J3 socket window.",
+      "wires": []
+    },
+    {
+      "id": "fore",
+      "title": "Fit the forearm and pitch servo",
+      "chapter": "Shoulder and elbow",
+      "add": [
+        "F30",
+        "F31"
+      ],
+      "focus": [
+        "F20",
+        "F30",
+        "F31"
+      ],
+      "parts": "F4, horn, idler disc · 9 M3, 4 PA2",
+      "actions": [
+        "Support the elbow. Slide F30 onto J3 from +X. Use four M3 screws per disc. Slide F31 in from the same side and leave it loose.",
+        "Fit both J4 discs and the center M3. Insert J4 from +X. Fit two PA2 screws each through F30 and F31."
+      ],
+      "check": "Both J4 discs should remain exposed and the seam flush. Support the arm and keep the sockets accessible.",
+      "wires": []
+    },
+    {
+      "id": "buslinks",
+      "title": "Lay leads 23 and 34",
+      "chapter": "Arm wiring",
+      "add": [],
+      "focus": [
+        "F20",
+        "F30"
+      ],
+      "parts": "3-wire leads 23 and 34 · reserve 150 mm of flexible cable for 34",
+      "actions": [
+        "Lay 23 sideways into the +Y channel of F20 from shoulder to elbow. Connect J3. Leave a bend at each end.",
+        "Run 34 from J3 along the same side of F30 to J4. Seat the middle first, then distribute slack between elbow and wrist."
+      ],
+      "check": "Even the shortened model for 34 needs about 145.6 mm before any safety margin. Move gently and check for plug tension.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "wrist",
+      "title": "Build the roll unit separately",
+      "chapter": "Wrist roll",
+      "add": [
+        "F40"
+      ],
+      "focus": [
+        "F40"
+      ],
+      "parts": "F5, horn · 2 PA2, 1 M3",
+      "actions": [
+        "Work with F40 off the arm. Remove the J5 horn, insert the servo from +Y past the fork and secure with two PA2 screws.",
+        "Align to the calibrated center. Fit the single horn from +X and secure with the center M3."
+      ],
+      "check": "The spline should seat flush and both rear sockets remain accessible. Leave J5 unplugged and the wrist off J4.",
+      "wires": []
+    },
+    {
+      "id": "root",
+      "title": "Install the F50I carrier",
+      "chapter": "Wrist roll",
+      "add": [
+        "F50I"
+      ],
+      "focus": [
+        "F50I",
+        "F40"
+      ],
+      "parts": "4 M3 · outer J5 horn holes",
+      "actions": [
+        "Leave the sloping face bare. Slide F50I onto J5 from +X.",
+        "Align all four holes from the front. Tighten gradually in a cross pattern. Keep the rear access hole in F40 clear."
+      ],
+      "check": "Check clearance to F40. Fit F60 before the camera so the lens will clear the frame during assembly.",
+      "wires": []
+    },
+    {
+      "id": "servo6",
+      "title": "Reach the rear F6 screws",
+      "chapter": "Gripper drive",
+      "add": [],
+      "focus": [
+        "F50I",
+        "F40"
+      ],
+      "parts": "F6 · 4 PA2 (41, 48, 47, 46)",
+      "actions": [
+        "Keep the wrist off J4 and J5 and F6 unplugged. Slide F6 in without its horn from +X. Fasten outer holes 41 and 48 from behind.",
+        "Turn the free wrist gently to align the F40 access hole with 47, then 46. Remove the driver before each turn. Drive straight in."
+      ],
+      "check": "Check all four seats. Withdraw the driver and return to center. Stop at any hard limit or tool misalignment.",
+      "wires": []
+    },
+    {
+      "id": "pinion",
+      "title": "Seat all four drive pins together",
+      "chapter": "Gripper drive",
+      "add": [
+        "F61"
+      ],
+      "focus": [
+        "F61",
+        "F50I"
+      ],
+      "parts": "F6 horn · 1 M3",
+      "actions": [
+        "Check F6 alignment. Fit the horn from +X and leave its center hole open.",
+        "Face the F61 teeth forward. Seat all four pins together. Once flush, pass one center M3 through the pinion and horn."
+      ],
+      "check": "Check even pin contact, no wobble and adequate thread engagement without bottoming out. Leave the joint free of glue.",
+      "wires": []
+    },
+    {
+      "id": "plugs",
+      "title": "Plug both leads into J5 first",
+      "chapter": "Wrist joint",
+      "add": [],
+      "focus": [
+        "F40"
+      ],
+      "parts": "One each of leads 56 and 45",
+      "actions": [
+        "Keep the wrist separate. Hold the connector shell and insert the J6 lead 56 into J5 from behind (−X).",
+        "Plug the incoming J4 lead 45 into the other J5 socket. Leave both far ends free and outside the fork."
+      ],
+      "check": "Seat both plugs without twisting the leads. Once joined, J4 obstructs straight extraction of the J5 plugs.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "join",
+      "title": "Slide the wrist onto J4",
+      "chapter": "Wrist joint",
+      "add": [],
+      "focus": [
+        "F31",
+        "F40"
+      ],
+      "parts": "8 M3 · 4 per side of J4",
+      "actions": [
+        "Support the wrist and slide it on from +X. Keep cables outside the fork. Align both faces before tightening diagonally.",
+        "Check rear screws clear the case. Connect the free end of 45 to J4 and 56 to J6."
+      ],
+      "check": "Check slack through pitch travel. To service J5, disconnect power and USB, remove covers and unplug far ends. Support the wrist and remove these eight screws first.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "bearings",
+      "title": "Fit both rack support bearings",
+      "chapter": "Parallel gripper",
+      "add": [
+        "F60",
+        "F65L",
+        "F65R"
+      ],
+      "focus": [
+        "F60",
+        "F65L",
+        "F65R"
+      ],
+      "parts": "2 MF106 (6 × 10 × 3 mm) · 2 M3",
+      "actions": [
+        "Work on F60 separately. Measure the flanges first. The model assumes 11.2 mm diameter and 0.60 mm thickness.",
+        "Face both flanges toward the F65 pads. Fit one pad and M3 screw per side, pressing only on the inner race."
+      ],
+      "check": "Turn each outer race by hand. Both should spin freely. Keep the frame off the wrist.",
+      "wires": []
+    },
+    {
+      "id": "rails",
+      "title": "Pass both shafts through both jaws",
+      "chapter": "Parallel gripper",
+      "add": [
+        "F62L",
+        "F62R"
+      ],
+      "focus": [
+        "F62L",
+        "F62R"
+      ],
+      "parts": "2 full-length Ø6 × 125 mm shafts",
+      "actions": [
+        "Face the gripping surfaces inward outside the frame. F62R is on local +G.x and F62L on −G.x.",
+        "Thread each shaft through both sliders. Align the shaft midpoints and keep the shafts parallel, 32 mm apart on center."
+      ],
+      "check": "Check each jaw slides freely. The rear view reverses left and right, so follow the part codes.",
+      "wires": []
+    },
+    {
+      "id": "racks",
+      "title": "Insert racks at a 74 mm opening",
+      "chapter": "Parallel gripper",
+      "add": [
+        "F63L",
+        "F63R"
+      ],
+      "focus": [
+        "F62L",
+        "F62R",
+        "F63L",
+        "F63R"
+      ],
+      "parts": "1 T74 gauge · leave pins out",
+      "actions": [
+        "Set each gripping face 37 mm from center. Insert T74 from the fingertips with ribs toward the racks.",
+        "Feed both racks from behind with teeth facing inward. Shift each inward 0.84 mm along the ribs, right toward +G.y and left toward −G.y."
+      ],
+      "check": "Keep both racks free to shift sideways until they clear the bearing flanges.",
+      "wires": []
+    },
+    {
+      "id": "pins",
+      "title": "Seat four shaft ends and pin the racks",
+      "chapter": "Parallel gripper",
+      "add": [
+        "F64L",
+        "F64R"
+      ],
+      "focus": [
+        "F60",
+        "F63L",
+        "F63R",
+        "F64L",
+        "F64R"
+      ],
+      "parts": "T74 gauge · 1 pin per side",
+      "actions": [
+        "Support the shafts near their ends. Clear the flanges and press evenly into all four F60 seats. Hold 74 mm and withdraw T74 toward the fingertips.",
+        "Slide each rack back outward 0.84 mm to its shoulder. Insert each F64 narrow end first through the rear window and aligned square holes."
+      ],
+      "check": "Check all four seats for stress whitening. If a pin binds, back out and recheck the shoulder. Avoid hammering.",
+      "wires": []
+    },
+    {
+      "id": "mesh",
+      "title": "Mesh both racks at 82 mm",
+      "chapter": "Parallel gripper",
+      "add": [],
+      "focus": [
+        "F60",
+        "F61",
+        "F63L",
+        "F63R"
+      ],
+      "parts": "1 T82 gauge · 3 PA2 (42, 49, 50)",
+      "actions": [
+        "Set each jaw 41 mm from center. Align the T82 notch with the screw paths. Bring F60 in from the front and mesh F61 with both racks together.",
+        "Check F6 encoder margin at both ends. Secure all three PA2 screws and remove the gauge."
+      ],
+      "check": "Both jaws should move together. Use 82 mm for alignment. Set measured soft limits inside the 84 mm geometric maximum.",
+      "wires": []
+    },
+    {
+      "id": "buswrist",
+      "title": "Separate the two wrist leads",
+      "chapter": "Servo wiring",
+      "add": [],
+      "focus": [
+        "F30",
+        "F40",
+        "F50I"
+      ],
+      "parts": "45 below, 56 above · modeled diameter 3.2 mm",
+      "actions": [
+        "Lay 45 sideways into the lower channel of F40. Keep its pitch loop outside the hinge and clear of F32.",
+        "Lay 56 in the upper channel. Loop slack around the outside of the wrist, clear of the pinion, racks and jaws."
+      ],
+      "check": "With power off, support the arm and gently check each joint before fitting covers. Stop if a loop pulls straight or rubs. Never force a locked joint.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "basecaps",
+      "title": "Cover the base loop and pivot",
+      "chapter": "Servo wiring",
+      "add": [
+        "F03",
+        "F04"
+      ],
+      "focus": [
+        "F03",
+        "F04",
+        "F02",
+        "F01"
+      ],
+      "parts": "F03 and F04 · snap fit",
+      "actions": [
+        "Support the raised base. Face the opening of F03 toward lead 01. Wrap the loop from behind, then arc forward to snap under F02.",
+        "Keep 12 beside the pivot. Press F04 onto the side of F01 and seat both tabs."
+      ],
+      "check": "Check the rear plug and flat base. Turn the turret both ways and watch for wrapping.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "uppercaps",
+      "title": "Cover the upper arm from shoulder to elbow",
+      "chapter": "Servo wiring",
+      "add": [
+        "F23",
+        "F22"
+      ],
+      "focus": [
+        "F23",
+        "F22",
+        "F20"
+      ],
+      "parts": "F23 and F22 · snap fit",
+      "actions": [
+        "Seat lead 23 in the channel. Place F23 by the shoulder and F22 by the elbow.",
+        "Support the channel. Press from the middle outward. Move the J1–J2 loop clear of the extension on F23."
+      ],
+      "check": "Raise and turn the shoulder gently. Check for rubbing. Release and inspect any raised cover or whitened tab.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "forecaps",
+      "title": "Cover the forearm from elbow to wrist",
+      "chapter": "Servo wiring",
+      "add": [
+        "F33",
+        "F32"
+      ],
+      "focus": [
+        "F33",
+        "F32",
+        "F30"
+      ],
+      "parts": "F33 and F32 · snap fit",
+      "actions": [
+        "Seat lead 34. Place F33 by the elbow and F32 by the wrist. Press from the middle outward.",
+        "Check the elbow loop and make sure lead 45 stays clear of the edge of F32."
+      ],
+      "check": "Flex the elbow and wrist without pulling the plugs. Remove F22 and F33 to service J3, and F32 before unplugging J4.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "wristcaps",
+      "title": "Cover the lower and upper wrist leads",
+      "chapter": "Servo wiring",
+      "add": [
+        "F42",
+        "F43"
+      ],
+      "focus": [
+        "F42",
+        "F43",
+        "F40"
+      ],
+      "parts": "F42 and F43 · snap fit",
+      "actions": [
+        "Support the wrist and snap F42 over lead 45 from below.",
+        "Approach diagonally from the elbow toward the gripper. Slip the curved part of F43 over the 56 loop, then press straight down."
+      ],
+      "check": "Keep slack clear of the racks. To release F43, free the tabs, lift about 2.5 mm and slide diagonally toward the elbow.",
+      "wires": [
+        "servo"
+      ]
+    },
+    {
+      "id": "camera",
+      "title": "Test unloaded before fitting the B201",
+      "chapter": "Optional camera",
+      "add": [],
+      "focus": [
+        "F50I",
+        "F60"
+      ],
+      "parts": "B201 · 2 M2.5 × 9 female–female brass standoffs · 4 M2.5 × 5 screws",
+      "actions": [
+        "Run the final unloaded test without the camera. Disconnect power and USB. Skip to final checks if omitting the camera. Empty channels may be covered.",
+        "Check F60 is secure. Facing the lens, use the top-left and bottom-right inner holes. Use two screws to fit the standoffs behind the board.",
+        "Start 2 mm above the sloped face. Slide down from its upper end, align with the slots and seat. Lightly tighten the two rear screws alternately."
+      ],
+      "check": "Measure the square hole pattern. The 27.8–29.2 mm pitch is an estimate. Check for board flex, loose feet and plug clearance.",
+      "wires": []
+    },
+    {
+      "id": "camroute",
+      "title": "Route the camera lead to the desk edge",
+      "chapter": "Optional camera",
+      "add": [],
+      "focus": [
+        "F50I",
+        "F40",
+        "F30",
+        "F20",
+        "F11",
+        "F01"
+      ],
+      "parts": "Separate USB lead · Ø4 mm model · about 709.5 mm in the display pose including the example tail",
+      "actions": [
+        "Connect through the center window of F50I. Route past F52 to F41 with a roll loop. Follow the −Y side to the elbow, shoulder and base.",
+        "Lay the cable in sideways. Leave loops at the pivot and elbow. Route the computer end past the desk edge, separate from XIAO USB-C and DC."
+      ],
+      "check": "The original allowance was about 684 mm. Measure plugs, computer reach and slack on the actual setup. Avoid cutting to the displayed length. Check motion before closing.",
+      "wires": [
+        "camera"
+      ]
+    },
+    {
+      "id": "cambase",
+      "title": "Allow the camera lead to slide",
+      "chapter": "Optional camera",
+      "add": [
+        "F05",
+        "F13"
+      ],
+      "focus": [
+        "F05",
+        "F13",
+        "F01",
+        "F11"
+      ],
+      "parts": "F05 and F13 · snap fit",
+      "actions": [
+        "Fit F05 outside F01. Keep the loop beyond the desk edge.",
+        "Fit F13 on F11 and leave slack at both ends. Let the lead slide through as the shoulder lifts. Keep glue and ties away."
+      ],
+      "check": "The model needs up to about 7.3 mm of travel at F13. Check that shoulder movement leaves the connector unloaded.",
+      "wires": [
+        "camera"
+      ]
+    },
+    {
+      "id": "camupper",
+      "title": "Cover the camera lead on the upper arm",
+      "chapter": "Optional camera",
+      "add": [
+        "F25",
+        "F24"
+      ],
+      "focus": [
+        "F25",
+        "F24",
+        "F20"
+      ],
+      "parts": "F25 and F24 · snap fit",
+      "actions": [
+        "Seat the lead in the F20 camera channel. Align F25 at the shoulder and F24 at the elbow.",
+        "Press from the middle outward. Keep the loops outside the covers and clear of the openings in the arm."
+      ],
+      "check": "The lead should still slide through F13 without creasing as the elbow bends.",
+      "wires": [
+        "camera"
+      ]
+    },
+    {
+      "id": "camfore",
+      "title": "Cover the camera lead on the forearm",
+      "chapter": "Optional camera",
+      "add": [
+        "F35",
+        "F34"
+      ],
+      "focus": [
+        "F35",
+        "F34",
+        "F30"
+      ],
+      "parts": "F35 and F34 · snap fit",
+      "actions": [
+        "Support F30. Place F35 at the elbow and F34 at the wrist. Seat the tabs from the middle outward.",
+        "Move the wrist gently. Guide the loop from F34 toward F41, clear of the hinge."
+      ],
+      "check": "Check the cable’s minimum bend radius through motion. Watch for pinching or lifting covers.",
+      "wires": [
+        "camera"
+      ]
+    },
+    {
+      "id": "camwrist",
+      "title": "Close the wrist and camera exits",
+      "chapter": "Optional camera",
+      "add": [
+        "F41",
+        "F52"
+      ],
+      "focus": [
+        "F41",
+        "F52",
+        "F40",
+        "F50I"
+      ],
+      "parts": "F41 and F52 · snap fit",
+      "actions": [
+        "Snap F41 onto the side of F40. Loop the cable around the outside of the wrist, then fit F52 to F50I.",
+        "Check the center window. Leave a short straight exit and a gentle bend behind the plug. Remove F52 before F41 during service."
+      ],
+      "check": "Check for plug movement and jaw clearance while rolling. Reassess load and field of view with the camera installed.",
+      "wires": [
+        "camera"
+      ]
+    },
+    {
+      "id": "test",
+      "title": "Clamp and test one joint at a time",
+      "chapter": "Final checks",
+      "add": [],
+      "focus": [],
+      "parts": "2 desk clamps · USB-C data cable · matching supply and DC lead",
+      "actions": [
+        "Seat the base flat on a sturdy desk edge with one clamp per side. Check for loose covers, stress whitening, trapped leads and plug clearance. Clear the workspace.",
+        "Verify the supply, polarity and connections before powering up. Check IDs, centers, direction and soft limits. Start unloaded with slow, short moves near the desk.",
+        "Test without the camera first. After passing, try 50 g and then 100 g. Restart unloaded after adding the camera. Avoid full extension."
+      ],
+      "check": "Stop for binding, taut leads, loose covers or abnormal heating. Use measured travel limits on the hardware. The model is a positioning guide.",
+      "wires": []
+    }
+  ],
+  "routes": {
+    "L": {
+      "12": {
+        "label": "J1 → J2",
+        "check": "Leave a loop beside the pivot. Rotate both ways and check the lead stays out of the turret seam."
+      },
+      "23": {
+        "label": "J2 → J3",
+        "check": "Lay the lead from shoulder to elbow. Check that the shoulder lead can slide by the cover edge before snapping it shut."
+      },
+      "34": {
+        "label": "J3 → J4",
+        "check": "Keep the loop outside the elbow horn and lay the straight section sideways into the forearm. Flex the elbow without pulling the plugs."
+      },
+      "45": {
+        "label": "J4 → J5",
+        "check": "Plug into J5 before joining the wrist. Loop around the forearm cover and check for rubbing during pitch movement."
+      },
+      "56": {
+        "label": "J5 → J6",
+        "check": "Run over the wrist toward the grip. Allow for roll and check for pinching as you press and release the trigger."
+      },
+      "01": {
+        "label": "Controller → J1",
+        "check": "Seat the board loop under the base. Keep the cover edge clear of the jacket near the plug."
+      }
+    },
+    "F": {
+      "12": {
+        "label": "J1 → J2",
+        "check": "Leave a loop beside the pivot. Rotate both ways and check the lead stays out of the turret seam."
+      },
+      "23": {
+        "label": "J2 → J3",
+        "check": "Lay the lead from shoulder to elbow. Check that the shoulder lead can slide by the cover edge before snapping it shut."
+      },
+      "34": {
+        "label": "J3 → J4",
+        "check": "Keep the loop outside the elbow horn and lay the straight section sideways into the forearm. Flex the elbow without pulling the plugs."
+      },
+      "45": {
+        "label": "J4 → J5",
+        "check": "Plug into J5 before joining the wrist. Loop around the forearm cover and check for rubbing during pitch movement."
+      },
+      "56": {
+        "label": "J5 → J6",
+        "check": "Run over the wrist to the gripper motor, clear of the pinion and rails. Check the loop stays clear while rolling and opening the jaws."
+      },
+      "01": {
+        "label": "Controller → J1",
+        "check": "Seat the board loop under the base. Keep the cover edge clear of the jacket near the plug."
+      },
+      "C12": {
+        "label": "Camera · Base to shoulder",
+        "check": "Lay the cable in from behind and leave an outer shoulder loop. Allow about 7.3 mm of sliding travel at F13. Keep it free of glue."
+      },
+      "C23": {
+        "label": "Camera · Upper arm",
+        "check": "Lay the cable sideways on the opposite face, shoulder first. Check the cover seam clears the jacket."
+      },
+      "C34": {
+        "label": "Camera · Forearm",
+        "check": "Keep the elbow loop clear of the horn. Lay the cable in sideways with the covers off. Avoid threading plugs through the channel."
+      },
+      "C45": {
+        "label": "Camera · Wrist pitch",
+        "check": "Leave a loop before the wrist. Tilt slowly and check for tension at the cover opening."
+      },
+      "C56": {
+        "label": "Camera · Wrist roll to F52",
+        "check": "Loop around the outside of the wrist and follow the F50I side channel to the exit. Roll both ways to check for wrapping and tension."
+      },
+      "Ctail": {
+        "label": "Camera · F50I rear example",
+        "check": "Test the actual B201 plug size and orientation. Respect the cable’s minimum bend radius and keep the lead clear of mounting screws."
+      }
+    }
+  }
+}
