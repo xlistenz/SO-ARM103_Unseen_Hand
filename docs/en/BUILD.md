@@ -2,7 +2,7 @@
 
 **English** · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-**3D assembly and wiring** · [Leader · 21 steps](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Follower · 32 steps](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Camera routing](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+**3D assembly and wiring** · [Leader · 21 steps](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Follower · 32 steps](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Camera routing](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　Use **03 v0.2.2** with 01, 02 and 04 from v0.2.1. It includes one F50I in place of F50. If you already printed the earlier orange set, print just F50I for the upgrade. Skip the old motor clip. Earlier drawings show F50.
 >
@@ -16,7 +16,7 @@ Disconnect power and USB. Mount F50I on J5, fit F6 and F61, then **install F60 b
 
 Keep the wrist separate from J4. Leave J5 and F6 unplugged while sliding F6 in from the +X side. Fit the four rear PA2 × 6 screws in order, 41 and 48 first, then 47 and 46 through the F40 service holes. Connect J5 before closing the wrist.
 
-[Project page](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=en) · [Installation in 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Guide in Traditional Chinese](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[Project page](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=en) · [Check F50I hole spacing](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=en#checker) · [Installation in 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=en#service) · [Guide in Traditional Chinese](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 [Overview](README.md) · [Illustrated production guide](../../engineering/Guide_zh-TW.pdf) · [Fit and acceptance form](../../engineering/Fit_Check.html)
 

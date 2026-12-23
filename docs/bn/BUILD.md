@@ -2,7 +2,7 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · **বাংলা** · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-**থ্রিডি সংযোজন ও তার সংযোগ** · [নিয়ন্ত্রক বাহু · ২১ ধাপ](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [অনুসারী বাহু · ৩২ ধাপ](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [ক্যামেরার তার](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+**থ্রিডি সংযোজন ও তার সংযোগ** · [নিয়ন্ত্রক বাহু · ২১ ধাপ](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=bn#L/prep) · [অনুসারী বাহু · ৩২ ধাপ](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=bn#F/prep) · [ক্যামেরার তার](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=bn#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　**03-এর v0.2.2** এবং 01, 02 ও 04-এর v0.2.1 ব্যবহার করুন। কমলা প্রকল্পে পুরোনো নকশার F50-এর জায়গায় একটি F50I রয়েছে। আগের সেট ছাপা থাকলে শুধু F50I ছাপুন। মোটরের পুরোনো ক্লিপ লাগবে না।
 >
@@ -16,7 +16,7 @@
 
 কবজি J4 থেকে আলাদা রাখুন এবং J5 ও F6-এর তার এখনও জুড়বেন না। +X দিক থেকে F6 ঢোকান। পিছনের চারটি PA2 × 6 স্ক্রুর মধ্যে প্রথমে 41 ও 48 এবং পরে F40-এর সার্ভিস ছিদ্র দিয়ে 47 ও 46 লাগান। কবজি বন্ধ করার আগে J5-এর তার জুড়ুন।
 
-[প্রকল্পের পাতা](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=bn) · [3D-তে সংযোজন](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [প্রথাগত চীনা ভাষায় নির্দেশিকা](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[প্রকল্পের পাতা](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=bn) · [F50I-এর ছিদ্রের দূরত্ব যাচাই](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=bn#checker) · [3D-তে সংযোজন](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=bn#service) · [প্রথাগত চীনা ভাষায় নির্দেশিকা](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 ## তৈরি ও পরীক্ষার ধাপ
 

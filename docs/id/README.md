@@ -2,7 +2,7 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · [Português](../pt/README.md) · **Bahasa Indonesia** · [日本語](../ja/README.md)
 
-**Perakitan dan pengabelan 3D** · [Lengan pemimpin · 21 langkah](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Lengan pengikut · 32 langkah](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Kabel kamera](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+**Perakitan dan pengabelan 3D** · [Lengan pemimpin · 21 langkah](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=id#L/prep) · [Lengan pengikut · 32 langkah](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=id#F/prep) · [Kabel kamera](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=id#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　Gunakan **03 v0.2.2** bersama 01, 02 dan 04 dari v0.2.1. Proyek oranye sudah memuat satu F50I sebagai pengganti F50 pada gambar lama. Jika versi lama sudah dicetak, cukup cetak F50I. Klip motor lama tidak diperlukan.
 >
@@ -14,7 +14,7 @@
 
 ## F50I · Dudukan penjepit dengan dudukan kamera B201 terintegrasi
 
-[Halaman proyek](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=id) · [Pemasangan 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Panduan berbahasa Mandarin tradisional](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[Halaman proyek](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=id) · [Periksa jarak lubang F50I](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=id#checker) · [Pemasangan 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=id#service) · [Panduan berbahasa Mandarin tradisional](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 **[Proyek oranye lengkap · 03](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)** · [Hanya F50I](../f50i/print/F50I_Orange_B201_X1C_PETG.3mf) · [Pola ukuran asli · 1:1](../f50i/F50I_Fit_1to1.pdf) · [Sampel uji opsional](../f50i/optional_fit/TEST_ONLY_B201_M2p5.3mf)
 

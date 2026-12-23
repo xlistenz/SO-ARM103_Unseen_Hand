@@ -2,7 +2,7 @@
 
 **English** · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · [Português](../pt/README.md) · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
-**3D assembly and wiring** · [Leader · 21 steps](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Follower · 32 steps](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Camera routing](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+**3D assembly and wiring** · [Leader · 21 steps](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Follower · 32 steps](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Camera routing](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　Use **03 v0.2.2** with 01, 02 and 04 from v0.2.1. It includes one F50I in place of F50. If you already printed the earlier orange set, print just F50I for the upgrade. Skip the old motor clip. Earlier drawings show F50.
 >
@@ -14,7 +14,7 @@
 
 ## F50I · One-piece gripper carrier with B201 camera mount
 
-[Project page](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=en) · [Installation in 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Guide in Traditional Chinese](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[Project page](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=en) · [Check F50I hole spacing](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=en#checker) · [Installation in 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=en#service) · [Guide in Traditional Chinese](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 **[Full orange project · 03](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)** · [F50I only](../f50i/print/F50I_Orange_B201_X1C_PETG.3mf) · [Fit card · 1:1](../f50i/F50I_Fit_1to1.pdf) · [Optional test piece](../f50i/optional_fit/TEST_ONLY_B201_M2p5.3mf)
 

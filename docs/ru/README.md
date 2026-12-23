@@ -2,7 +2,7 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · **Русский** · [Português](../pt/README.md) · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
-**Сборка и прокладка кабелей в 3D** · [Ведущая рука · 21 шаг](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Ведомая рука · 32 шага](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Кабель камеры](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+**Сборка и прокладка кабелей в 3D** · [Ведущая рука · 21 шаг](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=ru#L/prep) · [Ведомая рука · 32 шага](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=ru#F/prep) · [Кабель камеры](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=ru#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　Используйте **03 версии v0.2.2** вместе с 01, 02 и 04 версии v0.2.1. Оранжевый комплект уже содержит одну деталь F50I взамен F50 на старых чертежах. Если прежний комплект уже напечатан, допечатайте только F50I. Старый зажим двигателя не нужен.
 >
@@ -14,7 +14,7 @@
 
 ## F50I · Основание захвата со встроенным креплением камеры B201
 
-[Страница проекта](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=ru) · [Установка в 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Руководство на китайском языке (традиционное письмо)](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[Страница проекта](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=ru) · [Проверить расстояние между отверстиями F50I](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=ru#checker) · [Установка в 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=ru#service) · [Руководство на китайском языке (традиционное письмо)](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 **[Весь оранжевый комплект · 03](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)** · [Только F50I](../f50i/print/F50I_Orange_B201_X1C_PETG.3mf) · [Шаблон · 1:1](../f50i/F50I_Fit_1to1.pdf) · [Пробная деталь по желанию](../f50i/optional_fit/TEST_ONLY_B201_M2p5.3mf)
 

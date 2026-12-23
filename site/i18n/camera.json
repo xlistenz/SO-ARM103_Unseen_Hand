@@ -1,0 +1,1256 @@
+{
+  "zh-TW": {
+    "assembly": {
+      "tab": "總成",
+      "title": "腕部相機一體座",
+      "desc": "橘色 F50I 取代原本的 F50。相機與夾爪一起轉動，主動臂維持原狀。拉動滑桿查看開合。",
+      "facts": [
+        "連接座",
+        "一件列印",
+        "相機",
+        "B201 · IMX291",
+        "安裝俯角",
+        "37°"
+      ],
+      "tip": "先確認位置",
+      "help": "橘色斜面和馬達座連成一件。相機可單獨拆下，F52 沿用原件。",
+      "slider": "夾爪開口"
+    },
+    "part": {
+      "tab": "單件",
+      "title": "F50I 一體成形",
+      "desc": "選背面可看見腕部接口、四個螺絲凹座和中央出線口。用滑桿顯示相機，對照遮蔽範圍。",
+      "facts": [
+        "材質",
+        "橘色 PETG",
+        "新增開口",
+        "10 處＋中央窗口",
+        "列印件",
+        "1 件"
+      ],
+      "tip": "替換原件",
+      "help": "只需列印這一件。請取下原 F50，不需再裝上一版的卡座、上扣或背板。",
+      "slider": "相機顯示"
+    },
+    "hardware": {
+      "tab": "銅柱",
+      "title": "對角固定",
+      "desc": "從鏡頭正面看，用左上、右下兩個內孔。先將兩顆正面螺絲穿過電路板，鎖進銅柱。等 F60 就位，再沿斜面滑入相機，從背面鎖另外兩顆。",
+      "facts": [
+        "雙母銅柱",
+        "M2.5 × 9 mm × 2",
+        "螺絲",
+        "M2.5 × 5 mm × 4",
+        "示意孔距",
+        "28 × 28 mm"
+      ],
+      "tip": "兩面螺絲分開鎖",
+      "help": "分解距離僅便於辨認，不代表裝配路徑。保留板框，確認內孔能自由通過 M2.5。",
+      "slider": "分解程度"
+    },
+    "service": {
+      "tab": "拆裝",
+      "title": "整組取出",
+      "desc": "先斷電、拔下插頭並托住相機。鬆開支架背面的兩顆螺絲，將板子連同銅柱取下，前側兩顆不用拆。",
+      "facts": [
+        "第一步",
+        "沿鏡頭方向 2 mm",
+        "第二步",
+        "順斜面上滑 55 mm",
+        "檢查姿態",
+        "119 個位置"
+      ],
+      "tip": "避開下方夾爪",
+      "help": "滑桿往回拉就是安裝順序。先裝 F60，最後裝相機。請勿沿鏡頭方向直拔到底。",
+      "slider": "拆卸進度"
+    },
+    "lead": {
+      "tab": "走線",
+      "title": "從 F52 繞到板後",
+      "desc": "線材留在連接座背面，從紅色 F52 線蓋出口繞至中央窗口。調淡支架可以檢查彎道。",
+      "facts": [
+        "外徑範例",
+        "4 mm",
+        "線蓋出口至插頭",
+        "約 40 mm",
+        "最小彎曲半徑",
+        "約 16 mm"
+      ],
+      "tip": "以實際插頭試裝",
+      "help": "電路板插座的位置和方向還未量測。保留活動餘長，避免拉扯焊點。",
+      "slider": "支架透明度"
+    },
+    "lens": {
+      "tab": "取景",
+      "title": "夾取區視野",
+      "desc": "以 120° 對角視角及 16:9 直線投影示意。十字標出光軸，調整夾爪開口可查看指尖的位置。",
+      "facts": [
+        "感光元件",
+        "IMX291",
+        "鏡頭外形",
+        "Ø16 × 25 mm",
+        "光軸交點",
+        "距指尖後方 14.2 mm"
+      ],
+      "tip": "視野尚待實測",
+      "help": "這是幾何示意。鏡頭畸變、實際裁切和對焦距離會影響成像。",
+      "slider": "夾爪開口"
+    },
+    "wrist": {
+      "tab": "腕部",
+      "title": "原有腕部接口",
+      "desc": "F50I 的下半部保留原接口。螺絲與伺服馬達沿用原件，F60、夾指與兩根光軸維持原位。",
+      "facts": [
+        "手臂",
+        "從動臂",
+        "替換件",
+        "F50 → F50I",
+        "線蓋",
+        "原 F52"
+      ],
+      "tip": "安裝順序",
+      "help": "先裝 F50I、F6 及 F60，保持相機座空著。最後讓相機連銅柱沿斜面滑入，從背面鎖上。",
+      "slider": "夾爪開口"
+    }
+  },
+  "en": {
+    "assembly": {
+      "tab": "Assembly",
+      "title": "Integrated wrist camera mount",
+      "desc": "The orange F50I replaces F50. The camera rotates with the gripper. The leader stays unchanged. Move the slider to open and close the jaws.",
+      "facts": [
+        "Carrier",
+        "One-piece print",
+        "Camera",
+        "B201 · IMX291",
+        "Downward tilt",
+        "37°"
+      ],
+      "tip": "Check the position first",
+      "help": "The sloping mount and servo carrier form one part. The camera comes off separately. Reuse the F52 cover.",
+      "slider": "Jaw opening"
+    },
+    "part": {
+      "tab": "Part",
+      "title": "One-piece F50I",
+      "desc": "Choose Rear to see the wrist interface, four recessed screw seats and center cable opening. Fade the camera in to check what it covers.",
+      "facts": [
+        "Material",
+        "Orange PETG",
+        "New openings",
+        "10 plus center window",
+        "Printed parts",
+        "1"
+      ],
+      "tip": "Replace F50",
+      "help": "Print only this part. Remove F50 and leave out the earlier clip, top latch and backplate.",
+      "slider": "Camera visibility"
+    },
+    "hardware": {
+      "tab": "Standoffs",
+      "title": "Use opposite corners",
+      "desc": "Facing the lens, use the upper-left and lower-right inner holes. Pass two front screws through the board into the standoffs. After fitting F60, slide the camera down the slope and tighten the other two screws from the rear.",
+      "facts": [
+        "Female-to-female brass standoffs",
+        "M2.5 × 9 mm × 2",
+        "Screws",
+        "M2.5 × 5 mm × 4",
+        "Example spacing",
+        "28 × 28 mm"
+      ],
+      "tip": "Fasten each side separately",
+      "help": "The exploded view separates parts for clarity. Follow the installation sequence for the actual path. Keep the frame and check that M2.5 screws pass freely through the inner holes.",
+      "slider": "Exploded view"
+    },
+    "service": {
+      "tab": "Removal",
+      "title": "Lift off the camera assembly",
+      "desc": "Turn off power, unplug the cable and support the camera. Undo the two rear screws and remove the board with its standoffs. Leave the front screws in place.",
+      "facts": [
+        "Step 1",
+        "2 mm toward the lens",
+        "Step 2",
+        "55 mm up the slope",
+        "Positions checked",
+        "119"
+      ],
+      "tip": "Clear the jaws below",
+      "help": "Reverse the slider for installation. Fit F60 first and the camera last. Do not pull straight out along the lens axis for the entire travel.",
+      "slider": "Removal progress"
+    },
+    "lead": {
+      "tab": "Cable",
+      "title": "From F52 to the back of the board",
+      "desc": "Keep the cable behind the carrier. Route it from the red F52 cover to the center window. Make the mount transparent to check the bend.",
+      "facts": [
+        "Example diameter",
+        "4 mm",
+        "Exit to plug",
+        "About 40 mm",
+        "Minimum bend radius",
+        "About 16 mm"
+      ],
+      "tip": "Try the actual plug",
+      "help": "The socket location and orientation still need measuring. Leave slack for movement so the solder joints stay free of tension.",
+      "slider": "Mount transparency"
+    },
+    "lens": {
+      "tab": "View",
+      "title": "Gripping area",
+      "desc": "The simulation uses a 120° diagonal field of view and a 16:9 rectilinear projection. The crosshair marks the optical axis. Adjust the jaw opening to check the fingertips.",
+      "facts": [
+        "Sensor",
+        "IMX291",
+        "Lens envelope",
+        "Ø16 × 25 mm",
+        "Axis intersection",
+        "14.2 mm behind tips"
+      ],
+      "tip": "Verify the actual view",
+      "help": "This is a geometric preview. Lens distortion, cropping and focus distance affect the image.",
+      "slider": "Jaw opening"
+    },
+    "wrist": {
+      "tab": "Wrist",
+      "title": "Original wrist interface",
+      "desc": "The lower half of F50I retains the wrist interface. Reuse the screws and servo. F60, both fingers and both guide rods stay in position.",
+      "facts": [
+        "Arm",
+        "Follower",
+        "Replacement",
+        "F50 → F50I",
+        "Cover",
+        "Original F52"
+      ],
+      "tip": "Assembly order",
+      "help": "Install F50I, F6 and F60 with the mount empty. Slide the camera and standoffs down the slope last and secure them from the rear.",
+      "slider": "Jaw opening"
+    }
+  },
+  "es": {
+    "assembly": {
+      "tab": "Conjunto",
+      "title": "Soporte de cámara integrado",
+      "desc": "La pieza naranja F50I sustituye a F50. La cámara gira con la pinza y el brazo líder no cambia. Mueve el deslizador para abrir y cerrar la pinza.",
+      "facts": [
+        "Soporte",
+        "Una sola pieza",
+        "Cámara",
+        "B201 · IMX291",
+        "Inclinación hacia abajo",
+        "37°"
+      ],
+      "tip": "Comprueba la posición",
+      "help": "La rampa y el soporte del servo forman una sola pieza. La cámara se retira por separado. Reutiliza la tapa F52.",
+      "slider": "Apertura de la pinza"
+    },
+    "part": {
+      "tab": "Pieza",
+      "title": "F50I de una pieza",
+      "desc": "Elige «Detrás» para ver la unión con la muñeca, los cuatro alojamientos de tornillo y la ventana central del cable. Ajusta la visibilidad de la cámara para ver qué zonas cubre.",
+      "facts": [
+        "Material",
+        "PETG naranja",
+        "Aberturas nuevas",
+        "10 y la ventana central",
+        "Piezas impresas",
+        "1"
+      ],
+      "tip": "Sustituye F50",
+      "help": "Imprime solo esta pieza. Retira F50 y prescinde del clip, el cierre superior y la placa trasera anteriores.",
+      "slider": "Visibilidad de la cámara"
+    },
+    "hardware": {
+      "tab": "Separadores",
+      "title": "Fijación en diagonal",
+      "desc": "Mirando de frente al objetivo, usa los orificios interiores superior izquierdo e inferior derecho. Pasa dos tornillos por la placa hasta los separadores. Una vez montado F60, desliza la cámara por la rampa y aprieta los otros dos por detrás.",
+      "facts": [
+        "Separadores de latón hembra-hembra",
+        "M2.5 × 9 mm × 2",
+        "Tornillos",
+        "M2.5 × 5 mm × 4",
+        "Distancia de ejemplo",
+        "28 × 28 mm"
+      ],
+      "tip": "Fija cada lado por separado",
+      "help": "La vista explosionada solo ayuda a identificar las piezas. Sigue la secuencia de montaje. Conserva el marco y comprueba que los tornillos M2.5 pasan libremente.",
+      "slider": "Despiece"
+    },
+    "service": {
+      "tab": "Desmontaje",
+      "title": "Retira el conjunto",
+      "desc": "Corta la alimentación, desconecta el cable y sujeta la cámara. Afloja los dos tornillos traseros y retira la placa junto con los separadores. Deja puestos los dos delanteros.",
+      "facts": [
+        "Paso 1",
+        "2 mm hacia el objetivo",
+        "Paso 2",
+        "55 mm rampa arriba",
+        "Posiciones verificadas",
+        "119"
+      ],
+      "tip": "Evita las mordazas",
+      "help": "Invierte el recorrido para montar. Instala primero F60 y al final la cámara. No tires en línea recta hacia el objetivo durante todo el recorrido.",
+      "slider": "Desmontaje"
+    },
+    "lead": {
+      "tab": "Cableado",
+      "title": "De F52 al dorso de la placa",
+      "desc": "Pasa el cable por detrás del soporte, desde la salida de la tapa roja F52 hasta la ventana central. Aumenta la transparencia para comprobar la curva.",
+      "facts": [
+        "Diámetro de ejemplo",
+        "4 mm",
+        "Salida a conector",
+        "Unos 40 mm",
+        "Radio mínimo",
+        "Unos 16 mm"
+      ],
+      "tip": "Prueba el conector real",
+      "help": "Aún falta medir la posición y orientación de la toma. Deja holgura para no tirar de las soldaduras.",
+      "slider": "Transparencia del soporte"
+    },
+    "lens": {
+      "tab": "Encuadre",
+      "title": "Zona de agarre",
+      "desc": "La simulación usa un campo diagonal de 120° y una proyección rectilínea 16:9. La cruz marca el eje óptico. Ajusta la apertura para comprobar dónde quedan las puntas.",
+      "facts": [
+        "Sensor",
+        "IMX291",
+        "Objetivo",
+        "Ø16 × 25 mm",
+        "Corte del eje",
+        "14.2 mm tras las puntas"
+      ],
+      "tip": "Verifica el campo real",
+      "help": "La distorsión, el recorte y la distancia de enfoque pueden cambiar la imagen respecto a esta simulación geométrica.",
+      "slider": "Apertura de la pinza"
+    },
+    "wrist": {
+      "tab": "Muñeca",
+      "title": "Unión original con la muñeca",
+      "desc": "La mitad inferior de F50I conserva la unión original. Reutiliza los tornillos y el servo. F60, los dedos y las dos guías quedan en su sitio.",
+      "facts": [
+        "Brazo",
+        "Seguidor",
+        "Sustitución",
+        "F50 → F50I",
+        "Tapa",
+        "F52 original"
+      ],
+      "tip": "Orden de montaje",
+      "help": "Monta F50I, F6 y F60 con el soporte vacío. Desliza la cámara con los separadores por la rampa al final y fíjala por detrás.",
+      "slider": "Apertura de la pinza"
+    }
+  },
+  "fr": {
+    "assembly": {
+      "tab": "Ensemble",
+      "title": "Support de caméra intégré",
+      "desc": "Le F50I orange remplace le F50. La caméra pivote avec la pince. Le bras maître reste inchangé. Faites glisser le curseur pour ouvrir ou fermer la pince.",
+      "facts": [
+        "Support",
+        "Imprimé en une pièce",
+        "Caméra",
+        "B201 · IMX291",
+        "Inclinaison vers le bas",
+        "37°"
+      ],
+      "tip": "Vérifiez la position",
+      "help": "Le plan incliné et le support du servo forment une seule pièce. La caméra se démonte séparément. Gardez le cache F52.",
+      "slider": "Ouverture de pince"
+    },
+    "part": {
+      "tab": "Pièce",
+      "title": "F50I monobloc",
+      "desc": "Choisissez « Dos » pour voir le raccord du poignet, les quatre logements des vis et la fenêtre centrale du câble. Faites apparaître la caméra pour voir les zones masquées.",
+      "facts": [
+        "Matériau",
+        "PETG orange",
+        "Ouvertures ajoutées",
+        "10 et la fenêtre centrale",
+        "Pièces imprimées",
+        "1"
+      ],
+      "tip": "Remplacer le F50",
+      "help": "Imprimez cette pièce seule. Retirez le F50. L’ancien clip, le loquet supérieur et la plaque arrière sont inutiles.",
+      "slider": "Visibilité de la caméra"
+    },
+    "hardware": {
+      "tab": "Entretoises",
+      "title": "Fixation en diagonale",
+      "desc": "Face à l’objectif, utilisez les trous intérieurs en haut à gauche et en bas à droite. Vissez les deux vis avant à travers la carte dans les entretoises. Après avoir posé F60, faites glisser la caméra sur la pente et serrez les deux vis arrière.",
+      "facts": [
+        "Entretoises en laiton femelle-femelle",
+        "M2.5 × 9 mm × 2",
+        "Vis",
+        "M2.5 × 5 mm × 4",
+        "Entraxe indicatif",
+        "28 × 28 mm"
+      ],
+      "tip": "Fixez chaque face séparément",
+      "help": "La vue éclatée sert à repérer les pièces. Pour le trajet réel, suivez l’ordre de montage. Gardez le cadre et vérifiez le libre passage des vis M2.5.",
+      "slider": "Éclatement"
+    },
+    "service": {
+      "tab": "Dépose",
+      "title": "Retirer la caméra et ses supports",
+      "desc": "Coupez l’alimentation, débranchez le câble et soutenez la caméra. Dévissez les deux vis arrière et retirez la carte avec ses entretoises. Laissez les deux vis avant en place.",
+      "facts": [
+        "Étape 1",
+        "2 mm vers l’objectif",
+        "Étape 2",
+        "55 mm en remontant la pente",
+        "Positions vérifiées",
+        "119"
+      ],
+      "tip": "Évitez les mors en dessous",
+      "help": "Inversez le curseur pour le montage. Posez F60 en premier et la caméra en dernier. Ne tirez pas dans l’axe de l’objectif sur toute la course.",
+      "slider": "Avancement de la dépose"
+    },
+    "lead": {
+      "tab": "Câblage",
+      "title": "De F52 au dos de la carte",
+      "desc": "Passez le câble derrière le support, de la sortie du cache rouge F52 à la fenêtre centrale. Rendez le support transparent pour contrôler la courbe.",
+      "facts": [
+        "Diamètre illustré",
+        "4 mm",
+        "Sortie à fiche",
+        "Environ 40 mm",
+        "Rayon minimal",
+        "Environ 16 mm"
+      ],
+      "tip": "Essayez la fiche réelle",
+      "help": "La position et l’orientation de la prise restent à mesurer. Laissez du mou pour protéger les soudures pendant la rotation.",
+      "slider": "Transparence du support"
+    },
+    "lens": {
+      "tab": "Cadrage",
+      "title": "Zone de prise",
+      "desc": "La simulation utilise un champ diagonal de 120° et une projection rectilinéaire 16:9. La croix marque l’axe optique. Réglez l’ouverture pour vérifier la position des doigts.",
+      "facts": [
+        "Capteur",
+        "IMX291",
+        "Objectif",
+        "Ø16 × 25 mm",
+        "Intersection de l’axe",
+        "14,2 mm derrière les pointes"
+      ],
+      "tip": "Vérifiez le champ réel",
+      "help": "Cette vue est géométrique. La distorsion, le recadrage et la distance de mise au point influencent l’image.",
+      "slider": "Ouverture de pince"
+    },
+    "wrist": {
+      "tab": "Poignet",
+      "title": "Raccord de poignet d’origine",
+      "desc": "La partie basse du F50I conserve le raccord d’origine. Réutilisez les vis et le servo. F60, les doigts et les deux tiges de guidage restent en place.",
+      "facts": [
+        "Bras",
+        "Suiveur",
+        "Remplacement",
+        "F50 → F50I",
+        "Cache",
+        "F52 d’origine"
+      ],
+      "tip": "Ordre de montage",
+      "help": "Montez F50I, F6 puis F60 en laissant le support vide. Pour finir, glissez la caméra avec ses entretoises sur la pente et vissez par derrière.",
+      "slider": "Ouverture de pince"
+    }
+  },
+  "pt": {
+    "assembly": {
+      "tab": "Conjunto",
+      "title": "Suporte integrado da câmera",
+      "desc": "A peça laranja F50I substitui a F50. A câmera gira com a garra. O braço líder não muda. Mova o controle para abrir e fechar a garra.",
+      "facts": [
+        "Suporte",
+        "Impresso em peça única",
+        "Câmera",
+        "B201 · IMX291",
+        "Inclinação para baixo",
+        "37°"
+      ],
+      "tip": "Confira a posição",
+      "help": "A rampa e o suporte do servo formam uma única peça. A câmera sai separadamente. Reutilize a tampa F52.",
+      "slider": "Abertura da garra"
+    },
+    "part": {
+      "tab": "Peça",
+      "title": "F50I em peça única",
+      "desc": "Escolha «Trás» para ver o encaixe do punho, os quatro alojamentos dos parafusos e a janela central do cabo. Ajuste a visibilidade da câmera para ver as áreas cobertas.",
+      "facts": [
+        "Material",
+        "PETG laranja",
+        "Novas aberturas",
+        "10 e a janela central",
+        "Peças impressas",
+        "1"
+      ],
+      "tip": "Substitua F50",
+      "help": "Imprima apenas esta peça. Retire F50 e dispense a presilha, a trava superior e a placa traseira antigas.",
+      "slider": "Visibilidade da câmera"
+    },
+    "hardware": {
+      "tab": "Espaçadores",
+      "title": "Fixação em diagonal",
+      "desc": "De frente para a lente, use os furos internos superior esquerdo e inferior direito. Passe os dois parafusos pela frente da placa e rosqueie nos espaçadores. Após montar F60, deslize a câmera pela rampa e aperte os outros dois por trás.",
+      "facts": [
+        "Espaçadores de latão fêmea-fêmea",
+        "M2.5 × 9 mm × 2",
+        "Parafusos",
+        "M2.5 × 5 mm × 4",
+        "Espaçamento ilustrativo",
+        "28 × 28 mm"
+      ],
+      "tip": "Fixe um lado por vez",
+      "help": "A vista explodida serve para identificar as peças. Siga a sequência de montagem. Mantenha a moldura e confira se os parafusos M2.5 passam livremente.",
+      "slider": "Vista explodida"
+    },
+    "service": {
+      "tab": "Remoção",
+      "title": "Retire o conjunto",
+      "desc": "Desligue a alimentação, desconecte o cabo e segure a câmera. Solte os dois parafusos traseiros e retire a placa com os espaçadores. Deixe os dois da frente no lugar.",
+      "facts": [
+        "Etapa 1",
+        "2 mm em direção à lente",
+        "Etapa 2",
+        "55 mm subindo a rampa",
+        "Posições verificadas",
+        "119"
+      ],
+      "tip": "Evite os dedos da garra",
+      "help": "Inverta o controle para montar. Instale F60 primeiro e a câmera por último. Não puxe pelo eixo da lente durante todo o percurso.",
+      "slider": "Progresso da remoção"
+    },
+    "lead": {
+      "tab": "Cabo",
+      "title": "De F52 à traseira da placa",
+      "desc": "Passe o cabo atrás do suporte, da saída da tampa vermelha F52 à janela central. Aumente a transparência para conferir a curva.",
+      "facts": [
+        "Diâmetro de exemplo",
+        "4 mm",
+        "Saída ao conector",
+        "Cerca de 40 mm",
+        "Raio mínimo",
+        "Cerca de 16 mm"
+      ],
+      "tip": "Teste o conector real",
+      "help": "Ainda é preciso medir a posição e a orientação da tomada. Deixe folga para o movimento não forçar as soldas.",
+      "slider": "Transparência do suporte"
+    },
+    "lens": {
+      "tab": "Visão",
+      "title": "Área de preensão",
+      "desc": "A simulação usa campo diagonal de 120° e projeção retilínea 16:9. A cruz indica o eixo óptico. Ajuste a abertura para conferir a posição das pontas.",
+      "facts": [
+        "Sensor",
+        "IMX291",
+        "Lente",
+        "Ø16 × 25 mm",
+        "Interseção do eixo",
+        "14,2 mm atrás das pontas"
+      ],
+      "tip": "Confira a visão real",
+      "help": "Esta é uma prévia geométrica. Distorção, recorte e distância de foco afetam a imagem.",
+      "slider": "Abertura da garra"
+    },
+    "wrist": {
+      "tab": "Punho",
+      "title": "Encaixe original do punho",
+      "desc": "A parte inferior de F50I mantém o encaixe original. Reutilize os parafusos e o servo. F60, os dedos e as duas hastes-guia ficam no lugar.",
+      "facts": [
+        "Braço",
+        "Seguidor",
+        "Troca",
+        "F50 → F50I",
+        "Tampa",
+        "F52 original"
+      ],
+      "tip": "Ordem de montagem",
+      "help": "Monte F50I, F6 e F60 com o suporte vazio. Por último, deslize a câmera com os espaçadores pela rampa e fixe por trás.",
+      "slider": "Abertura da garra"
+    }
+  },
+  "id": {
+    "assembly": {
+      "tab": "Rakitan",
+      "title": "Dudukan kamera terintegrasi",
+      "desc": "F50I jingga menggantikan F50. Kamera berputar bersama penjepit. Lengan pemimpin tetap sama. Geser pengatur untuk membuka dan menutup rahang.",
+      "facts": [
+        "Dudukan",
+        "Dicetak utuh",
+        "Kamera",
+        "B201 · IMX291",
+        "Kemiringan ke bawah",
+        "37°"
+      ],
+      "tip": "Periksa posisi",
+      "help": "Bidang miring dan dudukan servo dicetak menyatu. Kamera dapat dilepas sendiri. Gunakan kembali penutup F52.",
+      "slider": "Bukaan rahang"
+    },
+    "part": {
+      "tab": "Komponen",
+      "title": "F50I satu bagian",
+      "desc": "Pilih Belakang untuk melihat sambungan pergelangan, empat ceruk sekrup dan jendela kabel tengah. Tampilkan kamera untuk memeriksa area yang tertutup.",
+      "facts": [
+        "Bahan",
+        "PETG jingga",
+        "Bukaan baru",
+        "10 dan jendela tengah",
+        "Komponen cetak",
+        "1"
+      ],
+      "tip": "Ganti F50",
+      "help": "Cetak komponen ini saja. Lepas F50. Klip, pengunci atas dan pelat belakang lama tidak diperlukan.",
+      "slider": "Tampilan kamera"
+    },
+    "hardware": {
+      "tab": "Penyangga",
+      "title": "Pasang secara diagonal",
+      "desc": "Dari depan lensa, gunakan lubang dalam kiri atas dan kanan bawah. Masukkan dua sekrup depan melalui papan ke penyangga. Setelah F60 terpasang, geser kamera menuruni bidang miring lalu kencangkan dua sekrup dari belakang.",
+      "facts": [
+        "Penyangga kuningan ulir dalam di kedua ujung",
+        "M2.5 × 9 mm × 2",
+        "Sekrup",
+        "M2.5 × 5 mm × 4",
+        "Contoh jarak lubang",
+        "28 × 28 mm"
+      ],
+      "tip": "Kencangkan tiap sisi bergantian",
+      "help": "Tampilan terurai hanya untuk mengenali komponen. Ikuti urutan pemasangan untuk jalur sebenarnya. Pertahankan bingkai dan pastikan sekrup M2.5 bebas melewati lubang dalam.",
+      "slider": "Jarak antarkomponen"
+    },
+    "service": {
+      "tab": "Pelepasan",
+      "title": "Lepas seluruh rakitan kamera",
+      "desc": "Matikan daya, cabut kabel dan tahan kamera. Lepas dua sekrup belakang lalu angkat papan bersama penyangganya. Biarkan sekrup depan terpasang.",
+      "facts": [
+        "Langkah 1",
+        "2 mm ke arah lensa",
+        "Langkah 2",
+        "55 mm naik di bidang miring",
+        "Posisi yang diperiksa",
+        "119"
+      ],
+      "tip": "Hindari rahang di bawah",
+      "help": "Balik arah penggeser untuk memasang. Pasang F60 dahulu, lalu kamera paling akhir. Jangan menarik lurus sepanjang sumbu lensa sampai lepas.",
+      "slider": "Progres pelepasan"
+    },
+    "lead": {
+      "tab": "Kabel",
+      "title": "Dari F52 ke belakang papan",
+      "desc": "Tempatkan kabel di belakang dudukan. Arahkan dari penutup merah F52 ke jendela tengah. Buat dudukan transparan untuk memeriksa lengkungan.",
+      "facts": [
+        "Contoh diameter",
+        "4 mm",
+        "Dari keluaran ke steker",
+        "Sekitar 40 mm",
+        "Radius tekuk minimum",
+        "Sekitar 16 mm"
+      ],
+      "tip": "Coba steker asli",
+      "help": "Posisi dan arah soket masih harus diukur. Sisakan kelonggaran agar gerakan tidak menarik sambungan solder.",
+      "slider": "Transparansi dudukan"
+    },
+    "lens": {
+      "tab": "Tampilan",
+      "title": "Area jepit",
+      "desc": "Simulasi memakai sudut pandang diagonal 120° dan proyeksi lurus 16:9. Tanda silang menunjukkan sumbu optik. Atur bukaan untuk melihat posisi ujung rahang.",
+      "facts": [
+        "Sensor",
+        "IMX291",
+        "Ukuran lensa",
+        "Ø16 × 25 mm",
+        "Titik potong sumbu",
+        "14,2 mm di belakang ujung"
+      ],
+      "tip": "Periksa tampilan nyata",
+      "help": "Ini pratinjau geometris. Distorsi lensa, pemotongan gambar dan jarak fokus memengaruhi hasilnya.",
+      "slider": "Bukaan rahang"
+    },
+    "wrist": {
+      "tab": "Pergelangan",
+      "title": "Sambungan pergelangan asli",
+      "desc": "Bagian bawah F50I mempertahankan sambungan asli. Gunakan kembali sekrup dan servo. F60, jari penjepit dan kedua batang pemandu tetap di tempatnya.",
+      "facts": [
+        "Lengan",
+        "Pengikut",
+        "Penggantian",
+        "F50 → F50I",
+        "Penutup",
+        "F52 asli"
+      ],
+      "tip": "Urutan pemasangan",
+      "help": "Pasang F50I, F6 dan F60 saat dudukan kamera masih kosong. Terakhir, geser kamera bersama penyangganya menuruni bidang miring dan kencangkan dari belakang.",
+      "slider": "Bukaan rahang"
+    }
+  },
+  "ja": {
+    "assembly": {
+      "tab": "全体",
+      "title": "手首カメラ一体型マウント",
+      "desc": "オレンジの F50I は F50 の交換部品です。カメラはグリッパーと一緒に回転し、リーダー側の変更はありません。スライダーで爪を開閉できます。",
+      "facts": [
+        "取付部",
+        "一体造形",
+        "カメラ",
+        "B201 · IMX291",
+        "下向き角度",
+        "37°"
+      ],
+      "tip": "位置の確認",
+      "help": "斜面とサーボ取付部を一体化しました。カメラだけを外せます。F52 は従来のカバーを使います。",
+      "slider": "爪の開き"
+    },
+    "part": {
+      "tab": "単体",
+      "title": "一体造形の F50I",
+      "desc": "背面を選ぶと手首の接合部、ねじ用の座ぐり 4 か所、中央の配線窓が見えます。カメラの表示を調整し、隠れる範囲を確認します。",
+      "facts": [
+        "材料",
+        "オレンジの PETG",
+        "追加の開口",
+        "10 か所と中央窓",
+        "造形部品",
+        "1 点"
+      ],
+      "tip": "F50 を交換",
+      "help": "この部品だけを造形します。元の F50 を取り外します。従来のクリップ、上部の留め具、背板は不要です。",
+      "slider": "カメラの表示濃度"
+    },
+    "hardware": {
+      "tab": "スペーサー",
+      "title": "対角の 2 点で固定",
+      "desc": "レンズに向かって左上と右下の内側の穴を使います。前面からねじ 2 本を基板に通し、スペーサーに締めます。F60 を付けてから斜面に沿ってカメラを下ろし、背面から残り 2 本を締めます。",
+      "facts": [
+        "両端めねじの真鍮スペーサー",
+        "M2.5 × 9 mm × 2",
+        "ねじ",
+        "M2.5 × 5 mm × 4",
+        "穴間隔の例",
+        "28 × 28 mm"
+      ],
+      "tip": "前後を別々に固定",
+      "help": "分解図の間隔は部品を見分けるためのものです。取り付けは手順に従います。基板の外枠を残し、M2.5 が内側の穴を無理なく通るか確認します。",
+      "slider": "分解表示"
+    },
+    "service": {
+      "tab": "着脱",
+      "title": "カメラ一式を外す",
+      "desc": "電源を切り、プラグを抜いてカメラを支えます。背面のねじ 2 本を外し、基板をスペーサーごと取り出します。前面のねじは残します。",
+      "facts": [
+        "手順 1",
+        "レンズ方向に 2 mm",
+        "手順 2",
+        "斜面を 55 mm 上へ",
+        "確認した姿勢",
+        "119 か所"
+      ],
+      "tip": "下の爪を避ける",
+      "help": "取り付けはスライダーを逆に動かします。先に F60 を付け、カメラは最後です。レンズ方向にまっすぐ引き抜かないでください。",
+      "slider": "取り外しの進み具合"
+    },
+    "lead": {
+      "tab": "配線",
+      "title": "F52 から基板の裏へ",
+      "desc": "ケーブルは取付部の裏側を通し、赤い F52 カバーの出口から中央窓に導きます。マウントを透過すると曲がり方を確認できます。",
+      "facts": [
+        "外径の例",
+        "4 mm",
+        "出口からプラグまで",
+        "約 40 mm",
+        "最小曲げ半径",
+        "約 16 mm"
+      ],
+      "tip": "実物のプラグで仮合わせ",
+      "help": "基板側ソケットの位置と向きは未計測です。動作に必要なたるみを残し、はんだ部に張力がかからないようにします。",
+      "slider": "マウントの透明度"
+    },
+    "lens": {
+      "tab": "視野",
+      "title": "把持位置の見え方",
+      "desc": "対角画角 120°、16:9 の直線投影による例です。十字が光軸を示します。開口を調整して爪先の位置を確認します。",
+      "facts": [
+        "センサー",
+        "IMX291",
+        "レンズ外形",
+        "Ø16 × 25 mm",
+        "光軸の交点",
+        "爪先の 14.2 mm 後方"
+      ],
+      "tip": "実機で視野を確認",
+      "help": "幾何学的な予測です。レンズの歪み、切り抜き、焦点距離の設定で見え方が変わります。",
+      "slider": "爪の開き"
+    },
+    "wrist": {
+      "tab": "手首",
+      "title": "従来の手首接合部",
+      "desc": "F50I の下半分は従来の接合部と同じです。ねじとサーボを再使用し、F60、両爪、ガイド軸 2 本の位置を保ちます。",
+      "facts": [
+        "アーム",
+        "フォロワー",
+        "交換部品",
+        "F50 → F50I",
+        "カバー",
+        "既存の F52"
+      ],
+      "tip": "組み立て順序",
+      "help": "カメラを付けずに F50I、F6、F60 を組みます。最後にカメラをスペーサーごと斜面に沿って下ろし、背面から固定します。",
+      "slider": "爪の開き"
+    }
+  },
+  "ru": {
+    "assembly": {
+      "tab": "Сборка",
+      "title": "Встроенное крепление камеры",
+      "desc": "Оранжевая деталь F50I заменяет F50. Камера поворачивается вместе с захватом. Ведущая рука не меняется. Двигайте ползунок, чтобы раскрыть или закрыть губки.",
+      "facts": [
+        "Крепление",
+        "Цельная деталь",
+        "Камера",
+        "B201 · IMX291",
+        "Наклон вниз",
+        "37°"
+      ],
+      "tip": "Проверьте положение",
+      "help": "Наклонная площадка и держатель привода образуют одну деталь. Камера снимается отдельно. Оставьте крышку F52.",
+      "slider": "Раскрытие губок"
+    },
+    "part": {
+      "tab": "Деталь",
+      "title": "Цельная опора F50I",
+      "desc": "Выберите вид сзади, чтобы увидеть стык с запястьем, четыре углубления под винты и центральное окно для кабеля. Меняйте видимость камеры, чтобы проверить перекрытие.",
+      "facts": [
+        "Материал",
+        "Оранжевый PETG",
+        "Новые отверстия",
+        "10 и центральное окно",
+        "Печатные детали",
+        "1"
+      ],
+      "tip": "Замените F50",
+      "help": "Распечатайте только эту деталь. Снимите F50. Прежние зажим, верхняя защёлка и задняя пластина не нужны.",
+      "slider": "Видимость камеры"
+    },
+    "hardware": {
+      "tab": "Стойки",
+      "title": "Крепление по диагонали",
+      "desc": "Со стороны объектива используйте верхнее левое и нижнее правое внутренние отверстия. Вверните два передних винта через плату в стойки. После установки F60 сдвиньте камеру вниз по наклонной и закрутите два задних винта.",
+      "facts": [
+        "Латунные стойки с двумя внутренними резьбами",
+        "M2.5 × 9 mm × 2",
+        "Винты",
+        "M2.5 × 5 mm × 4",
+        "Пример шага отверстий",
+        "28 × 28 mm"
+      ],
+      "tip": "Крепите стороны по очереди",
+      "help": "Детали раздвинуты для наглядности. Для установки следуйте порядку сборки. Сохраните рамку и проверьте свободный проход винтов M2.5 через внутренние отверстия.",
+      "slider": "Разнос деталей"
+    },
+    "service": {
+      "tab": "Снятие",
+      "title": "Снять камеру в сборе",
+      "desc": "Отключите питание и кабель. Придерживая камеру, выверните два задних винта и снимите плату вместе со стойками. Передние винты оставьте на месте.",
+      "facts": [
+        "Шаг 1",
+        "2 мм к объективу",
+        "Шаг 2",
+        "55 мм вверх по наклонной",
+        "Проверено положений",
+        "119"
+      ],
+      "tip": "Не заденьте губки",
+      "help": "Для установки двигайте ползунок обратно. Сначала поставьте F60, камеру установите последней. Не тяните вдоль оси объектива до конца.",
+      "slider": "Ход снятия"
+    },
+    "lead": {
+      "tab": "Кабель",
+      "title": "От F52 к задней стороне платы",
+      "desc": "Проведите кабель за держателем от выхода красной крышки F52 до центрального окна. Сделайте крепление прозрачным, чтобы проверить изгиб.",
+      "facts": [
+        "Диаметр в примере",
+        "4 мм",
+        "От выхода до штекера",
+        "Около 40 мм",
+        "Мин. радиус изгиба",
+        "Около 16 мм"
+      ],
+      "tip": "Примерьте настоящий штекер",
+      "help": "Расположение и ориентацию разъёма ещё нужно измерить. Оставьте слабину, чтобы не нагружать пайку.",
+      "slider": "Прозрачность опоры"
+    },
+    "lens": {
+      "tab": "Обзор",
+      "title": "Поле зрения в зоне захвата",
+      "desc": "Показана прямолинейная проекция 16:9 с диагональным углом обзора 120°. Перекрестие отмечает оптическую ось. Меняйте раскрытие, чтобы проверить положение концов губок.",
+      "facts": [
+        "Сенсор",
+        "IMX291",
+        "Габарит объектива",
+        "Ø16 × 25 мм",
+        "Пересечение оси",
+        "На 14,2 мм за концами губок"
+      ],
+      "tip": "Проверьте реальный обзор",
+      "help": "Это геометрическая модель. На изображение влияют искажения объектива, кадрирование и расстояние фокусировки.",
+      "slider": "Раскрытие губок"
+    },
+    "wrist": {
+      "tab": "Запястье",
+      "title": "Исходный стык запястья",
+      "desc": "В нижней части F50I оставлен прежний стык. Используйте штатные винты и привод. F60, обе губки и направляющие остаются на месте.",
+      "facts": [
+        "Рука",
+        "Ведомая",
+        "Замена",
+        "F50 → F50I",
+        "Крышка",
+        "Прежняя F52"
+      ],
+      "tip": "Порядок сборки",
+      "help": "Сначала установите F50I, F6 и F60 без камеры. В конце сдвиньте камеру со стойками вниз по наклонной и закрепите сзади.",
+      "slider": "Раскрытие губок"
+    }
+  },
+  "ar": {
+    "assembly": {
+      "tab": "التجميع",
+      "title": "حامل كاميرا مدمج للمعصم",
+      "desc": "تحل القطعة البرتقالية F50I محل F50. تدور الكاميرا مع القابض وتبقى الذراع القائدة كما هي. حرّك المزلّق لفتح الفكّين وإغلاقهما.",
+      "facts": [
+        "الحامل",
+        "طباعة قطعة واحدة",
+        "الكاميرا",
+        "B201 · IMX291",
+        "الميل لأسفل",
+        "37°"
+      ],
+      "tip": "تحقق من الوضع أولًا",
+      "help": "السطح المائل وحامل السيرفو قطعة واحدة. يمكن فك الكاميرا وحدها. أعد استخدام الغطاء F52.",
+      "slider": "فتحة الفكّين"
+    },
+    "part": {
+      "tab": "القطعة",
+      "title": "حامل F50I من قطعة واحدة",
+      "desc": "اختر العرض الخلفي لرؤية وصلة المعصم وتجاويف البراغي الأربعة وفتحة الكابل الوسطى. غيّر وضوح الكاميرا لمعرفة ما تحجبه.",
+      "facts": [
+        "المادة",
+        "PETG برتقالي",
+        "الفتحات الجديدة",
+        "10 وفتحة وسطى",
+        "عدد القطع المطبوعة",
+        "1"
+      ],
+      "tip": "استبدال F50",
+      "help": "اطبع هذه القطعة وحدها. انزع F50 واستغنِ عن المشبك والمزلاج العلوي واللوح الخلفي للإصدار السابق.",
+      "slider": "وضوح الكاميرا"
+    },
+    "hardware": {
+      "tab": "المباعدات",
+      "title": "تثبيت قطري",
+      "desc": "واجه العدسة واستخدم الثقبين الداخليين أعلى اليسار وأسفل اليمين. مرّر البرغيين الأماميين عبر اللوحة وثبتهما في المباعدين. بعد تركيب F60 أنزل الكاميرا على السطح المائل واربط البرغيين الآخرين من الخلف.",
+      "facts": [
+        "مباعدان نحاسيان بسن داخلي من الطرفين",
+        "M2.5 × 9 mm × 2",
+        "البراغي",
+        "M2.5 × 5 mm × 4",
+        "تباعد توضيحي",
+        "28 × 28 mm"
+      ],
+      "tip": "ثبّت كل جهة على حدة",
+      "help": "تباعد القطع في الرسم لتسهيل تمييزها. اتبع خطوات التركيب لمسار الحركة. احتفظ بالإطار وتأكد من مرور براغي M2.5 بحرية عبر الثقوب الداخلية.",
+      "slider": "تباعد القطع"
+    },
+    "service": {
+      "tab": "الفك",
+      "title": "نزع مجموعة الكاميرا",
+      "desc": "افصل الطاقة وانزع القابس واسند الكاميرا. فك البرغيين الخلفيين وانزع اللوحة مع المباعدين. اترك البرغيين الأماميين في مكانهما.",
+      "facts": [
+        "الخطوة الأولى",
+        "2 mm باتجاه العدسة",
+        "الخطوة الثانية",
+        "55 mm صعودًا على السطح المائل",
+        "عدد الوضعيات المفحوصة",
+        "119"
+      ],
+      "tip": "تجنب الفكّين في الأسفل",
+      "help": "اعكس اتجاه المزلّق للتركيب. ركّب F60 أولًا والكاميرا أخيرًا. لا تسحب على امتداد محور العدسة حتى النهاية.",
+      "slider": "تقدّم الفك"
+    },
+    "lead": {
+      "tab": "الكابل",
+      "title": "من F52 إلى خلف اللوحة",
+      "desc": "أبقِ الكابل خلف الحامل. مرّره من مخرج الغطاء الأحمر F52 إلى الفتحة الوسطى. زد شفافية الحامل لفحص الانحناء.",
+      "facts": [
+        "قطر توضيحي",
+        "4 mm",
+        "من المخرج إلى القابس",
+        "نحو 40 mm",
+        "أدنى نصف قطر للانحناء",
+        "نحو 16 mm"
+      ],
+      "tip": "جرّب القابس الفعلي",
+      "help": "لم يُقس موضع المقبس واتجاهه بعد. اترك طولًا حرًا للحركة حتى لا تتعرض نقاط اللحام للشد.",
+      "slider": "شفافية الحامل"
+    },
+    "lens": {
+      "tab": "الرؤية",
+      "title": "منطقة الإمساك",
+      "desc": "تعرض المحاكاة مجال رؤية قطريًا بزاوية 120° وإسقاطًا مستقيم الخطوط بنسبة 16:9. تحدد علامة التقاطع المحور البصري. اضبط الفتحة لرؤية موضع طرفي الفكّين.",
+      "facts": [
+        "المستشعر",
+        "IMX291",
+        "أبعاد العدسة",
+        "Ø16 × 25 mm",
+        "تقاطع المحور",
+        "خلف الطرفين بمقدار 14.2 mm"
+      ],
+      "tip": "تحقق من مجال الرؤية الفعلي",
+      "help": "هذه معاينة هندسية. يؤثر تشوّه العدسة واقتصاص الصورة ومسافة التركيز في النتيجة.",
+      "slider": "فتحة الفكّين"
+    },
+    "wrist": {
+      "tab": "المعصم",
+      "title": "وصلة المعصم الأصلية",
+      "desc": "يحتفظ الجزء السفلي من F50I بالوصلة الأصلية. أعد استخدام البراغي والسيرفو. تبقى F60 والفكّان وقضيبا التوجيه في مواضعها.",
+      "facts": [
+        "الذراع",
+        "التابعة",
+        "الاستبدال",
+        "F50 → F50I",
+        "الغطاء",
+        "F52 الأصلي"
+      ],
+      "tip": "ترتيب التجميع",
+      "help": "ركّب F50I وF6 وF60 واترك الحامل فارغًا. أخيرًا أنزل الكاميرا مع المباعدين على السطح المائل وثبّتها من الخلف.",
+      "slider": "فتحة الفكّين"
+    }
+  },
+  "hi": {
+    "assembly": {
+      "tab": "असेंबली",
+      "title": "कलाई में एकीकृत कैमरा माउंट",
+      "desc": "नारंगी F50I पुराने F50 की जगह लेता है। कैमरा ग्रिपर के साथ घूमता है। लीडर में बदलाव नहीं है। स्लाइडर से जबड़े खोलें और बंद करें।",
+      "facts": [
+        "माउंट",
+        "एक साथ छपा भाग",
+        "कैमरा",
+        "B201 · IMX291",
+        "नीचे की ओर झुकाव",
+        "37°"
+      ],
+      "tip": "पहले स्थिति जाँचें",
+      "help": "ढलान और सर्वो माउंट एक ही भाग हैं। कैमरा अलग निकाला जा सकता है। पुराना F52 कवर इस्तेमाल करें।",
+      "slider": "जबड़ों का खुलाव"
+    },
+    "part": {
+      "tab": "पुर्ज़ा",
+      "title": "एक टुकड़े में F50I",
+      "desc": "पीछे का दृश्य चुनें। कलाई का जोड़, स्क्रू के चार खाँचे और तार की बीच वाली खिड़की दिखेगी। स्लाइडर से देखें कि कैमरा कौन से हिस्से ढकता है।",
+      "facts": [
+        "सामग्री",
+        "नारंगी PETG",
+        "नए छेद",
+        "10 और बीच की खिड़की",
+        "छपे पुर्ज़े",
+        "1"
+      ],
+      "tip": "F50 बदलें",
+      "help": "केवल यही पुर्ज़ा प्रिंट करें। पुराना F50 निकालें। पुराने क्लिप, ऊपर की कुंडी और पिछली प्लेट की ज़रूरत नहीं है।",
+      "slider": "कैमरे की दृश्यता"
+    },
+    "hardware": {
+      "tab": "स्पेसर",
+      "title": "विकर्ण पर कसें",
+      "desc": "लेंस की ओर देखते हुए ऊपर बायाँ और नीचे दायाँ अंदरूनी छेद चुनें। सामने से दो स्क्रू बोर्ड से गुज़ारकर स्पेसर में कसें। F60 लगने के बाद कैमरा ढलान पर नीचे सरकाएँ और पीछे से बाकी दो स्क्रू कसें।",
+      "facts": [
+        "दोनों सिरों पर अंदरूनी चूड़ी वाले पीतल के स्पेसर",
+        "M2.5 × 9 mm × 2",
+        "स्क्रू",
+        "M2.5 × 5 mm × 4",
+        "उदाहरण दूरी",
+        "28 × 28 mm"
+      ],
+      "tip": "दोनों ओर अलग-अलग कसें",
+      "help": "चित्र में दूरी केवल पुर्ज़े पहचानने के लिए है। लगाते समय असेंबली क्रम अपनाएँ। फ्रेम रखें और जाँचें कि M2.5 स्क्रू छेद से आसानी से निकलें।",
+      "slider": "पुर्ज़ों का फैलाव"
+    },
+    "service": {
+      "tab": "निकालना",
+      "title": "कैमरा एक साथ निकालें",
+      "desc": "बिजली बंद करें, प्लग निकालें और कैमरा थामें। पीछे के दो स्क्रू खोलें और बोर्ड को दोनों स्पेसर समेत हटाएँ। सामने के स्क्रू लगे रहने दें।",
+      "facts": [
+        "पहला चरण",
+        "लेंस की ओर 2 mm",
+        "दूसरा चरण",
+        "ढलान पर 55 mm ऊपर",
+        "जाँची गई स्थितियाँ",
+        "119"
+      ],
+      "tip": "नीचे के जबड़ों से बचें",
+      "help": "लगाने के लिए स्लाइडर उल्टा चलाएँ। पहले F60 और अंत में कैमरा लगाएँ। लेंस की दिशा में पूरा सीधा न खींचें।",
+      "slider": "निकालने की प्रगति"
+    },
+    "lead": {
+      "tab": "केबल",
+      "title": "F52 से बोर्ड के पीछे तक",
+      "desc": "केबल माउंट के पीछे रखें। लाल F52 कवर से बीच की खिड़की तक ले जाएँ। मोड़ देखने के लिए माउंट पारदर्शी करें।",
+      "facts": [
+        "उदाहरण व्यास",
+        "4 mm",
+        "निकास से प्लग",
+        "लगभग 40 mm",
+        "न्यूनतम मोड़ त्रिज्या",
+        "लगभग 16 mm"
+      ],
+      "tip": "असली प्लग से जाँचें",
+      "help": "सॉकेट की जगह और दिशा अभी मापनी है। तार ढीला रखें ताकि हिलने से सोल्डर जोड़ न खिंचें।",
+      "slider": "माउंट की पारदर्शिता"
+    },
+    "lens": {
+      "tab": "दृश्य",
+      "title": "पकड़ क्षेत्र",
+      "desc": "यह 120° विकर्ण दृश्य क्षेत्र और 16:9 रेखीय प्रक्षेपण का उदाहरण है। क्रॉस प्रकाशीय अक्ष दिखाता है। सिरों की स्थिति देखने के लिए जबड़े खोलें।",
+      "facts": [
+        "सेंसर",
+        "IMX291",
+        "लेंस का आकार",
+        "Ø16 × 25 mm",
+        "अक्ष का प्रतिच्छेद",
+        "सिरों से 14.2 mm पीछे"
+      ],
+      "tip": "वास्तविक दृश्य जाँचें",
+      "help": "यह ज्यामितीय अनुमान है। लेंस की विकृति, क्रॉप और फ़ोकस दूरी से तस्वीर बदल सकती है।",
+      "slider": "जबड़ों का खुलाव"
+    },
+    "wrist": {
+      "tab": "कलाई",
+      "title": "मूल कलाई जोड़",
+      "desc": "F50I के निचले हिस्से में मूल जोड़ बना है। पुराने स्क्रू और सर्वो इस्तेमाल करें। F60, दोनों जबड़े और गाइड रॉड अपनी जगह रहती हैं।",
+      "facts": [
+        "बाँह",
+        "फ़ॉलोअर",
+        "बदलाव",
+        "F50 → F50I",
+        "कवर",
+        "मूल F52"
+      ],
+      "tip": "जोड़ने का क्रम",
+      "help": "माउंट खाली रखकर F50I, F6 और F60 लगाएँ। अंत में कैमरा दोनों स्पेसर समेत ढलान से नीचे सरकाएँ और पीछे से कसें।",
+      "slider": "जबड़ों का खुलाव"
+    }
+  },
+  "bn": {
+    "assembly": {
+      "tab": "সংযোজন",
+      "title": "কবজির সমন্বিত ক্যামেরা মাউন্ট",
+      "desc": "কমলা F50I পুরোনো F50-এর জায়গায় বসে। ক্যামেরা গ্রিপারের সঙ্গে ঘোরে। লিডারের কোনো পরিবর্তন হয় না। স্লাইডার দিয়ে চোয়াল খুলুন ও বন্ধ করুন।",
+      "facts": [
+        "মাউন্ট",
+        "একসঙ্গে ছাপা অংশ",
+        "ক্যামেরা",
+        "B201 · IMX291",
+        "নিচের দিকে ঢাল",
+        "37°"
+      ],
+      "tip": "আগে অবস্থান দেখুন",
+      "help": "ঢাল ও সার্ভোর মাউন্ট একই অংশে ছাপা। ক্যামেরা আলাদা করে খোলা যায়। আগের F52 ঢাকনা ব্যবহার করুন।",
+      "slider": "চোয়ালের ফাঁক"
+    },
+    "part": {
+      "tab": "অংশ",
+      "title": "এক খণ্ডে F50I",
+      "desc": "পেছনের দৃশ্যে কবজির সংযোগ, স্ক্রুর চারটি খাঁজ এবং তারের মাঝের জানালা দেখুন। স্লাইডার দিয়ে দেখুন ক্যামেরা কোন অংশ ঢাকে।",
+      "facts": [
+        "উপাদান",
+        "কমলা PETG",
+        "নতুন ছিদ্র",
+        "10টি ও মাঝের জানালা",
+        "ছাপা অংশ",
+        "1টি"
+      ],
+      "tip": "F50 বদলান",
+      "help": "শুধু এই অংশটি ছাপুন। পুরোনো F50 খুলুন। আগের ক্লিপ, ওপরের আটকানি ও পেছনের পাত লাগবে না।",
+      "slider": "ক্যামেরার দৃশ্যমানতা"
+    },
+    "hardware": {
+      "tab": "স্পেসার",
+      "title": "কর্ণ বরাবর আটকান",
+      "desc": "লেন্সের দিকে তাকিয়ে ওপরের বাঁ ও নিচের ডান দিকের ভেতরের ছিদ্র নিন। সামনে থেকে দুটি স্ক্রু বোর্ড দিয়ে স্পেসারে আটকান। F60 বসানোর পর ঢাল বেয়ে ক্যামেরা নামিয়ে পেছন থেকে বাকি দুটি স্ক্রু আঁটুন।",
+      "facts": [
+        "দুই প্রান্তে ভেতরের প্যাঁচযুক্ত পিতলের স্পেসার",
+        "M2.5 × 9 mm × 2",
+        "স্ক্রু",
+        "M2.5 × 5 mm × 4",
+        "ছিদ্রের উদাহরণ দূরত্ব",
+        "28 × 28 mm"
+      ],
+      "tip": "দুই পাশ আলাদাভাবে আঁটুন",
+      "help": "চেনার সুবিধার জন্য অংশগুলো আলাদা দেখানো হয়েছে। লাগাতে সংযোজনের ক্রম মানুন। ফ্রেম রাখুন এবং M2.5 স্ক্রু অবাধে ঢোকে কি না দেখুন।",
+      "slider": "অংশগুলোর ব্যবধান"
+    },
+    "service": {
+      "tab": "খোলা",
+      "title": "ক্যামেরাসহ বোর্ড খুলুন",
+      "desc": "বিদ্যুৎ বন্ধ করে প্লাগ খুলুন এবং ক্যামেরা ধরে রাখুন। পেছনের দুটি স্ক্রু খুলে স্পেসারসহ বোর্ড সরান। সামনের দুটি স্ক্রু লাগানো রাখুন।",
+      "facts": [
+        "প্রথম ধাপ",
+        "লেন্সের দিকে 2 mm",
+        "দ্বিতীয় ধাপ",
+        "ঢাল বেয়ে 55 mm ওপরে",
+        "পরীক্ষিত অবস্থান",
+        "119টি"
+      ],
+      "tip": "নিচের চোয়াল এড়িয়ে চলুন",
+      "help": "লাগাতে স্লাইডার উল্টো চালান। প্রথমে F60 ও সবশেষে ক্যামেরা বসান। লেন্সের অক্ষ বরাবর পুরোটা সোজা টানবেন না।",
+      "slider": "খোলার অগ্রগতি"
+    },
+    "lead": {
+      "tab": "তার",
+      "title": "F52 থেকে বোর্ডের পেছনে",
+      "desc": "মাউন্টের পেছন দিয়ে লাল F52 ঢাকনার মুখ থেকে মাঝের জানালা পর্যন্ত তার নিন। বাঁক দেখতে মাউন্ট স্বচ্ছ করুন।",
+      "facts": [
+        "নমুনা ব্যাস",
+        "4 mm",
+        "মুখ থেকে প্লাগ",
+        "প্রায় 40 mm",
+        "সর্বনিম্ন বাঁকের ব্যাসার্ধ",
+        "প্রায় 16 mm"
+      ],
+      "tip": "আসল প্লাগ দিয়ে দেখুন",
+      "help": "সকেটের অবস্থান ও দিক এখনও মাপা হয়নি। নড়াচড়ার জন্য তার ঢিলা রাখুন যাতে সোল্ডার জোড়ে টান না পড়ে।",
+      "slider": "মাউন্টের স্বচ্ছতা"
+    },
+    "lens": {
+      "tab": "দৃশ্য",
+      "title": "ধরার এলাকার দৃশ্য",
+      "desc": "এখানে 120° কর্ণীয় দৃষ্টিকোণ ও 16:9 সরলরৈখিক প্রক্ষেপণ দেখানো হয়েছে। ক্রস চিহ্নটি আলোক অক্ষ। চোয়ালের ফাঁক বদলে ডগার অবস্থান দেখুন।",
+      "facts": [
+        "সেন্সর",
+        "IMX291",
+        "লেন্সের মাপ",
+        "Ø16 × 25 mm",
+        "অক্ষের ছেদ",
+        "ডগা থেকে 14.2 mm পেছনে"
+      ],
+      "tip": "আসল দৃশ্য যাচাই করুন",
+      "help": "এটি জ্যামিতিক ধারণা। লেন্সের বিকৃতি, ক্রপ ও ফোকাসের দূরত্বে ছবি বদলাতে পারে।",
+      "slider": "চোয়ালের ফাঁক"
+    },
+    "wrist": {
+      "tab": "কবজি",
+      "title": "আগের কবজি সংযোগ",
+      "desc": "F50I-এর নিচের অংশে আগের সংযোগই আছে। আগের স্ক্রু ও সার্ভো ব্যবহার করুন। F60, দুই চোয়াল ও দুই গাইড রড নিজ নিজ জায়গায় থাকবে।",
+      "facts": [
+        "বাহু",
+        "ফলোয়ার",
+        "বদল",
+        "F50 → F50I",
+        "ঢাকনা",
+        "আগের F52"
+      ],
+      "tip": "সংযোজনের ক্রম",
+      "help": "মাউন্ট খালি রেখে F50I, F6 ও F60 লাগান। শেষে স্পেসারসহ ক্যামেরা ঢাল বেয়ে নামিয়ে পেছন থেকে আঁটুন।",
+      "slider": "চোয়ালের ফাঁক"
+    }
+  }
+}

@@ -13,8 +13,9 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="mark.svg">
 <link rel="stylesheet" href="style.css">
+<script src="locale.js"></script>
 <script src="languages.js" defer></script>
-<script src="main.js" defer></script>
+<script src="main.js?v=11" defer></script>
 </head>
 <body>
 <header id="top"><div class="wrap row">
@@ -22,8 +23,7 @@
 <nav><a href="#assembly" data-assembly>3D 組裝與藏線</a><a href="#camera">F50I</a><a href="#print" data-t="print">列印檔</a><a href="#build" data-t="build">裝配指南</a></nav>
 <div class="choice"><a href="https://github.com/xlistenz/SO-ARM103_Unseen_Hand">GitHub ↗</a>
 <label><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></svg>
-<select aria-label="Language / 語言" id="lang">
-<option value="zh-TW">繁體中文</option><option value="en">English</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="ru">Русский</option><option value="pt">Português</option><option value="id">Indonesia</option><option value="ja">日本語</option></select></label></div>
+<select aria-label="Language / 語言" id="lang"></select></label></div>
 </div></header>
 <main>
 <div class="hero wrap">
@@ -36,7 +36,7 @@
 <a href="./J_cover.png"><img src="./J_cover.png" width="3000" height="1240" fetchpriority="high" alt="SO-ARM103" data-alt="summary"></a>
 <figcaption>
 <a data-arm="L" href="./assembly/?lang=zh-TW#L/prep"><b class="purple" data-t="leader">主動臂</b><span>01–21 →</span></a>
-<div><strong data-assembly>3D 組裝與藏線</strong><small>繁體中文 · English</small></div>
+<div><strong data-assembly>3D 組裝與藏線</strong><small id="languages"></small></div>
 <a data-arm="F" href="./assembly/?lang=zh-TW#F/prep"><b class="orange" data-t="follower">從動臂</b><span>01–32 →</span></a>
 </figcaption>
 </figure>

@@ -2,7 +2,7 @@
 
 [English](../en/BUILD.md) · **繁體中文** · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-**3D 組裝與藏線** · [主動臂 · 21 步](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=zh-TW#L/prep) · [從動臂 · 32 步](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=zh-TW#F/prep) · [相機線路](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=zh-TW#F/camroute) · 繁體中文 / English
+**3D 組裝與藏線** · [主動臂 · 21 步](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=zh-TW#L/prep) · [從動臂 · 32 步](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=zh-TW#F/prep) · [相機線路](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=zh-TW#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　請搭配 **03 橘色 v0.2.2** 與 v0.2.1 的 01、02、04。新版橘色已用一件 F50I 取代舊圖中的 F50。若已印好舊版橘色，升級只需補印 F50I，免裝舊款馬達卡座。
 >
@@ -16,7 +16,7 @@
 
 腕組先與 J4 分離，J5 和 F6 保持未接線。由 +X 側滑入 F6，背面四顆 PA2 × 6 先鎖 41、48，再透過 F40 維修孔對準 47、46 後鎖入。合腕前接好 J5。
 
-[專案首頁](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=zh-TW) · [3D 拆裝演示](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [繁中組裝手冊](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[專案首頁](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=zh-TW) · [核對 F50I 孔距](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=zh-TW#checker) · [3D 拆裝演示](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=zh-TW#service) · [繁中組裝手冊](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 [專案簡介](README.md) · [109 頁製作手冊](../../engineering/Guide_zh-TW.pdf) · [配合與驗收紀錄](../../engineering/Fit_Check.html)
 

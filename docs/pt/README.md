@@ -2,7 +2,7 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · **Português** · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
-**Montagem e cabeamento em 3D** · [Braço líder · 21 etapas](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Braço seguidor · 32 etapas](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Cabo da câmera](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+**Montagem e cabeamento em 3D** · [Braço líder · 21 etapas](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=pt#L/prep) · [Braço seguidor · 32 etapas](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=pt#F/prep) · [Cabo da câmera](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=pt#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　Use **03 v0.2.2** com 01, 02 e 04 da v0.2.1. O projeto laranja já inclui uma peça F50I no lugar da F50 dos desenhos anteriores. Se você já imprimiu a versão anterior, imprima apenas a F50I. Dispense a presilha antiga do motor.
 >
@@ -14,7 +14,7 @@
 
 ## F50I · Suporte da garra com fixação integrada para a câmera B201
 
-[Página do projeto](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=pt) · [Montagem em 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Guia em chinês tradicional](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[Página do projeto](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=pt) · [Conferir a distância entre os furos do F50I](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=pt#checker) · [Montagem em 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=pt#service) · [Guia em chinês tradicional](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 **[Projeto laranja completo · 03](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)** · [Apenas F50I](../f50i/print/F50I_Orange_B201_X1C_PETG.3mf) · [Gabarito · 1:1](../f50i/F50I_Fit_1to1.pdf) · [Peça de teste opcional](../f50i/optional_fit/TEST_ONLY_B201_M2p5.3mf)
 

@@ -2,7 +2,7 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · **বাংলা** · [Русский](../ru/README.md) · [Português](../pt/README.md) · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
-**থ্রিডি সংযোজন ও তার সংযোগ** · [নিয়ন্ত্রক বাহু · ২১ ধাপ](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [অনুসারী বাহু · ৩২ ধাপ](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [ক্যামেরার তার](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+**থ্রিডি সংযোজন ও তার সংযোগ** · [নিয়ন্ত্রক বাহু · ২১ ধাপ](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=bn#L/prep) · [অনুসারী বাহু · ৩২ ধাপ](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=bn#F/prep) · [ক্যামেরার তার](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=bn#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　**03-এর v0.2.2** এবং 01, 02 ও 04-এর v0.2.1 ব্যবহার করুন। কমলা প্রকল্পে পুরোনো নকশার F50-এর জায়গায় একটি F50I রয়েছে। আগের সেট ছাপা থাকলে শুধু F50I ছাপুন। মোটরের পুরোনো ক্লিপ লাগবে না।
 >
@@ -14,7 +14,7 @@
 
 ## F50I · B201 ক্যামেরার মাউন্টসহ এক খণ্ডে তৈরি গ্রিপারের ভিত্তি
 
-[প্রকল্পের পাতা](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=bn) · [3D-তে সংযোজন](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [প্রথাগত চীনা ভাষায় নির্দেশিকা](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[প্রকল্পের পাতা](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=bn) · [F50I-এর ছিদ্রের দূরত্ব যাচাই](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=bn#checker) · [3D-তে সংযোজন](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=bn#service) · [প্রথাগত চীনা ভাষায় নির্দেশিকা](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 **[পুরো কমলা প্রকল্প · 03](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)** · [শুধু F50I](../f50i/print/F50I_Orange_B201_X1C_PETG.3mf) · [মাপ যাচাইয়ের কার্ড · 1:1](../f50i/F50I_Fit_1to1.pdf) · [ঐচ্ছিক পরীক্ষার নমুনা](../f50i/optional_fit/TEST_ONLY_B201_M2p5.3mf)
 

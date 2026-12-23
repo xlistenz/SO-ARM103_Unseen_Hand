@@ -2,7 +2,7 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · [Português](../pt/README.md) · [Bahasa Indonesia](../id/README.md) · **日本語**
 
-**3D 組み立てと配線** · [リーダーアーム · 全21手順](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [フォロワーアーム · 全32手順](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [カメラの配線](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+**3D 組み立てと配線** · [リーダーアーム · 全21手順](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=ja#L/prep) · [フォロワーアーム · 全32手順](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=ja#F/prep) · [カメラの配線](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=ja#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　**03 は v0.2.2**、01・02・04 は v0.2.1 を使用します。オレンジの新しいセットには、旧図面の F50 に代わる F50I が 1 個入っています。旧版を印刷済みの場合は F50I だけを追加印刷してください。旧型のモータークリップは不要です。
 >
@@ -14,7 +14,7 @@
 
 ## F50I · B201 カメラマウント一体型グリッパーベース
 
-[プロジェクトページ](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=ja) · [3D で着脱を確認](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [組立ガイド（繁体字中国語）](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[プロジェクトページ](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=ja) · [F50I の穴間隔を確認](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=ja#checker) · [3D で着脱を確認](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=ja#service) · [組立ガイド（繁体字中国語）](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 **[オレンジ一式 · 03](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)** · [F50I 単品](../f50i/print/F50I_Orange_B201_X1C_PETG.3mf) · [原寸確認シート · 1:1](../f50i/F50I_Fit_1to1.pdf) · [試し合わせ用部品（任意）](../f50i/optional_fit/TEST_ONLY_B201_M2p5.3mf)
 

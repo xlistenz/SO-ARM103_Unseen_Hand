@@ -2,7 +2,7 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · **हिन्दी** · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-**3D असेंबली और वायरिंग** · [लीडर आर्म · 21 चरण](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [फ़ॉलोअर आर्म · 32 चरण](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [कैमरा केबल](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+**3D असेंबली और वायरिंग** · [लीडर आर्म · 21 चरण](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=hi#L/prep) · [फ़ॉलोअर आर्म · 32 चरण](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=hi#F/prep) · [कैमरा केबल](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=hi#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　**03 का v0.2.2** और 01, 02 व 04 के v0.2.1 इस्तेमाल करें। नारंगी प्रोजेक्ट में पुराने चित्रों के F50 की जगह एक F50I पहले से है। अगर पुराना सेट छप चुका है तो अपग्रेड के लिए केवल F50I छापें। मोटर की पुरानी क्लिप की ज़रूरत नहीं है।
 >
@@ -16,7 +16,7 @@
 
 कलाई को J4 से अलग रखें और J5 व F6 के तार अभी न जोड़ें। F6 को +X की ओर से अंदर खिसकाएँ। पीछे के चार PA2 × 6 स्क्रू में पहले 41 और 48 लगाएँ, फिर F40 के सर्विस छेदों से 47 और 46 लगाएँ। कलाई बंद करने से पहले J5 के तार जोड़ें।
 
-[परियोजना का पेज](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=hi) · [3D में असेंबली](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [पारंपरिक चीनी में गाइड](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[परियोजना का पेज](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=hi) · [F50I के छेदों की दूरी जाँचें](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=hi#checker) · [3D में असेंबली](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=hi#service) · [पारंपरिक चीनी में गाइड](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 ## निर्माण और परीक्षण की विधि
 

@@ -18,16 +18,21 @@ The documentation is organized by locale in [docs](../docs/). Each locale has an
 
 ## Interactive assembly and cable routing
 
+The home page, both arms, the [F50I viewer](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=en#assembly) and the [fit check](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=en#checker) share a [language selector](../site/locale.js). A valid `?lang=` in a shared URL takes precedence on entry. For unqualified links the selector uses the last saved choice, then the browser languages, then English. The URL fragment always identifies the arm and step, camera mode or checker. Browser storage is optional.
+
+For translations, edit [controls, camera modes and fit guidance](../site/i18n/) plus the relevant lesson JSON under [assembly assets](../site/assembly/assets/). Traditional Chinese uses `lessons.json` and the original labels in `cables.json`. Other languages use the locale code as the filename. Keep IDs, part lists, assembly order and cable identifiers intact. [The builder](guide_i18n.py) reads the localized part catalogues and packages the [camera templates](../site/camera/) with the original verified geometry and engine. It updates the deployed checksums and leaves the archived camera project intact. The resulting `f50i/F50_B201_3D.html` also runs offline.
+
 [Leader · 21 steps](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Follower · 32 steps](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Camera cable](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute)
 
-The [lesson source](../site/assembly/) ships in Traditional Chinese and English. Select an arm, choose a chapter from Steps and drag the timeline or play it in either direction. Use X-ray to see under a cover. Select a lead or part to frame it. The arrow keys change steps and the space bar controls playback. Marks are kept in browser storage on the current device. Disconnect USB and power before assembly or disassembly.
+The [lesson source](../site/assembly/) ships in all 11 website languages. Select an arm, choose a chapter from Steps and drag the timeline or play it in either direction. Use X-ray to see under a cover. Select a lead or part to frame it. The arrow keys change steps and the space bar controls playback. Marks are kept in browser storage on the current device. Disconnect USB and power before assembly or disassembly.
 
 ~~~sh
 python -B tools/check_assembly.py
+python -B tools/check_guide_languages.py
 python -B tools/assembly_offline.py ../Unseen_Hand_Assembly.html
 ~~~
 
-The second command builds a single HTML file for offline use in a modern WebGL 2 browser. Only external references need a connection. Serve the complete Pages output over HTTP for the online version. The site builder copies the checked model files and the existing MIT-licensed Three.js module and license from the engineering archive.
+The final command builds a single HTML file for offline use in a modern WebGL 2 browser. Only external references need a connection. Serve the complete Pages output over HTTP for the online version. The site builder copies the checked model files and the existing MIT-licensed Three.js module and license from the engineering archive.
 
 The [model exporter](assembly_models.py) combines the workshop meshes, corrected turrets, F50I, camera, hardware and T74/T82 gauges. To regenerate the two display meshes in a separate folder, install NumPy and `fast-simplification==0.2.0` and run `python -B tools/assembly_models.py ../models`. No mesh reduction library is required for the ordinary Pages build. For printing, use the published 3MF projects.
 

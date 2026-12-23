@@ -2,7 +2,7 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · **Русский** · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-**Сборка и прокладка кабелей в 3D** · [Ведущая рука · 21 шаг](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Ведомая рука · 32 шага](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Кабель камеры](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+**Сборка и прокладка кабелей в 3D** · [Ведущая рука · 21 шаг](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=ru#L/prep) · [Ведомая рука · 32 шага](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=ru#F/prep) · [Кабель камеры](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=ru#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　Используйте **03 версии v0.2.2** вместе с 01, 02 и 04 версии v0.2.1. Оранжевый комплект уже содержит одну деталь F50I взамен F50 на старых чертежах. Если прежний комплект уже напечатан, допечатайте только F50I. Старый зажим двигателя не нужен.
 >
@@ -16,7 +16,7 @@
 
 Пока запястье снято с J4, а J5 и F6 отключены, вставьте F6 со стороны +X. Установите четыре задних винта PA2 × 6, сначала 41 и 48, затем 47 и 46 через сервисные отверстия F40. Подключите J5 перед закрытием запястья.
 
-[Страница проекта](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=ru) · [Установка в 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Руководство на китайском языке (традиционное письмо)](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[Страница проекта](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=ru) · [Проверить расстояние между отверстиями F50I](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=ru#checker) · [Установка в 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=ru#service) · [Руководство на китайском языке (традиционное письмо)](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 [Обзор проекта](README.md) · [Иллюстрированное руководство](../../engineering/Guide_zh-TW.pdf) · [Журнал испытаний](../../engineering/Fit_Check.html)
 

@@ -1,4 +1,4 @@
-"""Pack the bilingual SO-ARM103 lessons into one local HTML file.
+"""Pack the multilingual SO-ARM103 lessons into one local HTML file.
 
 No network requests are needed to display the models. The optional reference
 links still open the live Pages site or the repository.
@@ -8,6 +8,7 @@ from pathlib import Path
 import argparse
 import json
 import re
+import guide_i18n
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / 'site'
@@ -22,6 +23,9 @@ def encoded(data):
 
 def bundle(target):
     html = (COURSE / 'index.html').read_text('utf8')
+    for script, source in [('../locale.js', (SITE / 'locale.js').read_text('utf8')),
+                           ('labels.js', guide_i18n.labels())]:
+        html = html.replace(f'<script src="{script}"></script>', '<script>' + source + '</script>')
     css = (COURSE / 'guide.css').read_text('utf8')
     html = html.replace('<link rel="stylesheet" href="guide.css">', '<style>' + css + '</style>')
     html = html.replace('../mark.svg', 'data:image/svg+xml;base64,' + encoded((SITE / 'mark.svg').read_bytes()))

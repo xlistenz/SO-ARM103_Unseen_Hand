@@ -2,7 +2,7 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · **Français** · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · [Português](../pt/README.md) · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
-**Montage et câblage 3D** · [Bras maître · 21 étapes](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Bras suiveur · 32 étapes](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Câble de la caméra](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+**Montage et câblage 3D** · [Bras maître · 21 étapes](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=fr#L/prep) · [Bras suiveur · 32 étapes](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=fr#F/prep) · [Câble de la caméra](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=fr#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　Utiliser **03 v0.2.2** avec 01, 02 et 04 de la v0.2.1. Le projet orange contient déjà un support F50I qui remplace le F50 des anciens plans. Si les pièces orange sont déjà imprimées, imprimer uniquement F50I. L’ancien clip moteur est inutile.
 >
@@ -14,7 +14,7 @@
 
 ## F50I · Support de pince avec fixation intégrée pour la caméra B201
 
-[Page du projet](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=fr) · [Montage en 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Guide en chinois traditionnel](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[Page du projet](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=fr) · [Vérifier les entraxes du F50I](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=fr#checker) · [Montage en 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=fr#service) · [Guide en chinois traditionnel](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 **[Projet orange complet · 03](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)** · [F50I seul](../f50i/print/F50I_Orange_B201_X1C_PETG.3mf) · [Gabarit · 1:1](../f50i/F50I_Fit_1to1.pdf) · [Pièce d’essai facultative](../f50i/optional_fit/TEST_ONLY_B201_M2p5.3mf)
 

@@ -2,7 +2,7 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · **日本語**
 
-**3D 組み立てと配線** · [リーダーアーム · 全21手順](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [フォロワーアーム · 全32手順](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [カメラの配線](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+**3D 組み立てと配線** · [リーダーアーム · 全21手順](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=ja#L/prep) · [フォロワーアーム · 全32手順](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=ja#F/prep) · [カメラの配線](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=ja#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　**03 は v0.2.2**、01・02・04 は v0.2.1 を使用します。オレンジの新しいセットには、旧図面の F50 に代わる F50I が 1 個入っています。旧版を印刷済みの場合は F50I だけを追加印刷してください。旧型のモータークリップは不要です。
 >
@@ -16,7 +16,7 @@
 
 手首を J4 から外し、J5 と F6 を未接続のまま、+X 側から F6 を差し込みます。背面の PA2 × 6 ねじは 41、48 の順に取り付け、続いて F40 の作業穴から 47、46 を締めます。手首を閉じる前に J5 を接続してください。
 
-[プロジェクトページ](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=ja) · [3D で着脱を確認](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [組立ガイド（繁体字中国語）](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[プロジェクトページ](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=ja) · [F50I の穴間隔を確認](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=ja#checker) · [3D で着脱を確認](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=ja#service) · [組立ガイド（繁体字中国語）](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 [プロジェクト概要](README.md) ・ [図解マニュアル](../../engineering/Guide_zh-TW.pdf) ・ [測定記録](../../engineering/Fit_Check.html)
 

@@ -5,6 +5,7 @@ import hashlib
 import json
 import shutil
 from site_service import build as service
+import guide_i18n
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -26,12 +27,16 @@ def build(target):
         assert digest(a) == digest(b)
         return b
 
-    for f in ('index.html', 'main.js', 'mark.svg', 'languages.js', 'style.css'):
+    for f in ('index.html', 'main.js', 'locale.js', 'mark.svg', 'languages.js', 'style.css'):
         cp('site/' + f, f)
     for f in ('index.html', 'guide.css', 'app.js', 'scene.js', 'motion.js',
-              'assets/lessons.json', 'assets/en.json', 'assets/tracks.json',
+              'assets/lessons.json', 'assets/tracks.json',
               'assets/cables.json', 'assets/models.json', 'assets/L.bin', 'assets/F.bin'):
         cp('site/assembly/' + f, 'assembly/' + f)
+    for code in guide_i18n.data('controls'):
+        if code != 'zh-TW':
+            cp(f'site/assembly/assets/{code}.json', f'assembly/assets/{code}.json')
+    (target / 'assembly/labels.js').write_bytes(guide_i18n.labels().encode())
     for f in ('three.module.min.js', 'THREE-LICENSE.txt'):
         cp('engineering/src/vendor/' + f, 'assembly/' + f)
     (target / '.nojekyll').write_bytes(b'')
@@ -54,6 +59,7 @@ def build(target):
         if not (target / 'f50i' / f).resolve().is_relative_to(target / 'f50i'):
             raise ValueError(f)
         assert digest(cp('docs/f50i/' + f, 'f50i/' + f)) == sha, f
+    guide_i18n.camera(target / 'f50i')
     service(target / 'Service.html')
     files = sorted(p for p in target.rglob('*') if p.is_file())
     print(len(files), 'files,', sum(p.stat().st_size for p in files), 'bytes')

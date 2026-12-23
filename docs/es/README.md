@@ -2,7 +2,7 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · **Español** · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · [Português](../pt/README.md) · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
-**Montaje y cableado en 3D** · [Brazo líder · 21 pasos](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Brazo seguidor · 32 pasos](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Cable de la cámara](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+**Montaje y cableado en 3D** · [Brazo líder · 21 pasos](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=es#L/prep) · [Brazo seguidor · 32 pasos](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=es#F/prep) · [Cable de la cámara](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=es#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　Combina **03 v0.2.2** con 01, 02 y 04 de v0.2.1. El proyecto naranja ya incluye una F50I en lugar de la F50 de los planos anteriores. Si ya imprimiste la versión anterior, imprime solo F50I. Prescinde de la antigua abrazadera del motor.
 >
@@ -14,7 +14,7 @@
 
 ## F50I · Soporte de pinza con anclaje integrado para la cámara B201
 
-[Página del proyecto](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=es) · [Montaje en 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Guía en chino tradicional](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[Página del proyecto](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=es) · [Comprobar la separación de los orificios de F50I](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=es#checker) · [Montaje en 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=es#service) · [Guía en chino tradicional](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 **[Proyecto naranja completo · 03](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)** · [Solo F50I](../f50i/print/F50I_Orange_B201_X1C_PETG.3mf) · [Plantilla · 1:1](../f50i/F50I_Fit_1to1.pdf) · [Pieza de prueba opcional](../f50i/optional_fit/TEST_ONLY_B201_M2p5.3mf)
 

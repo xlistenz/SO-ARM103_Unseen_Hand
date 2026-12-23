@@ -2,7 +2,7 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · **Español** · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-**Montaje y cableado en 3D** · [Brazo líder · 21 pasos](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Brazo seguidor · 32 pasos](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Cable de la cámara](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+**Montaje y cableado en 3D** · [Brazo líder · 21 pasos](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=es#L/prep) · [Brazo seguidor · 32 pasos](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=es#F/prep) · [Cable de la cámara](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=es#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　Combina **03 v0.2.2** con 01, 02 y 04 de v0.2.1. El proyecto naranja ya incluye una F50I en lugar de la F50 de los planos anteriores. Si ya imprimiste la versión anterior, imprime solo F50I. Prescinde de la antigua abrazadera del motor.
 >
@@ -16,7 +16,7 @@ Desconecta la alimentación y el USB. Fija F50I a J5, instala F6 y F61 y **monta
 
 Con la muñeca separada de J4 y J5 y F6 desconectados, desliza F6 desde el lado +X. Coloca los cuatro tornillos PA2 × 6 traseros, primero 41 y 48 y luego 47 y 46 por los orificios de servicio de F40. Conecta J5 antes de cerrar la muñeca.
 
-[Página del proyecto](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=es) · [Montaje en 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Guía en chino tradicional](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[Página del proyecto](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=es) · [Comprobar la separación de los orificios de F50I](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=es#checker) · [Montaje en 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=es#service) · [Guía en chino tradicional](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 ## Montaje, ajuste y validación
 

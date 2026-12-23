@@ -1,4 +1,4 @@
-"""Check the bilingual build sequence and model data shipped on Pages."""
+"""Check the original Chinese and English build sequence and model data shipped on Pages."""
 from collections import Counter
 import csv
 import json

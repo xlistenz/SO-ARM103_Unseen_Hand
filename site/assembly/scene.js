@@ -118,7 +118,7 @@ export class Studio{
       (r.id==='B201_pcb'&&step.id==='camera')||(selected&&fast(r.id))||
       (lead&&active&&(!step.add.length||step.id==='camwrist')&&r.id!=='Ctail'))){
     if(r.id==='B201_pcb')r.tag='B201';
-    if(focus&&!lead&&['screw','pcb','camera','cameraPlug','plug'].includes(r.kind))r.tag=r.name;
+    if(focus&&!lead&&['screw','pcb','camera','cameraPlug','plug'].includes(r.kind))r.tag=r.name.split(' · ')[0];
     this.markers.push(r);
    }else if(!full&&!focus&&step.id==='servo6'&&r.id.startsWith('F6casebolt')){
     r.tag=r.id.slice(-2);this.markers.push(r);
@@ -142,7 +142,8 @@ export class Studio{
  }
  updateLabels(){
   const {width:w,height:h}=this,used=[];
-  const bottom=h-52;
+  const top=Math.max(65,$('cams').offsetTop+$('cams').offsetHeight+17);
+  const bottom=h-Math.max(52,$('legend').offsetHeight+21,$('zoom').offsetHeight+21);
   for(const {r,label,line} of this.labels){
    label.hidden=line.hidden=true;
    if(!r.mesh.visible)continue;
@@ -162,7 +163,7 @@ export class Studio{
    if(x<4||y<18||x>w-4||y>h-15)continue;
    const dir=x>w/2?1:-1, l=Math.min(w*.105,81),lw=r.tag.length*8+22;
    for(const dy of [-37,38,-73,74,0]){
-    const y2=clamp(y+dy,65,bottom-13),x2=clamp(x+l*dir,7+(dir<0?lw:0),w-7-(dir>0?lw:0));
+    const y2=clamp(y+dy,top,bottom-13),x2=clamp(x+l*dir,7+(dir<0?lw:0),w-7-(dir>0?lw:0));
     const left=dir>0?x2:x2-lw;
     if(Math.hypot(x2-x,y2-y)<24||used.some(o=>Math.abs(o.x-left)<lw+9&&Math.abs(o.y-y2)<32))continue;
     used.push({x:left,y:y2});

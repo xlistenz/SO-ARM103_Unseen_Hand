@@ -2,7 +2,7 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · **العربية** · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · [Português](../pt/README.md) · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
-**التجميع وتمديد الأسلاك ثلاثي الأبعاد** · [الذراع القائدة · 21 خطوة](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [الذراع التابعة · 32 خطوة](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [مسار كابل الكاميرا](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+**التجميع وتمديد الأسلاك ثلاثي الأبعاد** · [الذراع القائدة · 21 خطوة](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=ar#L/prep) · [الذراع التابعة · 32 خطوة](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=ar#F/prep) · [مسار كابل الكاميرا](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=ar#F/camroute)
 
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　استخدم **03 من الإصدار v0.2.2** مع 01 و02 و04 من الإصدار v0.2.1. يضم المشروع البرتقالي قطعة F50I واحدة تحل محل F50 في الرسومات القديمة. إذا طبعت المجموعة القديمة، فاطبع F50I وحدها للتحديث. لا حاجة إلى مشبك المحرك القديم.
 >
@@ -14,7 +14,7 @@
 
 ## F50I · قاعدة القابض المزودة بحامل مدمج لكاميرا B201
 
-[صفحة المشروع](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=ar) · [التركيب ثلاثي الأبعاد](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [الدليل بالصينية التقليدية](../f50i/F50_B201_Guide_zh-Hant.pdf)
+[صفحة المشروع](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=ar) · [تحقّق من تباعد ثقوب F50I](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/START.html?lang=ar#checker) · [التركيب ثلاثي الأبعاد](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html?lang=ar#service) · [الدليل بالصينية التقليدية](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 **[المشروع البرتقالي الكامل · 03](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)** · [قطعة F50I وحدها](../f50i/print/F50I_Orange_B201_X1C_PETG.3mf) · [قالب القياس · 1:1](../f50i/F50I_Fit_1to1.pdf) · [قطعة اختبار اختيارية](../f50i/optional_fit/TEST_ONLY_B201_M2p5.3mf)
 
