@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SO-ARM103 · Unseen Hand | F50I</title>
+<meta name="description" content="SO-ARM103 Unseen Hand · 可列印的主動臂、從動臂及 F50I 腕部相機座。3D 組裝、列印檔與圖解手冊。">
+<meta name="theme-color" content="#151728">
+<meta property="og:title" content="SO-ARM103 · Unseen Hand">
+<meta property="og:description" content="Open-source 3D-printable leader and follower with the F50I wrist camera carrier. Explore the parts, print projects and assembly guides.">
+<meta property="og:image" content="https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/images/hero_1800.png">
+<meta property="og:url" content="https://xlistenz.github.io/SO-ARM103_Unseen_Hand/">
+<meta property="og:type" content="website">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="languages.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header id="top"><div class="wrap row">
+<a class="brand" href="#top"><img src="mark.svg" width="36" height="36" alt=""> SO-ARM103</a>
+<nav><a href="#camera">F50I</a><a href="#print" data-t="print">列印檔</a><a href="#build" data-t="build">裝配指南</a></nav>
+<div class="choice"><a href="https://github.com/xlistenz/SO-ARM103_Unseen_Hand">GitHub ↗</a>
+<label><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></svg>
+<select aria-label="Language / 語言" id="lang">
+<option value="zh-TW">繁體中文</option><option value="en">English</option><option value="hi">हिन्दी</option><option value="es">Español</option><option value="fr">Français</option><option value="ar">العربية</option><option value="bn">বাংলা</option><option value="ru">Русский</option><option value="pt">Português</option><option value="id">Indonesia</option><option value="ja">日本語</option></select></label></div>
+</div></header>
+<main>
+<div class="hero wrap">
+<div class="intro">
+<div><span class="tag" data-t="prototype">數位原型</span><h1>Unseen Hand</h1></div>
+<div><p data-t="summary">手動引導紫色主動臂，橘色從動臂依設計跟隨動作。握把上的扳機控制平行夾爪開合。</p>
+<div class="actions"><a class="button" href="#print"><span data-t="print">列印檔</span> ↓</a><a class="button plain" href="./Service.html" data-t="inspect">3D 零件檢視</a><a class="camera-link" href="#camera">F50I ↓</a></div></div>
+</div>
+<figure>
+<a href="./J_cover.png"><img src="./J_cover.png" width="3000" height="1240" fetchpriority="high" alt="SO-ARM103" data-alt="summary"></a>
+<figcaption><b class="purple" data-t="leader">主動臂</b><span>UH02H / J · CAD</span><b class="orange" data-t="follower">從動臂</b></figcaption>
+</figure>
+<p class="notice"><span aria-hidden="true">ⓘ</span><span data-t="status">本版提供機構設計，未含控制韌體。圖像為 CAD 渲染或模擬，尚未實體試印、試裝或驗證承重。</span></p>
+</div>
+<section class="dark" id="camera"><div class="wrap">
+<div class="split">
+<div><span class="tag">B201 / IMX291 · 37°</span>
+<h2><bdi>F50I</bdi> <span data-t="camera">腕部相機一體座</span></h2>
+<p data-t="replace">從動臂只需把 F50 換成 F50I。沿用 F6 馬達、F52 線蓋與 F60 夾爪框。先量相機板內孔距，正方形孔列設計範圍為 27.8–29.2 mm，尚待實測。</p>
+<div class="actions"><a class="button" href="./f50i/START.html" data-t="start">F50I 裝配與尺寸核對</a><a href="./f50i/F50_B201_Guide_zh-Hant.pdf">PDF · 繁中 ↗</a></div></div>
+<a href="./f50i/images/hero_1800.png"><img loading="lazy" src="./f50i/images/hero_1800.png" width="1800" height="1139" alt="F50I" data-alt="camera"></a>
+</div>
+<h3 data-t="order">斷電後，先裝 F60，再裝相機</h3>
+<div class="steps">
+<article><a href="./f50i/images/bare_1600.png"><img loading="lazy" src="./f50i/images/bare_1600.png" width="1600" height="1013" alt="F60 + F50I"></a>
+<p data-t="first">托住腕組，拔除電源與 USB。裝上 F50I 和 F6，斜面留空。用 T82 量規讓兩指對稱開至 82 mm，再裝 F60。</p>
+<a href="./f50i/F50_B201_3D.html#part" data-t="part">3D · 一體座</a></article>
+<article><a href="./f50i/images/standoffs_1600.png"><img loading="lazy" src="./f50i/images/standoffs_1600.png" width="1600" height="914" alt="M2.5 × 9 mm"></a>
+<p data-t="second">先在板背裝兩支 M2.5 × 9 mm 雙母銅柱。從斜面上端滑入，對準後從背面鎖緊。前後共用四顆 M2.5 × 5 mm 螺絲。</p>
+<a href="./f50i/F50_B201_3D.html#hardware" data-t="hardware">3D · 固定件</a></article>
+<article><a href="./f50i/images/wire_1600.png"><img loading="lazy" src="./f50i/images/wire_1600.png" width="1600" height="1538" alt="F52"></a>
+<p data-t="third">核對插頭空間，穿過中央窗口將線引到 F52，保留腕部活動餘長。確認實際視野，必要時重新標定。</p>
+<a href="./f50i/F50_B201_3D.html#lead" data-t="wire">3D · 走線</a></article>
+</div>
+<div class="extras"><a href="./f50i/F50_B201_3D.html#service" data-t="service">3D · 相機拆裝</a><a href="./f50i/F50_B201_3D.html#lens" data-t="lens">3D · 模擬視野</a><a href="./f50i/START.html#checker" data-t="check">核對孔距</a><a href="./f50i/F50I_Fit_1to1.pdf">1:1 PDF</a></div>
+</div></section>
+<section id="print" class="wrap split">
+<div><span class="tag">X1 Carbon / PETG / 0.4 mm</span>
+<h2 data-t="print">列印檔</h2>
+<p data-t="full">先印 00 試片，再將 01–04 各印一次。03 橘色 v0.2.2 已包含 F50I。已印舊版的話，只需補印一件 F50I。</p>
+<a class="under" href="./Checklist.html#zh-TW" id="checklist" data-t="list">互動清點表</a>
+<h3 data-t="single">單件換裝</h3>
+<div class="actions"><a class="button" href="./f50i/print/F50I_Orange_B201_X1C_PETG.3mf" download>F50I · 3MF ↓</a><a class="under" href="./f50i/cad/F50I_Orange_B201.step" download>STEP</a><a class="under" href="./f50i/stl/F50I_Orange_B201.stl" download>STL</a></div>
+<a class="under" href="./f50i/optional_fit/TEST_ONLY_B201_M2p5.3mf" download data-t="fit">B201 選印試裝片 · 3MF</a></div>
+<div id="projects"></div></section>
+<section id="build" class="wrap"><span class="tag">SO-ARM103 / UH02H</span>
+<h2 data-t="build">裝配指南</h2>
+<div class="docs"><a data-doc="README" data-t="overview">專案簡介</a><a data-doc="BUILD" data-t="build">裝配指南</a><a data-doc="PARTS" data-t="catalogue">零件目錄</a><a data-doc="GALLERY" data-t="gallery">圖庫</a></div>
+<div class="steps" id="gallery"></div></section>
+</main>
+<footer><div class="wrap row"><a href="#top">↑ SO-ARM103</a><a href="https://github.com/xlistenz/SO-ARM103_Unseen_Hand/blob/main/LICENSING.md">License ↗</a><a href="https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases">GitHub Releases ↗</a></div></footer>
+<noscript><a href="https://github.com/xlistenz/SO-ARM103_Unseen_Hand">GitHub · SO-ARM103</a></noscript>
+</body></html>

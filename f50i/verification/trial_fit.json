@@ -1,0 +1,238 @@
+{
+  "project": "TEST_ONLY_B201_M2p5.3mf",
+  "scope": "Optional gauge. Direct section from F50I STEP. Local V>=-24.3 mm. Not installed on arm.",
+  "body_count": 1,
+  "volume_mm3": 2972.985705741976,
+  "faces": 329580,
+  "extents_mm": [
+    40.045906,
+    44.30211639999999,
+    3.56000566
+  ],
+  "max_centered_difference_mm": 6.9105149926706454e-06,
+  "sha256": "24c79217786c1f50fb1668b2dd1ba7d862dea88a7447802570a835b86901df00",
+  "runs": [
+    {
+      "summary": {
+        "name": "TEST ONLY F50I B201 M2p5",
+        "objects": 1,
+        "plate_g": 4.181613922119141,
+        "net_g": 3.5617790290883886,
+        "extra_g": 0.2846991810124378,
+        "delta_g": 0.3351357120183142,
+        "time_s": 3187.15283203125,
+        "model_time_s": 2556.0263671875,
+        "warnings": "",
+        "notes": [],
+        "extras": {
+          "101 Support": 0.055250258889526026,
+          "101 Brim": 0.14103543985892414,
+          "101 Support transition": 0.023425883476391747,
+          "101 Support interface": 0.06498759878759588
+        }
+      },
+      "layers": 22,
+      "regions": 22,
+      "anchored": 22,
+      "floating": 0,
+      "weak": 0,
+      "slots": [
+        {
+          "signs_UV": [
+            -1.0,
+            1.0
+          ],
+          "slot_min_clear_D_mm": 2.8645856401832095,
+          "radial_air_M2p5_mm": 0.18229282009160475,
+          "recess_min_radial_gap_5mm_head_mm": 0.7293576086748694,
+          "radial_M2p5_by_pitch": {
+            "27.8": 0.18229282009160475,
+            "28.0": 0.20329913985189885,
+            "28.5": 0.20612747896098838,
+            "29.0": 0.19615359903243235,
+            "29.2": 0.18244922013312914
+          },
+          "bed_side_counterbore_needs_support_cleanup": true,
+          "support_segments_near_recess": 385,
+          "floor_N": -1.0200029683264562,
+          "front_N": 0.739997051939123,
+          "as_sliced_landing_thickness_mm": 1.7600000202655792
+        },
+        {
+          "signs_UV": [
+            1.0,
+            -1.0
+          ],
+          "slot_min_clear_D_mm": 2.8607961974405134,
+          "radial_air_M2p5_mm": 0.1803980987202567,
+          "recess_min_radial_gap_5mm_head_mm": 0.7240368412070546,
+          "radial_M2p5_by_pitch": {
+            "27.8": 0.1803980987202567,
+            "28.0": 0.19795472143352955,
+            "28.5": 0.2012986981484579,
+            "29.0": 0.20148888038751878,
+            "29.2": 0.1822854628025814
+          },
+          "bed_side_counterbore_needs_support_cleanup": true,
+          "support_segments_near_recess": 404,
+          "floor_N": -1.0200029683264566,
+          "front_N": 0.7399970519391226,
+          "as_sliced_landing_thickness_mm": 1.7600000202655792
+        },
+        {
+          "signs_UV": [
+            1.0,
+            1.0
+          ],
+          "slot_min_clear_D_mm": 2.8608820152138263,
+          "radial_air_M2p5_mm": 0.18044100760691317,
+          "recess_min_radial_gap_5mm_head_mm": 0.7272285362138633,
+          "radial_M2p5_by_pitch": {
+            "27.8": 0.18044100760691317,
+            "28.0": 0.19719543729229438,
+            "28.5": 0.20126790974697384,
+            "29.0": 0.2053403822016533,
+            "29.2": 0.1842388040237466
+          },
+          "bed_side_counterbore_needs_support_cleanup": true,
+          "support_segments_near_recess": 358,
+          "floor_N": -1.0200029683264562,
+          "front_N": 0.739997051939123,
+          "as_sliced_landing_thickness_mm": 1.7600000202655792
+        },
+        {
+          "signs_UV": [
+            -1.0,
+            -1.0
+          ],
+          "slot_min_clear_D_mm": 2.855917387755641,
+          "radial_air_M2p5_mm": 0.1779586938778206,
+          "recess_min_radial_gap_5mm_head_mm": 0.7248646149205129,
+          "radial_M2p5_by_pitch": {
+            "27.8": 0.18440480187888442,
+            "28.0": 0.1953240137471628,
+            "28.5": 0.2012352176417853,
+            "29.0": 0.19753431174797842,
+            "29.2": 0.1779586938778206
+          },
+          "bed_side_counterbore_needs_support_cleanup": true,
+          "support_segments_near_recess": 405,
+          "floor_N": -1.0200029683264566,
+          "front_N": 0.7399970519391226,
+          "as_sliced_landing_thickness_mm": 1.7600000202655792
+        }
+      ]
+    },
+    {
+      "summary": {
+        "name": "TEST ONLY F50I B201 M2p5",
+        "objects": 1,
+        "plate_g": 4.181613922119141,
+        "net_g": 3.5617790290883886,
+        "extra_g": 0.2846991810124378,
+        "delta_g": 0.3351357120183142,
+        "time_s": 3187.15283203125,
+        "model_time_s": 2556.0263671875,
+        "warnings": "",
+        "notes": [],
+        "extras": {
+          "101 Support": 0.055250258889526026,
+          "101 Brim": 0.14103543985892414,
+          "101 Support transition": 0.023425883476391747,
+          "101 Support interface": 0.06498759878759588
+        }
+      },
+      "layers": 22,
+      "regions": 22,
+      "anchored": 22,
+      "floating": 0,
+      "weak": 0,
+      "slots": [
+        {
+          "signs_UV": [
+            -1.0,
+            1.0
+          ],
+          "slot_min_clear_D_mm": 2.8645856401832095,
+          "radial_air_M2p5_mm": 0.18229282009160475,
+          "recess_min_radial_gap_5mm_head_mm": 0.7293576086748694,
+          "radial_M2p5_by_pitch": {
+            "27.8": 0.18229282009160475,
+            "28.0": 0.20329913985189885,
+            "28.5": 0.20612747896098838,
+            "29.0": 0.19615359903243235,
+            "29.2": 0.18244922013312914
+          },
+          "bed_side_counterbore_needs_support_cleanup": true,
+          "support_segments_near_recess": 385,
+          "floor_N": -1.0200029683264562,
+          "front_N": 0.739997051939123,
+          "as_sliced_landing_thickness_mm": 1.7600000202655792
+        },
+        {
+          "signs_UV": [
+            1.0,
+            -1.0
+          ],
+          "slot_min_clear_D_mm": 2.8607961974405134,
+          "radial_air_M2p5_mm": 0.1803980987202567,
+          "recess_min_radial_gap_5mm_head_mm": 0.7240368412070546,
+          "radial_M2p5_by_pitch": {
+            "27.8": 0.1803980987202567,
+            "28.0": 0.19795472143352955,
+            "28.5": 0.2012986981484579,
+            "29.0": 0.20148888038751878,
+            "29.2": 0.1822854628025814
+          },
+          "bed_side_counterbore_needs_support_cleanup": true,
+          "support_segments_near_recess": 404,
+          "floor_N": -1.0200029683264566,
+          "front_N": 0.7399970519391226,
+          "as_sliced_landing_thickness_mm": 1.7600000202655792
+        },
+        {
+          "signs_UV": [
+            1.0,
+            1.0
+          ],
+          "slot_min_clear_D_mm": 2.8608820152138263,
+          "radial_air_M2p5_mm": 0.18044100760691317,
+          "recess_min_radial_gap_5mm_head_mm": 0.7272285362138633,
+          "radial_M2p5_by_pitch": {
+            "27.8": 0.18044100760691317,
+            "28.0": 0.19719543729229438,
+            "28.5": 0.20126790974697384,
+            "29.0": 0.2053403822016533,
+            "29.2": 0.1842388040237466
+          },
+          "bed_side_counterbore_needs_support_cleanup": true,
+          "support_segments_near_recess": 358,
+          "floor_N": -1.0200029683264562,
+          "front_N": 0.739997051939123,
+          "as_sliced_landing_thickness_mm": 1.7600000202655792
+        },
+        {
+          "signs_UV": [
+            -1.0,
+            -1.0
+          ],
+          "slot_min_clear_D_mm": 2.855917387755641,
+          "radial_air_M2p5_mm": 0.1779586938778206,
+          "recess_min_radial_gap_5mm_head_mm": 0.7248646149205129,
+          "radial_M2p5_by_pitch": {
+            "27.8": 0.18440480187888442,
+            "28.0": 0.1953240137471628,
+            "28.5": 0.2012352176417853,
+            "29.0": 0.19753431174797842,
+            "29.2": 0.1779586938778206
+          },
+          "bed_side_counterbore_needs_support_cleanup": true,
+          "support_segments_near_recess": 405,
+          "floor_N": -1.0200029683264566,
+          "front_N": 0.7399970519391226,
+          "as_sliced_landing_thickness_mm": 1.7600000202655792
+        }
+      ]
+    }
+  ]
+}

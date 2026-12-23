@@ -1,0 +1,802 @@
+[
+  {
+    "gap": 2,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 1.04977956334277,
+    "needed_vertical": 13.492831680440926,
+    "needed_diagonal_16by9": 27.13102860478205
+  },
+  {
+    "gap": 2,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 1.1272266243099598,
+    "needed_vertical": 14.478118592646107,
+    "needed_diagonal_16by9": 29.050789300275348
+  },
+  {
+    "gap": 2,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 1.2170106620296604,
+    "needed_vertical": 15.617676815768961,
+    "needed_diagonal_16by9": 31.255657718589447
+  },
+  {
+    "gap": 2,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 1.299836185303308,
+    "needed_vertical": 16.666188993560738,
+    "needed_diagonal_16by9": 33.26888243821462
+  },
+  {
+    "gap": 2,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 1.3397260067288095,
+    "needed_vertical": 17.170181829980745,
+    "needed_diagonal_16by9": 34.23108185149945
+  },
+  {
+    "gap": 2,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 1.1984392382476046,
+    "needed_vertical": 26.43342970267589,
+    "needed_diagonal_16by9": 51.19274812719989
+  },
+  {
+    "gap": 2,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 1.3004385671667096,
+    "needed_vertical": 28.000678543585327,
+    "needed_diagonal_16by9": 53.91344216828442
+  },
+  {
+    "gap": 2,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 1.4214144572604348,
+    "needed_vertical": 29.761037053536953,
+    "needed_diagonal_16by9": 56.914261598247144
+  },
+  {
+    "gap": 2,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 1.5357029496803711,
+    "needed_vertical": 31.33293902357556,
+    "needed_diagonal_16by9": 59.54378732641609
+  },
+  {
+    "gap": 2,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 1.5916937213753493,
+    "needed_vertical": 32.07269509944025,
+    "needed_diagonal_16by9": 60.76478152282746
+  },
+  {
+    "gap": 10,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 6.292521142464464,
+    "needed_vertical": 13.492831680440926,
+    "needed_diagonal_16by9": 27.13102860478205
+  },
+  {
+    "gap": 10,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 6.755740063985446,
+    "needed_vertical": 14.478118592646107,
+    "needed_diagonal_16by9": 29.050789300275348
+  },
+  {
+    "gap": 10,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 7.292477934092645,
+    "needed_vertical": 15.617676815768961,
+    "needed_diagonal_16by9": 31.255657718589447
+  },
+  {
+    "gap": 10,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 7.7873415921003355,
+    "needed_vertical": 16.666188993560738,
+    "needed_diagonal_16by9": 33.26888243821462
+  },
+  {
+    "gap": 10,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 8.025574453484868,
+    "needed_vertical": 17.170181829980745,
+    "needed_diagonal_16by9": 34.23108185149945
+  },
+  {
+    "gap": 10,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 7.181480912992592,
+    "needed_vertical": 26.43342970267589,
+    "needed_diagonal_16by9": 51.19274812719989
+  },
+  {
+    "gap": 10,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 7.790939672887226,
+    "needed_vertical": 28.000678543585327,
+    "needed_diagonal_16by9": 53.91344216828442
+  },
+  {
+    "gap": 10,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 8.513227200850146,
+    "needed_vertical": 29.761037053536953,
+    "needed_diagonal_16by9": 56.914261598247144
+  },
+  {
+    "gap": 10,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 9.194983894619655,
+    "needed_vertical": 31.33293902357556,
+    "needed_diagonal_16by9": 59.54378732641609
+  },
+  {
+    "gap": 10,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 9.528753153976872,
+    "needed_vertical": 32.07269509944025,
+    "needed_diagonal_16by9": 60.76478152282746
+  },
+  {
+    "gap": 20,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 14.100815343066438,
+    "needed_vertical": 13.492831680440926,
+    "needed_diagonal_16by9": 27.13102860478205
+  },
+  {
+    "gap": 20,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 15.1295207705206,
+    "needed_vertical": 14.478118592646107,
+    "needed_diagonal_16by9": 29.050789300275348
+  },
+  {
+    "gap": 20,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 16.31903857374579,
+    "needed_vertical": 15.617676815768961,
+    "needed_diagonal_16by9": 31.255657718589447
+  },
+  {
+    "gap": 20,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 17.413257883318163,
+    "needed_vertical": 16.666188993560738,
+    "needed_diagonal_16by9": 33.26888243821462
+  },
+  {
+    "gap": 20,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 17.939127039580427,
+    "needed_vertical": 17.170181829980745,
+    "needed_diagonal_16by9": 34.23108185149945
+  },
+  {
+    "gap": 20,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 16.07327227603893,
+    "needed_vertical": 26.43342970267589,
+    "needed_diagonal_16by9": 51.19274812719989
+  },
+  {
+    "gap": 20,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 17.421204633167488,
+    "needed_vertical": 28.000678543585327,
+    "needed_diagonal_16by9": 53.91344216828442
+  },
+  {
+    "gap": 20,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 19.013646505674103,
+    "needed_vertical": 29.761037053536953,
+    "needed_diagonal_16by9": 56.914261598247144
+  },
+  {
+    "gap": 20,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 20.511330903147762,
+    "needed_vertical": 31.33293902357556,
+    "needed_diagonal_16by9": 59.54378732641609
+  },
+  {
+    "gap": 20,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 21.2425273994355,
+    "needed_vertical": 32.07269509944025,
+    "needed_diagonal_16by9": 60.76478152282746
+  },
+  {
+    "gap": 40,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 29.266187707272625,
+    "needed_vertical": 13.492831680440926,
+    "needed_diagonal_16by9": 33.35321516921545
+  },
+  {
+    "gap": 40,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 31.32284106807925,
+    "needed_vertical": 14.478118592646107,
+    "needed_diagonal_16by9": 35.66299622847762
+  },
+  {
+    "gap": 40,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 33.681434374302526,
+    "needed_vertical": 15.617676815768961,
+    "needed_diagonal_16by9": 38.30366655363583
+  },
+  {
+    "gap": 40,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 35.83155962669091,
+    "needed_vertical": 16.666188993560738,
+    "needed_diagonal_16by9": 40.70287077353503
+  },
+  {
+    "gap": 40,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 36.857967383207175,
+    "needed_vertical": 17.170181829980745,
+    "needed_diagonal_16by9": 41.84535441000777
+  },
+  {
+    "gap": 40,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 33.19590047639274,
+    "needed_vertical": 26.43342970267589,
+    "needed_diagonal_16by9": 51.19274812719989
+  },
+  {
+    "gap": 40,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 35.847104244992735,
+    "needed_vertical": 28.000678543585327,
+    "needed_diagonal_16by9": 53.91344216828442
+  },
+  {
+    "gap": 40,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 38.940801813313556,
+    "needed_vertical": 29.761037053536953,
+    "needed_diagonal_16by9": 56.914261598247144
+  },
+  {
+    "gap": 40,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 41.81037926758824,
+    "needed_vertical": 31.33293902357556,
+    "needed_diagonal_16by9": 59.54378732641609
+  },
+  {
+    "gap": 40,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 43.19669841031342,
+    "needed_vertical": 32.07269509944025,
+    "needed_diagonal_16by9": 60.76478152282746
+  },
+  {
+    "gap": 55,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 40.01941510020814,
+    "needed_vertical": 13.492831680440926,
+    "needed_diagonal_16by9": 45.35234340490878
+  },
+  {
+    "gap": 55,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 42.71394937264109,
+    "needed_vertical": 14.478118592646107,
+    "needed_diagonal_16by9": 48.326487179150824
+  },
+  {
+    "gap": 55,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 45.776766411851455,
+    "needed_vertical": 15.617676815768961,
+    "needed_diagonal_16by9": 51.68965137776816
+  },
+  {
+    "gap": 55,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 48.54236571320947,
+    "needed_vertical": 16.666188993560738,
+    "needed_diagonal_16by9": 54.70981532823156
+  },
+  {
+    "gap": 55,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 49.85338729654823,
+    "needed_vertical": 17.170181829980745,
+    "needed_diagonal_16by9": 56.13582838759942
+  },
+  {
+    "gap": 55,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 45.14871029519387,
+    "needed_vertical": 26.43342970267589,
+    "needed_diagonal_16by9": 51.19274812719989
+  },
+  {
+    "gap": 55,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 48.562265535752765,
+    "needed_vertical": 28.000678543585327,
+    "needed_diagonal_16by9": 54.73148821310844
+  },
+  {
+    "gap": 55,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 52.49502840919168,
+    "needed_vertical": 29.761037053536953,
+    "needed_diagonal_16by9": 58.997786742603225
+  },
+  {
+    "gap": 55,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 56.092291420621805,
+    "needed_vertical": 31.33293902357556,
+    "needed_diagonal_16by9": 62.869992813272184
+  },
+  {
+    "gap": 55,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 57.81222828778555,
+    "needed_vertical": 32.07269509944025,
+    "needed_diagonal_16by9": 64.71093706661289
+  },
+  {
+    "gap": 70,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 50.08649022097975,
+    "needed_vertical": 13.492831680440926,
+    "needed_diagonal_16by9": 56.388987940088654
+  },
+  {
+    "gap": 70,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 53.28570269402562,
+    "needed_vertical": 14.478118592646107,
+    "needed_diagonal_16by9": 59.851398181699146
+  },
+  {
+    "gap": 70,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 56.88543175404521,
+    "needed_vertical": 15.617676815768961,
+    "needed_diagonal_16by9": 63.71978435290724
+  },
+  {
+    "gap": 70,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 60.101214352981,
+    "needed_vertical": 16.666188993560738,
+    "needed_diagonal_16by9": 67.15028846301615
+  },
+  {
+    "gap": 70,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 61.61391460427924,
+    "needed_vertical": 17.170181829980745,
+    "needed_diagonal_16by9": 68.75559137540158
+  },
+  {
+    "gap": 70,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 56.15052592907311,
+    "needed_vertical": 26.43342970267589,
+    "needed_diagonal_16by9": 62.93243605529506
+  },
+  {
+    "gap": 70,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 60.124232235365405,
+    "needed_vertical": 28.000678543585327,
+    "needed_diagonal_16by9": 67.17475595657373
+  },
+  {
+    "gap": 70,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 64.63862948669625,
+    "needed_vertical": 29.761037053536953,
+    "needed_diagonal_16by9": 71.94912598309276
+  },
+  {
+    "gap": 70,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 68.70671870584562,
+    "needed_vertical": 31.33293902357556,
+    "needed_diagonal_16by9": 76.20950592255873
+  },
+  {
+    "gap": 70,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 70.6308033082799,
+    "needed_vertical": 32.07269509944025,
+    "needed_diagonal_16by9": 78.21052143556052
+  },
+  {
+    "gap": 80,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 56.376982213007686,
+    "needed_vertical": 13.492831680440926,
+    "needed_diagonal_16by9": 63.1751847261017
+  },
+  {
+    "gap": 80,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 59.838932352669346,
+    "needed_vertical": 14.478118592646107,
+    "needed_diagonal_16by9": 66.8714004068527
+  },
+  {
+    "gap": 80,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 63.70685836172912,
+    "needed_vertical": 15.617676815768961,
+    "needed_diagonal_16by9": 70.96768460355447
+  },
+  {
+    "gap": 80,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 67.13700360571146,
+    "needed_vertical": 16.666188993560738,
+    "needed_diagonal_16by9": 74.57034749049649
+  },
+  {
+    "gap": 80,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 68.74215486469285,
+    "needed_vertical": 17.170181829980745,
+    "needed_diagonal_16by9": 76.24644055422252
+  },
+  {
+    "gap": 80,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 62.91959901387621,
+    "needed_vertical": 26.43342970267589,
+    "needed_diagonal_16by9": 70.13683506802707
+  },
+  {
+    "gap": 80,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 67.16146870925871,
+    "needed_vertical": 28.000678543585327,
+    "needed_diagonal_16by9": 74.59594085319578
+  },
+  {
+    "gap": 80,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 71.935419243779,
+    "needed_vertical": 29.761037053536953,
+    "needed_diagonal_16by9": 79.56215366494403
+  },
+  {
+    "gap": 80,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 76.19550507929135,
+    "needed_vertical": 31.33293902357556,
+    "needed_diagonal_16by9": 83.94673155424698
+  },
+  {
+    "gap": 80,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 78.19640907734292,
+    "needed_vertical": 32.07269509944025,
+    "needed_diagonal_16by9": 85.99075782524464
+  },
+  {
+    "gap": 84,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 58.79561598547378,
+    "needed_vertical": 13.492831680440926,
+    "needed_diagonal_16by9": 65.76042699216336
+  },
+  {
+    "gap": 84,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 62.34698353016159,
+    "needed_vertical": 14.478118592646107,
+    "needed_diagonal_16by9": 69.53158299281256
+  },
+  {
+    "gap": 84,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 66.30357133308108,
+    "needed_vertical": 15.617676815768961,
+    "needed_diagonal_16by9": 73.69761280071646
+  },
+  {
+    "gap": 84,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 69.8021358483306,
+    "needed_vertical": 16.666188993560738,
+    "needed_diagonal_16by9": 77.34982907487004
+  },
+  {
+    "gap": 84,
+    "plane": 0.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 71.43594360217264,
+    "needed_vertical": 17.170181829980745,
+    "needed_diagonal_16by9": 79.04516967052477
+  },
+  {
+    "gap": 84,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 10.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 65.49924518721349,
+    "needed_vertical": 26.43342970267589,
+    "needed_diagonal_16by9": 72.85376216854715
+  },
+  {
+    "gap": 84,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 15.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 69.82705391171622,
+    "needed_vertical": 28.000678543585327,
+    "needed_diagonal_16by9": 77.37573458648552
+  },
+  {
+    "gap": 84,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 20.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 74.6797498439145,
+    "needed_vertical": 29.761037053536953,
+    "needed_diagonal_16by9": 82.391779497392
+  },
+  {
+    "gap": 84,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 24.0,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 78.99368508344045,
+    "needed_vertical": 31.33293902357556,
+    "needed_diagonal_16by9": 86.80248619096209
+  },
+  {
+    "gap": 84,
+    "plane": 15.0,
+    "aperture_from_pcb_centre": 25.75,
+    "samples": 285,
+    "visible": 285,
+    "needed_horizontal": 81.01446689439642,
+    "needed_vertical": 32.07269509944025,
+    "needed_diagonal_16by9": 88.85294464812921
+  }
+]

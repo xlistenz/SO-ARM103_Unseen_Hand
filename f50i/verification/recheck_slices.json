@@ -1,0 +1,104 @@
+{
+  "F50I_Orange_B201_X1C_PETG.3mf": {
+    "printed": false,
+    "net_g": 16.4150913074333,
+    "layers": 221,
+    "part": "F50I_Orange_B201_M2p5",
+    "anchored": 399,
+    "regions": 399,
+    "weak": 0,
+    "floating": 0,
+    "difference_g": 0.0,
+    "warnings": "",
+    "repeat_slots": {
+      "note": "All actual object extrusion capsules, supports counted separately. Lateral distances across the entire P27.8 to P29.2 straight slot axis, including start and end caps. No swelling, droop, fastener tolerance or dimensional correction.",
+      "source": "repeat",
+      "slots": [
+        {
+          "signs_UV": [
+            -1.0,
+            1.0
+          ],
+          "slot_min_clear_D_mm": 2.860258699135982,
+          "radial_air_M2p5_mm": 0.18012934956799098,
+          "recess_min_radial_gap_5mm_head_mm": 0.7279842727558661,
+          "radial_M2p5_by_pitch": {
+            "27.8": 0.18012934956799098,
+            "28.0": 0.19335610900198041,
+            "28.5": 0.20033408220412285,
+            "29.0": 0.20288527817344493,
+            "29.2": 0.1839044201227802
+          },
+          "bed_side_counterbore_needs_support_cleanup": true,
+          "support_segments_near_recess": 517,
+          "floor_N": -1.0200029572362832,
+          "front_N": 0.7399970630292962,
+          "as_sliced_landing_thickness_mm": 1.7600000202655794
+        },
+        {
+          "signs_UV": [
+            1.0,
+            -1.0
+          ],
+          "slot_min_clear_D_mm": 2.8608225272020853,
+          "radial_air_M2p5_mm": 0.18041126360104265,
+          "recess_min_radial_gap_5mm_head_mm": 0.7268501727809027,
+          "radial_M2p5_by_pitch": {
+            "27.8": 0.18041126360104265,
+            "28.0": 0.20116559585086735,
+            "28.5": 0.20116559585086735,
+            "29.0": 0.20116559585086735,
+            "29.2": 0.18278919775301206
+          },
+          "bed_side_counterbore_needs_support_cleanup": true,
+          "support_segments_near_recess": 598,
+          "floor_N": -1.0200029572362839,
+          "front_N": 0.7399970630292954,
+          "as_sliced_landing_thickness_mm": 1.7600000202655792
+        },
+        {
+          "signs_UV": [
+            1.0,
+            1.0
+          ],
+          "slot_min_clear_D_mm": 2.846868544073083,
+          "radial_air_M2p5_mm": 0.1734342720365416,
+          "recess_min_radial_gap_5mm_head_mm": 0.7204416216160832,
+          "radial_M2p5_by_pitch": {
+            "27.8": 0.1734342720365416,
+            "28.0": 0.198060418159981,
+            "28.5": 0.20176949733105976,
+            "29.0": 0.20547857650213874,
+            "29.2": 0.18359294847319552
+          },
+          "bed_side_counterbore_needs_support_cleanup": true,
+          "support_segments_near_recess": 530,
+          "floor_N": -1.0200029572362832,
+          "front_N": 0.7399970630292962,
+          "as_sliced_landing_thickness_mm": 1.7600000202655794
+        },
+        {
+          "signs_UV": [
+            -1.0,
+            -1.0
+          ],
+          "slot_min_clear_D_mm": 2.863593170074205,
+          "radial_air_M2p5_mm": 0.1817965850371026,
+          "recess_min_radial_gap_5mm_head_mm": 0.7254910777483268,
+          "radial_M2p5_by_pitch": {
+            "27.8": 0.1817965850371026,
+            "28.0": 0.2061022369162775,
+            "28.5": 0.20333400699011683,
+            "29.0": 0.20056577706395573,
+            "29.2": 0.182682708474613
+          },
+          "bed_side_counterbore_needs_support_cleanup": true,
+          "support_segments_near_recess": 601,
+          "floor_N": -1.0200029572362839,
+          "front_N": 0.7399970630292954,
+          "as_sliced_landing_thickness_mm": 1.7600000202655792
+        }
+      ]
+    }
+  }
+}

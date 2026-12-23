@@ -1,0 +1,158 @@
+{
+  "scope": "Centered hypothetical camera. 120 degrees. Eight extreme target corners (X = +/-41, Y = 0 or 15, Z = 50 or 78). Five candidate axial node positions. Eight independent corners of the board translation box. Point framing only, with no tilt, no visibility/obstruction test for displaced positions. Screen-space fractions relative to half-image, less than one means inside.",
+  "nodes_N_from_CAM_origin_mm": [
+    20.490000000000002,
+    25.490000000000002,
+    30.490000000000002,
+    34.49,
+    36.24
+  ],
+  "translation_limits_UVN_mm": [
+    [
+      -0.24,
+      -0.24,
+      -0.23
+    ],
+    [
+      0.24,
+      0.12,
+      0.23
+    ]
+  ],
+  "frames": [
+    {
+      "aspect": "16:9",
+      "model": "pinhole",
+      "fov_basis": "diagonal",
+      "peak_fraction_x_y": [
+        0.57196,
+        0.34363
+      ],
+      "all_points_in_frame": true
+    },
+    {
+      "aspect": "16:9",
+      "model": "pinhole",
+      "fov_basis": "horizontal",
+      "peak_fraction_x_y": [
+        0.49851,
+        0.2995
+      ],
+      "all_points_in_frame": true
+    },
+    {
+      "aspect": "16:9",
+      "model": "equidistant",
+      "fov_basis": "diagonal",
+      "peak_fraction_x_y": [
+        0.77962,
+        0.50392
+      ],
+      "all_points_in_frame": true
+    },
+    {
+      "aspect": "16:9",
+      "model": "equidistant",
+      "fov_basis": "horizontal",
+      "peak_fraction_x_y": [
+        0.6795,
+        0.43921
+      ],
+      "all_points_in_frame": true
+    },
+    {
+      "aspect": "4:3",
+      "model": "pinhole",
+      "fov_basis": "diagonal",
+      "peak_fraction_x_y": [
+        0.62313,
+        0.28078
+      ],
+      "all_points_in_frame": true
+    },
+    {
+      "aspect": "4:3",
+      "model": "pinhole",
+      "fov_basis": "horizontal",
+      "peak_fraction_x_y": [
+        0.49851,
+        0.22463
+      ],
+      "all_points_in_frame": true
+    },
+    {
+      "aspect": "4:3",
+      "model": "equidistant",
+      "fov_basis": "diagonal",
+      "peak_fraction_x_y": [
+        0.84937,
+        0.41176
+      ],
+      "all_points_in_frame": true
+    },
+    {
+      "aspect": "4:3",
+      "model": "equidistant",
+      "fov_basis": "horizontal",
+      "peak_fraction_x_y": [
+        0.6795,
+        0.3294
+      ],
+      "all_points_in_frame": true
+    }
+  ],
+  "mount_frustum_screen": {
+    "scope": "Number of new F50I extension and bounding fastener triangles in a nominal 16:9 rectilinear 120 degree diagonal frustum, before occlusion by the original arm. No board displacement. No claim about lens barrel or actual sensor.",
+    "angles_H_V_deg": [
+      112.95731494696213,
+      80.6729931732448
+    ],
+    "triangle_counts": {
+      "added": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "spacers": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "front_heads": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "back_hardware": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "aim": {
+    "angles_deg": [
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "tip_back_from_z78p5_mm": [
+      8.46494,
+      11.39941,
+      14.19618,
+      16.86631,
+      19.41975
+    ],
+    "explanation": "Hypothetical pitch variation about the PCB centre. Aim at G.Y=0. The printed mount is fixed at 37 degrees."
+  }
+}

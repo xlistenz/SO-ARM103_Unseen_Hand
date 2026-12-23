@@ -1,0 +1,107 @@
+{
+  "method": "Installed union minus / common-region checks with the stock body. Divided volumes of stock + extension less intersection. Independent native STEP re-tessellation compared with the 3MF source via Cartesian divergence and bidirectional surface checks.",
+  "stock_step_sha256": "961dce9ad8f23b99f2ac87a83ae57597cc02993666f8b37ad37015520419ad88",
+  "G_from_native": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.2
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "stock_mm3": 10043.230100478726,
+  "extension_mm3": 3883.2666654939926,
+  "overlap_mm3": 132.84281847511073,
+  "merged_by_partition_mm3": 13793.653947497609,
+  "net_added_mm3": 3750.423847018883,
+  "combined_fixed_order_mm3": 13786.74950110961,
+  "partition_vs_print_pct": 0.011602526158782656,
+  "partition_vs_reimport_pct": 0.01745972908495652,
+  "checks": {
+    "stock_missing": 0,
+    "common": 1
+  },
+  "original_mesh": {
+    "vertices": 217602,
+    "triangles": 435312,
+    "watertight": true,
+    "winding": true,
+    "edge_incidence_two": true,
+    "components": 1,
+    "volume_XYZ": [
+      13792.053535189683,
+      13792.05353519011,
+      13792.053535189967
+    ],
+    "bounds_mm": [
+      [
+        -20.022363662719727,
+        -11.699999809265137,
+        -61.79999923706055
+      ],
+      [
+        20.02286720275879,
+        80.43923950195312,
+        -6.903698921203613
+      ]
+    ],
+    "zero_area": 0,
+    "nonadjacent_crossings": 0
+  },
+  "remeshed_step": {
+    "vertices": 141114,
+    "triangles": 282336,
+    "watertight": true,
+    "winding": true,
+    "edge_incidence_two": true,
+    "components": 1,
+    "volume_XYZ": [
+      13791.245612887626,
+      13791.245612887136,
+      13791.245612887025
+    ],
+    "bounds_mm": [
+      [
+        -20.022097761969736,
+        -11.7,
+        -61.8
+      ],
+      [
+        20.021343839767137,
+        80.43922908656782,
+        -6.903938869612984
+      ]
+    ],
+    "zero_area": 0
+  },
+  "surface_check": [
+    {
+      "samples": 27812,
+      "maximum_mm": 0.01793286611886903,
+      "q99_mm": 0.011303336566077411
+    },
+    {
+      "samples": 18037,
+      "maximum_mm": 0.014529407621735078,
+      "q99_mm": 0.008113902334542017
+    }
+  ]
+}

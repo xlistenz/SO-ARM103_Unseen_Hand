@@ -1,0 +1,43 @@
+SO-ARM103 · Unseen Hand
+Independent derivative project by xlistenz and contributors.
+Mechanical revision UH02H, colour configuration J.
+Initial mechanical modifications 2026-12-15 and 2026-12-16, multilingual
+publication 2026-12-17. The SO-ARM103 name identifies this project and does
+not imply upstream endorsement or compatibility certification.
+
+TheRobotStudio and SO-ARM100 / SO-ARM101 contributors
+https://github.com/TheRobotStudio/SO-ARM100
+Apache License, Version 2.0. See engineering/01_inputs/101/LICENSE.
+Modified from upstream geometry and interfaces. Changes include mounting,
+servo board access, leader grip and trigger, follower wrist, link topology,
+fastener access, motion models, cable channels, removable covers and slicing.
+
+SO-ARM 102
+Copyright (c) 2026 Robonine
+https://github.com/roboninecom/SO-ARM102
+See engineering/01_inputs/102/NOTICE and LICENSING.md in that directory.
+Simulation reference so_arm_102.urdf, unmodified, CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+
+Modified hardware notice, 2026-12-15 and 2026-12-16
+The modified SO-ARM 102 hardware includes the wrist adapter, two uncut
+guide rods, flanged bearing seats and washers, parallel sliding fingers,
+rack retention, pinion interface and tool access. The resulting gripper
+drawings, printable solids, assemblies, tests and print files record these
+changes. See engineering/NOTICE.md for the detailed modification notice.
+
+This source describes Open Hardware and is licensed under the CERN-OHL-P v2.
+You may redistribute and modify this source and make products using it under
+the terms of the CERN-OHL-P v2 (https://ohwr.org/cern_ohl_p_v2.txt).
+This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING
+OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE.
+SPDX-License-Identifier: CERN-OHL-P-2.0
+This notice applies to the hardware derived from SO-ARM 102.
+
+three.js r169
+Copyright © 2010–2024 three.js authors. MIT license.
+See engineering/src/vendor/THREE-LICENSE.txt for the full notice.
+
+See LICENSING.md for the licence map. When distributing a subset, include
+the corresponding notices and licence texts, including those required for
+embedded components.

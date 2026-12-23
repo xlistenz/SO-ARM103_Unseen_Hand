@@ -1,0 +1,2130 @@
+{
+  "mast:0.68": {
+    "key": "mast",
+    "h": 0.68,
+    "units": "mm N MPa",
+    "bounds": "F50 crossbar band G.Y <=37.35, extension only. Post forces distributed over ring-shaped lands. Each case a single 1 N resultant, last has an 18 mm offset. Screw tightening, mass, play, slip, material strength and fatigue excluded.",
+    "coordinates": "U V in plane. N outward. Printed normal = +N.",
+    "E_UV": 1300.0,
+    "E_N": 920.0,
+    "G_UN_VN": 325.0,
+    "nu": 0.32,
+    "weights": "Each stress vector contains volume-weighted p95, p99, p99.9 and raw maximum",
+    "nodes": 30607,
+    "tets": 105883,
+    "volume": 3877.3787815388478,
+    "quality_min": 0.012098489256618857,
+    "max_relative_residual": 8.134293238981627e-11,
+    "contact_nodes": [
+      76,
+      85,
+      78,
+      80
+    ],
+    "fixed_nodes": 1050,
+    "cases": {
+      "2_U": {
+        "peak_strain_at": [
+          7.452,
+          -11.773,
+          0.447
+        ],
+        "peak_disp": 0.01522411993970739,
+        "plane_tension_pct": [
+          0.00577,
+          0.00842,
+          0.0131,
+          0.02268
+        ],
+        "plane_compression_pct": [
+          0.00561,
+          0.00787,
+          0.01146,
+          0.01589
+        ],
+        "plane_tension_MPa": [
+          0.07432,
+          0.11233,
+          0.17722,
+          0.30433
+        ],
+        "normal_tension_MPa": [
+          0.00534,
+          0.01119,
+          0.02285,
+          0.06114
+        ],
+        "interlayer_shear_MPa": [
+          0.00887,
+          0.01473,
+          0.02605,
+          0.18373
+        ],
+        "vm_MPa": [
+          0.09036,
+          0.12152,
+          0.17114,
+          0.34317
+        ],
+        "mean_1N_displacement_mm": 0.006522224033675699,
+        "energy_residual": 1.2094769630266455e-12
+      },
+      "2_V": {
+        "peak_strain_at": [
+          15.962,
+          -15.446,
+          0.701
+        ],
+        "peak_disp": 0.025190213037924063,
+        "plane_tension_pct": [
+          0.00406,
+          0.0061,
+          0.00875,
+          0.01747
+        ],
+        "plane_compression_pct": [
+          0.00181,
+          0.00262,
+          0.00374,
+          0.01704
+        ],
+        "plane_tension_MPa": [
+          0.0537,
+          0.08135,
+          0.11771,
+          0.25119
+        ],
+        "normal_tension_MPa": [
+          0.00379,
+          0.00764,
+          0.0143,
+          0.06722
+        ],
+        "interlayer_shear_MPa": [
+          0.00585,
+          0.00966,
+          0.02059,
+          0.16858
+        ],
+        "vm_MPa": [
+          0.05332,
+          0.07934,
+          0.11485,
+          0.34158
+        ],
+        "mean_1N_displacement_mm": 0.0018704213225927396,
+        "energy_residual": 7.398526236102043e-13
+      },
+      "2_N": {
+        "peak_strain_at": [
+          -18.054,
+          -14.25,
+          -2.596
+        ],
+        "peak_disp": 0.3536881636016045,
+        "plane_tension_pct": [
+          0.02974,
+          0.04814,
+          0.06263,
+          0.10331
+        ],
+        "plane_compression_pct": [
+          0.02843,
+          0.04803,
+          0.06374,
+          0.09341
+        ],
+        "plane_tension_MPa": [
+          0.39557,
+          0.64964,
+          0.84994,
+          1.37816
+        ],
+        "normal_tension_MPa": [
+          0.03925,
+          0.07681,
+          0.14052,
+          0.37239
+        ],
+        "interlayer_shear_MPa": [
+          0.07323,
+          0.11405,
+          0.1831,
+          0.2568
+        ],
+        "vm_MPa": [
+          0.49443,
+          0.68609,
+          0.86091,
+          1.32442
+        ],
+        "mean_1N_displacement_mm": 0.16858263970689708,
+        "energy_residual": 7.352785047487487e-12
+      },
+      "4_U": {
+        "peak_strain_at": [
+          7.452,
+          -11.773,
+          0.447
+        ],
+        "peak_disp": 0.014821670283484594,
+        "plane_tension_pct": [
+          0.00552,
+          0.00808,
+          0.0116,
+          0.019
+        ],
+        "plane_compression_pct": [
+          0.00553,
+          0.008,
+          0.01138,
+          0.0187
+        ],
+        "plane_tension_MPa": [
+          0.07155,
+          0.108,
+          0.15875,
+          0.26108
+        ],
+        "normal_tension_MPa": [
+          0.00511,
+          0.01031,
+          0.0207,
+          0.0606
+        ],
+        "interlayer_shear_MPa": [
+          0.00799,
+          0.01243,
+          0.02063,
+          0.10537
+        ],
+        "vm_MPa": [
+          0.08876,
+          0.11915,
+          0.16045,
+          0.24364
+        ],
+        "mean_1N_displacement_mm": 0.006147733196940192,
+        "energy_residual": 1.3982148772129221e-12
+      },
+      "4_V": {
+        "peak_strain_at": [
+          -15.585,
+          -15.82,
+          0.701
+        ],
+        "peak_disp": 0.024360262339745524,
+        "plane_tension_pct": [
+          0.00371,
+          0.00515,
+          0.00693,
+          0.01433
+        ],
+        "plane_compression_pct": [
+          0.00164,
+          0.00234,
+          0.00312,
+          0.0108
+        ],
+        "plane_tension_MPa": [
+          0.04912,
+          0.06926,
+          0.09437,
+          0.20913
+        ],
+        "normal_tension_MPa": [
+          0.0035,
+          0.00685,
+          0.01205,
+          0.03933
+        ],
+        "interlayer_shear_MPa": [
+          0.00496,
+          0.00816,
+          0.01395,
+          0.10101
+        ],
+        "vm_MPa": [
+          0.04866,
+          0.06655,
+          0.08978,
+          0.2195
+        ],
+        "mean_1N_displacement_mm": 0.0015315198391148703,
+        "energy_residual": 4.001243780749064e-13
+      },
+      "4_N": {
+        "peak_strain_at": [
+          -7.223,
+          -27.541,
+          -2.599
+        ],
+        "peak_disp": 0.3139880069726477,
+        "plane_tension_pct": [
+          0.02916,
+          0.04614,
+          0.05872,
+          0.09079
+        ],
+        "plane_compression_pct": [
+          0.02823,
+          0.04565,
+          0.06306,
+          0.09136
+        ],
+        "plane_tension_MPa": [
+          0.38812,
+          0.62585,
+          0.79289,
+          1.25334
+        ],
+        "normal_tension_MPa": [
+          0.03641,
+          0.07428,
+          0.13772,
+          0.32007
+        ],
+        "interlayer_shear_MPa": [
+          0.06841,
+          0.10847,
+          0.17647,
+          0.26283
+        ],
+        "vm_MPa": [
+          0.47883,
+          0.65776,
+          0.82039,
+          1.16637
+        ],
+        "mean_1N_displacement_mm": 0.1542954059903988,
+        "energy_residual": 1.390443316040546e-12
+      },
+      "port_service_N": {
+        "peak_strain_at": [
+          -18.054,
+          -14.25,
+          -2.596
+        ],
+        "peak_disp": 0.43128395566369415,
+        "plane_tension_pct": [
+          0.04072,
+          0.06401,
+          0.08385,
+          0.12341
+        ],
+        "plane_compression_pct": [
+          0.03942,
+          0.06272,
+          0.08178,
+          0.11904
+        ],
+        "plane_tension_MPa": [
+          0.5392,
+          0.8624,
+          1.12393,
+          1.73913
+        ],
+        "normal_tension_MPa": [
+          0.0534,
+          0.10737,
+          0.19641,
+          0.42153
+        ],
+        "interlayer_shear_MPa": [
+          0.10077,
+          0.15743,
+          0.25093,
+          0.36645
+        ],
+        "vm_MPa": [
+          0.67732,
+          0.89124,
+          1.12592,
+          1.58838
+        ],
+        "mean_1N_displacement_mm": 0.3066165106795898,
+        "energy_residual": 1.6564527527407336e-12
+      },
+      "2B_U": {
+        "peak_strain_at": [
+          -15.633,
+          -15.777,
+          0.699
+        ],
+        "peak_disp": 0.015223257400528803,
+        "plane_tension_pct": [
+          0.0056,
+          0.00796,
+          0.01155,
+          0.01813
+        ],
+        "plane_compression_pct": [
+          0.00576,
+          0.00843,
+          0.013,
+          0.02189
+        ],
+        "plane_tension_MPa": [
+          0.07259,
+          0.1063,
+          0.15556,
+          0.27809
+        ],
+        "normal_tension_MPa": [
+          0.0054,
+          0.0109,
+          0.02168,
+          0.06876
+        ],
+        "interlayer_shear_MPa": [
+          0.00883,
+          0.01475,
+          0.02639,
+          0.20956
+        ],
+        "vm_MPa": [
+          0.09054,
+          0.12069,
+          0.17164,
+          0.43031
+        ],
+        "mean_1N_displacement_mm": 0.006518557613347667,
+        "energy_residual": 1.4277468096679513e-12
+      },
+      "2B_V": {
+        "peak_strain_at": [
+          -15.585,
+          -15.82,
+          0.701
+        ],
+        "peak_disp": 0.025184441894075288,
+        "plane_tension_pct": [
+          0.00405,
+          0.00616,
+          0.00873,
+          0.02513
+        ],
+        "plane_compression_pct": [
+          0.00182,
+          0.00263,
+          0.00369,
+          0.02176
+        ],
+        "plane_tension_MPa": [
+          0.0534,
+          0.08194,
+          0.11749,
+          0.37219
+        ],
+        "normal_tension_MPa": [
+          0.00381,
+          0.00758,
+          0.01447,
+          0.06996
+        ],
+        "interlayer_shear_MPa": [
+          0.00586,
+          0.00971,
+          0.02034,
+          0.20196
+        ],
+        "vm_MPa": [
+          0.05316,
+          0.07983,
+          0.11337,
+          0.42608
+        ],
+        "mean_1N_displacement_mm": 0.0018698748402698456,
+        "energy_residual": 9.880984919163893e-14
+      },
+      "2B_N": {
+        "peak_strain_at": [
+          17.843,
+          -15.856,
+          -2.637
+        ],
+        "peak_disp": 0.3540976648951802,
+        "plane_tension_pct": [
+          0.02978,
+          0.04818,
+          0.06302,
+          0.11035
+        ],
+        "plane_compression_pct": [
+          0.02844,
+          0.04797,
+          0.06477,
+          0.09695
+        ],
+        "plane_tension_MPa": [
+          0.39693,
+          0.65155,
+          0.84645,
+          1.59739
+        ],
+        "normal_tension_MPa": [
+          0.03923,
+          0.07843,
+          0.14397,
+          0.34742
+        ],
+        "interlayer_shear_MPa": [
+          0.07317,
+          0.11468,
+          0.18171,
+          0.26905
+        ],
+        "vm_MPa": [
+          0.49404,
+          0.68657,
+          0.86181,
+          1.35171
+        ],
+        "mean_1N_displacement_mm": 0.1687077412232973,
+        "energy_residual": 4.7981618678250015e-12
+      },
+      "diagonal_tangent_offset_18mm": {
+        "peak_strain_at": [
+          -18.054,
+          -14.25,
+          -2.596
+        ],
+        "peak_disp": 0.29173918995463716,
+        "plane_tension_pct": [
+          0.02279,
+          0.03897,
+          0.05175,
+          0.08921
+        ],
+        "plane_compression_pct": [
+          0.02379,
+          0.03888,
+          0.05121,
+          0.07751
+        ],
+        "plane_tension_MPa": [
+          0.30091,
+          0.52317,
+          0.68982,
+          1.19603
+        ],
+        "normal_tension_MPa": [
+          0.0346,
+          0.06753,
+          0.12583,
+          0.3087
+        ],
+        "interlayer_shear_MPa": [
+          0.06703,
+          0.10483,
+          0.16164,
+          0.25801
+        ],
+        "vm_MPa": [
+          0.40573,
+          0.55773,
+          0.70685,
+          1.14147
+        ],
+        "mean_1N_displacement_mm": 0.1160263188145339,
+        "energy_residual": 1.0758727242432542e-11
+      }
+    }
+  },
+  "blank:0.68": {
+    "key": "blank",
+    "h": 0.68,
+    "units": "mm N MPa",
+    "bounds": "F50 crossbar band G.Y <=37.35, extension only. Post forces distributed over ring-shaped lands. Each case a single 1 N resultant, last has an 18 mm offset. Screw tightening, mass, play, slip, material strength and fatigue excluded.",
+    "coordinates": "U V in plane. N outward. Printed normal = +N.",
+    "E_UV": 1300.0,
+    "E_N": 920.0,
+    "G_UN_VN": 325.0,
+    "nu": 0.32,
+    "weights": "Each stress vector contains volume-weighted p95, p99, p99.9 and raw maximum",
+    "nodes": 25898,
+    "tets": 101577,
+    "volume": 5121.92609662784,
+    "quality_min": 0.01708892579265685,
+    "max_relative_residual": 3.765876499528531e-11,
+    "contact_nodes": [
+      81,
+      81,
+      77,
+      81
+    ],
+    "fixed_nodes": 1041,
+    "cases": {
+      "2_U": {
+        "peak_strain_at": [
+          12.496,
+          -13.155,
+          0.71
+        ],
+        "peak_disp": 0.008969213873326033,
+        "plane_tension_pct": [
+          0.00346,
+          0.0051,
+          0.00766,
+          0.02074
+        ],
+        "plane_compression_pct": [
+          0.00325,
+          0.00497,
+          0.00715,
+          0.01932
+        ],
+        "plane_tension_MPa": [
+          0.0446,
+          0.06829,
+          0.10537,
+          0.28863
+        ],
+        "normal_tension_MPa": [
+          0.00272,
+          0.00612,
+          0.01438,
+          0.07175
+        ],
+        "interlayer_shear_MPa": [
+          0.00515,
+          0.00902,
+          0.02046,
+          0.20508
+        ],
+        "vm_MPa": [
+          0.05382,
+          0.07498,
+          0.10465,
+          0.41374
+        ],
+        "mean_1N_displacement_mm": 0.0036848441838563313,
+        "energy_residual": 2.3669954885008337e-13
+      },
+      "2_V": {
+        "peak_strain_at": [
+          15.939,
+          -15.418,
+          0.701
+        ],
+        "peak_disp": 0.015126918175823378,
+        "plane_tension_pct": [
+          0.00271,
+          0.0039,
+          0.00562,
+          0.02559
+        ],
+        "plane_compression_pct": [
+          0.00123,
+          0.00169,
+          0.00287,
+          0.01891
+        ],
+        "plane_tension_MPa": [
+          0.03571,
+          0.05174,
+          0.07521,
+          0.36805
+        ],
+        "normal_tension_MPa": [
+          0.00244,
+          0.00504,
+          0.01079,
+          0.06305
+        ],
+        "interlayer_shear_MPa": [
+          0.0037,
+          0.00687,
+          0.01892,
+          0.18887
+        ],
+        "vm_MPa": [
+          0.03598,
+          0.05113,
+          0.0778,
+          0.42786
+        ],
+        "mean_1N_displacement_mm": 0.0011813767566560794,
+        "energy_residual": 5.360156762890256e-13
+      },
+      "2_N": {
+        "peak_strain_at": [
+          -10.444,
+          -13.055,
+          -2.765
+        ],
+        "peak_disp": 0.2099392586918363,
+        "plane_tension_pct": [
+          0.01883,
+          0.02842,
+          0.0472,
+          0.08225
+        ],
+        "plane_compression_pct": [
+          0.01848,
+          0.02886,
+          0.04074,
+          0.07729
+        ],
+        "plane_tension_MPa": [
+          0.25772,
+          0.39792,
+          0.63338,
+          1.09586
+        ],
+        "normal_tension_MPa": [
+          0.02471,
+          0.04861,
+          0.09408,
+          0.38584
+        ],
+        "interlayer_shear_MPa": [
+          0.04323,
+          0.07837,
+          0.14296,
+          0.23377
+        ],
+        "vm_MPa": [
+          0.30374,
+          0.41804,
+          0.63871,
+          1.0595
+        ],
+        "mean_1N_displacement_mm": 0.09876411836026966,
+        "energy_residual": 2.360334150353083e-13
+      },
+      "4_U": {
+        "peak_strain_at": [
+          12.496,
+          -13.155,
+          0.71
+        ],
+        "peak_disp": 0.00868498973416464,
+        "plane_tension_pct": [
+          0.00323,
+          0.00489,
+          0.00708,
+          0.01085
+        ],
+        "plane_compression_pct": [
+          0.00323,
+          0.00487,
+          0.00702,
+          0.01224
+        ],
+        "plane_tension_MPa": [
+          0.04241,
+          0.0656,
+          0.09577,
+          0.17279
+        ],
+        "normal_tension_MPa": [
+          0.00258,
+          0.00564,
+          0.01273,
+          0.05218
+        ],
+        "interlayer_shear_MPa": [
+          0.0046,
+          0.00784,
+          0.01467,
+          0.12195
+        ],
+        "vm_MPa": [
+          0.05239,
+          0.07245,
+          0.09808,
+          0.24231
+        ],
+        "mean_1N_displacement_mm": 0.0034796489476041294,
+        "energy_residual": 2.310374114244951e-13
+      },
+      "4_V": {
+        "peak_strain_at": [
+          -15.93,
+          -15.416,
+          0.701
+        ],
+        "peak_disp": 0.01480260965509597,
+        "plane_tension_pct": [
+          0.00241,
+          0.00321,
+          0.0048,
+          0.01488
+        ],
+        "plane_compression_pct": [
+          0.00115,
+          0.00156,
+          0.00224,
+          0.01035
+        ],
+        "plane_tension_MPa": [
+          0.03211,
+          0.0427,
+          0.0633,
+          0.21456
+        ],
+        "normal_tension_MPa": [
+          0.00231,
+          0.00458,
+          0.00951,
+          0.03299
+        ],
+        "interlayer_shear_MPa": [
+          0.00325,
+          0.00618,
+          0.01352,
+          0.11836
+        ],
+        "vm_MPa": [
+          0.03163,
+          0.04238,
+          0.06466,
+          0.25713
+        ],
+        "mean_1N_displacement_mm": 0.0009740351423738483,
+        "energy_residual": 6.161737786669619e-13
+      },
+      "4_N": {
+        "peak_strain_at": [
+          10.658,
+          -12.956,
+          -2.632
+        ],
+        "peak_disp": 0.1885733792656343,
+        "plane_tension_pct": [
+          0.01871,
+          0.02808,
+          0.04275,
+          0.06807
+        ],
+        "plane_compression_pct": [
+          0.0184,
+          0.02803,
+          0.037,
+          0.05706
+        ],
+        "plane_tension_MPa": [
+          0.25638,
+          0.39228,
+          0.56667,
+          0.92897
+        ],
+        "normal_tension_MPa": [
+          0.02351,
+          0.04607,
+          0.08982,
+          0.28764
+        ],
+        "interlayer_shear_MPa": [
+          0.04124,
+          0.07597,
+          0.14265,
+          0.21933
+        ],
+        "vm_MPa": [
+          0.29923,
+          0.39832,
+          0.55745,
+          0.87231
+        ],
+        "mean_1N_displacement_mm": 0.0909621461334462,
+        "energy_residual": 5.941913627793838e-13
+      },
+      "port_service_N": {
+        "peak_strain_at": [
+          10.658,
+          -12.956,
+          -2.632
+        ],
+        "peak_disp": 0.2616685184652349,
+        "plane_tension_pct": [
+          0.02643,
+          0.03852,
+          0.06534,
+          0.1048
+        ],
+        "plane_compression_pct": [
+          0.02598,
+          0.0391,
+          0.05176,
+          0.08981
+        ],
+        "plane_tension_MPa": [
+          0.35713,
+          0.53545,
+          0.86643,
+          1.43031
+        ],
+        "normal_tension_MPa": [
+          0.0343,
+          0.06771,
+          0.13618,
+          0.4581
+        ],
+        "interlayer_shear_MPa": [
+          0.06178,
+          0.11298,
+          0.22796,
+          0.36067
+        ],
+        "vm_MPa": [
+          0.42334,
+          0.57313,
+          0.86486,
+          1.3569
+        ],
+        "mean_1N_displacement_mm": 0.18334973721602235,
+        "energy_residual": 6.556977183436175e-13
+      },
+      "2B_U": {
+        "peak_strain_at": [
+          -15.993,
+          -15.344,
+          0.71
+        ],
+        "peak_disp": 0.00896403682800695,
+        "plane_tension_pct": [
+          0.00325,
+          0.00498,
+          0.0072,
+          0.02147
+        ],
+        "plane_compression_pct": [
+          0.00347,
+          0.00508,
+          0.00764,
+          0.02074
+        ],
+        "plane_tension_MPa": [
+          0.04287,
+          0.06683,
+          0.09714,
+          0.33474
+        ],
+        "normal_tension_MPa": [
+          0.00272,
+          0.00598,
+          0.01415,
+          0.06258
+        ],
+        "interlayer_shear_MPa": [
+          0.00513,
+          0.0091,
+          0.01953,
+          0.24349
+        ],
+        "vm_MPa": [
+          0.05384,
+          0.07491,
+          0.10419,
+          0.48312
+        ],
+        "mean_1N_displacement_mm": 0.0036927235603513887,
+        "energy_residual": 1.9828583219805296e-13
+      },
+      "2B_V": {
+        "peak_strain_at": [
+          -15.93,
+          -15.416,
+          0.701
+        ],
+        "peak_disp": 0.015137401380033775,
+        "plane_tension_pct": [
+          0.0027,
+          0.0039,
+          0.00544,
+          0.02578
+        ],
+        "plane_compression_pct": [
+          0.00123,
+          0.00168,
+          0.00293,
+          0.02079
+        ],
+        "plane_tension_MPa": [
+          0.03564,
+          0.05189,
+          0.07329,
+          0.37217
+        ],
+        "normal_tension_MPa": [
+          0.00246,
+          0.00497,
+          0.01037,
+          0.06103
+        ],
+        "interlayer_shear_MPa": [
+          0.00371,
+          0.00688,
+          0.01901,
+          0.23741
+        ],
+        "vm_MPa": [
+          0.03588,
+          0.05135,
+          0.07689,
+          0.49137
+        ],
+        "mean_1N_displacement_mm": 0.0011834493821235865,
+        "energy_residual": 4.838351941316432e-13
+      },
+      "2B_N": {
+        "peak_strain_at": [
+          10.658,
+          -12.956,
+          -2.632
+        ],
+        "peak_disp": 0.2108578664348724,
+        "plane_tension_pct": [
+          0.0189,
+          0.02853,
+          0.04658,
+          0.0857
+        ],
+        "plane_compression_pct": [
+          0.01853,
+          0.0291,
+          0.04105,
+          0.07915
+        ],
+        "plane_tension_MPa": [
+          0.25843,
+          0.39878,
+          0.626,
+          1.16862
+        ],
+        "normal_tension_MPa": [
+          0.02469,
+          0.04845,
+          0.09561,
+          0.38186
+        ],
+        "interlayer_shear_MPa": [
+          0.04325,
+          0.07884,
+          0.14348,
+          0.2334
+        ],
+        "vm_MPa": [
+          0.30518,
+          0.42068,
+          0.63178,
+          1.1143
+        ],
+        "mean_1N_displacement_mm": 0.09950084376867063,
+        "energy_residual": 7.835954107804355e-13
+      },
+      "diagonal_tangent_offset_18mm": {
+        "peak_strain_at": [
+          -10.875,
+          -12.496,
+          -2.567
+        ],
+        "peak_disp": 0.17714067586353488,
+        "plane_tension_pct": [
+          0.01511,
+          0.02417,
+          0.04204,
+          0.07334
+        ],
+        "plane_compression_pct": [
+          0.01612,
+          0.02415,
+          0.03939,
+          0.07234
+        ],
+        "plane_tension_MPa": [
+          0.20144,
+          0.32204,
+          0.56841,
+          0.97331
+        ],
+        "normal_tension_MPa": [
+          0.02146,
+          0.04301,
+          0.08632,
+          0.44727
+        ],
+        "interlayer_shear_MPa": [
+          0.04055,
+          0.07031,
+          0.12116,
+          0.22476
+        ],
+        "vm_MPa": [
+          0.25589,
+          0.37138,
+          0.59245,
+          0.95713
+        ],
+        "mean_1N_displacement_mm": 0.07124898139592178,
+        "energy_residual": 9.658940314238862e-14
+      }
+    }
+  },
+  "mast:0.94": {
+    "key": "mast",
+    "h": 0.94,
+    "units": "mm N MPa",
+    "bounds": "F50 crossbar band G.Y <=37.35, extension only. Post forces distributed over ring-shaped lands. Each case a single 1 N resultant, last has an 18 mm offset. Screw tightening, mass, play, slip, material strength and fatigue excluded.",
+    "coordinates": "U V in plane. N outward. Printed normal = +N.",
+    "E_UV": 1300.0,
+    "E_N": 920.0,
+    "G_UN_VN": 325.0,
+    "nu": 0.32,
+    "weights": "Each stress vector contains volume-weighted p95, p99, p99.9 and raw maximum",
+    "nodes": 19039,
+    "tets": 59770,
+    "volume": 3876.183541461381,
+    "quality_min": 0.018606035486273022,
+    "max_relative_residual": 5.4569682106375694e-11,
+    "contact_nodes": [
+      51,
+      49,
+      51,
+      52
+    ],
+    "fixed_nodes": 694,
+    "cases": {
+      "2_U": {
+        "peak_strain_at": [
+          7.835,
+          -11.658,
+          0.443
+        ],
+        "peak_disp": 0.014515228894401905,
+        "plane_tension_pct": [
+          0.00565,
+          0.00833,
+          0.01279,
+          0.02201
+        ],
+        "plane_compression_pct": [
+          0.00552,
+          0.00782,
+          0.01114,
+          0.01868
+        ],
+        "plane_tension_MPa": [
+          0.07346,
+          0.11121,
+          0.17473,
+          0.29552
+        ],
+        "normal_tension_MPa": [
+          0.00581,
+          0.0117,
+          0.02374,
+          0.08268
+        ],
+        "interlayer_shear_MPa": [
+          0.00883,
+          0.01449,
+          0.02409,
+          0.19836
+        ],
+        "vm_MPa": [
+          0.08952,
+          0.11917,
+          0.16724,
+          0.36799
+        ],
+        "mean_1N_displacement_mm": 0.006373121145259626,
+        "energy_residual": 4.3165471197426086e-13
+      },
+      "2_V": {
+        "peak_strain_at": [
+          13.015,
+          -15.266,
+          0.633
+        ],
+        "peak_disp": 0.023667464916574052,
+        "plane_tension_pct": [
+          0.00397,
+          0.006,
+          0.00846,
+          0.01812
+        ],
+        "plane_compression_pct": [
+          0.00176,
+          0.00253,
+          0.00358,
+          0.01909
+        ],
+        "plane_tension_MPa": [
+          0.05299,
+          0.08066,
+          0.11451,
+          0.24859
+        ],
+        "normal_tension_MPa": [
+          0.00424,
+          0.00803,
+          0.01406,
+          0.06605
+        ],
+        "interlayer_shear_MPa": [
+          0.00585,
+          0.00976,
+          0.01872,
+          0.22124
+        ],
+        "vm_MPa": [
+          0.05186,
+          0.07772,
+          0.11078,
+          0.41593
+        ],
+        "mean_1N_displacement_mm": 0.0017919833143050313,
+        "energy_residual": 4.357070260141427e-12
+      },
+      "2_N": {
+        "peak_strain_at": [
+          -18.085,
+          -14.564,
+          -2.463
+        ],
+        "peak_disp": 0.33126680171433387,
+        "plane_tension_pct": [
+          0.02859,
+          0.04649,
+          0.05963,
+          0.09003
+        ],
+        "plane_compression_pct": [
+          0.02713,
+          0.04625,
+          0.06147,
+          0.08341
+        ],
+        "plane_tension_MPa": [
+          0.3814,
+          0.63304,
+          0.81431,
+          1.22453
+        ],
+        "normal_tension_MPa": [
+          0.04378,
+          0.08263,
+          0.14939,
+          0.32231
+        ],
+        "interlayer_shear_MPa": [
+          0.07242,
+          0.11087,
+          0.17081,
+          0.29587
+        ],
+        "vm_MPa": [
+          0.4864,
+          0.65577,
+          0.81386,
+          1.16684
+        ],
+        "mean_1N_displacement_mm": 0.15764856958924206,
+        "energy_residual": 4.335976022673549e-12
+      },
+      "4_U": {
+        "peak_strain_at": [
+          7.835,
+          -11.658,
+          0.443
+        ],
+        "peak_disp": 0.014122397487801619,
+        "plane_tension_pct": [
+          0.0055,
+          0.00795,
+          0.01136,
+          0.01866
+        ],
+        "plane_compression_pct": [
+          0.00545,
+          0.00804,
+          0.01124,
+          0.01848
+        ],
+        "plane_tension_MPa": [
+          0.071,
+          0.10603,
+          0.15825,
+          0.28148
+        ],
+        "normal_tension_MPa": [
+          0.00555,
+          0.01086,
+          0.02157,
+          0.0896
+        ],
+        "interlayer_shear_MPa": [
+          0.00796,
+          0.01209,
+          0.01974,
+          0.10002
+        ],
+        "vm_MPa": [
+          0.0875,
+          0.11668,
+          0.15454,
+          0.23896
+        ],
+        "mean_1N_displacement_mm": 0.006020775900057115,
+        "energy_residual": 5.526690216584029e-13
+      },
+      "4_V": {
+        "peak_strain_at": [
+          -16.193,
+          -14.524,
+          0.71
+        ],
+        "peak_disp": 0.02292730368601901,
+        "plane_tension_pct": [
+          0.00365,
+          0.00504,
+          0.00681,
+          0.01352
+        ],
+        "plane_compression_pct": [
+          0.00158,
+          0.00226,
+          0.00293,
+          0.00955
+        ],
+        "plane_tension_MPa": [
+          0.04845,
+          0.06843,
+          0.09201,
+          0.18494
+        ],
+        "normal_tension_MPa": [
+          0.00391,
+          0.00732,
+          0.01262,
+          0.0328
+        ],
+        "interlayer_shear_MPa": [
+          0.00503,
+          0.00791,
+          0.0133,
+          0.11464
+        ],
+        "vm_MPa": [
+          0.04756,
+          0.06501,
+          0.0881,
+          0.22015
+        ],
+        "mean_1N_displacement_mm": 0.0014660270355467287,
+        "energy_residual": 4.778288875684211e-12
+      },
+      "4_N": {
+        "peak_strain_at": [
+          7.286,
+          -27.768,
+          -2.467
+        ],
+        "peak_disp": 0.29470171798571293,
+        "plane_tension_pct": [
+          0.02791,
+          0.04471,
+          0.05529,
+          0.08425
+        ],
+        "plane_compression_pct": [
+          0.02739,
+          0.04463,
+          0.06065,
+          0.08199
+        ],
+        "plane_tension_MPa": [
+          0.37463,
+          0.6124,
+          0.76059,
+          1.15189
+        ],
+        "normal_tension_MPa": [
+          0.04139,
+          0.07758,
+          0.14537,
+          0.32114
+        ],
+        "interlayer_shear_MPa": [
+          0.06835,
+          0.10606,
+          0.16225,
+          0.27927
+        ],
+        "vm_MPa": [
+          0.46664,
+          0.62902,
+          0.78433,
+          1.07964
+        ],
+        "mean_1N_displacement_mm": 0.14463783241892636,
+        "energy_residual": 8.699041487147952e-12
+      },
+      "port_service_N": {
+        "peak_strain_at": [
+          -10.441,
+          -14.532,
+          -2.645
+        ],
+        "peak_disp": 0.4039007122682659,
+        "plane_tension_pct": [
+          0.03951,
+          0.06093,
+          0.08081,
+          0.11107
+        ],
+        "plane_compression_pct": [
+          0.03929,
+          0.0603,
+          0.07812,
+          0.10736
+        ],
+        "plane_tension_MPa": [
+          0.5246,
+          0.83061,
+          1.07878,
+          1.50658
+        ],
+        "normal_tension_MPa": [
+          0.05992,
+          0.11131,
+          0.20926,
+          0.5743
+        ],
+        "interlayer_shear_MPa": [
+          0.10024,
+          0.15354,
+          0.23303,
+          0.33785
+        ],
+        "vm_MPa": [
+          0.66098,
+          0.84962,
+          1.07178,
+          1.44805
+        ],
+        "mean_1N_displacement_mm": 0.2865460229854285,
+        "energy_residual": 8.633982417904917e-12
+      },
+      "2B_U": {
+        "peak_strain_at": [
+          -16.193,
+          -14.524,
+          0.71
+        ],
+        "peak_disp": 0.014525294369248699,
+        "plane_tension_pct": [
+          0.00555,
+          0.00784,
+          0.01134,
+          0.01976
+        ],
+        "plane_compression_pct": [
+          0.00568,
+          0.00839,
+          0.01262,
+          0.02151
+        ],
+        "plane_tension_MPa": [
+          0.07198,
+          0.10382,
+          0.15488,
+          0.29688
+        ],
+        "normal_tension_MPa": [
+          0.00581,
+          0.01138,
+          0.02142,
+          0.09651
+        ],
+        "interlayer_shear_MPa": [
+          0.00879,
+          0.01421,
+          0.02526,
+          0.1476
+        ],
+        "vm_MPa": [
+          0.08918,
+          0.1192,
+          0.16846,
+          0.30959
+        ],
+        "mean_1N_displacement_mm": 0.006387034516292491,
+        "energy_residual": 6.052935930256353e-13
+      },
+      "2B_V": {
+        "peak_strain_at": [
+          -16.193,
+          -14.524,
+          0.71
+        ],
+        "peak_disp": 0.023708601497851426,
+        "plane_tension_pct": [
+          0.00402,
+          0.00597,
+          0.00858,
+          0.02008
+        ],
+        "plane_compression_pct": [
+          0.00175,
+          0.00253,
+          0.0036,
+          0.01199
+        ],
+        "plane_tension_MPa": [
+          0.0534,
+          0.07985,
+          0.11484,
+          0.27327
+        ],
+        "normal_tension_MPa": [
+          0.00424,
+          0.00794,
+          0.01416,
+          0.05588
+        ],
+        "interlayer_shear_MPa": [
+          0.00586,
+          0.00972,
+          0.01831,
+          0.15512
+        ],
+        "vm_MPa": [
+          0.05235,
+          0.0777,
+          0.11167,
+          0.35612
+        ],
+        "mean_1N_displacement_mm": 0.0017934973321565395,
+        "energy_residual": 3.4666713943920513e-12
+      },
+      "2B_N": {
+        "peak_strain_at": [
+          7.286,
+          -27.768,
+          -2.467
+        ],
+        "peak_disp": 0.33231932659617297,
+        "plane_tension_pct": [
+          0.02869,
+          0.04661,
+          0.06061,
+          0.08795
+        ],
+        "plane_compression_pct": [
+          0.02726,
+          0.04671,
+          0.06159,
+          0.0867
+        ],
+        "plane_tension_MPa": [
+          0.38398,
+          0.63545,
+          0.81949,
+          1.20171
+        ],
+        "normal_tension_MPa": [
+          0.04363,
+          0.08163,
+          0.15855,
+          0.35469
+        ],
+        "interlayer_shear_MPa": [
+          0.07313,
+          0.11015,
+          0.17346,
+          0.29037
+        ],
+        "vm_MPa": [
+          0.48419,
+          0.65317,
+          0.82721,
+          1.13418
+        ],
+        "mean_1N_displacement_mm": 0.15833921517846053,
+        "energy_residual": 1.1670109323347333e-11
+      },
+      "diagonal_tangent_offset_18mm": {
+        "peak_strain_at": [
+          -18.093,
+          -15.332,
+          -2.765
+        ],
+        "peak_disp": 0.2730599355053131,
+        "plane_tension_pct": [
+          0.02184,
+          0.0374,
+          0.05,
+          0.08005
+        ],
+        "plane_compression_pct": [
+          0.02307,
+          0.0373,
+          0.04865,
+          0.0742
+        ],
+        "plane_tension_MPa": [
+          0.29234,
+          0.50778,
+          0.67708,
+          1.07128
+        ],
+        "normal_tension_MPa": [
+          0.03748,
+          0.07028,
+          0.12965,
+          0.25336
+        ],
+        "interlayer_shear_MPa": [
+          0.06559,
+          0.10053,
+          0.15363,
+          0.2389
+        ],
+        "vm_MPa": [
+          0.39566,
+          0.53336,
+          0.66763,
+          1.04559
+        ],
+        "mean_1N_displacement_mm": 0.10857921552377289,
+        "energy_residual": 9.374723219934822e-13
+      }
+    }
+  },
+  "blank:0.94": {
+    "key": "blank",
+    "h": 0.94,
+    "units": "mm N MPa",
+    "bounds": "F50 crossbar band G.Y <=37.35, extension only. Post forces distributed over ring-shaped lands. Each case a single 1 N resultant, last has an 18 mm offset. Screw tightening, mass, play, slip, material strength and fatigue excluded.",
+    "coordinates": "U V in plane. N outward. Printed normal = +N.",
+    "E_UV": 1300.0,
+    "E_N": 920.0,
+    "G_UN_VN": 325.0,
+    "nu": 0.32,
+    "weights": "Each stress vector contains volume-weighted p95, p99, p99.9 and raw maximum",
+    "nodes": 15491,
+    "tets": 52723,
+    "volume": 5123.136187298516,
+    "quality_min": 0.03320749692490523,
+    "max_relative_residual": 3.785771696129814e-11,
+    "contact_nodes": [
+      49,
+      52,
+      51,
+      49
+    ],
+    "fixed_nodes": 696,
+    "cases": {
+      "2_U": {
+        "peak_strain_at": [
+          14.0,
+          -12.282,
+          0.71
+        ],
+        "peak_disp": 0.008544750235485872,
+        "plane_tension_pct": [
+          0.0034,
+          0.00505,
+          0.00734,
+          0.01578
+        ],
+        "plane_compression_pct": [
+          0.00322,
+          0.00494,
+          0.00688,
+          0.0176
+        ],
+        "plane_tension_MPa": [
+          0.04403,
+          0.06751,
+          0.10085,
+          0.20911
+        ],
+        "normal_tension_MPa": [
+          0.00307,
+          0.0066,
+          0.01466,
+          0.07997
+        ],
+        "interlayer_shear_MPa": [
+          0.00513,
+          0.00888,
+          0.01804,
+          0.15131
+        ],
+        "vm_MPa": [
+          0.05306,
+          0.07399,
+          0.09839,
+          0.29872
+        ],
+        "mean_1N_displacement_mm": 0.0036314319031864172,
+        "energy_residual": 2.113864638886298e-13
+      },
+      "2_V": {
+        "peak_strain_at": [
+          13.015,
+          -15.266,
+          0.633
+        ],
+        "peak_disp": 0.014036107629869921,
+        "plane_tension_pct": [
+          0.00263,
+          0.00386,
+          0.00546,
+          0.01513
+        ],
+        "plane_compression_pct": [
+          0.00117,
+          0.0016,
+          0.00279,
+          0.01683
+        ],
+        "plane_tension_MPa": [
+          0.0348,
+          0.05137,
+          0.07541,
+          0.20829
+        ],
+        "normal_tension_MPa": [
+          0.00272,
+          0.00516,
+          0.01154,
+          0.0802
+        ],
+        "interlayer_shear_MPa": [
+          0.00371,
+          0.00669,
+          0.01719,
+          0.15328
+        ],
+        "vm_MPa": [
+          0.03473,
+          0.05034,
+          0.07532,
+          0.29212
+        ],
+        "mean_1N_displacement_mm": 0.001130801889805163,
+        "energy_residual": 9.5723429183181e-13
+      },
+      "2_N": {
+        "peak_strain_at": [
+          -10.841,
+          -12.566,
+          -2.491
+        ],
+        "peak_disp": 0.1961485332683509,
+        "plane_tension_pct": [
+          0.01866,
+          0.02696,
+          0.04615,
+          0.08738
+        ],
+        "plane_compression_pct": [
+          0.01839,
+          0.02796,
+          0.0396,
+          0.06944
+        ],
+        "plane_tension_MPa": [
+          0.25956,
+          0.37862,
+          0.62168,
+          1.1885
+        ],
+        "normal_tension_MPa": [
+          0.0279,
+          0.05199,
+          0.10269,
+          0.30506
+        ],
+        "interlayer_shear_MPa": [
+          0.0449,
+          0.07546,
+          0.13415,
+          0.22042
+        ],
+        "vm_MPa": [
+          0.29733,
+          0.39641,
+          0.62116,
+          1.10728
+        ],
+        "mean_1N_displacement_mm": 0.09272135607423954,
+        "energy_residual": 3.5438318946034997e-13
+      },
+      "4_U": {
+        "peak_strain_at": [
+          -14.487,
+          -34.057,
+          -2.441
+        ],
+        "peak_disp": 0.008290059573312894,
+        "plane_tension_pct": [
+          0.00318,
+          0.00486,
+          0.00681,
+          0.01156
+        ],
+        "plane_compression_pct": [
+          0.0032,
+          0.00485,
+          0.00685,
+          0.01454
+        ],
+        "plane_tension_MPa": [
+          0.04189,
+          0.0657,
+          0.09447,
+          0.18528
+        ],
+        "normal_tension_MPa": [
+          0.0029,
+          0.00599,
+          0.01373,
+          0.06571
+        ],
+        "interlayer_shear_MPa": [
+          0.00462,
+          0.00758,
+          0.01531,
+          0.08097
+        ],
+        "vm_MPa": [
+          0.05157,
+          0.07165,
+          0.09406,
+          0.20562
+        ],
+        "mean_1N_displacement_mm": 0.0034275851525816083,
+        "energy_residual": 2.282618538629322e-13
+      },
+      "4_V": {
+        "peak_strain_at": [
+          -12.269,
+          -13.899,
+          0.71
+        ],
+        "peak_disp": 0.013734601561853675,
+        "plane_tension_pct": [
+          0.00238,
+          0.00313,
+          0.00476,
+          0.01068
+        ],
+        "plane_compression_pct": [
+          0.00111,
+          0.00147,
+          0.00212,
+          0.00855
+        ],
+        "plane_tension_MPa": [
+          0.03205,
+          0.04174,
+          0.06335,
+          0.1472
+        ],
+        "normal_tension_MPa": [
+          0.00253,
+          0.00482,
+          0.01042,
+          0.03994
+        ],
+        "interlayer_shear_MPa": [
+          0.00327,
+          0.00593,
+          0.01321,
+          0.07797
+        ],
+        "vm_MPa": [
+          0.03092,
+          0.04111,
+          0.06325,
+          0.17729
+        ],
+        "mean_1N_displacement_mm": 0.000928299977053407,
+        "energy_residual": 1.0260681193585697e-12
+      },
+      "4_N": {
+        "peak_strain_at": [
+          -10.841,
+          -12.566,
+          -2.491
+        ],
+        "peak_disp": 0.17552579971958274,
+        "plane_tension_pct": [
+          0.01851,
+          0.02623,
+          0.04063,
+          0.06812
+        ],
+        "plane_compression_pct": [
+          0.01849,
+          0.02711,
+          0.03496,
+          0.05168
+        ],
+        "plane_tension_MPa": [
+          0.25737,
+          0.37183,
+          0.5394,
+          0.92161
+        ],
+        "normal_tension_MPa": [
+          0.02688,
+          0.04889,
+          0.09395,
+          0.27997
+        ],
+        "interlayer_shear_MPa": [
+          0.04311,
+          0.07341,
+          0.13481,
+          0.21615
+        ],
+        "vm_MPa": [
+          0.28998,
+          0.37898,
+          0.53287,
+          0.86645
+        ],
+        "mean_1N_displacement_mm": 0.08484592089710866,
+        "energy_residual": 1.525002346625115e-12
+      },
+      "port_service_N": {
+        "peak_strain_at": [
+          -10.841,
+          -12.566,
+          -2.491
+        ],
+        "peak_disp": 0.24233203109688936,
+        "plane_tension_pct": [
+          0.02608,
+          0.03607,
+          0.06155,
+          0.10373
+        ],
+        "plane_compression_pct": [
+          0.02599,
+          0.03738,
+          0.05049,
+          0.08071
+        ],
+        "plane_tension_MPa": [
+          0.3595,
+          0.50216,
+          0.81415,
+          1.39677
+        ],
+        "normal_tension_MPa": [
+          0.03873,
+          0.07182,
+          0.14088,
+          0.42846
+        ],
+        "interlayer_shear_MPa": [
+          0.06246,
+          0.10856,
+          0.21636,
+          0.35227
+        ],
+        "vm_MPa": [
+          0.40633,
+          0.54266,
+          0.81075,
+          1.32465
+        ],
+        "mean_1N_displacement_mm": 0.169314125908622,
+        "energy_residual": 1.050270981295398e-12
+      },
+      "2B_U": {
+        "peak_strain_at": [
+          12.291,
+          13.618,
+          0.71
+        ],
+        "peak_disp": 0.008573329307870137,
+        "plane_tension_pct": [
+          0.0032,
+          0.00498,
+          0.00692,
+          0.01463
+        ],
+        "plane_compression_pct": [
+          0.00339,
+          0.00503,
+          0.00744,
+          0.01616
+        ],
+        "plane_tension_MPa": [
+          0.04234,
+          0.06701,
+          0.09456,
+          0.19133
+        ],
+        "normal_tension_MPa": [
+          0.003,
+          0.00635,
+          0.01405,
+          0.08067
+        ],
+        "interlayer_shear_MPa": [
+          0.00517,
+          0.00883,
+          0.01738,
+          0.16014
+        ],
+        "vm_MPa": [
+          0.05329,
+          0.07443,
+          0.10021,
+          0.31851
+        ],
+        "mean_1N_displacement_mm": 0.003629897380802889,
+        "energy_residual": 2.1871393585115584e-13
+      },
+      "2B_V": {
+        "peak_strain_at": [
+          -13.015,
+          -15.266,
+          0.633
+        ],
+        "peak_disp": 0.014041349613655737,
+        "plane_tension_pct": [
+          0.00263,
+          0.00386,
+          0.0055,
+          0.01583
+        ],
+        "plane_compression_pct": [
+          0.00118,
+          0.00161,
+          0.00288,
+          0.01136
+        ],
+        "plane_tension_MPa": [
+          0.03495,
+          0.0517,
+          0.07494,
+          0.21934
+        ],
+        "normal_tension_MPa": [
+          0.00268,
+          0.0053,
+          0.01083,
+          0.06795
+        ],
+        "interlayer_shear_MPa": [
+          0.00373,
+          0.00657,
+          0.0172,
+          0.1533
+        ],
+        "vm_MPa": [
+          0.0349,
+          0.05021,
+          0.07647,
+          0.31845
+        ],
+        "mean_1N_displacement_mm": 0.001132255019097971,
+        "energy_residual": 7.274181257344026e-13
+      },
+      "2B_N": {
+        "peak_strain_at": [
+          10.778,
+          -12.701,
+          -2.538
+        ],
+        "peak_disp": 0.19578288726180448,
+        "plane_tension_pct": [
+          0.01858,
+          0.02695,
+          0.04568,
+          0.07787
+        ],
+        "plane_compression_pct": [
+          0.01852,
+          0.02801,
+          0.04051,
+          0.07119
+        ],
+        "plane_tension_MPa": [
+          0.25943,
+          0.3759,
+          0.61509,
+          1.03303
+        ],
+        "normal_tension_MPa": [
+          0.02782,
+          0.05071,
+          0.09795,
+          0.34184
+        ],
+        "interlayer_shear_MPa": [
+          0.04481,
+          0.07641,
+          0.13471,
+          0.23127
+        ],
+        "vm_MPa": [
+          0.29529,
+          0.39424,
+          0.6166,
+          1.00305
+        ],
+        "mean_1N_displacement_mm": 0.0923628902300025,
+        "energy_residual": 2.62323496258432e-12
+      },
+      "diagonal_tangent_offset_18mm": {
+        "peak_strain_at": [
+          -10.841,
+          -12.566,
+          -2.491
+        ],
+        "peak_disp": 0.16485850745980826,
+        "plane_tension_pct": [
+          0.0147,
+          0.02307,
+          0.0411,
+          0.07852
+        ],
+        "plane_compression_pct": [
+          0.01587,
+          0.02346,
+          0.03759,
+          0.06576
+        ],
+        "plane_tension_MPa": [
+          0.19998,
+          0.31137,
+          0.54904,
+          1.07094
+        ],
+        "normal_tension_MPa": [
+          0.024,
+          0.04603,
+          0.09405,
+          0.32467
+        ],
+        "interlayer_shear_MPa": [
+          0.04003,
+          0.06648,
+          0.11402,
+          0.1863
+        ],
+        "vm_MPa": [
+          0.2463,
+          0.35557,
+          0.57051,
+          0.99318
+        ],
+        "mean_1N_displacement_mm": 0.06654663646914973,
+        "energy_residual": 4.0312198024139434e-13
+      }
+    }
+  }
+}

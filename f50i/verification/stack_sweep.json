@@ -1,0 +1,36 @@
+{
+  "results": {
+    "F60": {
+      "lower_XY_gap": 0.0,
+      "nearest": "lens",
+      "checked": [
+        "lens",
+        "added"
+      ],
+      "nearest_mod": "lens",
+      "min_distance_mm": -0.7002931851695015,
+      "at_offset_z": 9.483687006345507,
+      "travel_z_mm": 24.957071069330283,
+      "samples": 51,
+      "subset_lower_mm": -0.9498638958628051,
+      "other_XY_min": 5.561524448872355
+    },
+    "F6servo18": {
+      "lower_XY_gap": 20.06906218059143,
+      "nearest": "lens"
+    },
+    "metal": {
+      "lower_XY_gap": 11.20116168059143,
+      "nearest": "lens"
+    },
+    "F65L": {
+      "lower_XY_gap": 13.341139442444458,
+      "nearest": "lens"
+    },
+    "F65R": {
+      "lower_XY_gap": 49.3411394424444,
+      "nearest": "lens"
+    }
+  },
+  "scope": "Axial reference path only, moving from +G.Z toward installation. Comparison to new hardware at P28; existing hardware mating and harness not modelled."
+}

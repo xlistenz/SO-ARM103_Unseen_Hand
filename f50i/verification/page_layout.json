@@ -1,0 +1,61 @@
+[
+  {
+    "page": "intro",
+    "mm_above_footer": 15.41,
+    "badPics": [],
+    "spill": [],
+    "gauge": null
+  },
+  {
+    "page": "check",
+    "mm_above_footer": 13.47,
+    "badPics": [],
+    "spill": [],
+    "gauge": [
+      173.99661458333333,
+      104.9982421875
+    ]
+  },
+  {
+    "page": "print",
+    "mm_above_footer": 10.65,
+    "badPics": [],
+    "spill": [],
+    "gauge": null
+  },
+  {
+    "page": "screws",
+    "mm_above_footer": 6.92,
+    "badPics": [],
+    "spill": [],
+    "gauge": null
+  },
+  {
+    "page": "fit",
+    "mm_above_footer": 16.62,
+    "badPics": [],
+    "spill": [],
+    "gauge": null
+  },
+  {
+    "page": "service",
+    "mm_above_footer": 5.58,
+    "badPics": [],
+    "spill": [],
+    "gauge": null
+  },
+  {
+    "page": "topology",
+    "mm_above_footer": 21.42,
+    "badPics": [],
+    "spill": [],
+    "gauge": null
+  },
+  {
+    "page": "inspect",
+    "mm_above_footer": 14.94,
+    "badPics": [],
+    "spill": [],
+    "gauge": null
+  }
+]
