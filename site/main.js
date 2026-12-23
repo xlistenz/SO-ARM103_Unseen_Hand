@@ -18,6 +18,17 @@ selector.addEventListener("change", () => {
 const keys = "print build prototype summary inspect leader follower status camera replace start order first part second hardware third wire service lens check full list single fit overview catalogue gallery sample purple green orange red ribs covers gripper".split(" ");
 const values = translations[lang].split("|");
 const labels = Object.fromEntries(keys.map((k,i) => [k,values[i]]));
+const guideHeading = {
+  "zh-TW":"3D 組裝與藏線", en:"3D assembly & wiring", ja:"3D 組み立てと配線",
+  hi:"3D असेंबली और वायरिंग", es:"Montaje y cableado en 3D", fr:"Montage et câblage 3D",
+  ar:"التجميع والتمديدات ثلاثية الأبعاد", bn:"থ্রিডি সংযোজন ও তার সংযোগ", ru:"3D-сборка и проводка",
+  pt:"Montagem e cablagem 3D", id:"Perakitan dan pengabelan 3D"
+};
+document.querySelectorAll("[data-assembly]").forEach(el => el.textContent = guideHeading[lang]);
+document.querySelectorAll("[data-arm]").forEach(el => {
+  const view = lang === "zh-TW" ? lang : "en";
+  el.href = "./assembly/?lang=" + view + "#" + el.dataset.arm + "/" + (el.dataset.step || "prep");
+});
 document.querySelectorAll("[data-t]").forEach(el => el.textContent = labels[el.dataset.t]);
 document.querySelectorAll("[data-alt]").forEach(el => el.alt = labels[el.dataset.alt]);
 document.querySelectorAll("[data-doc]").forEach(el => el.href = repo + "/blob/main/docs/" + lang + "/" + el.dataset.doc + ".md");

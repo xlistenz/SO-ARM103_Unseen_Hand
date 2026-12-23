@@ -2,6 +2,8 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · **Português** · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
+**Montagem e cabeamento em 3D** · [Braço líder · 21 etapas](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Braço seguidor · 32 etapas](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Cabo da câmera](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　Use **03 v0.2.2** com 01, 02 e 04 da v0.2.1. O projeto laranja já inclui uma peça F50I no lugar da F50 dos desenhos anteriores. Se você já imprimiu a versão anterior, imprima apenas a F50I. Dispense a presilha antiga do motor.
 >
 > [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 Roxo](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Laranja](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)

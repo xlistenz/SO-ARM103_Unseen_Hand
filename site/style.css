@@ -92,3 +92,22 @@ figcaption span{display:none}
 article{gap:10px}
 }
 .camera-link{font-weight:700;color:#a7420b;text-decoration:underline;text-underline-offset:4px} @media(max-width:445px){.intro .actions{gap:10px}.intro .button{font-size:.93rem;padding:12px 10px}}
+#assembly{scroll-margin:12px}
+#assembly figcaption{display:grid;grid-template-columns:1fr minmax(180px,1fr) 1fr;gap:20px;padding:15px 2% 18px;text-align:center;background:#eef0f6}
+#assembly figcaption a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 17px;border-radius:10px;border:1px solid #d4d8e3;background:white;color:var(--ink)}
+#assembly figcaption a:hover{box-shadow:0 2px 8px #1f31521c;border-color:var(--purple);text-decoration:none}
+#assembly figcaption a span{white-space:nowrap;color:var(--purple)}
+#assembly figcaption a:last-child span{color:#a7420b}
+#assembly strong,#assembly small{display:block;letter-spacing:normal;font-family:"Segoe UI",Arial,sans-serif;line-height:1.4}
+#assembly strong{font-size:1rem}
+#assembly small{color:#586075;font-size:.77rem;margin-top:3px}
+@media(max-width:1190px){header nav{display:none}}
+@media(max-width:890px){
+ #assembly figcaption{grid-template-columns:1fr 1fr;gap:12px;padding:13px 3%}
+ #assembly figcaption div{grid-area:1/1/2/3}
+ #assembly figcaption a{padding:11px 12px}
+}
+@media(max-width:570px){
+ #assembly figcaption a{flex-direction:column;gap:4px;text-align:center}
+ #assembly figcaption a span{display:inline}
+}

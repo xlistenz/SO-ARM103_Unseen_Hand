@@ -2,6 +2,8 @@
 
 **English** · [繁體中文](docs/zh-TW/README.md) · [हिन्दी](docs/hi/README.md) · [Español](docs/es/README.md) · [Français](docs/fr/README.md) · [العربية](docs/ar/README.md) · [বাংলা](docs/bn/README.md) · [Русский](docs/ru/README.md) · [Português](docs/pt/README.md) · [Bahasa Indonesia](docs/id/README.md) · [日本語](docs/ja/README.md)
 
+**3D assembly and wiring** · [Leader · 21 steps](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Follower · 32 steps](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Camera routing](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　Use **03 v0.2.2** with 01, 02 and 04 from v0.2.1. It includes one F50I in place of F50. If you already printed the earlier orange set, print just F50I for the upgrade. Skip the old motor clip. Earlier drawings show F50.
 >
 > [v0.2.1 · L10 / F10](./print/v0.2.1/README.md) · [01 Purple](./print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Orange](./print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](./print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](./print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)

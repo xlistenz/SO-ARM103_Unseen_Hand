@@ -16,6 +16,23 @@ Open the local server in a browser. The build includes the 11-language homepage,
 
 The documentation is organized by locale in [docs](../docs/). Each locale has an overview, a build and acceptance guide and a generated parts catalogue. The [root overview](../README.md) follows the English page with relative links adapted for the repository root.
 
+## Interactive assembly and cable routing
+
+[Leader · 21 steps](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Follower · 32 steps](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Camera cable](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute)
+
+The [lesson source](../site/assembly/) ships in Traditional Chinese and English. Select an arm, choose a chapter from Steps and drag the timeline or play it in either direction. Use X-ray to see under a cover. Select a lead or part to frame it. The arrow keys change steps and the space bar controls playback. Marks are kept in browser storage on the current device. Disconnect USB and power before assembly or disassembly.
+
+~~~sh
+python -B tools/check_assembly.py
+python -B tools/assembly_offline.py ../Unseen_Hand_Assembly.html
+~~~
+
+The second command builds a single HTML file for offline use in a modern WebGL 2 browser. Only external references need a connection. Serve the complete Pages output over HTTP for the online version. The site builder copies the checked model files and the existing MIT-licensed Three.js module and license from the engineering archive.
+
+The [model exporter](assembly_models.py) combines the workshop meshes, corrected turrets, F50I, camera, hardware and T74/T82 gauges. To regenerate the two display meshes in a separate folder, install NumPy and `fast-simplification==0.2.0` and run `python -B tools/assembly_models.py ../models`. No mesh reduction library is required for the ordinary Pages build. For printing, use the published 3MF projects.
+
+The [motion code](../site/assembly/motion.js) uses the engineering insertion groups, the local axes in the display posture, and the cover paths in reverse. For the gripper it uses the [assembly sequence](../engineering/02_mechanism/assembly_sequence.json) and the 18-tooth, 2.512 mm pitch relationship. The animation returns from the 82 mm alignment opening to a 40 mm display pose. It illustrates placement and screw order. It does not verify tool clearance, joint limits or physical fit. The [lead samples](../site/assembly/assets/cables.json) follow the [wiring exports](../engineering/04_cad/wiring/) with the [illustrative camera tail](../docs/f50i/source/motion.py) blended across the 0.2 mm frame offset at F52. These are static routing examples. Measure the actual slack, connector clearance and usable cable length.
+
 ## Regenerate the parts listings
 
 Use Python 3.12 or later from the repository root. The catalogue tool has no external dependencies. It reads the four J project manifests, per-component installed masses, the STEP/STL files and the original images. The component names and interface text are in [i18n](i18n/). Array order is significant. Keep the type names in the same order as the [English dictionary](i18n/en.json).

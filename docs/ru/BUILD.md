@@ -2,6 +2,8 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · **Русский** · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
+**Сборка и прокладка кабелей в 3D** · [Ведущая рука · 21 шаг](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Ведомая рука · 32 шага](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Кабель камеры](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　Используйте **03 версии v0.2.2** вместе с 01, 02 и 04 версии v0.2.1. Оранжевый комплект уже содержит одну деталь F50I взамен F50 на старых чертежах. Если прежний комплект уже напечатан, допечатайте только F50I. Старый зажим двигателя не нужен.
 >
 > [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 Фиолетовый](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Оранжевый](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)

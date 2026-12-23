@@ -3,6 +3,7 @@
 engineering/** -text
 workshop/** -text
 *.zip binary
+site/assembly/assets/*.bin binary
 *.png binary
 *.stl binary
 *.npz binary

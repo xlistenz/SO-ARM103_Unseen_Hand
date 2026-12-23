@@ -2,6 +2,8 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · **Bahasa Indonesia** · [日本語](../ja/BUILD.md)
 
+**Perakitan dan pengabelan 3D** · [Lengan pemimpin · 21 langkah](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [Lengan pengikut · 32 langkah](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [Kabel kamera](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　Gunakan **03 v0.2.2** bersama 01, 02 dan 04 dari v0.2.1. Proyek oranye sudah memuat satu F50I sebagai pengganti F50 pada gambar lama. Jika versi lama sudah dicetak, cukup cetak F50I. Klip motor lama tidak diperlukan.
 >
 > [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 Ungu](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Oranye](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)

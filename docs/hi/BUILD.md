@@ -2,6 +2,8 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · **हिन्दी** · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
+**3D असेंबली और वायरिंग** · [लीडर आर्म · 21 चरण](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#L/prep) · [फ़ॉलोअर आर्म · 32 चरण](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/prep) · [कैमरा केबल](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=en#F/camroute) · 繁體中文 / English
+
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　**03 का v0.2.2** और 01, 02 व 04 के v0.2.1 इस्तेमाल करें। नारंगी प्रोजेक्ट में पुराने चित्रों के F50 की जगह एक F50I पहले से है। अगर पुराना सेट छप चुका है तो अपग्रेड के लिए केवल F50I छापें। मोटर की पुरानी क्लिप की ज़रूरत नहीं है।
 >
 > [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 बैंगनी](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 नारंगी](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)

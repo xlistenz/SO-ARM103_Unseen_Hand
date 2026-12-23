@@ -28,6 +28,12 @@ def build(target):
 
     for f in ('index.html', 'main.js', 'mark.svg', 'languages.js', 'style.css'):
         cp('site/' + f, f)
+    for f in ('index.html', 'guide.css', 'app.js', 'scene.js', 'motion.js',
+              'assets/lessons.json', 'assets/en.json', 'assets/tracks.json',
+              'assets/cables.json', 'assets/models.json', 'assets/L.bin', 'assets/F.bin'):
+        cp('site/assembly/' + f, 'assembly/' + f)
+    for f in ('three.module.min.js', 'THREE-LICENSE.txt'):
+        cp('engineering/src/vendor/' + f, 'assembly/' + f)
     (target / '.nojekyll').write_bytes(b'')
     cp('engineering/06_design/colors/J_cover.png', 'J_cover.png')
     for name in ('02_Branch_frame', '04_Cable_covers', '06_Parallel_gripper'):

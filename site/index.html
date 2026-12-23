@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SO-ARM103 · Unseen Hand | F50I</title>
+<title>SO-ARM103 · Unseen Hand | 3D Assembly</title>
 <meta name="description" content="SO-ARM103 Unseen Hand · 可列印的主動臂、從動臂及 F50I 腕部相機座。3D 組裝、列印檔與圖解手冊。">
 <meta name="theme-color" content="#151728">
 <meta property="og:title" content="SO-ARM103 · Unseen Hand">
@@ -19,7 +19,7 @@
 <body>
 <header id="top"><div class="wrap row">
 <a class="brand" href="#top"><img src="mark.svg" width="36" height="36" alt=""> SO-ARM103</a>
-<nav><a href="#camera">F50I</a><a href="#print" data-t="print">列印檔</a><a href="#build" data-t="build">裝配指南</a></nav>
+<nav><a href="#assembly" data-assembly>3D 組裝與藏線</a><a href="#camera">F50I</a><a href="#print" data-t="print">列印檔</a><a href="#build" data-t="build">裝配指南</a></nav>
 <div class="choice"><a href="https://github.com/xlistenz/SO-ARM103_Unseen_Hand">GitHub ↗</a>
 <label><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></svg>
 <select aria-label="Language / 語言" id="lang">
@@ -32,9 +32,13 @@
 <div><p data-t="summary">手動引導紫色主動臂，橘色從動臂依設計跟隨動作。握把上的扳機控制平行夾爪開合。</p>
 <div class="actions"><a class="button" href="#print"><span data-t="print">列印檔</span> ↓</a><a class="button plain" href="./Service.html" data-t="inspect">3D 零件檢視</a><a class="camera-link" href="#camera">F50I ↓</a></div></div>
 </div>
-<figure>
+<figure id="assembly">
 <a href="./J_cover.png"><img src="./J_cover.png" width="3000" height="1240" fetchpriority="high" alt="SO-ARM103" data-alt="summary"></a>
-<figcaption><b class="purple" data-t="leader">主動臂</b><span>UH02H / J · CAD</span><b class="orange" data-t="follower">從動臂</b></figcaption>
+<figcaption>
+<a data-arm="L" href="./assembly/?lang=zh-TW#L/prep"><b class="purple" data-t="leader">主動臂</b><span>01–21 →</span></a>
+<div><strong data-assembly>3D 組裝與藏線</strong><small>繁體中文 · English</small></div>
+<a data-arm="F" href="./assembly/?lang=zh-TW#F/prep"><b class="orange" data-t="follower">從動臂</b><span>01–32 →</span></a>
+</figcaption>
 </figure>
 <p class="notice"><span aria-hidden="true">ⓘ</span><span data-t="status">本版提供機構設計，未含控制韌體。圖像為 CAD 渲染或模擬，尚未實體試印、試裝或驗證承重。</span></p>
 </div>
@@ -71,6 +75,7 @@
 <div id="projects"></div></section>
 <section id="build" class="wrap"><span class="tag">SO-ARM103 / UH02H</span>
 <h2 data-t="build">裝配指南</h2>
+<div class="docs"><a data-arm="L" href="./assembly/?lang=zh-TW#L/prep">3D · <span data-t="leader">主動臂</span></a><a data-arm="F" href="./assembly/?lang=zh-TW#F/prep">3D · <span data-t="follower">從動臂</span></a><a data-arm="L" data-step="busbase" href="./assembly/?lang=zh-TW#L/busbase">BUS · <span data-t="wire">3D · 走線</span></a><a data-arm="F" data-step="camroute" href="./assembly/?lang=zh-TW#F/camroute">B201 · <span data-t="wire">3D · 走線</span></a></div>
 <div class="docs"><a data-doc="README" data-t="overview">專案簡介</a><a data-doc="BUILD" data-t="build">裝配指南</a><a data-doc="PARTS" data-t="catalogue">零件目錄</a><a data-doc="GALLERY" data-t="gallery">圖庫</a></div>
 <div class="steps" id="gallery"></div></section>
 </main>

@@ -2,6 +2,8 @@
 
 [English](../en/README.md) · **繁體中文** · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · [Português](../pt/README.md) · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
+**3D 組裝與藏線** · [主動臂 · 21 步](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=zh-TW#L/prep) · [從動臂 · 32 步](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=zh-TW#F/prep) · [相機線路](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/assembly/?lang=zh-TW#F/camroute) · 繁體中文 / English
+
 > **[v0.2.2 · F50I · B201](README.md#f50i)**　請搭配 **03 橘色 v0.2.2** 與 v0.2.1 的 01、02、04。新版橘色已用一件 F50I 取代舊圖中的 F50。若已印好舊版橘色，升級只需補印 F50I，免裝舊款馬達卡座。
 >
 > [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 紫色](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 橘色](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
