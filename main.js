@@ -2,21 +2,20 @@
 const repo = "https://github.com/xlistenz/SO-ARM103_Unseen_Hand";
 const raw = "./downloads/";
 const selector = document.querySelector("#lang");
-const options = [...selector.options].map(o => o.value);
-const url = new URL(location.href);
-const preference = url.searchParams.get("lang");
-const browser = navigator.language.split("-")[0];
-const lang = options.includes(preference) ? preference :
-  browser === "zh" ? "zh-TW" : options.includes(browser) ? browser : "en";
-document.documentElement.lang = lang;
-document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-selector.value = lang;
-selector.addEventListener("change", () => {
-  url.searchParams.set("lang",selector.value);
-  location.assign(url);
+const lang = UHLocale.lang;
+UHLocale.mount(selector, () => location.reload());
+const languageCount = {
+  'zh-TW':'11 種語言', en:'11 languages', hi:'11 भाषाएँ', es:'11 idiomas', fr:'11 langues',
+  ar:'11 لغة', bn:'১১টি ভাষা', ru:'11 языков', pt:'11 idiomas', id:'11 bahasa', ja:'11 言語'
+};
+selector.setAttribute('aria-label', languageCount[lang]);
+document.getElementById('languages').textContent = languageCount[lang];
+document.querySelectorAll('a[href^="./f50i/"][href*=".html"]').forEach(el => {
+  el.href = UHLocale.link(el.href);
 });
 const keys = "print build prototype summary inspect leader follower status camera replace start order first part second hardware third wire service lens check full list single fit overview catalogue gallery sample purple green orange red ribs covers gripper".split(" ");
 const values = translations[lang].split("|");
+document.title = "SO-ARM103 · Unseen Hand";
 const labels = Object.fromEntries(keys.map((k,i) => [k,values[i]]));
 const guideHeading = {
   "zh-TW":"3D 組裝與藏線", en:"3D assembly & wiring", ja:"3D 組み立てと配線",
@@ -26,10 +25,9 @@ const guideHeading = {
 };
 document.querySelectorAll("[data-assembly]").forEach(el => el.textContent = guideHeading[lang]);
 document.querySelectorAll("[data-arm]").forEach(el => {
-  const view = lang === "zh-TW" ? lang : "en";
-  el.href = "./assembly/?lang=" + view + "#" + el.dataset.arm + "/" + (el.dataset.step || "prep");
+  el.href = "./assembly/?lang=" + lang + "#" + el.dataset.arm + "/" + (el.dataset.step || "prep");
 });
-document.querySelectorAll("[data-t]").forEach(el => el.textContent = labels[el.dataset.t]);
+document.querySelectorAll("[data-t]").forEach(el => el.textContent = UHLocale.text(labels[el.dataset.t]));
 document.querySelectorAll("[data-alt]").forEach(el => el.alt = labels[el.dataset.alt]);
 document.querySelectorAll("[data-doc]").forEach(el => el.href = repo + "/blob/main/docs/" + lang + "/" + el.dataset.doc + ".md");
 document.querySelector("#checklist").href = "./Checklist.html#" + lang;

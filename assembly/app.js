@@ -1,21 +1,23 @@
 import {Studio} from './scene.js';
 import {overview,codes} from './motion.js';
-const $=id=>document.getElementById(id), zh=new URL(location).searchParams.get('lang')!=='en';
-const lang=zh?'zh-TW':'en',str=(tw,en)=>zh?tw:en;
-const labels={leader:'Leader',follower:'Follower',inventory:'Checklist',index:'Steps',detail:'Step',whole:'Full arm',xray:'X-ray',
- iso:'3D',side:'Side',back:'Rear',above:'Top',reset:'Reset',check:'Check before moving on',previous:'Back',next:'Next →',
- reverse:'Reverse',help:'Drag to orbit · Wheel or pinch to zoom · Tap a part to inspect',caveat:'CAD illustration · Physical fit untested · Disconnect power and USB before assembly'};
-document.documentElement.lang=lang;
-if(!zh)document.querySelectorAll('[data-i]').forEach(el=>el.textContent=labels[el.dataset.i]);
-$('home').href='../?lang='+lang;
-$('parts').href='../Checklist.html#'+lang;
-$('lang').textContent=str('EN','繁中');
-$('open').ariaLabel=str('步驟目錄','All steps');
-$('view').ariaLabel=str('可旋轉的 3D 組裝示意','Interactive 3D assembly');
-$('time').ariaLabel=str('裝配進度','Assembly progress');
-const source='https://github.com/xlistenz/SO-ARM103_Unseen_Hand/blob/main/docs/'+lang+'/BUILD.md';
-$('fallback').href=source;
-$('fallback').textContent=str('開啟圖文指南 ↗','Open the illustrated guide ↗');
+const $=id=>document.getElementById(id), tr=UHLocale.text;
+let lang,ui,source,arrow;
+function translate(){
+ lang=UHLocale.lang;
+ ui=UHControls[lang];
+ arrow=lang==='ar'?' ←':' →';
+ source='https://github.com/xlistenz/SO-ARM103_Unseen_Hand/blob/main/docs/'+lang+'/BUILD.md';
+ document.querySelectorAll('[data-i]').forEach(el=>el.textContent=tr(ui[el.dataset.i]));
+ document.querySelector('nav').ariaLabel=ui.arm;
+ for(const [id,key] of Object.entries({open:'index',view:'view',time:'progress',lang:'language',
+     minus:'zoomOut',plus:'zoomIn',close:'close'}))$(id).ariaLabel=ui[key];
+ $('home').href='../?lang='+lang;
+ $('parts').href='../Checklist.html#'+lang;
+ $('fallback').href=source;
+ $('fallback').textContent=ui.guide+' ↗';
+ $('load').textContent=ui.loading;
+ if(!step)document.title=$('title').textContent=ui.lessons;
+}
 const two=i=>String(i).padStart(2,'0');
 const make=(tag,text,container,click)=>{
  const el=document.createElement(tag); el.textContent=text;
@@ -58,9 +60,9 @@ const isDone=s=>pref().done.includes(s.id);
 const target=(a,id)=>'#'+a+'/'+id;
 function buttons(step){
  $('prev').disabled=idx===0;
- $('next').textContent=idx===steps.length-1?str('回目錄','All steps'):str('下一步 →','Next →');
+ $('next').textContent=idx===steps.length-1?ui.index:ui.next+arrow;
  const done=isDone(step);
- $('done').textContent=done?str('✓ 已完成','✓ Done'):str('標為完成','Mark done');
+ $('done').textContent=done?'✓ '+ui.done:ui.mark;
  pressed($('done'),done);
  $('count').textContent=pref().done.length+'/'+steps.length;
  $('dots').replaceChildren();
@@ -80,15 +82,15 @@ function directory(){
  $('entries').replaceChildren();$('shortcuts').replaceChildren();
  const jump=(id)=>{$('toc').close();go(arm,id)};
  function shortcut(id,title){make('button',title,$('shortcuts'),()=>jump(id))}
- shortcut('prep',str('從頭開始','Start'));
- shortcut('busbase',str('伺服走線','Servo leads'));
- shortcut('basecaps',str('藏線蓋','Covers'));
+ shortcut('prep',ui.start);
+ shortcut('busbase',ui.leads);
+ shortcut('basecaps',ui.covers);
  if(arm==='F'){
-  shortcut('bearings',str('夾爪','Jaws'));
-  shortcut('camroute',str('相機線','Camera lead'));
+  shortcut('bearings',ui.jaws);
+  shortcut('camroute',ui.camLead);
  }
  const next=steps.find(s=>!isDone(s));
- if(next)shortcut(next.id,str('第一個未完成步驟','First unfinished step'));
+ if(next)shortcut(next.id,ui.unfinished);
  let group='';
  steps.forEach((s,i)=>{
   if(s.chapter!==group){group=s.chapter;make('h3',group,$('entries'))}
@@ -98,16 +100,16 @@ function directory(){
   if(s.id===step.id)row.setAttribute('aria-current','step');
   row.onclick=e=>{e.preventDefault();jump(s.id)};
  });
- $('saved').textContent=$('count').textContent+' · '+(persistent?str('勾選進度儲存在這台裝置的瀏覽器。','Progress is saved in this browser.'):str('此瀏覽器無法儲存進度。','Progress cannot be saved in this browser.'));
+ $('saved').textContent=$('count').textContent+' · '+(persistent?ui.saved:ui.unsaved);
  $('toc').showModal();
  $('entries').querySelector('[aria-current]').scrollIntoView({block:'center'});
 }
 function addRef(txt,url,cb){
- const el=make('a',txt,$('refs'));el.href=url;if(cb)el.onclick=cb;
+ const el=make('a',tr(txt),$('refs'));el.href=url;if(cb)el.onclick=cb;
  return el;
 }
 function renderText(){
- const label=arm==='L'?str('主動臂','Leader'):str('從動臂','Follower');
+ const label=arm==='L'?ui.leader:ui.follower;
  document.title=step.title+' · '+label+' · SO-ARM103';
  $('number').textContent=two(idx+1)+' / '+two(steps.length);
  $('chapter').textContent=step.chapter;
@@ -122,23 +124,26 @@ function renderText(){
   const row=studio.map.get(code);
   if(!row)throw Error('Unknown part '+code);
   const el=make('button',code,$('tags'),()=>select(code));dot(el,row.color);
-  el.dataset.key=code;el.title=str(row.name,'Inspect '+code);
+  el.dataset.key=code;el.title=tr(row.name);
  }
  if(overview(step.id)){
-  addRef(str('伺服線路 →','Servo routing →'),target(arm,'busbase'));
-  addRef(str('逐片裝線蓋 →','Fit the covers →'),target(arm,'basecaps'));
-  if(arm==='F')addRef(str('相機走線 →','Camera routing →'),target(arm,'camroute'));
+  addRef(ui.routing+arrow,target(arm,'busbase'));
+  addRef(ui.fitCovers+arrow,target(arm,'basecaps'));
+  if(arm==='F')addRef(ui.camRouting+arrow,target(arm,'camroute'));
  }
  if(step.id==='camera'){
-  addRef(str('不裝相機，跳至驗收 →','Skip camera and test →'),target('F','test'),()=>{noCam=true});
+  addRef(ui.skip+arrow,target('F','test'),()=>{noCam=true});
  }
  if(['camera','camroute','camwrist','root'].includes(step.id)&&arm==='F')
-  addRef(str('F50I 拆裝細節 ↗','F50I viewer · 中文 ↗'),'../f50i/F50_B201_3D.html#'+(step.id.startsWith('cam')&&step.id!=='camera'?'lead':'service'));
+  addRef(ui.f50+' ↗','../f50i/F50_B201_3D.html?lang='+lang+'#'+(step.id.startsWith('cam')&&step.id!=='camera'?'lead':'service'));
  if(step.add.some(id=>studio.map.get(id).kind==='cover')){
-  for(const key of step.add)addRef(key+' '+str('拆蓋 ↗','service · 中文 ↗'),'../Service.html#'+key);
+  step.add.forEach((key,i)=>make('button',tr(ui.cover+' · '+key),$('refs'),()=>{
+   stop();mode='detail';focus=key;routePick='';
+   t=(i+1)/step.add.length;renderRoutes();setup();startPlay(-1,i/step.add.length);
+  }));
  }
- if(['rails','mesh','racks','pins'].includes(step.id))addRef(str('量規檔案 ↗','Gauge files ↗'),'https://github.com/xlistenz/SO-ARM103_Unseen_Hand/tree/main/engineering/05_bambu/tools');
- addRef(str('圖文指南 ↗','Build guide ↗'),source);
+ if(['rails','mesh','racks','pins'].includes(step.id))addRef(ui.gauge+' ↗','https://github.com/xlistenz/SO-ARM103_Unseen_Hand/tree/main/engineering/05_bambu/tools');
+ addRef(ui.guide+' ↗',source);
  buttons(step);renderRoutes();
  $('scroll').scrollTop=0;
 }
@@ -149,7 +154,7 @@ function renderRoutes(){
  const p=make('div','',el);
  for(const id of wires){
   const r=studio.map.get(id);
-  const btn=make('button',id+' · '+r.label,p,()=>{
+  const btn=make('button',tr(id+' · '+r.label),p,()=>{
    routePick=routePick===id?'':id;
    stop();t=1;mode=routePick?'xray':'detail';
    focus=routePick&&step.id!=='plugs'?routePick:null;
@@ -157,7 +162,7 @@ function renderRoutes(){
   });
   pressed(btn,id===routePick);
  }
- if(routePick)make('p',studio.map.get(routePick).check,el);
+ if(routePick)make('p',tr(studio.map.get(routePick).check),el);
 }
 function select(id){
  if(!studio?.current)return;
@@ -173,17 +178,17 @@ function setup(){
  for(const el of $('tags').children)pressed(el,el.dataset.key===focus);
  studio.set(step,mode,noCam,focus,t,view);
  const key=$('legend');key.replaceChildren();
- const item=(name,c)=>dot(make('span',name,key),c);
+ const item=(name,c)=>dot(make('span',tr(name),key),c);
  if(focus){
   const row=studio.map.get(focus);
-  item(row.points?row.label:(row.id+' '+(zh?row.name:'')),row.color||'#209475');
-  make('span',str('再點返回','Tap again to return'),key);
+  item(row.points?row.label:row.name,row.color||'#209475');
+  make('span',ui.tap,key);
  }else if(overview(step.id)||mode==='entire'){
-  item(arm==='L'?str('主動臂','Leader'):str('從動臂','Follower'),arm==='L'?'#8452d2':'#f47b20');
-  item(arm==='L'?str('握把與線蓋','Grip & covers'):str('夾指與線蓋','Jaws & covers'),arm==='L'?'#21af89':'#d93842');
+  item(arm==='L'?ui.leader:ui.follower,arm==='L'?'#8452d2':'#f47b20');
+  item(arm==='L'?ui.grip:ui.fingers,arm==='L'?'#21af89':'#d93842');
  }else if(step.wires.length){
-  item(step.wires[0]==='camera'?str('相機線','Camera'):str('伺服線','Servo'),step.wires[0]==='camera'?'#008dc2':'#00826e');
-  if(step.add.length)item(str('線蓋','Covers'),arm==='L'?'#21af89':'#d93842');
+  item(step.wires[0]==='camera'?ui.camera:ui.servo,step.wires[0]==='camera'?'#008dc2':'#00826e');
+  if(step.add.length)item(ui.covers,arm==='L'?'#21af89':'#d93842');
  }else if(['mesh','racks','pins'].includes(step.id))item(step.id==='mesh'?'T82':'T74','#dcae23');
  else item(step.chapter,arm==='L'?'#8452d2':'#f47b20');
  update();
@@ -197,20 +202,21 @@ const phases={
  camroute:['B201','F52','F41','F34 · F35','F24 · F25','F13 · F05']
 };
 function caption(){
- if(mode==='entire'||overview(step.id))return str('全臂環視','Orbit assembly');
+ if(mode==='entire'||overview(step.id))return ui.orbit;
  const s=step.id;
- if(s==='servo6')return t<.23?'F6 → F50I':t<.39?'PA2 · 41 / 48':t<.61?'PA2 · 47':t<.88?'PA2 · 46':str('回中','Recenter');
+ if(s==='servo6')return t<.23?'F6 → F50I':t<.39?'PA2 · 41 / 48':t<.61?'PA2 · 47':t<.88?'PA2 · 46':ui.center;
  if(s==='bearings')return t<.35?'MF106 → F60':t<.66?'F65L / F65R':'M3 × 2';
- if(s==='mesh')return t<.15?'74 → 82 mm':t<.33?'T82':t<.63?'F60 → F61':t<.82?'PA2 · 42 / 49 / 50':t<.92?str('移除 T82','Remove T82'):str('回到 40 mm 展示姿勢','40 mm display pose');
+ if(s==='mesh')return t<.15?'74 → 82 mm':t<.33?'T82':t<.63?'F60 → F61':t<.82?'PA2 · 42 / 49 / 50':t<.92?ui.remove82:ui.pose;
  if(s==='racks')return t<.45?'T74':'F63L / F63R';
- if(s==='pins')return t<.28?'Ø6 × 125 → F60':t<.53?str('退出 T74','Remove T74'):t<.67?str('齒條復位','Seat both racks'):'F64L / F64R';
- if(s==='camera')return t<.18?str('對角銅柱','Diagonal standoffs'):t<.67?str('沿斜面滑入','Slide along mount'):t<.76?str('貼合座面','Seat the posts'):'M2.5 × 5 mm';
+ if(s==='pins')return t<.28?'Ø6 × 125 → F60':t<.53?ui.remove74:t<.67?ui.seat:'F64L / F64R';
+ if(s==='camera')return t<.18?ui.posts:t<.67?ui.slide:t<.76?ui.flush:'M2.5 × 5 mm';
  const seq=phases[s]||(step.add.length===2?step.add:null);
  const progress=s==='camroute'?Math.max(0,(t-.07)/.93):t;
  return seq?seq[Math.min(seq.length-1,Math.floor(progress*seq.length))]:step.title;
 }
 function update(){
- $('phase').textContent=caption();
+ const label=caption();
+ $('phase').textContent=label===step.title?label:tr(label);
  $('time').value=Math.round(1000*t);$('pct').textContent=Math.round(100*t)+'%';
  $('time').setAttribute('aria-valuetext',$('phase').textContent+' '+$('pct').textContent);
 }
@@ -222,10 +228,10 @@ function seek(n){
 function stop(){
  playing=false;cancelAnimationFrame(frame);
  $('playicon').setAttribute('d','M5 3L17 10 5 17Z');
- $('play').ariaLabel=$('play').title=str('播放','Play');
- $('reverse').textContent=str('倒放','Reverse');
+ $('play').ariaLabel=$('play').title=ui.play;
+ $('reverse').textContent=ui.reverse;
 }
-function startPlay(dir){
+function startPlay(dir,until=0){
  if(!studio?.current)return;
  if(playing&&dir===sign){stop();return}
  stop();sign=dir;
@@ -233,12 +239,12 @@ function startPlay(dir){
  if(dir===-1&&t<.002)seek(1);
  playing=true;start=performance.now();offset=t;
  $('playicon').setAttribute('d','M5 3H8V17H5Z M12 3H15V17H12Z');
- $('play').ariaLabel=$('play').title=str('暫停','Pause');
- if(sign<0)$('reverse').textContent=str('暫停','Pause');
+ $('play').ariaLabel=$('play').title=ui.pause;
+ if(sign<0)$('reverse').textContent=ui.pause;
  const duration=studio.current.all?11500:step.id==='camroute'?9500:['pins','servo6','mesh','fore','camera'].includes(step.id)?8200:5300;
  function tick(now){
-  seek(offset+sign*(now-start)*speed/duration);
-  if(sign===1?t>=1:t<=0)stop();else frame=requestAnimationFrame(tick);
+  seek(Math.max(until,offset+sign*(now-start)*speed/duration));
+  if(sign===1?t>=1:t<=until)stop();else frame=requestAnimationFrame(tick);
  }
  frame=requestAnimationFrame(tick);
 }
@@ -262,7 +268,7 @@ function bind(){
  for(const name of ['iso','side','back','above'])$(name).onclick=()=>{view=name;setup()};
  $('plus').onclick=()=>studio.zoom(.8);$('minus').onclick=()=>studio.zoom(1.25);
  window.addEventListener('keydown',e=>{
-  if(!step||$('toc').open||e.target.matches('input')||e.ctrlKey||e.metaKey||e.altKey)return;
+  if(!step||$('toc').open||e.target.matches('input,select')||e.ctrlKey||e.metaKey||e.altKey)return;
   if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();advance(e.key==='ArrowLeft'?-1:1)}
   if(e.key===' '&&!e.target.matches('a,button')){e.preventDefault();$('play').click()}
   if(e.key==='Escape'&&focus)select(null);
@@ -277,7 +283,7 @@ function initial(){
 function fail(err){
  console.error(err);
  $('splash').hidden=false;$('loading').hidden=true;
- $('load').textContent=str('3D 模型未能載入。請檢查網路與 WebGL 2 支援。','Could not display the model. Check your network and WebGL 2 support.');
+ $('load').textContent=ui.error;
  document.body.dataset.ready='error';
 }
 async function navigate(){
@@ -289,7 +295,7 @@ async function navigate(){
   document.body.dataset.ready='loading';
   $('toc').close();
   if(studio.arm!==a){
-   $('load').textContent=str('正在載入 3D 模型…','Loading the 3D model…');
+   $('load').textContent=ui.loading;
    $('splash').hidden=false;$('loading').hidden=false;$('loading').removeAttribute('value');
    const buffer=await file(a);
    if(seq!==request)return;
@@ -304,17 +310,71 @@ async function navigate(){
   }
   if(step.id!=='test')noCam=false;
   if(location.hash!==target(arm,step.id))history.replaceState(null,'',target(arm,step.id));
-  $('lang').href='?lang='+str('en','zh-TW')+target(arm,step.id);
   mode=step.id==='plugs'?'xray':'detail';view='iso';focus=null;routePick='';t=initial();
   renderText();setup();
   $('splash').hidden=true;document.body.dataset.ready='yes';
   window.scrollTo(0,0);
  }catch(e){if(request)fail(e)}
 }
+const books=new Map();
+function lessons(code){
+ if(!books.has(code)){
+  const file=(code==='zh-TW'?'lessons':code)+'.json';
+  books.set(code,fetchOk(file).then(r=>r.json()).catch(e=>{books.delete(code);throw e}));
+ }
+ return books.get(code);
+}
+function partName(r){
+ const part=UHParts[lang][r.id];
+ if(part)return r.id+' · '+part;
+ if(['motor','drive','idler'].includes(r.kind))return r.originalName.split(' ')[0]+' · '+ui[r.kind];
+ if(r.kind==='pcb')return 'XIAO · '+ui.pcb;
+ if(r.kind==='plug')return r.originalName+' · '+ui.plug;
+ if(r.kind==='camera')return 'B201 · '+ui.camera;
+ if(r.kind==='cameraPlug')return 'B201 USB · '+ui.plug;
+ if(r.kind==='jig')return r.id+' · '+ui.jig;
+ return r.originalName;
+}
+// Keep the objects used by the motion planner. Only replace the translated fields.
+let originals;
+function applyLessons(localeBook){
+ for(const a of ['L','F']){
+  for(const r of model[a]){
+   r.originalName??=r.name;
+   r.name=partName(r);
+  }
+  for(const r of cables[a])Object.assign(r,(localeBook.routes||originals)[a][r.id]);
+  for(const [i,lesson] of localeBook[a].entries()){
+   const dest=book[a][i];
+   if(dest.id!==lesson.id)throw Error('Lesson mismatch');
+   for(const key of ['title','parts','check','chapter'])dest[key]=tr(lesson[key]);
+   dest.actions=lesson.actions.map(tr);
+  }
+ }
+}
+async function switchLanguage(code){
+ try{
+  const localized=await lessons(code);
+  if(UHLocale.lang!==code)return;
+  translate();stop();applyLessons(localized);
+  if(document.body.dataset.ready==='yes'){
+   if($('toc').open)directory();
+   const y=$('scroll').scrollTop;
+   renderText();setup();
+   $('scroll').scrollTop=y;
+  }
+ }catch(e){if(UHLocale.lang===code){translate();fail(e)}}
+}
 async function init(){
- const resources=[zh?'lessons':'en','models','cables','tracks'];
- [book,model,cables,tracks]=await Promise.all(resources.map(async id=>(await fetchOk(id+'.json')).json()));
- if(!zh)for(const a of ['L','F'])for(const r of cables[a])Object.assign(r,book.routes[a][r.id]);
+ const resources=['models','cables','tracks'];
+ const [first,...data]=await Promise.all([lessons(lang),...resources.map(async id=>(await fetchOk(id+'.json')).json())]);
+ [model,cables,tracks]=data;
+ originals=Object.fromEntries(['L','F'].map(a=>[a,Object.fromEntries(cables[a].map(({id,label,check})=>[id,{label,check}]))]));
+ book={L:first.L.map(s=>({...s})),F:first.F.map(s=>({...s}))};
+ applyLessons(first);
  studio=new Studio(select);studio.resize();bind();await navigate();
 }
-init().catch(fail);
+translate();
+const ready=init();
+UHLocale.mount($('lang'),code=>ready.then(()=>switchLanguage(code)).catch(fail));
+ready.catch(fail);
