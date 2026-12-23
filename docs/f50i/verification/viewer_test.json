@@ -1,0 +1,127 @@
+{
+  "screens": [
+    {
+      "mode": "assembly",
+      "width": 1300,
+      "docWidth": 1300,
+      "canvas": [
+        889,
+        539
+      ],
+      "shown": "腕部相機一體座",
+      "val": "46 mm",
+      "active": 1
+    },
+    {
+      "mode": "part",
+      "width": 1300,
+      "docWidth": 1300,
+      "canvas": [
+        889,
+        539
+      ],
+      "shown": "F50I 一體成形",
+      "val": "0%",
+      "active": 1
+    },
+    {
+      "mode": "hardware",
+      "width": 1300,
+      "docWidth": 1300,
+      "canvas": [
+        889,
+        539
+      ],
+      "shown": "對角固定",
+      "val": "100%",
+      "active": 1
+    },
+    {
+      "mode": "service",
+      "width": 1300,
+      "docWidth": 1300,
+      "canvas": [
+        889,
+        539
+      ],
+      "shown": "整組取出",
+      "val": "75%",
+      "active": 1
+    },
+    {
+      "mode": "lead",
+      "width": 1300,
+      "docWidth": 1300,
+      "canvas": [
+        889,
+        539
+      ],
+      "shown": "從 F52 繞到板後",
+      "val": "0%",
+      "active": 1
+    },
+    {
+      "mode": "lens",
+      "width": 1300,
+      "docWidth": 1300,
+      "canvas": [
+        889,
+        554
+      ],
+      "shown": "夾取區視野",
+      "val": "58 mm",
+      "active": 1
+    },
+    {
+      "mode": "wrist",
+      "width": 1300,
+      "docWidth": 1300,
+      "canvas": [
+        889,
+        539
+      ],
+      "shown": "原有腕部接口",
+      "val": "40 mm",
+      "active": 1
+    },
+    {
+      "mode": "assembly",
+      "width": 390,
+      "docWidth": 390,
+      "canvas": [
+        368,
+        353
+      ],
+      "shown": "腕部相機一體座",
+      "val": "46 mm",
+      "active": 1
+    },
+    {
+      "mode": "hardware",
+      "width": 390,
+      "docWidth": 390,
+      "canvas": [
+        368,
+        353
+      ],
+      "shown": "對角固定",
+      "val": "100%",
+      "active": 1
+    },
+    {
+      "mode": "lens",
+      "width": 390,
+      "docWidth": 390,
+      "canvas": [
+        368,
+        353
+      ],
+      "shown": "夾取區視野",
+      "val": "58 mm",
+      "active": 1
+    }
+  ],
+  "errors": [],
+  "network": [],
+  "reset": true
+}

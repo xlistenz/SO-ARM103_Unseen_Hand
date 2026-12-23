@@ -2,17 +2,27 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · **Português** · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　A nervura central das duas bases giratórias agora se une à travessa inferior. Antes de imprimir, substitua os projetos 01 e 03 dos pacotes v0.2.0. Se já imprimiu as outras peças, reimprima apenas L10 e F10.
+> **[v0.2.2 · F50I · B201](README.md#f50i)**　Use **03 v0.2.2** com 01, 02 e 04 da v0.2.1. O projeto laranja já inclui uma peça F50I no lugar da F50 dos desenhos anteriores. Se você já imprimiu a versão anterior, imprima apenas a F50I. Dispense a presilha antiga do motor.
 >
-> [01 Roxo](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Laranja](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+> [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 Roxo](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Laranja](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
-[Visão geral](README.md) · [Catálogo de peças](PARTS.md) · [Lista de verificação interativa](../../print/v0.2.1/Checklist.html#pt) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf)
+[Visão geral](README.md) · [Catálogo de peças](PARTS.md) · [Lista de verificação interativa](../../print/v0.2.2/Checklist.html#pt) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf)
+
+## F50I · [Suporte da garra com fixação integrada para a câmera B201](README.md#f50i)
+
+Desconecte a alimentação e o USB. Fixe a F50I em J5, instale F6 e F61 e **monte a F60 antes da câmera** para evitar que a estrutura bata na lente.
+
+Com o pulso separado de J4 e J5 e F6 desconectados, deslize F6 pelo lado +X. Instale os quatro parafusos traseiros PA2 × 6, primeiro 41 e 48 e depois 47 e 46 pelas aberturas de manutenção da F40. Conecte J5 antes de fechar o pulso.
+
+[Página do projeto](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=pt) · [Montagem em 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Guia em chinês tradicional](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 ## Montagem, ajuste e validação
 
 [Voltar aos quatro projetos 3MF](README.md) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf) · [Ficha A4](../../workshop/FieldCard_zh-TW.pdf)
 
 **[Pacote de oficina · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Arquivo completo de engenharia · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Somas de verificação](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+
+> Os pacotes v0.2.0 ainda contêm os projetos 01 e 03 originais. Use as versões atualizadas nos links acima.
 
 [00 · Corpos de prova de encaixe](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -34,7 +44,7 @@ Compare o conteúdo real de um [Pro Kit](https://robotkingdom.com.tw/product/so-
 1. Abra [00](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf) como projeto no Bambu Studio. Confira o [perfil](../../engineering/05_bambu/saved_parameters.json) para X1 Carbon, bico de 0,4 mm, mesa de PEI texturizada e Generic PETG. Valores iniciais de 255 °C no bico e 70 °C na mesa, primeira camada de 0,20 mm, vazão volumétrica máxima de 10 mm³/s e fator de fluxo de 0,95. Verifique a secagem e a calibração de cada bobina.
 2. Imprima primeiro 00A para conferir os encaixes, depois 00B para a transmissão e 00C para os ramos finos. São 28 amostras, 97,78 g e 14 h 53 por conjunto. Meça a flange do MF106 e teste Q06, Q07 e Q10. O modelo pressupõe Ø11,2 mm e espessura de 0,6 mm. Confira se os dois cursores deslizam sem travar.
 3. A lingueta H avança 0,21 mm de cada lado. Se Q12 e Q13 continuarem apertadas após esfriar e limpar, teste a [amostra curta VJ](../../engineering/05_bambu/options/UnseenHand_Fit_Options_X1C_PETG_v02.3mf) de 0,16 mm. Se passar, substitua só as tampas necessárias pelas [variantes J016](../../engineering/05_bambu/colors/J016/). Não sobreponha as tampas. Examine as marcas após dez ciclos de montagem e desmontagem.
-4. Imprima os quatro projetos J uma única vez. Preserve as orientações, os suportes, os modificadores e os ajustes por peça. A numeração das mesas começa em 1 em cada arquivo. Consulte o [inventário](../../print/v0.2.1/checks/parts.csv) e as [seções dos suportes](../../engineering/Supports.html). Limpe bem L02, F02 e a parte traseira dos elos longos. Imprima os [gabaritos](../../engineering/Templates_1to1_zh-TW.pdf) em escala de 100% e meça a régua de controle.
+4. Imprima os quatro projetos J uma única vez. Preserve as orientações, os suportes, os modificadores e os ajustes por peça. A numeração das mesas começa em 1 em cada arquivo. Consulte o [inventário](../../print/v0.2.2/checks/parts.csv) e as [seções dos suportes](../../engineering/Supports.html). Limpe bem L02, F02 e a parte traseira dos elos longos. Imprima os [gabaritos](../../engineering/Templates_1to1_zh-TW.pdf) em escala de 100% e meça a régua de controle.
 
 ## 3 · Monte os braços por subconjuntos
 
@@ -45,8 +55,8 @@ Compare o conteúdo real de um [Pro Kit](https://robotkingdom.com.tw/product/so-
 
 1. Use o prefixo L ou F do braço correspondente. Fixe cada base 00 com dois grampos. Confira a centralização de J1, os dois discos e o parafuso central antes de inserir o servo. Siga a vista de montagem para o suporte 01, a placa em 02 e a plataforma giratória 10. Mantenha os conectores acessíveis.
 2. Posicione o apoio 11 sem apertar. Insira J2 por cima e fixe com quatro PA2. Deslize o garfo 20 sobre os dois discos sem forçar a abertura. Assente ambas as faces e coloque quatro M3 de cada lado. Monte J3 em 20 e encaixe 30 nos dois discos. Posicione 31 na ponta de 30 e fixe J4 com quatro PA2.
-3. Monte o punho à parte. Insira J5 sem disco em 40 e fixe com dois PA2. Centralize o disco, coloque o M3 central e fixe 50 com quatro M3 enquanto houver acesso. Em L, introduza L51 por baixo, alinhe as faces e fixe com um PA2. Confira o sentido de J6 antes de parafusar o gatilho L60 no disco.
-4. Em F, fixe J6 a F50 com os quatro PA2. Use as aberturas de manutenção de F40 para alcançar os parafusos internos. Teste Q08. Alinhe os quatro pinos do pinhão F61 de 18 dentes com o disco e coloque o M3 central. Pare se os quatro apoios não encostarem ao mesmo tempo. A distribuição desigual pode reduzir o fator de segurança abaixo de 1. Nunca corrija uma excentricidade apertando o parafuso.
+3. Monte o punho à parte. Insira J5 sem disco em 40 e fixe com dois PA2. Centralize o disco, coloque o M3 central e fixe L50 / F50I com quatro M3 enquanto houver acesso. Em L, introduza L51 por baixo, alinhe as faces e fixe com um PA2. Confira o sentido de J6 antes de parafusar o gatilho L60 no disco.
+4. Em F, fixe F6 a F50I com os quatro PA2. Use as aberturas de manutenção de F40 para alcançar os parafusos internos. Teste Q08. Alinhe os quatro pinos do pinhão F61 de 18 dentes com o disco e coloque o M3 central. Pare se os quatro apoios não encostarem ao mesmo tempo. A distribuição desigual pode reduzir o fator de segurança abaixo de 1. Nunca corrija uma excentricidade apertando o parafuso.
 5. Conecte J5 antes de fechar o punho. Encaixe o conjunto nos discos de J4 sem prender os cabos sob o garfo. Coloque quatro M3 em cada face.
 
 ## 4 · Sincronize a garra
@@ -82,7 +92,7 @@ Ao retirar o cabo da câmera, remova F52 antes de F41. Deixe o cabo deslizar sob
 
 Acomode os cabos pela lateral, deixando curvas livres na base, no ombro e no punho. O modelo considera Ø3,2 mm para BUS. No trecho 34, confira se há cerca de 145,6 mm úteis de cabo flexível entre conectores para o percurso previsto. Observe 45b e 56 ao mover o punho. Para retirar F43, solte as linguetas e levante cerca de 2,5 mm. Continue na diagonal em direção ao cotovelo para evitar 56b. Consulte o [visualizador](../../workshop/Service.html) para cada tampa.
 
-CAM reserva um percurso de cerca de 684 mm para um cabo de Ø4 mm. Confira a passagem do conector e a folga durante o movimento. A câmera, o cabo e o suporte ficam fora do kit. O canal pode permanecer vazio com as tampas instaladas.
+CAM reserva um percurso de cerca de 684 mm para um cabo de Ø4 mm. Confira a passagem do conector e a folga durante o movimento. A câmera, o cabo, os espaçadores e os parafusos ficam fora do kit. O canal pode permanecer vazio com as tampas instaladas.
 
 ## 6 · Avalie os limites e registre os testes
 
@@ -103,4 +113,4 @@ Para modificar o projeto, siga as [instruções de reconstrução](../../enginee
 
 ![Tampas dos cabos · BUS / CAM](../../workshop/cable-map.png)
 
-[Visão geral](README.md) · [Catálogo de peças](PARTS.md) · [Lista de verificação interativa](../../print/v0.2.1/Checklist.html#pt) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf)
+[Visão geral](README.md) · [Catálogo de peças](PARTS.md) · [Lista de verificação interativa](../../print/v0.2.2/Checklist.html#pt) · [Manual ilustrado](../../engineering/Guide_zh-TW.pdf)

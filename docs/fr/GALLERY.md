@@ -2,7 +2,7 @@
 
 [English](../en/GALLERY.md) · [繁體中文](../zh-TW/GALLERY.md) · [हिन्दी](../hi/GALLERY.md) · [Español](../es/GALLERY.md) · **Français** · [العربية](../ar/GALLERY.md) · [বাংলা](../bn/GALLERY.md) · [Русский](../ru/GALLERY.md) · [Português](../pt/GALLERY.md) · [Bahasa Indonesia](../id/GALLERY.md) · [日本語](../ja/GALLERY.md)
 
-[Vue d’ensemble](README.md)　·　18 PNG　·　UH02H
+[Vue d’ensemble](README.md)　·　18 PNG · [F50I · Support de pince avec fixation intégrée pour la caméra B201](README.md#f50i)　·　UH02H
 
 Ces vues proviennent de la CAO et de simulations. La force de serrage et la charge utile restent à mesurer sur un prototype physique.
 

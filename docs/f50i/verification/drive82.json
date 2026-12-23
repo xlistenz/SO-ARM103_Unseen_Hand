@@ -1,0 +1,120 @@
+{
+  "new_geometry": "F50I extension only, before adding camera, its spacers, screws and cable. G, mm. Check original 82 mm symmetric opening. Convex hull in YZ of each installed mesh swept by +16 mm Z, including the T82 gauge. A superset of original screws is conservatively swept with the front module. Positive distances certify separation only for the listed rigid motion relative to the extension. Existing gear engagement, existing screw fits, harness, gripper-to-stock and hands excluded.",
+  "motion_from_G": [
+    0.0,
+    0.0,
+    16.0
+  ],
+  "opening_mm": 82.0,
+  "by_group": {
+    "F60": {
+      "YZ_separation_lower_mm": 24.53122613080905,
+      "swept_YZ_box": [
+        -23.999999999999943,
+        -8.000000000000002,
+        35.50000000000006,
+        32.0
+      ]
+    },
+    "metal": {
+      "YZ_separation_lower_mm": 37.66573764888238,
+      "swept_YZ_box": [
+        -23.5999778,
+        -0.5,
+        23.5999778,
+        29.999994
+      ]
+    },
+    "F65L": {
+      "YZ_separation_lower_mm": 40.68095545602093,
+      "swept_YZ_box": [
+        14.539999961853027,
+        1.8000000333786086,
+        21.460000038146973,
+        19.460000000000008
+      ]
+    },
+    "F65R": {
+      "YZ_separation_lower_mm": 64.51195009936558,
+      "swept_YZ_box": [
+        -21.460000038146916,
+        1.8000000333786086,
+        -14.53999996185297,
+        19.460000000000008
+      ]
+    },
+    "F62L": {
+      "YZ_separation_lower_mm": 39.709913610381584,
+      "swept_YZ_box": [
+        -22.999999999999943,
+        -1.4999999999999716,
+        23.000000000000057,
+        94.50000000000003
+      ]
+    },
+    "F62R": {
+      "YZ_separation_lower_mm": 43.88150007177889,
+      "swept_YZ_box": [
+        -22.999999999999947,
+        -1.4999999999999716,
+        23.00000000000006,
+        94.50000000000003
+      ]
+    },
+    "F63L": {
+      "YZ_separation_lower_mm": 42.599457898445415,
+      "swept_YZ_box": [
+        2.0000000000000586,
+        -0.8999999999999516,
+        15.000000000000057,
+        19.500000095367486
+      ]
+    },
+    "F63R": {
+      "YZ_separation_lower_mm": 53.568748821636014,
+      "swept_YZ_box": [
+        -14.999999999999943,
+        -0.8999999999999797,
+        -1.999999999999945,
+        19.50000009536746
+      ]
+    },
+    "F64L": {
+      "YZ_separation_lower_mm": 44.22156841694008,
+      "swept_YZ_box": [
+        6.000000000000058,
+        -0.9999999999999423,
+        11.000000000000057,
+        24.000000000000057
+      ]
+    },
+    "F64R": {
+      "YZ_separation_lower_mm": 55.69715563727107,
+      "swept_YZ_box": [
+        -11.0,
+        -0.9999999999999707,
+        -6.0,
+        24.00000000000003
+      ]
+    },
+    "screw": {
+      "YZ_separation_lower_mm": 1.1886705896484386,
+      "swept_YZ_box": [
+        -20.849896,
+        -67.8,
+        34.7013288,
+        21.11
+      ]
+    },
+    "T82": {
+      "YZ_separation_lower_mm": 93.53786573797431,
+      "swept_YZ_box": [
+        -7.0,
+        57.0,
+        7.0,
+        75.59999990463257
+      ]
+    }
+  },
+  "minimum_mm": 1.1886705896484386
+}

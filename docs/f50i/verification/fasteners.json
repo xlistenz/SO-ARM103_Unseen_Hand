@@ -1,0 +1,66 @@
+{
+  "reference": "Waveshare UPS HAT (E), hardware resources, manufacturer CAD model",
+  "resources": "https://docs.waveshare.com/UPS-HAT-E/Resources-And-Documents",
+  "download": "https://files.waveshare.com/wiki/UPS-HAT-E/UPS_HAT_E_3D.zip",
+  "archive_SHA256": "cb599a6106b52485d582e47623230af56e77f7b81426d8a85a7c169a0a2a0797",
+  "date": "2026-12-23",
+  "occurrences_step": {
+    "M2.5*46 v1": 4,
+    "M2.5*5 v1": 6,
+    "CM2.5*6*5 v1": 2,
+    "M2.5*9 v1": 2,
+    "M2.5*9+4 v2": 2
+  },
+  "solid_dimension_signature_mm": [
+    {
+      "size": [
+        3.9007,
+        4.5033,
+        46.0
+      ],
+      "radii": [
+        0.9615
+      ],
+      "V": 472.323
+    },
+    {
+      "size": [
+        5.0,
+        5.0,
+        6.2
+      ],
+      "radii": [
+        1.215,
+        2.5
+      ],
+      "V": 31.403
+    },
+    {
+      "size": [
+        4.5,
+        5.1962,
+        9.0
+      ],
+      "radii": [
+        1.03775
+      ],
+      "V": 127.384
+    },
+    {
+      "size": [
+        4.5,
+        5.1962,
+        13.0
+      ],
+      "radii": [
+        1.03775,
+        1.215
+      ],
+      "V": 149.318
+    }
+  ],
+  "selection": "Two M2.5*9 v1 double female spacers. Four M2.5*5 v1 screws for the diagonal pair. M2.5*9+4 v2 is a different part with an exposed male stud. Nut fit is conditional. Hardware not included. Verify physical thread and usable depth before use.",
+  "assumed_camera_pitch_for_display": 28.0,
+  "assumed_camera_hole_diameter_for_display": 2.7,
+  "source_of_pitch": "Estimate from the inset hole pattern of the retained 38 mm square camera frame, not from the power board. Pitch and drilled diameter unknown. Confirm both axes before printing."
+}

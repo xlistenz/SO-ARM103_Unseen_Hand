@@ -1,0 +1,58 @@
+{
+  "03": {
+    "file": "03_Follower_Orange_X1C_PETG_04_UH02H.3mf",
+    "plates": [
+      {
+        "plate": 1,
+        "codes": [
+          "F11",
+          "F20",
+          "F30",
+          "F31",
+          "F40"
+        ],
+        "grams": 233.860474,
+        "seconds": 88467.17188,
+        "warnings": ""
+      },
+      {
+        "plate": 2,
+        "codes": [
+          "F00",
+          "F01",
+          "F02",
+          "F10"
+        ],
+        "grams": 179.376221,
+        "seconds": 55839.20312,
+        "warnings": ""
+      },
+      {
+        "plate": 3,
+        "codes": [
+          "F50I",
+          "F60"
+        ],
+        "grams": 50.882504,
+        "seconds": 25775.1543,
+        "warnings": ""
+      },
+      {
+        "plate": 4,
+        "codes": [
+          "F61",
+          "F63L",
+          "F63R",
+          "F64L",
+          "F64R",
+          "F65L",
+          "F65R"
+        ],
+        "grams": 5.409248,
+        "seconds": 5162.35059,
+        "warnings": ""
+      }
+    ],
+    "sha256": "05bd9e8776464ceb74236f3d9bb311a960d0b6a4c3d483ecaabcf8b4f3c593bc"
+  }
+}

@@ -2,15 +2,32 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · **Français** · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · [Português](../pt/README.md) · [Bahasa Indonesia](../id/README.md) · [日本語](../ja/README.md)
 
-> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　La nervure centrale des deux tourelles rejoint désormais la traverse inférieure. Remplacez les projets 01 et 03 des archives v0.2.0 avant impression. Si les autres pièces sont déjà imprimées, seuls L10 et F10 sont à réimprimer.
+> **[v0.2.2 · F50I · B201](README.md#f50i)**　Utiliser **03 v0.2.2** avec 01, 02 et 04 de la v0.2.1. Le projet orange contient déjà un support F50I qui remplace le F50 des anciens plans. Si les pièces orange sont déjà imprimées, imprimer uniquement F50I. L’ancien clip moteur est inutile.
 >
-> [01 Violet](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Orange](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+> [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 Violet](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Orange](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
-[Montage et essais](BUILD.md) · [Catalogue des pièces](PARTS.md) · [Liste de contrôle interactive](../../print/v0.2.1/Checklist.html#fr) · [Manuel illustré](../../engineering/Guide_zh-TW.pdf)
+[Montage et essais](BUILD.md) · [Catalogue des pièces](PARTS.md) · [Liste de contrôle interactive](../../print/v0.2.2/Checklist.html#fr) · [Manuel illustré](../../engineering/Guide_zh-TW.pdf)
+
+<a id="f50i"></a>
+
+## F50I · Support de pince avec fixation intégrée pour la caméra B201
+
+[Page du projet](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=fr) · [Montage en 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Guide en chinois traditionnel](../f50i/F50_B201_Guide_zh-Hant.pdf)
+
+**[Projet orange complet · 03](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)** · [F50I seul](../f50i/print/F50I_Orange_B201_X1C_PETG.3mf) · [Gabarit · 1:1](../f50i/F50I_Fit_1to1.pdf) · [Pièce d’essai facultative](../f50i/optional_fit/TEST_ONLY_B201_M2p5.3mf)
+
+| ![Support de pince avec fixation intégrée pour la caméra B201](../f50i/images/hero_1800.png) | ![B201 · M2.5 × 9 mm](../f50i/images/standoffs_1600.png) |
+|---|---|
+
+Mesurer les entraxes horizontal et vertical des trous intérieurs de la carte B201 (IMX291) de 38 × 38 × 1,5 mm. Les trous doivent former un carré de 27,8 à 29,2 mm de côté. La cote de 28 mm est une estimation sur photo. Le montage reste à vérifier sur pièces réelles.
+
+1. Débrancher l’alimentation et le câble USB. Fixer F50I sur J5, installer F6 et F61, puis **monter F60 avant la caméra** pour éviter de heurter l’objectif.
+2. Sur l’établi, orienter l’objectif vers soi. Passer deux des quatre vis M2,5 × 5 mm par les trous intérieurs en haut à gauche et en bas à droite. Fixer au dos deux entretoises en laiton M2,5 × 9 mm taraudées aux deux extrémités.
+3. Faire glisser la caméra vers le bas en gardant environ 2 mm entre les entretoises et le plan incliné. Aligner les fentes, plaquer les entretoises et poser les deux autres vis par l’arrière. Vérifier le dégagement de la fiche et passer le câble USB par l’ouverture centrale jusqu’à F52 en laissant du mou au poignet.
 
 Deux bras pour enseigner un geste à la main. L’opérateur déplace la poignée du bras de commande et actionne une gâchette. Le bras suiveur est conçu pour reproduire le geste et déplacer deux doigts parallèles grâce à un pignon et deux crémaillères opposées.
 
-**[Guide de montage et d’essais](BUILD.md)** · [Nomenclature](../../engineering/01_inputs/BOM.csv) · [Vue des pièces](../../workshop/Service.html)
+**[Guide de montage et d’essais](BUILD.md)** · [Nomenclature](../../engineering/01_inputs/BOM.csv) · [Vue des pièces](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/Service.html)
 
 ![Vue de face · SO-ARM103 · UH02H J](../../engineering/06_design/colors/J_cover.png)
 
@@ -22,9 +39,11 @@ Le bras de commande, violet et vert, porte la poignée. Le bras suiveur, orange 
 
 **[Dossier d’atelier · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Archive technique complète · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Sommes de contrôle](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
-[00 · Éprouvettes d’ajustement](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
+> Les archives v0.2.0 conservent les projets 01 et 03 d’origine. Utiliser les versions mises à jour indiquées plus haut.
 
-Décompresser le dossier entier et ouvrir `START.html` en local dans Chrome ou Edge. Dans le dépôt, commencer par [engineering/START.html](../../engineering/START.html). Pour retrouver une pièce, ouvrir [Service.html](../../workshop/Service.html) en local et saisir son code dans la liste en haut à droite. Par exemple, `F52` désigne le cache de sortie du câble de caméra sur le premier plateau rouge. Exporter le suivi en JSON avant de fermer. Le PDF interactif conserve ses coches séparément.
+[00 · Éprouvettes d’ajustement](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · v0.2.2](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/Service.html#F50I)
+
+Décompresser le dossier entier et ouvrir `START.html` en local dans Chrome ou Edge. Dans le dépôt, commencer par [engineering/START.html](../../engineering/START.html). Pour retrouver une pièce, ouvrir [Service.html](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/Service.html) en local et saisir son code dans la liste en haut à droite. Par exemple, `F52` désigne le cache de sortie du câble de caméra sur le premier plateau rouge. Exporter le suivi en JSON avant de fermer. Le PDF interactif conserve ses coches séparément.
 
 L’interface technique et les PDF d’origine sont en chinois traditionnel. Les repères anglais restent identiques dans les illustrations et les fichiers. **L** signifie *Leader* (commande), **F** signifie *Follower* (suiveur), **BUS** repère les câbles des servomoteurs et **CAM** le passage réservé à la caméra. Sur la pince, le côté gauche ou droit se lit en fin de référence, par exemple F62L et F62R.
 
@@ -34,9 +53,9 @@ L’interface technique et les PDF d’origine sont en chinois traditionnel. Les
 |---|---|---:|---:|---:|---:|
 | [01 Violet](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | Commande, structure et gâchette | 11 | 2 | 442,50 g | 44 h 08 |
 | [02 Vert](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | Poignée L51 et huit caches | 9 | 2 | 61,55 g | 7 h 16 |
-| [03 Orange](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | Suiveur, structure et transmission | 18 | 4 | 465,86 g | 47 h 38 |
+| [03 Orange](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | Suiveur, structure et transmission · F50I | 18 | 4 | 469,53 g | 48 h 41 |
 | [04 Rouge](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | Deux doigts et 16 caches | 18 | 2 | 74,72 g | 13 h 11 |
-| **Total** | **J** | **56** | **10** | **1 044,63 g** | **112 h 12** |
+| **Total** | **J** | **56** | **10** | **1 048,30 g** | **113 h 15** |
 
 L’estimation inclut les supports et les bordures d’adhérence. Ajouter séparément les éprouvettes, les gabarits et les réimpressions. Chaque fichier utilise un seul filament et s’imprime sans AMS. Avant de réserver plus de quatre jours d’impression pour l’ensemble, commencer par les [éprouvettes 00](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf).
 
@@ -62,7 +81,7 @@ Ces vues proviennent de la CAO et de simulations. La force de serrage et la char
 
 ## Fichiers techniques et origine
 
-[STEP L](../../engineering/04_cad/UH02H_Leader.step) · [STEP F](../../engineering/04_cad/UH02H_Follower.step) · [STEP F60–F65](../../engineering/04_cad/UH02H_ParallelTool.step) · [URDF](../../engineering/04_cad/kinematics/README.md) · [STEP/STL](../../engineering/04_cad/production_parts.json)
+[STEP L](../../engineering/04_cad/UH02H_Leader.step) · [STEP F](../../engineering/04_cad/UH02H_Follower.step) · [STEP F60–F65](../f50i/reference/SO103_F50I_Gripper_40mm.step) · [URDF](../../engineering/04_cad/kinematics/README.md) · [STEP/STL](../../engineering/04_cad/production_parts.json)
 
 Le système reprend la commande par démonstration et les interfaces des servomoteurs du [SO-101](https://github.com/TheRobotStudio/SO-ARM100) et adapte la pince parallèle du [SO-102](https://github.com/roboninecom/SO-ARM102). Consulter les [modifications et crédits](../../engineering/NOTICE.md) et les [licences par composant](../../LICENSING.md) avant redistribution.
 

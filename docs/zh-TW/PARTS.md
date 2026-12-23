@@ -2,11 +2,11 @@
 
 [English](../en/PARTS.md) · **繁體中文** · [हिन्दी](../hi/PARTS.md) · [Español](../es/PARTS.md) · [Français](../fr/PARTS.md) · [العربية](../ar/PARTS.md) · [বাংলা](../bn/PARTS.md) · [Русский](../ru/PARTS.md) · [Português](../pt/PARTS.md) · [Bahasa Indonesia](../id/PARTS.md) · [日本語](../ja/PARTS.md)
 
-[專案簡介](README.md) · [組裝與驗收](BUILD.md) · [互動清點表](../../print/v0.2.1/Checklist.html#zh-TW) · [3D 檢視](../../workshop/Service.html) · [圖解製作手冊](../../engineering/Guide_zh-TW.pdf)
+[專案簡介](README.md) · [組裝與驗收](BUILD.md) · [互動清點表](../../print/v0.2.2/Checklist.html#zh-TW) · [3D 檢視](../../workshop/Service.html) · [圖解製作手冊](../../engineering/Guide_zh-TW.pdf)
 
-> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　兩座轉台的中央支肋已接回下橫肋。使用 v0.2.0 壓縮包時，請先換成下方新版 01 和 03。其餘零件已印好的話，只需補印 L10 和 F10。
+> **[v0.2.2 · F50I · B201](README.md#f50i)**　請搭配 **03 橘色 v0.2.2** 與 v0.2.1 的 01、02、04。新版橘色已用一件 F50I 取代舊圖中的 F50。若已印好舊版橘色，升級只需補印 F50I，免裝舊款馬達卡座。
 >
-> [01 紫色](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 橘色](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+> [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 紫色](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 橘色](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
 56 件各印一份，已包含 24 片線蓋。每個色檔都從第 1 盤起算。圖示用來定位，拆卸順序請參閱手冊。
 
@@ -72,7 +72,7 @@
 
 ## 03 · 從動臂 · 橘色
 
-[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
+[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
 
 ### 列印盤 1 · 含支撐耗材 233.86 g · 列印時間 24 h 34 min
 
@@ -86,7 +86,7 @@
 | `F31` | 腕座 | 13.514 g | [STEP](../../engineering/04_cad/STEP/02/F31%20-%20Wrist%20saddle.step) | [STL](../../engineering/04_cad/STL/02/F31%20-%20Wrist%20saddle.stl) |
 | `F40` | 腕部轉接座 | 33.498 g | [STEP](../../engineering/04_cad/STEP/02/F40%20-%20Pitch%20and%20roll%20mount.step) | [STL](../../engineering/04_cad/STL/02/F40%20-%20Pitch%20and%20roll%20mount.stl) |
 
-### 列印盤 2 · 含支撐耗材 179.37 g · 列印時間 15 h 30 min
+### 列印盤 2 · 含支撐耗材 179.38 g · 列印時間 15 h 31 min
 
 **有支撐的零件**　F00, F01, F02, F10
 
@@ -97,13 +97,13 @@
 | `F02` | 控制板座 | 9.966 g | [STEP](../../engineering/04_cad/STEP/03F/F02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03F/F02%20-%20XIAO%20plate.stl) |
 | `F10` | 轉台 | 47.419 g | [STEP](../../print/v0.2.1/cad/F10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/F10%20-%20Turret.stl) |
 
-### 列印盤 3 · 含支撐耗材 47.22 g · 列印時間 6 h 07 min
+### 列印盤 3 · 含支撐耗材 50.88 g · 列印時間 7 h 10 min
 
-**有支撐的零件**　F50, F60
+**有支撐的零件**　F50I, F60
 
 | ID | 零件 | 零件淨重 | CAD | STL |
 |---|---|---:|---|---|
-| `F50` | 夾爪轉接座 | 11.936 g | [STEP](../../engineering/04_cad/STEP/04/F50%20-%20Gripper%20carrier.step) | [STL](../../engineering/04_cad/STL/04/F50%20-%20Gripper%20carrier.stl) |
+| `F50I` | 夾爪轉接座 · B201 | 16.415 g | [STEP](../../docs/f50i/cad/F50I_Orange_B201.step) | [STL](../../docs/f50i/stl/F50I_Orange_B201.stl) |
 | `F60` | 導向框 | 29.353 g | [STEP](../../engineering/04_cad/STEP/04/F60%20-%20Guide%20frame.step) | [STL](../../engineering/04_cad/STL/04/F60%20-%20Guide%20frame.stl) |
 
 ### 列印盤 4 · 含支撐耗材 5.41 g · 列印時間 1 h 26 min
@@ -160,4 +160,4 @@
 
 ![藏線蓋](../../workshop/cable-map.png)
 
-[專案簡介](README.md) · [組裝與驗收](BUILD.md) · [互動清點表](../../print/v0.2.1/Checklist.html#zh-TW) · [3D 檢視](../../workshop/Service.html) · [圖解製作手冊](../../engineering/Guide_zh-TW.pdf)
+[專案簡介](README.md) · [組裝與驗收](BUILD.md) · [互動清點表](../../print/v0.2.2/Checklist.html#zh-TW) · [3D 檢視](../../workshop/Service.html) · [圖解製作手冊](../../engineering/Guide_zh-TW.pdf)

@@ -2,11 +2,11 @@
 
 [English](../en/PARTS.md) · [繁體中文](../zh-TW/PARTS.md) · [हिन्दी](../hi/PARTS.md) · [Español](../es/PARTS.md) · [Français](../fr/PARTS.md) · [العربية](../ar/PARTS.md) · [বাংলা](../bn/PARTS.md) · **Русский** · [Português](../pt/PARTS.md) · [Bahasa Indonesia](../id/PARTS.md) · [日本語](../ja/PARTS.md)
 
-[Обзор](README.md) · [Сборка и испытания](BUILD.md) · [Интерактивный список](../../print/v0.2.1/Checklist.html#ru) · [3D-модель](../../workshop/Service.html) · [Иллюстрированное руководство](../../engineering/Guide_zh-TW.pdf)
+[Обзор](README.md) · [Сборка и испытания](BUILD.md) · [Интерактивный список](../../print/v0.2.2/Checklist.html#ru) · [3D-модель](../../workshop/Service.html) · [Иллюстрированное руководство](../../engineering/Guide_zh-TW.pdf)
 
-> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　Центральное ребро обеих поворотных опор теперь соединено с нижней перемычкой. Перед печатью замените проекты 01 и 03 из архивов v0.2.0. Если остальные детали уже готовы, перепечатайте только L10 и F10.
+> **[v0.2.2 · F50I · B201](README.md#f50i)**　Используйте **03 версии v0.2.2** вместе с 01, 02 и 04 версии v0.2.1. Оранжевый комплект уже содержит одну деталь F50I взамен F50 на старых чертежах. Если прежний комплект уже напечатан, допечатайте только F50I. Старый зажим двигателя не нужен.
 >
-> [01 Фиолетовый](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Оранжевый](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+> [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 Фиолетовый](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Оранжевый](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
 Напечатайте каждую из 56 деталей в одном экземпляре. Нумерация пластин для каждого цвета начинается с 1. Все 24 крышки уже учтены. Схемы показывают расположение крышек. Порядок снятия может отличаться.
 
@@ -72,7 +72,7 @@
 
 ## 03 · Ведомый · Оранжевый
 
-[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
+[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
 
 ### Пластина 1 · PETG с поддержками 233.86 g · Время печати 24 h 34 min
 
@@ -86,7 +86,7 @@
 | `F31` | Опора запястья | 13.514 g | [STEP](../../engineering/04_cad/STEP/02/F31%20-%20Wrist%20saddle.step) | [STL](../../engineering/04_cad/STL/02/F31%20-%20Wrist%20saddle.stl) |
 | `F40` | Крепление осей наклона и поворота запястья | 33.498 g | [STEP](../../engineering/04_cad/STEP/02/F40%20-%20Pitch%20and%20roll%20mount.step) | [STL](../../engineering/04_cad/STL/02/F40%20-%20Pitch%20and%20roll%20mount.stl) |
 
-### Пластина 2 · PETG с поддержками 179.37 g · Время печати 15 h 30 min
+### Пластина 2 · PETG с поддержками 179.38 g · Время печати 15 h 31 min
 
 **Детали с поддержками**　F00, F01, F02, F10
 
@@ -97,13 +97,13 @@
 | `F02` | Крепление платы управления | 9.966 g | [STEP](../../engineering/04_cad/STEP/03F/F02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03F/F02%20-%20XIAO%20plate.stl) |
 | `F10` | Поворотная платформа | 47.419 g | [STEP](../../print/v0.2.1/cad/F10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/F10%20-%20Turret.stl) |
 
-### Пластина 3 · PETG с поддержками 47.22 g · Время печати 6 h 07 min
+### Пластина 3 · PETG с поддержками 50.88 g · Время печати 7 h 10 min
 
-**Детали с поддержками**　F50, F60
+**Детали с поддержками**　F50I, F60
 
 | ID | Деталь | Масса детали | CAD | STL |
 |---|---|---:|---|---|
-| `F50` | Крепление захвата | 11.936 g | [STEP](../../engineering/04_cad/STEP/04/F50%20-%20Gripper%20carrier.step) | [STL](../../engineering/04_cad/STL/04/F50%20-%20Gripper%20carrier.stl) |
+| `F50I` | Крепление захвата · B201 | 16.415 g | [STEP](../../docs/f50i/cad/F50I_Orange_B201.step) | [STL](../../docs/f50i/stl/F50I_Orange_B201.stl) |
 | `F60` | Рама направляющих | 29.353 g | [STEP](../../engineering/04_cad/STEP/04/F60%20-%20Guide%20frame.step) | [STL](../../engineering/04_cad/STL/04/F60%20-%20Guide%20frame.stl) |
 
 ### Пластина 4 · PETG с поддержками 5.41 g · Время печати 1 h 26 min
@@ -160,4 +160,4 @@
 
 ![Крышки кабельных каналов](../../workshop/cable-map.png)
 
-[Обзор](README.md) · [Сборка и испытания](BUILD.md) · [Интерактивный список](../../print/v0.2.1/Checklist.html#ru) · [3D-модель](../../workshop/Service.html) · [Иллюстрированное руководство](../../engineering/Guide_zh-TW.pdf)
+[Обзор](README.md) · [Сборка и испытания](BUILD.md) · [Интерактивный список](../../print/v0.2.2/Checklist.html#ru) · [3D-модель](../../workshop/Service.html) · [Иллюстрированное руководство](../../engineering/Guide_zh-TW.pdf)

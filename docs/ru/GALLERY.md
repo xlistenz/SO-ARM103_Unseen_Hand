@@ -2,7 +2,7 @@
 
 [English](../en/GALLERY.md) · [繁體中文](../zh-TW/GALLERY.md) · [हिन्दी](../hi/GALLERY.md) · [Español](../es/GALLERY.md) · [Français](../fr/GALLERY.md) · [العربية](../ar/GALLERY.md) · [বাংলা](../bn/GALLERY.md) · **Русский** · [Português](../pt/GALLERY.md) · [Bahasa Indonesia](../id/GALLERY.md) · [日本語](../ja/GALLERY.md)
 
-[Обзор](README.md)　·　18 PNG　·　UH02H
+[Обзор](README.md)　·　18 PNG · [F50I · Основание захвата со встроенным креплением камеры B201](README.md#f50i)　·　UH02H
 
 На иллюстрациях показаны CAD-модель и результаты моделирования движения. Силу захвата и грузоподъёмность ещё предстоит измерить на физическом прототипе.
 

@@ -2,11 +2,11 @@
 
 [English](../en/PARTS.md) · [繁體中文](../zh-TW/PARTS.md) · [हिन्दी](../hi/PARTS.md) · [Español](../es/PARTS.md) · [Français](../fr/PARTS.md) · [العربية](../ar/PARTS.md) · [বাংলা](../bn/PARTS.md) · [Русский](../ru/PARTS.md) · [Português](../pt/PARTS.md) · **Bahasa Indonesia** · [日本語](../ja/PARTS.md)
 
-[Ikhtisar](README.md) · [Perakitan dan pengujian](BUILD.md) · [Daftar periksa interaktif](../../print/v0.2.1/Checklist.html#id) · [Tampilan 3D](../../workshop/Service.html) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
+[Ikhtisar](README.md) · [Perakitan dan pengujian](BUILD.md) · [Daftar periksa interaktif](../../print/v0.2.2/Checklist.html#id) · [Tampilan 3D](../../workshop/Service.html) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
 
-> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　Rusuk tengah pada kedua dudukan putar kini menyatu dengan palang bawah. Ganti proyek 01 dan 03 dari arsip v0.2.0 sebelum mencetak. Jika komponen lain sudah dicetak, cukup cetak ulang L10 dan F10.
+> **[v0.2.2 · F50I · B201](README.md#f50i)**　Gunakan **03 v0.2.2** bersama 01, 02 dan 04 dari v0.2.1. Proyek oranye sudah memuat satu F50I sebagai pengganti F50 pada gambar lama. Jika versi lama sudah dicetak, cukup cetak F50I. Klip motor lama tidak diperlukan.
 >
-> [01 Ungu](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Oranye](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+> [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 Ungu](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Oranye](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
 Cetak masing-masing dari 56 komponen satu kali. Nomor pelat dimulai dari 1 untuk setiap warna. Jumlah ini sudah termasuk 24 penutup. Gambar menunjukkan letak penutup. Urutan pelepasan dapat berbeda.
 
@@ -72,7 +72,7 @@ Cetak masing-masing dari 56 komponen satu kali. Nomor pelat dimulai dari 1 untuk
 
 ## 03 · Pengikut · Oranye
 
-[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
+[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
 
 ### Pelat 1 · PETG termasuk penyangga 233.86 g · Waktu cetak 24 h 34 min
 
@@ -86,7 +86,7 @@ Cetak masing-masing dari 56 komponen satu kali. Nomor pelat dimulai dari 1 untuk
 | `F31` | Penyangga pergelangan | 13.514 g | [STEP](../../engineering/04_cad/STEP/02/F31%20-%20Wrist%20saddle.step) | [STL](../../engineering/04_cad/STL/02/F31%20-%20Wrist%20saddle.stl) |
 | `F40` | Dudukan sumbu tekuk dan putar pergelangan | 33.498 g | [STEP](../../engineering/04_cad/STEP/02/F40%20-%20Pitch%20and%20roll%20mount.step) | [STL](../../engineering/04_cad/STL/02/F40%20-%20Pitch%20and%20roll%20mount.stl) |
 
-### Pelat 2 · PETG termasuk penyangga 179.37 g · Waktu cetak 15 h 30 min
+### Pelat 2 · PETG termasuk penyangga 179.38 g · Waktu cetak 15 h 31 min
 
 **Komponen dengan penyangga**　F00, F01, F02, F10
 
@@ -97,13 +97,13 @@ Cetak masing-masing dari 56 komponen satu kali. Nomor pelat dimulai dari 1 untuk
 | `F02` | Dudukan papan kendali | 9.966 g | [STEP](../../engineering/04_cad/STEP/03F/F02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03F/F02%20-%20XIAO%20plate.stl) |
 | `F10` | Meja putar | 47.419 g | [STEP](../../print/v0.2.1/cad/F10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/F10%20-%20Turret.stl) |
 
-### Pelat 3 · PETG termasuk penyangga 47.22 g · Waktu cetak 6 h 07 min
+### Pelat 3 · PETG termasuk penyangga 50.88 g · Waktu cetak 7 h 10 min
 
-**Komponen dengan penyangga**　F50, F60
+**Komponen dengan penyangga**　F50I, F60
 
 | ID | Komponen | Massa komponen | CAD | STL |
 |---|---|---:|---|---|
-| `F50` | Dudukan penjepit | 11.936 g | [STEP](../../engineering/04_cad/STEP/04/F50%20-%20Gripper%20carrier.step) | [STL](../../engineering/04_cad/STL/04/F50%20-%20Gripper%20carrier.stl) |
+| `F50I` | Dudukan penjepit · B201 | 16.415 g | [STEP](../../docs/f50i/cad/F50I_Orange_B201.step) | [STL](../../docs/f50i/stl/F50I_Orange_B201.stl) |
 | `F60` | Rangka pemandu | 29.353 g | [STEP](../../engineering/04_cad/STEP/04/F60%20-%20Guide%20frame.step) | [STL](../../engineering/04_cad/STL/04/F60%20-%20Guide%20frame.stl) |
 
 ### Pelat 4 · PETG termasuk penyangga 5.41 g · Waktu cetak 1 h 26 min
@@ -160,4 +160,4 @@ Cetak masing-masing dari 56 komponen satu kali. Nomor pelat dimulai dari 1 untuk
 
 ![Penutup kabel](../../workshop/cable-map.png)
 
-[Ikhtisar](README.md) · [Perakitan dan pengujian](BUILD.md) · [Daftar periksa interaktif](../../print/v0.2.1/Checklist.html#id) · [Tampilan 3D](../../workshop/Service.html) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
+[Ikhtisar](README.md) · [Perakitan dan pengujian](BUILD.md) · [Daftar periksa interaktif](../../print/v0.2.2/Checklist.html#id) · [Tampilan 3D](../../workshop/Service.html) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)

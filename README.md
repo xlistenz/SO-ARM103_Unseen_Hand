@@ -2,11 +2,28 @@
 
 **English** · [繁體中文](docs/zh-TW/README.md) · [हिन्दी](docs/hi/README.md) · [Español](docs/es/README.md) · [Français](docs/fr/README.md) · [العربية](docs/ar/README.md) · [বাংলা](docs/bn/README.md) · [Русский](docs/ru/README.md) · [Português](docs/pt/README.md) · [Bahasa Indonesia](docs/id/README.md) · [日本語](docs/ja/README.md)
 
-> **[v0.2.1 · L10 / F10](./print/v0.2.1/README.md)**　The centre rib now joins the lower rail on both turrets. Replace 01 and 03 from the v0.2.0 archives before printing. Already printed the rest? Use the two single-part files.
+> **[v0.2.2 · F50I · B201](README.md#f50i)**　Use **03 v0.2.2** with 01, 02 and 04 from v0.2.1. It includes one F50I in place of F50. If you already printed the earlier orange set, print just F50I for the upgrade. Skip the old motor clip. Earlier drawings show F50.
 >
-> [01 Purple](./print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Orange](./print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](./print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](./print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+> [v0.2.1 · L10 / F10](./print/v0.2.1/README.md) · [01 Purple](./print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Orange](./print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](./print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](./print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
-[Assembly and tests](docs/en/BUILD.md) · [Parts catalogue](docs/en/PARTS.md) · [Interactive checklist](./print/v0.2.1/Checklist.html#en) · [Illustrated guide](./engineering/Guide_zh-TW.pdf)
+[Assembly and tests](docs/en/BUILD.md) · [Parts catalogue](docs/en/PARTS.md) · [Interactive checklist](./print/v0.2.2/Checklist.html#en) · [Illustrated guide](./engineering/Guide_zh-TW.pdf)
+
+<a id="f50i"></a>
+
+## F50I · One-piece gripper carrier with B201 camera mount
+
+[Project page](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=en) · [Installation in 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Guide in Traditional Chinese](./docs/f50i/F50_B201_Guide_zh-Hant.pdf)
+
+**[Full orange project · 03](./print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)** · [F50I only](./docs/f50i/print/F50I_Orange_B201_X1C_PETG.3mf) · [Fit card · 1:1](./docs/f50i/F50I_Fit_1to1.pdf) · [Optional test piece](./docs/f50i/optional_fit/TEST_ONLY_B201_M2p5.3mf)
+
+| ![One-piece gripper carrier with B201 camera mount](./docs/f50i/images/hero_1800.png) | ![B201 · M2.5 × 9 mm](./docs/f50i/images/standoffs_1600.png) |
+|---|---|
+
+Measure both spacings between the inner holes on the 38 × 38 × 1.5 mm B201 (IMX291) board. The pattern must be square, 27.8–29.2 mm per side. The 28 mm estimate comes from a photo. Physical fit is untested.
+
+1. Disconnect power and USB. Mount F50I on J5, fit F6 and F61, then **install F60 before the camera** so the frame clears the lens.
+2. On the bench, face the lens toward you. Use two of four M2.5 × 5 mm screws from the front to attach two 9 mm M2.5 female–female brass standoffs behind the top-left and bottom-right inner holes.
+3. Slide the camera down the slope with the standoffs about 2 mm clear of the surface. Align the slots, seat the posts and fit the other two screws from behind. Check plug clearance and route USB through the central window to F52, leaving slack at the wrist.
 
 Guide the **leader** by hand and squeeze the trigger. The **follower** is designed to mirror the pose and move two parallel fingers on a pair of steel rods. The branching PETG frame leaves the joints accessible, while 24 removable covers hide the servo wiring and reserve a separate path to a wrist camera.
 
@@ -14,7 +31,7 @@ Guide the **leader** by hand and squeeze the trigger. The **follower** is design
 
 The purple and green leader carries the grip and trigger. The orange and red follower carries the parallel gripper.　[**Gallery · 18 PNG**](docs/en/GALLERY.md)
 
-**[Build and test a pair](docs/en/BUILD.md)** · [Bill of materials](./engineering/01_inputs/BOM.csv) · [Open the CAD](./print/v0.2.1/README.md) · [Design source](./engineering/src/) · [Contribute](./CONTRIBUTING.md)
+**[Build and test a pair](docs/en/BUILD.md)** · [Bill of materials](./engineering/01_inputs/BOM.csv) · [Open the CAD](./print/v0.2.2/README.md) · [Design source](./engineering/src/) · [Contribute](./CONTRIBUTING.md)
 
 > **Digital prototype · UH02H · colourway J.** CAD, slicing and selected motion paths have been checked digitally. Physical assembly, grip, fatigue life and the **100 g** payload goal remain unverified. Avoid full extension even when empty. Confirm the leader's supply voltage before applying power. This release contains mechanical designs and offline simulations. Firmware and motor control are separate work.
 
@@ -22,11 +39,13 @@ The purple and green leader carries the grip and trigger. The orange and red fol
 
 **[Workshop kit · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Full engineering archive · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Checksums](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
-[00 · Fit samples](./engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](./workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](./workshop/Service.html)
+> The v0.2.0 archives still contain the original 01 and 03. Use the updated projects linked above.
 
-- **Building one pair?** Extract the workshop kit and open `J_Print/START.html`. Try project **00** first. Then print the four numbered colour projects once each. The full archive contains the same parts and additional engineering data.
+[00 · Fit samples](./engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](./workshop/FieldCard_zh-TW.pdf)　·　[3D · v0.2.2](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/Service.html#F50I)
+
+- **Building one pair?** Extract the workshop kit and open `J_Print/START.html`. Try project **00** first. For 01–04, use the table below in place of the archived print files. Print each project once.
 - **Studying the design?** Extract the full archive and open `v02/START.html`. In a clone, start at [engineering/START.html](./engineering/START.html). Open the downloaded HTML files locally in a current browser with WebGL 2. GitHub's file preview displays the source.
-- **Checking a part?** Open [the J parts viewer](./workshop/Service.html) locally. Search a code such as `F52`, inspect its plate and slide the cover along its removal path. Export the JSON before closing. The [two-sided A4 field card](./workshop/FieldCard_zh-TW.pdf) has separate PDF checkboxes.
+- **Checking a part?** Open [the J parts viewer](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/Service.html) locally. Search a code such as `F52`, inspect its plate and slide the cover along its removal path. Export the JSON before closing. The [two-sided A4 field card](./workshop/FieldCard_zh-TW.pdf) has separate PDF checkboxes.
 
 The original drawings, PDFs and engineering interfaces use Traditional Chinese. The translated guides and parts catalogues share the identifiers on the drawings. `L` and `F` at the beginning identify leader and follower. At the end they identify a side, as in `F62L` and `F62R`. `BUS` identifies servo cables and `CAM` the camera route.
 
@@ -36,19 +55,19 @@ The original drawings, PDFs and engineering interfaces use Traditional Chinese. 
 |---|---|---:|---:|---:|---:|
 | [01 Purple](./print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | Leader frame, wrist, handle base and trigger | 11 | 2 | 442.50 g | 44 h 08 |
 | [02 Green](./print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | Grip L51 and eight covers | 9 | 2 | 61.55 g | 7 h 16 |
-| [03 Orange](./print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | Follower frame, wrist, gripper frame and drive | 18 | 4 | 465.86 g | 47 h 38 |
+| [03 Orange](./print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | Follower frame, wrist, gripper frame and drive · F50I | 18 | 4 | 469.53 g | 48 h 41 |
 | [04 Red](./print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | Two sliding fingers and sixteen covers | 18 | 2 | 74.72 g | 13 h 11 |
-| **Total** | **One pair** | **56** | **10** | **1,044.63 g** | **112 h 12** |
+| **Total** | **One pair** | **56** | **10** | **1,048.30 g** | **113 h 15** |
 
-Estimates include brims and supports. Allow extra for the [fit samples](./engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf), gauges and repeat prints. The projects target an X1 Carbon with a 0.4 mm nozzle, textured PEI and Generic PETG. No AMS is needed. Keep the object overrides and plate orientations. Check [the plate list](./print/v0.2.1/checks/parts.csv) before printing. Plate numbers restart in each project.
+Estimates include brims and supports. Allow extra for the [fit samples](./engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf), gauges and repeat prints. The projects target an X1 Carbon with a 0.4 mm nozzle, textured PEI and Generic PETG. No AMS is needed. Keep the object overrides and plate orientations. Check [the plate list](./print/v0.2.2/checks/parts.csv) before printing. Plate numbers restart in each project.
 
 ## What changed
 
 The design uses the joint layout and teaching arrangement of [TheRobotStudio's SO-101](https://github.com/TheRobotStudio/SO-ARM100) and adapts the parallel gripper from [Robonine's SO-102](https://github.com/roboninecom/SO-ARM102). It is an independent design. The reference hardware is **one SO-ARM101 Pro Kit**, two uncut **Ø6 × 125 mm** rods and two **MF106 6 × 10 × 3 mm** flanged bearings. Verify the actual fastener assortment, servo variants and cable lengths before printing.
 
 - **Frame.** Sixteen volumetric optimization runs informed the branches of four long links. Rounded solids were rebuilt around joint interfaces, fastener access and cable channels. The grip, trigger and fingers use complementary open profiles. Explore [the density fields](./engineering/06_design/Topology.html) and [the shape generators](./engineering/src/grove.py).
-- **Parallel motion.** An 18-tooth pinion drives two opposing racks. Both fingers ride on both rods. The two bearings back the racks. The model spans **0–84 mm**, with operating margins to be set during commissioning. See [the gripper STEP](./engineering/04_cad/UH02H_ParallelTool.step).
-- **Wiring.** Across [840 paired views](./engineering/06_design/conceal/paths.html), the extended covers reduced projected visible servo-wire area by **44.1%** against the short covers, or **40.9%** with the camera route included. These estimates exclude connectors, shadows and mutual occlusion. Exposed service loops allow joint motion. No camera or camera mount is supplied.
+- **Parallel motion.** An 18-tooth pinion drives two opposing racks. Both fingers ride on both rods. The two bearings back the racks. The model spans **0–84 mm**, with operating margins to be set during commissioning. See [the gripper STEP](./docs/f50i/reference/SO103_F50I_Gripper_40mm.step).
+- **Wiring.** Across [840 paired views](./engineering/06_design/conceal/paths.html), the extended covers reduced projected visible servo-wire area by **44.1%** against the short covers, or **40.9%** with the camera route included. These estimates exclude connectors, shadows and mutual occlusion. Exposed service loops allow joint motion. Source the camera, cable, standoffs and screws separately.
 
 ## Mechanisms and motion
 

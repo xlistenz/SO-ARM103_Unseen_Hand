@@ -2,7 +2,7 @@
 
 **English** · [繁體中文](../zh-TW/GALLERY.md) · [हिन्दी](../hi/GALLERY.md) · [Español](../es/GALLERY.md) · [Français](../fr/GALLERY.md) · [العربية](../ar/GALLERY.md) · [বাংলা](../bn/GALLERY.md) · [Русский](../ru/GALLERY.md) · [Português](../pt/GALLERY.md) · [Bahasa Indonesia](../id/GALLERY.md) · [日本語](../ja/GALLERY.md)
 
-[Overview](README.md)　·　18 PNG　·　UH02H
+[Overview](README.md)　·　18 PNG · [F50I · One-piece gripper carrier with B201 camera mount](README.md#f50i)　·　UH02H
 
 These CAD views show the intended motion. The simulated grasps do not establish how much weight the physical gripper can hold.
 

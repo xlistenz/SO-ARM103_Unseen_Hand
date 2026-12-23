@@ -2,17 +2,27 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · **Français** · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　La nervure centrale des deux tourelles rejoint désormais la traverse inférieure. Remplacez les projets 01 et 03 des archives v0.2.0 avant impression. Si les autres pièces sont déjà imprimées, seuls L10 et F10 sont à réimprimer.
+> **[v0.2.2 · F50I · B201](README.md#f50i)**　Utiliser **03 v0.2.2** avec 01, 02 et 04 de la v0.2.1. Le projet orange contient déjà un support F50I qui remplace le F50 des anciens plans. Si les pièces orange sont déjà imprimées, imprimer uniquement F50I. L’ancien clip moteur est inutile.
 >
-> [01 Violet](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Orange](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+> [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 Violet](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Orange](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
-[Vue d’ensemble](README.md) · [Catalogue des pièces](PARTS.md) · [Liste de contrôle interactive](../../print/v0.2.1/Checklist.html#fr) · [Manuel illustré](../../engineering/Guide_zh-TW.pdf)
+[Vue d’ensemble](README.md) · [Catalogue des pièces](PARTS.md) · [Liste de contrôle interactive](../../print/v0.2.2/Checklist.html#fr) · [Manuel illustré](../../engineering/Guide_zh-TW.pdf)
+
+## F50I · [Support de pince avec fixation intégrée pour la caméra B201](README.md#f50i)
+
+Débrancher l’alimentation et le câble USB. Fixer F50I sur J5, installer F6 et F61, puis **monter F60 avant la caméra** pour éviter de heurter l’objectif.
+
+Garder le poignet séparé de J4 et laisser J5 et F6 débranchés. Glisser F6 par le côté +X. Poser les quatre vis arrière PA2 × 6, d’abord 41 et 48, puis 47 et 46 par les ouvertures de service de F40. Brancher J5 avant de refermer le poignet.
+
+[Page du projet](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=fr) · [Montage en 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Guide en chinois traditionnel](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 ## Montage, réglage et validation
 
 [Revenir aux quatre projets 3MF](README.md) · [Manuel illustré](../../engineering/Guide_zh-TW.pdf) · [Fiche A4](../../workshop/FieldCard_zh-TW.pdf)
 
 **[Dossier d’atelier · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Archive technique complète · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Sommes de contrôle](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+
+> Les archives v0.2.0 conservent les projets 01 et 03 d’origine. Utiliser les versions mises à jour indiquées plus haut.
 
 [00 · Éprouvettes d’ajustement](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -34,7 +44,7 @@ Comparer le contenu réel d’un [Pro Kit](https://robotkingdom.com.tw/product/s
 1. Ouvrir [00](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf) comme projet Bambu Studio. Vérifier le [profil](../../engineering/05_bambu/saved_parameters.json) pour X1 Carbon, buse de 0,4 mm, plateau PEI texturé et Generic PETG. Réglages initiaux de la buse et du lit à 255 et 70 °C, première couche de 0,20 mm, débit volumique maximal de 10 mm³/s et rapport de débit de 0,95. Contrôler le séchage et l’étalonnage pour chaque bobine.
 2. Imprimer d’abord 00A pour les ajustements, puis 00B pour la transmission et 00C pour les branches fines. Un jeu représente 28 échantillons, 97,78 g et 14 h 53. Mesurer la collerette du MF106 et essayer Q06, Q07 et Q10. Le modèle suppose un diamètre de 11,2 mm et une épaisseur de 0,6 mm. Vérifier que les deux coulisseaux glissent sans coincer.
 3. L’ergot H dépasse de 0,21 mm de chaque côté. Si Q12 et Q13 restent trop serrées après refroidissement et nettoyage, essayer l’[échantillon court VJ](../../engineering/05_bambu/options/UnseenHand_Fit_Options_X1C_PETG_v02.3mf) de 0,16 mm. En cas de réussite, remplacer uniquement les caches concernés par leurs [variantes J016](../../engineering/05_bambu/colors/J016/). Ne pas les superposer. Examiner les empreintes après dix cycles de montage et démontage.
-4. Imprimer une seule fois les quatre projets J. Conserver les orientations, supports, modificateurs et réglages individuels. Les plateaux de chaque fichier sont numérotés à partir de 1. Consulter l’[inventaire](../../print/v0.2.1/checks/parts.csv) et les [coupes des supports](../../engineering/Supports.html). Nettoyer particulièrement L02, F02 et le dos des longs segments. Imprimer les [gabarits](../../engineering/Templates_1to1_zh-TW.pdf) à 100 % et mesurer la règle de contrôle.
+4. Imprimer une seule fois les quatre projets J. Conserver les orientations, supports, modificateurs et réglages individuels. Les plateaux de chaque fichier sont numérotés à partir de 1. Consulter l’[inventaire](../../print/v0.2.2/checks/parts.csv) et les [coupes des supports](../../engineering/Supports.html). Nettoyer particulièrement L02, F02 et le dos des longs segments. Imprimer les [gabarits](../../engineering/Templates_1to1_zh-TW.pdf) à 100 % et mesurer la règle de contrôle.
 
 ## 3 · Monter les deux bras par sous-ensembles
 
@@ -45,8 +55,8 @@ Comparer le contenu réel d’un [Pro Kit](https://robotkingdom.com.tw/product/s
 
 1. Utiliser le préfixe L ou F du bras concerné. Fixer chaque base 00 avec deux serre-joints. Vérifier le centrage de J1, les deux disques et la vis centrale avant d’insérer le servo. Suivre la vue de montage pour le support 01, la carte sur 02 et la tourelle 10. Dégager les connecteurs.
 2. Poser le siège 11 sans le serrer. Introduire J2 par le haut et fixer avec quatre PA2. Faire coulisser la fourche 20 sur les deux disques sans écarter les branches de force. Vérifier les appuis puis poser quatre M3 de chaque côté. Monter J3 dans 20 et engager 30 sur les deux disques. Présenter 31 au bout de 30 et fixer J4 avec quatre PA2.
-3. Assembler le poignet à part. Insérer J5 sans palonnier dans 40 et fixer avec deux PA2. Centrer le palonnier, poser la vis M3 centrale puis fixer 50 avec quatre M3 tant que les trous sont accessibles. Sur L, insérer L51 par le bas, ajuster les faces et fixer avec une PA2. Vérifier le sens de J6 avant de visser la gâchette L60 au palonnier.
-4. Sur F, fixer J6 à F50 avec les quatre PA2. Utiliser les ouvertures de service de F40 pour atteindre les vis intérieures. Essayer Q08. Aligner les quatre ergots du pignon F61 à 18 dents avec le palonnier puis poser la M3 centrale. Arrêter si les quatre appuis ne portent pas simultanément. Une charge mal répartie peut abaisser le coefficient de sécurité sous 1. Ne jamais corriger un défaut de centrage par serrage.
+3. Assembler le poignet à part. Insérer J5 sans palonnier dans 40 et fixer avec deux PA2. Centrer le palonnier, poser la vis M3 centrale puis fixer L50 / F50I avec quatre M3 tant que les trous sont accessibles. Sur L, insérer L51 par le bas, ajuster les faces et fixer avec une PA2. Vérifier le sens de J6 avant de visser la gâchette L60 au palonnier.
+4. Sur F, fixer F6 à F50I avec les quatre PA2. Utiliser les ouvertures de service de F40 pour atteindre les vis intérieures. Essayer Q08. Aligner les quatre ergots du pignon F61 à 18 dents avec le palonnier puis poser la M3 centrale. Arrêter si les quatre appuis ne portent pas simultanément. Une charge mal répartie peut abaisser le coefficient de sécurité sous 1. Ne jamais corriger un défaut de centrage par serrage.
 5. Raccorder J5 avant de refermer le poignet. Engager l’ensemble sur les disques de J4 sans pincer le faisceau sous la fourche. Poser quatre M3 sur chaque face.
 
 ## 4 · Synchroniser la pince
@@ -82,7 +92,7 @@ Pour retirer le câble de la caméra, déposer F52 avant F41. Laisser le câble 
 
 Poser les câbles latéralement, en laissant des boucles libres à la base, à l’épaule et au poignet. Le modèle retient Ø3,2 mm pour BUS. Sur le tronçon 34, vérifier que la longueur souple utile entre connecteurs atteint environ 145,6 mm pour le trajet prévu. Surveiller 45b et 56 en déplaçant le poignet. Pour déposer F43, libérer les languettes et soulever d’environ 2,5 mm. Poursuivre en biais vers le coude pour éviter 56b. Consulter la [vue de maintenance](../../workshop/Service.html) pour chaque cache.
 
-CAM réserve un trajet d’environ 684 mm pour un câble de Ø4 mm. Vérifier le passage du connecteur et le jeu en mouvement. La caméra, son câble et son support sont hors kit. Le canal peut rester vide sous ses caches.
+CAM réserve un trajet d’environ 684 mm pour un câble de Ø4 mm. Vérifier le passage du connecteur et le jeu en mouvement. La caméra, son câble, les entretoises et les vis sont hors kit. Le canal peut rester vide sous ses caches.
 
 ## 6 · Évaluer les limites et consigner les essais
 
@@ -103,4 +113,4 @@ Pour modifier la conception, suivre les [instructions de reconstruction](../../e
 
 ![Caches de câbles · BUS / CAM](../../workshop/cable-map.png)
 
-[Vue d’ensemble](README.md) · [Catalogue des pièces](PARTS.md) · [Liste de contrôle interactive](../../print/v0.2.1/Checklist.html#fr) · [Manuel illustré](../../engineering/Guide_zh-TW.pdf)
+[Vue d’ensemble](README.md) · [Catalogue des pièces](PARTS.md) · [Liste de contrôle interactive](../../print/v0.2.2/Checklist.html#fr) · [Manuel illustré](../../engineering/Guide_zh-TW.pdf)

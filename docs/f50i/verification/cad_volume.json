@@ -1,0 +1,66 @@
+{
+  "method": "Compare sum of solids less shared region with independently reloaded design STEP. OCCT BRepGProp.VolumePropertiesGK, EPS=1e-6. Periodic exterior divided at X=0, preserving a single solid. Fixed-order volume reported separately, not used as design volume.",
+  "reloaded_faces": 303,
+  "reloaded_solids": 1,
+  "valid": true,
+  "step_sha256": "d461eff7b690d49f350bbd44f37fda0986297be25e80135079bb24e21e3f6825",
+  "adaptive_readback_volume_mm3": 13793.658900547915,
+  "adaptive_returned_error": 8.675534026701919e-07,
+  "reference_partition_mm3": 13793.653947497609,
+  "absolute_difference_mm3": 0.004953050305630313,
+  "fixed_order_readback_mm3": 13786.74950110961,
+  "new_extension_blank_rounded_mm3": 5128.047,
+  "new_extension_plate_only_saving_pct": 24.273965010578237,
+  "rebuild": {
+    "executed": "source/rebuild.py with empty --work directory, shipped H1 densities and input/F50.step",
+    "stl_identical": true,
+    "stl_sha256": "7f1476aa18622f3bbda8cb48c967200f380b663c20909ee6990aefdd6b86d496",
+    "contours_identical": true,
+    "step_data_identical_excluding_header": false,
+    "normalized_step_identical": true,
+    "normalization": "Omit header date and normalize OCCT translator sequence number in PRODUCT name",
+    "normalized_step_data_sha256": "b527119999d674030027034925423d062698be8f4c6e7eb2130c557167ccf3c8",
+    "source_data_sha256": "cee280b46531bc514ae099880d53b42c9cebf947e8a3d427cd1b99e4663632c5",
+    "rebuild_data_sha256": "a9526b26b5b58d4eaa144d44f1f9269073bca01c45242cf4102f399a805b2900",
+    "adaptive_readback_volume_mm3": 13793.658900547915,
+    "adaptive_returned_error": 8.675534026701919e-07,
+    "internal_union_check": {
+      "source_sha256": "961dce9ad8f23b99f2ac87a83ae57597cc02993666f8b37ad37015520419ad88",
+      "G_from_native": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.2
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "stock_mm3": 10043.229785343534,
+      "camera_extension_mm3": 3883.2672555812946,
+      "shared_mm3": 132.84282025091244,
+      "intersection_solids": 1,
+      "combined_mm3": 13793.659687288015,
+      "union_error_mm3": 0.005466614098452283,
+      "missing_from_original_mm3": 0,
+      "entities": 1,
+      "valid": true
+    }
+  }
+}

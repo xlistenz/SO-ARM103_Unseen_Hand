@@ -1,0 +1,72 @@
+{
+  "source_sha256": "a586169ce6c661223c0bd65243da398cd7491d1fd4d83b5882634ead805c2927",
+  "file_sha256": "05bd9e8776464ceb74236f3d9bb311a960d0b6a4c3d483ecaabcf8b4f3c593bc",
+  "plate": 3,
+  "changed_plate_codes": [
+    "F50I",
+    "F60"
+  ],
+  "checked_object_count": 18,
+  "unmodified_others": 17,
+  "filament_and_project_settings_unchanged": true,
+  "old_F50_remaining": 0,
+  "same_mesh_xml_as_single": true,
+  "F50I_triangles": 435312,
+  "nominal_bottom_F50I_mm": -5e-07,
+  "nominal_bottom_F60_positive_geometry_mm": 0.0,
+  "convex_xy_gap_to_other_plate_objects_mm": {
+    "F60 - Guide frame": 17.2031
+  },
+  "changed_archive_entries": [
+    "Metadata/plate_3.png",
+    "Metadata/plate_3_small.png",
+    "Metadata/plate_no_light_3.png",
+    "Metadata/top_3.png",
+    "Metadata/pick_3.png",
+    "3D/3dmodel.model",
+    "3D/Objects/object_11.model",
+    "Metadata/model_settings.config"
+  ],
+  "F50I_settings": {
+    "name": "F50I - B201 integrated gripper carrier",
+    "extruder": "1",
+    "bottom_shell_layers": "7",
+    "bottom_shell_thickness": "1.12",
+    "brim_type": "outer_only",
+    "brim_width": "4",
+    "brim_object_gap": "0.18",
+    "enable_support": "1",
+    "inner_wall_speed": "55,55",
+    "layer_height": "0.16",
+    "outer_wall_speed": "34,34",
+    "sparse_infill_density": "30%",
+    "sparse_infill_pattern": "gyroid",
+    "support_bottom_z_distance": "0.24",
+    "support_top_z_distance": "0.24",
+    "top_shell_layers": "7",
+    "top_shell_thickness": "1.12",
+    "top_surface_speed": "36,36",
+    "wall_loops": "5",
+    "support_type": "normal(auto)",
+    "support_style": "snug",
+    "support_threshold_angle": "38",
+    "support_remove_small_overhang": "0",
+    "support_interface_spacing": "0.4",
+    "support_interface_top_layers": "3",
+    "support_interface_bottom_layers": "2",
+    "support_object_xy_distance": "0.4",
+    "support_on_build_plate_only": "0",
+    "bridge_speed": "17,17",
+    "overhang_1_4_speed": "27,27",
+    "overhang_2_4_speed": "20,20",
+    "overhang_3_4_speed": "15,15",
+    "initial_layer_speed": "21,21",
+    "initial_layer_infill_speed": "30,30",
+    "outer_wall_acceleration": "1300,1300"
+  },
+  "second_slice": {
+    "warning": "",
+    "total_grams": 50.94437789916992,
+    "seconds": 25833.275390625
+  }
+}

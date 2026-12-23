@@ -2,7 +2,7 @@
 
 [English](../en/GALLERY.md) · **繁體中文** · [हिन्दी](../hi/GALLERY.md) · [Español](../es/GALLERY.md) · [Français](../fr/GALLERY.md) · [العربية](../ar/GALLERY.md) · [বাংলা](../bn/GALLERY.md) · [Русский](../ru/GALLERY.md) · [Português](../pt/GALLERY.md) · [Bahasa Indonesia](../id/GALLERY.md) · [日本語](../ja/GALLERY.md)
 
-[專案簡介](README.md)　·　18 PNG　·　UH02H
+[專案簡介](README.md)　·　18 PNG · [F50I · 夾爪與 B201 腕部相機一體座](README.md#f50i)　·　UH02H
 
 以下為 CAD 渲染和動作模擬。實機夾持力與可搬運重量仍待量測。
 

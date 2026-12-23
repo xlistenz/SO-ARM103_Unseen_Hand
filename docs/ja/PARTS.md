@@ -2,11 +2,11 @@
 
 [English](../en/PARTS.md) · [繁體中文](../zh-TW/PARTS.md) · [हिन्दी](../hi/PARTS.md) · [Español](../es/PARTS.md) · [Français](../fr/PARTS.md) · [العربية](../ar/PARTS.md) · [বাংলা](../bn/PARTS.md) · [Русский](../ru/PARTS.md) · [Português](../pt/PARTS.md) · [Bahasa Indonesia](../id/PARTS.md) · **日本語**
 
-[概要](README.md) · [組み立てと検証](BUILD.md) · [対話式チェックリスト](../../print/v0.2.1/Checklist.html#ja) · [3D 表示](../../workshop/Service.html) · [図解マニュアル](../../engineering/Guide_zh-TW.pdf)
+[概要](README.md) · [組み立てと検証](BUILD.md) · [対話式チェックリスト](../../print/v0.2.2/Checklist.html#ja) · [3D 表示](../../workshop/Service.html) · [図解マニュアル](../../engineering/Guide_zh-TW.pdf)
 
-> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　両方の旋回台で中央のリブを下側の横桟につなぎました。v0.2.0 のアーカイブを使う場合は、印刷前に 01 と 03 を差し替えてください。他の部品が印刷済みなら、L10 と F10 だけを再印刷できます。
+> **[v0.2.2 · F50I · B201](README.md#f50i)**　**03 は v0.2.2**、01・02・04 は v0.2.1 を使用します。オレンジの新しいセットには、旧図面の F50 に代わる F50I が 1 個入っています。旧版を印刷済みの場合は F50I だけを追加印刷してください。旧型のモータークリップは不要です。
 >
-> [01 紫](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 オレンジ](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+> [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 紫](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 オレンジ](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
 全 56 点を各 1 個印刷します。プレート番号は色ごとに 1 から始まります。カバー 24 枚もこの点数に含まれます。図は取り付け位置を示します。取り外す順序とは異なります。
 
@@ -72,7 +72,7 @@
 
 ## 03 · フォロワー · オレンジ
 
-[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
+[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
 
 ### プレート 1 · サポート込みの PETG 使用量 233.86 g · 印刷時間 24 h 34 min
 
@@ -86,7 +86,7 @@
 | `F31` | 手首支持部 | 13.514 g | [STEP](../../engineering/04_cad/STEP/02/F31%20-%20Wrist%20saddle.step) | [STL](../../engineering/04_cad/STL/02/F31%20-%20Wrist%20saddle.stl) |
 | `F40` | 手首のピッチ・ロール軸取付部 | 33.498 g | [STEP](../../engineering/04_cad/STEP/02/F40%20-%20Pitch%20and%20roll%20mount.step) | [STL](../../engineering/04_cad/STL/02/F40%20-%20Pitch%20and%20roll%20mount.stl) |
 
-### プレート 2 · サポート込みの PETG 使用量 179.37 g · 印刷時間 15 h 30 min
+### プレート 2 · サポート込みの PETG 使用量 179.38 g · 印刷時間 15 h 31 min
 
 **サポートを使う部品**　F00, F01, F02, F10
 
@@ -97,13 +97,13 @@
 | `F02` | 制御基板台 | 9.966 g | [STEP](../../engineering/04_cad/STEP/03F/F02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03F/F02%20-%20XIAO%20plate.stl) |
 | `F10` | 旋回台 | 47.419 g | [STEP](../../print/v0.2.1/cad/F10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/F10%20-%20Turret.stl) |
 
-### プレート 3 · サポート込みの PETG 使用量 47.22 g · 印刷時間 6 h 07 min
+### プレート 3 · サポート込みの PETG 使用量 50.88 g · 印刷時間 7 h 10 min
 
-**サポートを使う部品**　F50, F60
+**サポートを使う部品**　F50I, F60
 
 | ID | 部品 | 部品の質量 | CAD | STL |
 |---|---|---:|---|---|
-| `F50` | グリッパー取付部 | 11.936 g | [STEP](../../engineering/04_cad/STEP/04/F50%20-%20Gripper%20carrier.step) | [STL](../../engineering/04_cad/STL/04/F50%20-%20Gripper%20carrier.stl) |
+| `F50I` | グリッパー取付部 · B201 | 16.415 g | [STEP](../../docs/f50i/cad/F50I_Orange_B201.step) | [STL](../../docs/f50i/stl/F50I_Orange_B201.stl) |
 | `F60` | ガイドフレーム | 29.353 g | [STEP](../../engineering/04_cad/STEP/04/F60%20-%20Guide%20frame.step) | [STL](../../engineering/04_cad/STL/04/F60%20-%20Guide%20frame.stl) |
 
 ### プレート 4 · サポート込みの PETG 使用量 5.41 g · 印刷時間 1 h 26 min
@@ -160,4 +160,4 @@
 
 ![配線カバー](../../workshop/cable-map.png)
 
-[概要](README.md) · [組み立てと検証](BUILD.md) · [対話式チェックリスト](../../print/v0.2.1/Checklist.html#ja) · [3D 表示](../../workshop/Service.html) · [図解マニュアル](../../engineering/Guide_zh-TW.pdf)
+[概要](README.md) · [組み立てと検証](BUILD.md) · [対話式チェックリスト](../../print/v0.2.2/Checklist.html#ja) · [3D 表示](../../workshop/Service.html) · [図解マニュアル](../../engineering/Guide_zh-TW.pdf)

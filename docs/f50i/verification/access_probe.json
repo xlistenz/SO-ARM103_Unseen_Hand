@@ -1,0 +1,477 @@
+{
+  "model": "G, mm. Q4=0 and Q5=0, opening=40. Unpowered reference only. Gripper, adjacent wrist and forearm meshes. No fingers, cable when unplugged, or table. Camera socket and lead are examples. Handle and driver access only with harness moved clear. Tool entry axis is local N. No torque or socket force model.",
+  "travel_axis_remove_G": [
+    -0.0,
+    0.6018150231520483,
+    -0.7986355100472928
+  ],
+  "plug_path": {
+    "0.0": {
+      "carrier_extension": {
+        "distance_mm": 1.04847,
+        "nearest": "added"
+      },
+      "arm_neutral": {
+        "distance_mm": 14.02384,
+        "nearest": "F6servo13"
+      },
+      "fasteners": {
+        "distance_mm": 4.17116,
+        "nearest": "spacers"
+      }
+    },
+    "10.0": {
+      "carrier_extension": {
+        "distance_mm": 1.04847,
+        "nearest": "added"
+      },
+      "arm_neutral": {
+        "distance_mm": 14.02384,
+        "nearest": "F6servo13"
+      },
+      "fasteners": {
+        "distance_mm": 4.17116,
+        "nearest": "spacers"
+      }
+    },
+    "16.0": {
+      "carrier_extension": {
+        "distance_mm": 1.04847,
+        "nearest": "added"
+      },
+      "arm_neutral": {
+        "distance_mm": 14.02384,
+        "nearest": "F6servo13"
+      },
+      "fasteners": {
+        "distance_mm": 4.17116,
+        "nearest": "spacers"
+      }
+    },
+    "25.0": {
+      "carrier_extension": {
+        "distance_mm": 1.04847,
+        "nearest": "added"
+      },
+      "arm_neutral": {
+        "distance_mm": 14.02384,
+        "nearest": "F6servo13"
+      },
+      "fasteners": {
+        "distance_mm": 4.17116,
+        "nearest": "spacers"
+      }
+    },
+    "35.0": {
+      "carrier_extension": {
+        "distance_mm": 1.04847,
+        "nearest": "added"
+      },
+      "arm_neutral": {
+        "distance_mm": 14.02384,
+        "nearest": "F6servo13"
+      },
+      "fasteners": {
+        "distance_mm": 4.17116,
+        "nearest": "spacers"
+      }
+    }
+  },
+  "drivers": {
+    "27.8": [
+      {
+        "column": 1,
+        "UV": [
+          -13.9,
+          13.9
+        ],
+        "rear_shaft_r2p51": {
+          "carrier_extension": {
+            "distance_mm": 0.74318,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 38.33848,
+            "nearest": "F6servo13"
+          }
+        },
+        "rear_head_entry": {
+          "carrier_extension": {
+            "distance_mm": 0.1,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 37.73857,
+            "nearest": "F6servo13"
+          }
+        },
+        "handle_r8p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 60.54755,
+            "nearest": "F50"
+          }
+        },
+        "wide_handle_r12p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 57.98861,
+            "nearest": "F50"
+          }
+        }
+      },
+      {
+        "column": 2,
+        "UV": [
+          13.9,
+          -13.9
+        ],
+        "rear_shaft_r2p51": {
+          "carrier_extension": {
+            "distance_mm": 0.74318,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 14.24733,
+            "nearest": "F50"
+          }
+        },
+        "rear_head_entry": {
+          "carrier_extension": {
+            "distance_mm": 0.1,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 13.88155,
+            "nearest": "F50"
+          }
+        },
+        "handle_r8p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 36.61774,
+            "nearest": "F_wrist_link_FR"
+          }
+        },
+        "wide_handle_r12p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 33.86367,
+            "nearest": "F_wrist_link_FR"
+          }
+        }
+      }
+    ],
+    "28.0": [
+      {
+        "column": 1,
+        "UV": [
+          -14.0,
+          14.0
+        ],
+        "rear_shaft_r2p51": {
+          "carrier_extension": {
+            "distance_mm": 0.8846,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 38.4261,
+            "nearest": "F6servo13"
+          }
+        },
+        "rear_head_entry": {
+          "carrier_extension": {
+            "distance_mm": 0.1,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 37.8263,
+            "nearest": "F6servo13"
+          }
+        },
+        "handle_r8p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 60.61352,
+            "nearest": "F50"
+          }
+        },
+        "wide_handle_r12p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 58.0506,
+            "nearest": "F50"
+          }
+        }
+      },
+      {
+        "column": 2,
+        "UV": [
+          14.0,
+          -14.0
+        ],
+        "rear_shaft_r2p51": {
+          "carrier_extension": {
+            "distance_mm": 0.8846,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 14.15557,
+            "nearest": "F50"
+          }
+        },
+        "rear_head_entry": {
+          "carrier_extension": {
+            "distance_mm": 0.1,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 13.78735,
+            "nearest": "F50"
+          }
+        },
+        "handle_r8p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 36.55108,
+            "nearest": "F_wrist_link_FR"
+          }
+        },
+        "wide_handle_r12p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 33.80293,
+            "nearest": "F_wrist_link_FR"
+          }
+        }
+      }
+    ],
+    "28.5": [
+      {
+        "column": 1,
+        "UV": [
+          -14.25,
+          14.25
+        ],
+        "rear_shaft_r2p51": {
+          "carrier_extension": {
+            "distance_mm": 1.1,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 38.64611,
+            "nearest": "F6servo13"
+          }
+        },
+        "rear_head_entry": {
+          "carrier_extension": {
+            "distance_mm": 0.1,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 38.01319,
+            "nearest": "F60"
+          }
+        },
+        "handle_r8p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 60.77885,
+            "nearest": "F50"
+          }
+        },
+        "wide_handle_r12p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 58.20603,
+            "nearest": "F50"
+          }
+        }
+      },
+      {
+        "column": 2,
+        "UV": [
+          14.25,
+          -14.25
+        ],
+        "rear_shaft_r2p51": {
+          "carrier_extension": {
+            "distance_mm": 1.1,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 13.92666,
+            "nearest": "F50"
+          }
+        },
+        "rear_head_entry": {
+          "carrier_extension": {
+            "distance_mm": 0.1,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 13.55223,
+            "nearest": "F50"
+          }
+        },
+        "handle_r8p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 36.38499,
+            "nearest": "F_wrist_link_FR"
+          }
+        },
+        "wide_handle_r12p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 33.65181,
+            "nearest": "F_wrist_link_FR"
+          }
+        }
+      }
+    ],
+    "29.2": [
+      {
+        "column": 1,
+        "UV": [
+          -14.6,
+          14.6
+        ],
+        "rear_shaft_r2p51": {
+          "carrier_extension": {
+            "distance_mm": 0.74317,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 38.95647,
+            "nearest": "F6servo13"
+          }
+        },
+        "rear_head_entry": {
+          "carrier_extension": {
+            "distance_mm": 0.1,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 38.25838,
+            "nearest": "F60"
+          }
+        },
+        "handle_r8p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 61.01129,
+            "nearest": "F50"
+          }
+        },
+        "wide_handle_r12p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 58.42474,
+            "nearest": "F50"
+          }
+        }
+      },
+      {
+        "column": 2,
+        "UV": [
+          14.6,
+          -14.6
+        ],
+        "rear_shaft_r2p51": {
+          "carrier_extension": {
+            "distance_mm": 0.74317,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 13.60744,
+            "nearest": "F50"
+          }
+        },
+        "rear_head_entry": {
+          "carrier_extension": {
+            "distance_mm": 0.1,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 13.22397,
+            "nearest": "F50"
+          }
+        },
+        "handle_r8p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 36.15387,
+            "nearest": "F_wrist_link_FR"
+          }
+        },
+        "wide_handle_r12p01": {
+          "carrier_extension": {
+            "distance_mm": 45.24,
+            "nearest": "added"
+          },
+          "arm_neutral": {
+            "distance_mm": 33.44199,
+            "nearest": "F_wrist_link_FR"
+          }
+        }
+      }
+    ]
+  },
+  "board_lift": {
+    "samples": 119,
+    "max_step": 0.500000000000003,
+    "minimum": 3.9121655822677472,
+    "at_index": 5,
+    "limiting_pair": [
+      "lens",
+      "F60"
+    ],
+    "between_samples_lower": 3.662165582267746
+  }
+}

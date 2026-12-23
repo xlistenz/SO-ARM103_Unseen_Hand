@@ -2,11 +2,11 @@
 
 [English](../en/PARTS.md) · [繁體中文](../zh-TW/PARTS.md) · [हिन्दी](../hi/PARTS.md) · [Español](../es/PARTS.md) · [Français](../fr/PARTS.md) · [العربية](../ar/PARTS.md) · **বাংলা** · [Русский](../ru/PARTS.md) · [Português](../pt/PARTS.md) · [Bahasa Indonesia](../id/PARTS.md) · [日本語](../ja/PARTS.md)
 
-[পরিচিতি](README.md) · [সংযোজন ও পরীক্ষা](BUILD.md) · [ইন্টারঅ্যাক্টিভ যাচাই তালিকা](../../print/v0.2.1/Checklist.html#bn) · [ত্রিমাত্রিক দৃশ্য](../../workshop/Service.html) · [সচিত্র নির্দেশিকা](../../engineering/Guide_zh-TW.pdf)
+[পরিচিতি](README.md) · [সংযোজন ও পরীক্ষা](BUILD.md) · [ইন্টারঅ্যাক্টিভ যাচাই তালিকা](../../print/v0.2.2/Checklist.html#bn) · [ত্রিমাত্রিক দৃশ্য](../../workshop/Service.html) · [সচিত্র নির্দেশিকা](../../engineering/Guide_zh-TW.pdf)
 
-> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　দুই ঘূর্ণায়মান বেসের মাঝের পাঁজর এখন নিচের আড়ার সঙ্গে যুক্ত। ছাপার আগে v0.2.0 আর্কাইভের 01 ও 03 ফাইল দুটি বদলে নিন। বাকি অংশ ছাপা হয়ে গেলে শুধু L10 ও F10 আবার ছাপুন।
+> **[v0.2.2 · F50I · B201](README.md#f50i)**　**03-এর v0.2.2** এবং 01, 02 ও 04-এর v0.2.1 ব্যবহার করুন। কমলা প্রকল্পে পুরোনো নকশার F50-এর জায়গায় একটি F50I রয়েছে। আগের সেট ছাপা থাকলে শুধু F50I ছাপুন। মোটরের পুরোনো ক্লিপ লাগবে না।
 >
-> [01 বেগুনি](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 কমলা](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+> [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 বেগুনি](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 কমলা](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
 56টি যন্ত্রাংশের প্রত্যেকটি একবার করে ছাপুন। প্রতি রঙে প্লেট নম্বর 1 থেকে শুরু। 24টি ঢাকনা এই সংখ্যার মধ্যেই আছে। চিত্রে অংশের অবস্থান দেখানো হয়েছে। খোলার ক্রম আলাদা হতে পারে।
 
@@ -72,7 +72,7 @@
 
 ## 03 · দ্বিতীয় বাহু · কমলা
 
-[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
+[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
 
 ### প্লেট 1 · সাপোর্টসহ PETG 233.86 g · ছাপার সময় 24 h 34 min
 
@@ -86,7 +86,7 @@
 | `F31` | কবজির ধারক | 13.514 g | [STEP](../../engineering/04_cad/STEP/02/F31%20-%20Wrist%20saddle.step) | [STL](../../engineering/04_cad/STL/02/F31%20-%20Wrist%20saddle.stl) |
 | `F40` | কবজি কাত ও ঘোরানোর আসন | 33.498 g | [STEP](../../engineering/04_cad/STEP/02/F40%20-%20Pitch%20and%20roll%20mount.step) | [STL](../../engineering/04_cad/STL/02/F40%20-%20Pitch%20and%20roll%20mount.stl) |
 
-### প্লেট 2 · সাপোর্টসহ PETG 179.37 g · ছাপার সময় 15 h 30 min
+### প্লেট 2 · সাপোর্টসহ PETG 179.38 g · ছাপার সময় 15 h 31 min
 
 **সাপোর্টযুক্ত অংশ**　F00, F01, F02, F10
 
@@ -97,13 +97,13 @@
 | `F02` | নিয়ন্ত্রক বোর্ডের আসন | 9.966 g | [STEP](../../engineering/04_cad/STEP/03F/F02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03F/F02%20-%20XIAO%20plate.stl) |
 | `F10` | ঘূর্ণনভিত্তি | 47.419 g | [STEP](../../print/v0.2.1/cad/F10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/F10%20-%20Turret.stl) |
 
-### প্লেট 3 · সাপোর্টসহ PETG 47.22 g · ছাপার সময় 6 h 07 min
+### প্লেট 3 · সাপোর্টসহ PETG 50.88 g · ছাপার সময় 7 h 10 min
 
-**সাপোর্টযুক্ত অংশ**　F50, F60
+**সাপোর্টযুক্ত অংশ**　F50I, F60
 
 | ID | যন্ত্রাংশ | অংশের ভর | CAD | STL |
 |---|---|---:|---|---|
-| `F50` | গ্রিপারের ধারক | 11.936 g | [STEP](../../engineering/04_cad/STEP/04/F50%20-%20Gripper%20carrier.step) | [STL](../../engineering/04_cad/STL/04/F50%20-%20Gripper%20carrier.stl) |
+| `F50I` | গ্রিপারের ধারক · B201 | 16.415 g | [STEP](../../docs/f50i/cad/F50I_Orange_B201.step) | [STL](../../docs/f50i/stl/F50I_Orange_B201.stl) |
 | `F60` | গাইড ফ্রেম | 29.353 g | [STEP](../../engineering/04_cad/STEP/04/F60%20-%20Guide%20frame.step) | [STL](../../engineering/04_cad/STL/04/F60%20-%20Guide%20frame.stl) |
 
 ### প্লেট 4 · সাপোর্টসহ PETG 5.41 g · ছাপার সময় 1 h 26 min
@@ -160,4 +160,4 @@
 
 ![তারের ঢাকনা](../../workshop/cable-map.png)
 
-[পরিচিতি](README.md) · [সংযোজন ও পরীক্ষা](BUILD.md) · [ইন্টারঅ্যাক্টিভ যাচাই তালিকা](../../print/v0.2.1/Checklist.html#bn) · [ত্রিমাত্রিক দৃশ্য](../../workshop/Service.html) · [সচিত্র নির্দেশিকা](../../engineering/Guide_zh-TW.pdf)
+[পরিচিতি](README.md) · [সংযোজন ও পরীক্ষা](BUILD.md) · [ইন্টারঅ্যাক্টিভ যাচাই তালিকা](../../print/v0.2.2/Checklist.html#bn) · [ত্রিমাত্রিক দৃশ্য](../../workshop/Service.html) · [সচিত্র নির্দেশিকা](../../engineering/Guide_zh-TW.pdf)

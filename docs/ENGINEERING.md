@@ -1,6 +1,8 @@
 # Reproducing UH02H
 
-> **[Print revision v0.2.1](../print/v0.2.1/README.md)** includes the repaired L10 and F10 centre ribs. Use the current 01 and 03 projects or the two individual reprints. The engineering tree, v0.2.0 downloads, assembly views and their checksums preserve the original geometry.
+> **[Print revision v0.2.2](../print/v0.2.2/README.md)** replaces F50 with the F50I carrier for the B201 camera on plate 3 of project 03. Use [01, 02 and 04 from v0.2.1](../print/v0.2.1/README.md) with [03 Orange from v0.2.2](../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf). Both repaired turret ribs are retained. The v0.2.1 combined project still contains the original F50.
+
+Use the [F50I STEP](f50i/cad/F50I_Orange_B201.step) and [print mesh](f50i/stl/F50I_Orange_B201.stl) for the new carrier. If the other parts are complete, print [one F50I](f50i/print/F50I_Orange_B201_X1C_PETG.3mf). Fit F60 before mounting the camera. The archived v0.2.0 assemblies, motion studies and load estimates below describe the original geometry. They do not validate the camera installation.
 
 [Project](../README.md) · [Build a pair](en/BUILD.md) · [Detailed reconstruction notes in Traditional Chinese](../engineering/src/README.md) · [Release checksums](SHA256SUMS.txt)
 
@@ -23,7 +25,7 @@
 Download the full engineering archive for a frozen snapshot, or clone the project. Windows users should choose a short checkout path. The repository contains large STEP assemblies and embedded offline viewers. It does not require Git LFS. Avoid line-ending conversion of the frozen snapshot. The root attributes preserve it in Git.
 
 ~~~sh
-git clone --depth 1 --branch v0.2.0 https://github.com/xlistenz/SO-ARM103_Unseen_Hand.git SO103
+git clone --depth 1 --branch main https://github.com/xlistenz/SO-ARM103_Unseen_Hand.git SO103
 cd SO103
 python -B tools/check_publication.py
 python -B engineering/src/verify.py

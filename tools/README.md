@@ -1,6 +1,18 @@
 # Publication tools
 
-> **[Print revision v0.2.1](../print/v0.2.1/README.md)** includes the repaired L10 and F10 centre ribs. Use the current 01 and 03 projects or the two individual reprints. The engineering tree, v0.2.0 downloads, assembly views and their checksums preserve the original geometry. The generator reads the revision reports and writes the current catalogues and checklist alongside the frozen v0.2.0 checklist. The current download page and proof files are in the print directory.
+## GitHub Pages
+
+The [project site](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/) uses the static files in [site](../site/) and the same checked camera and print files as the repository. To build a local copy from the repository root, use Python 3.11 or later with NumPy in a fresh output directory.
+
+~~~sh
+python -B tools/check_publication.py
+python -B tools/build_site.py ../unseen-hand-pages
+python -m http.server 8000 --bind 127.0.0.1 --directory ../unseen-hand-pages
+~~~
+
+Open the local server in a browser. The build includes the 11-language homepage, all four colour projects, the fit samples, checklist, full mechanical parts viewer and F50I assembly and inspection pages. Use the generated directory as the root of the `gh-pages` branch, including `.nojekyll`. Building alone does not publish. The [parts viewer builder](site_service.py) reads the preserved workshop viewer and replaces the F50 carrier and both turret meshes for the website. The separate camera viewer includes the nominal board and fasteners.
+
+> **[Print revision v0.2.2](../print/v0.2.2/README.md)** replaces F50 with F50I on plate 3 of project 03. Projects 01, 02 and 04 still come from [v0.2.1](../print/v0.2.1/README.md). Both turret repairs carry forward. The engineering tree and original workshop downloads retain the v0.2.0 geometry.
 
 The documentation is organized by locale in [docs](../docs/). Each locale has an overview, a build and acceptance guide and a generated parts catalogue. The [root overview](../README.md) follows the English page with relative links adapted for the repository root.
 
@@ -14,7 +26,7 @@ python -B tools/catalogue.py --check
 python -B tools/check_publication.py
 ~~~
 
-The first command rewrites each `PARTS.md` and the [standalone HTML](../workshop/UnseenHand_J_Checklist.html) from [the template](checklist.template.html). The checks make no changes. Do not hand-edit generated tables. The release URL in these tools refers to v0.2.0. Update the version, manifests and documentation links together for a new release.
+The first command rewrites each `PARTS.md` and the [standalone HTML](../print/v0.2.2/Checklist.html) from [the template](checklist.template.html). The checks make no changes. Do not hand-edit generated tables. The localized revision notices come from [f50i-update.json](i18n/f50i-update.json). The archive download links still refer to v0.2.0. Update the version, manifests and documentation links together for a new release.
 
 The downloaded HTML runs offline. Select a language or append a locale such as `#zh-TW`, `#ja` or `#ar` to the local file URL. Links to GitHub need network access. The first box on a row tracks printing and cleanup. The second box on a cover tracks installation. Use the export button before closing. The JSON schema matches [the service viewer](../workshop/Service.html). Importing merges marked IDs and does not erase current marks. The PDF uses independent checkboxes.
 

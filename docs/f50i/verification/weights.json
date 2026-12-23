@@ -1,0 +1,79 @@
+{
+  "plates": {
+    "1": {
+      "name": "F50I Orange B201 M2p5",
+      "objects": 1,
+      "plate_g": 20.770580291748047,
+      "net_g": 16.4150913074333,
+      "extra_g": 4.020351913499112,
+      "delta_g": 0.3351370708156347,
+      "time_s": 12995.6923828125,
+      "model_time_s": 12364.6435546875,
+      "warnings": "",
+      "notes": [],
+      "extras": {
+        "101 Support": 3.0417088246829525,
+        "101 Support interface": 0.8262868095355784,
+        "101 Support transition": 0.03461500388987474,
+        "101 Brim": 0.11774127539070607
+      }
+    }
+  },
+  "parts": {
+    "F50I_Orange_B201_M2p5": {
+      "g": 16.4150913074333,
+      "com": [
+        -0.9311913580441573,
+        19.755876863459665,
+        -40.28400067346475
+      ],
+      "inertia": [
+        [
+          14037.094887802625,
+          -4.166825157751733,
+          34.773669317186226
+        ],
+        [
+          -4.166825157751719,
+          4327.207918632199,
+          -4642.364334644309
+        ],
+        [
+          34.77366931718623,
+          -4642.364334644309,
+          13012.310246511033
+        ]
+      ],
+      "segments": 316457,
+      "layers": 221,
+      "line_height_min": 0.16,
+      "line_height_max": 0.389872,
+      "max_bed_delta": -0.07673527250445744,
+      "plate": 1,
+      "identify_id": 101,
+      "source": "F50I_Orange_B201_M2p5",
+      "plate_s": 12995.6923828125,
+      "model_share_s": 12364.6435546875,
+      "extra_g": 4.020351913499112,
+      "feature_g": {
+        "Support": 3.0417088246829818,
+        "Support interface": 0.8262868095356344,
+        "Support transition": 0.03461500388987473,
+        "Brim": 0.11774127539070627,
+        "Inner wall": 10.679570501179244,
+        "Outer wall": 3.951209514744903,
+        "Bottom surface": 0.021428318285876855,
+        "Internal solid infill": 1.3621142363116827,
+        "Overhang wall": 0.03170997659921722,
+        "Sparse infill": 0.08105120836881911,
+        "Bridge": 0.06370129180355488,
+        "Floating vertical shell": 0.06517610481715051,
+        "Top surface": 0.1574876388425075,
+        "Gap infill": 0.0016425164817944764
+      }
+    }
+  },
+  "computed_density_g_cm3": 1.27,
+  "diameter_mm": 1.75,
+  "compare": "Line midpoints and distributed segment mass; plate time from Studio, object seconds apportioned by nominal extrusion times."
+}

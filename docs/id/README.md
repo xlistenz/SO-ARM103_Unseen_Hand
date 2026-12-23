@@ -2,11 +2,28 @@
 
 [English](../en/README.md) · [繁體中文](../zh-TW/README.md) · [हिन्दी](../hi/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [العربية](../ar/README.md) · [বাংলা](../bn/README.md) · [Русский](../ru/README.md) · [Português](../pt/README.md) · **Bahasa Indonesia** · [日本語](../ja/README.md)
 
-> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　Rusuk tengah pada kedua dudukan putar kini menyatu dengan palang bawah. Ganti proyek 01 dan 03 dari arsip v0.2.0 sebelum mencetak. Jika komponen lain sudah dicetak, cukup cetak ulang L10 dan F10.
+> **[v0.2.2 · F50I · B201](README.md#f50i)**　Gunakan **03 v0.2.2** bersama 01, 02 dan 04 dari v0.2.1. Proyek oranye sudah memuat satu F50I sebagai pengganti F50 pada gambar lama. Jika versi lama sudah dicetak, cukup cetak F50I. Klip motor lama tidak diperlukan.
 >
-> [01 Ungu](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Oranye](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+> [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 Ungu](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Oranye](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
-[Perakitan dan pengujian](BUILD.md) · [Katalog komponen](PARTS.md) · [Daftar periksa interaktif](../../print/v0.2.1/Checklist.html#id) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
+[Perakitan dan pengujian](BUILD.md) · [Katalog komponen](PARTS.md) · [Daftar periksa interaktif](../../print/v0.2.2/Checklist.html#id) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
+
+<a id="f50i"></a>
+
+## F50I · Dudukan penjepit dengan dudukan kamera B201 terintegrasi
+
+[Halaman proyek](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=id) · [Pemasangan 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Panduan berbahasa Mandarin tradisional](../f50i/F50_B201_Guide_zh-Hant.pdf)
+
+**[Proyek oranye lengkap · 03](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)** · [Hanya F50I](../f50i/print/F50I_Orange_B201_X1C_PETG.3mf) · [Pola ukuran asli · 1:1](../f50i/F50I_Fit_1to1.pdf) · [Sampel uji opsional](../f50i/optional_fit/TEST_ONLY_B201_M2p5.3mf)
+
+| ![Dudukan penjepit dengan dudukan kamera B201 terintegrasi](../f50i/images/hero_1800.png) | ![B201 · M2.5 × 9 mm](../f50i/images/standoffs_1600.png) |
+|---|---|
+
+Ukur jarak antarpusat lubang bagian dalam pada papan B201 (IMX291) berukuran 38 × 38 × 1,5 mm, baik mendatar maupun tegak. Polanya harus persegi dengan sisi 27,8–29,2 mm. Angka 28 mm merupakan perkiraan dari foto. Kecocokan fisik belum diuji.
+
+1. Cabut daya dan USB. Pasang F50I pada J5, lalu F6 dan F61. **Pasang F60 sebelum kamera** agar rangka tidak membentur lensa.
+2. Di meja kerja, arahkan lensa ke Anda. Masukkan dua dari empat sekrup M2,5 × 5 mm dari depan melalui lubang dalam kiri atas dan kanan bawah. Pasang dua penjarak kuningan M2,5 × 9 mm dengan ulir dalam di kedua ujungnya di belakang papan.
+3. Geser kamera ke bawah dengan jarak sekitar 2 mm antara ujung penjarak dan bidang miring. Sejajarkan dengan slot, rapatkan penjarak dan pasang dua sekrup lainnya dari belakang. Pastikan ruang untuk konektor cukup. Lewatkan kabel USB melalui bukaan tengah menuju F52 dan sisakan kelonggaran di pergelangan.
 
 **UH02H · Skema warna J · Prototipe digital**
 
@@ -24,13 +41,15 @@ Desain ini mengadaptasi urutan sendi dan antarmuka servo [SO-101](https://github
 
 **[Paket kerja · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Arsip teknik lengkap · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Nilai pemeriksaan berkas](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
 
-[00 · Sampel uji suaian](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
+> Arsip v0.2.0 masih memuat proyek lama 01 dan 03. Gunakan versi terbaru dari tautan di atas.
+
+[00 · Sampel uji suaian](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · v0.2.2](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/Service.html#F50I)
 
 ## Mulai dari berkas yang sesuai
 
-1. **Untuk mencetak**, ekstrak seluruh paket kerja lalu buka `J_Print/START.html`. Lihat dulu gambar baki dan persediaan filamen. Mulai dari sampel 00. Setelah toleransi sesuai, cetak keempat proyek bernomor 01–04 satu kali. Berkas acuan lama memuat komponen yang sama.
-2. **Untuk merakit**, buka [penampil komponen](../../workshop/Service.html) dengan peramban yang mendukung WebGL 2. Tekan tombol kanan atas, cari kode, lalu periksa posisi pada rakitan. Simpan catatan sebagai JSON sebelum menutup halaman. Gunakan opsi penggabungan untuk melanjutkan. [Kartu kerja dua sisi](../../workshop/FieldCard_zh-TW.pdf) menyimpan tanda centang secara terpisah.
-3. **Untuk mengubah desain**, gunakan direktori `engineering/` atau folder `v02/` dalam arsip teknik. Buka [halaman awal](../../engineering/START.html) dari disk lokal. Gunakan [STEP per komponen](../../engineering/04_cad/STEP/) untuk meninjau antarmuka dan [kode sumber](../../engineering/src/) untuk mengubah geometri. Model [penjepit](../../engineering/04_cad/UH02H_ParallelTool.step) sudah menjadi bagian lengan pengikut.
+1. **Untuk mencetak**, ekstrak seluruh paket kerja lalu buka `J_Print/START.html`. Lihat dulu gambar baki dan persediaan filamen. Mulai dari sampel 00. Setelah toleransi sesuai, cetak keempat proyek bernomor 01–04 satu kali.
+2. **Untuk merakit**, buka [penampil komponen](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/Service.html) dengan peramban yang mendukung WebGL 2. Tekan tombol kanan atas, cari kode, lalu periksa posisi pada rakitan. Simpan catatan sebagai JSON sebelum menutup halaman. Gunakan opsi penggabungan untuk melanjutkan. [Kartu kerja dua sisi](../../workshop/FieldCard_zh-TW.pdf) menyimpan tanda centang secara terpisah.
+3. **Untuk mengubah desain**, gunakan direktori `engineering/` atau folder `v02/` dalam arsip teknik. Buka [halaman awal](../../engineering/START.html) dari disk lokal. Gunakan [STEP per komponen](../../engineering/04_cad/STEP/) untuk meninjau antarmuka dan [kode sumber](../../engineering/src/) untuk mengubah geometri. Model [penjepit](../f50i/reference/SO103_F50I_Gripper_40mm.step) sudah menjadi bagian lengan pengikut.
 
 PDF teknis dan antarmuka asli menggunakan bahasa Tionghoa Tradisional. Kode Latin tetap sama. Misalnya, `F52` berarti penutup jalur kamera di ujung lengan pengikut, pada baki 1 proyek merah. Gambar perakitan yang masih memakai warna lama dapat dibaca dengan mencocokkan kode. Halaman HTML lokal harus dibuka setelah diunduh. Tampilan kode di GitHub tidak menjalankan simulasi.
 
@@ -40,10 +59,10 @@ PDF teknis dan antarmuka asli menggunakan bahasa Tionghoa Tradisional. Kode Lati
 |---|---|---:|---:|---:|---:|
 | [01 Ungu](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) | Rangka L, pangkal pegangan, tuas | 11 | 2 | 442,50 g | 44 j 08 m |
 | [02 Hijau](../../print/v0.2.1/02_Leader_Green_X1C_PETG_04_UH02H.3mf) | Pegangan L51 dan penutup | 9 | 2 | 61,55 g | 7 j 16 m |
-| [03 Oranye](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | Rangka F, dudukan penjepit dan transmisi | 18 | 4 | 465,86 g | 47 j 38 m |
+| [03 Oranye](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) | Rangka F, dudukan penjepit dan transmisi · F50I | 18 | 4 | 469,53 g | 48 j 41 m |
 | [04 Merah](../../print/v0.2.1/04_Follower_Red_X1C_PETG_04_UH02H.3mf) | Rahang F62L/R dan penutup | 18 | 2 | 74,72 g | 13 j 11 m |
 
-Total **56 komponen, 10 baki, 1.044,63 g, 112 jam 12 menit** menurut hasil pengirisan. Angka mencakup struktur penyangga dan tepi pelekat, di luar sampel, alat bantu dan cetak ulang. Satu warna per proyek memungkinkan penggunaan satu gulung pada satu waktu tanpa AMS.
+Total **56 komponen, 10 baki, 1.048,30 g, 113 jam 15 menit** menurut hasil pengirisan. Angka mencakup struktur penyangga dan tepi pelekat, di luar sampel, alat bantu dan cetak ulang. Satu warna per proyek memungkinkan penggunaan satu gulung pada satu waktu tanpa AMS.
 
 ## Mengapa rangkanya bercabang?
 

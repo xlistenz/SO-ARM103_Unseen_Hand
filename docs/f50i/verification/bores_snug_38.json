@@ -1,0 +1,778 @@
+{
+  "scope": "G coordinates. 0.25 degree planar support sampling of each road footprint around the bore centre. Only axial-overlap segments included. Optimized separating planes clip footprint to the specified axial interval. Slab lower bound assumes ideal rectangular-height beads at commanded widths. Main head-path checks stop 0.58 to 0.60 mm before the seat. Profiles approach the seat. Probe sizes are illustrative. Does not test seating flatness, actual screw, preload, sag or dimensional error.",
+  "folder": "snug_38",
+  "results": [
+    {
+      "name": "J5 M3",
+      "xy_mm": [
+        -4.95,
+        -4.95
+      ],
+      "z_range_mm": [
+        -65.0,
+        -35.0
+      ],
+      "nominal_bore_mm": 3.34,
+      "probe_D_mm": 3.0,
+      "body": {
+        "slab_diameter_lower_mm": 3.0474719480985524,
+        "rounded_estimated_D_mm": 3.1115440319783243,
+        "index": 146588,
+        "feature_center_G_mm": [
+          -4.9482,
+          -6.6714,
+          -61.759
+        ],
+        "slab_zspan": [
+          -61.93554,
+          -61.58248
+        ]
+      },
+      "possible_support_in_probe": true
+    },
+    {
+      "name": "J5 head path",
+      "xy_mm": [
+        -4.95,
+        -4.95
+      ],
+      "z_range_mm": [
+        -57.9,
+        -35.0
+      ],
+      "nominal_bore_mm": 6.5,
+      "probe_D_mm": 5.7,
+      "body": {
+        "slab_diameter_lower_mm": 6.30303753702376,
+        "rounded_estimated_D_mm": 6.361204096894496,
+        "index": 297242,
+        "feature_center_G_mm": [
+          -4.4873,
+          -1.6052,
+          -38.9089
+        ],
+        "slab_zspan": [
+          -39.11727,
+          -38.70063
+        ]
+      },
+      "possible_support_in_probe": false,
+      "head_path_at_seat_relief_mm__slab_D__rounded_D": [
+        [
+          0.28,
+          6.30303753702376,
+          6.361204096894496
+        ],
+        [
+          0.2,
+          6.30303753702376,
+          6.361204096894496
+        ],
+        [
+          0.16,
+          6.30303753702376,
+          6.361204096894496
+        ],
+        [
+          0.12,
+          6.30303753702376,
+          6.361204096894496
+        ],
+        [
+          0.08,
+          3.611356235643011,
+          3.6747267108272084
+        ],
+        [
+          0.04,
+          3.3977840750067996,
+          3.5051973086087203
+        ],
+        [
+          0.0,
+          3.3402486312687785,
+          3.348072475299669
+        ]
+      ]
+    },
+    {
+      "name": "J5 M3",
+      "xy_mm": [
+        -4.95,
+        4.95
+      ],
+      "z_range_mm": [
+        -65.0,
+        -35.0
+      ],
+      "nominal_bore_mm": 3.34,
+      "probe_D_mm": 3.0,
+      "body": {
+        "slab_diameter_lower_mm": 3.1032714285712513,
+        "rounded_estimated_D_mm": 3.1673353739645917,
+        "index": 95884,
+        "feature_center_G_mm": [
+          -4.8617,
+          3.2022,
+          -61.7314
+        ],
+        "slab_zspan": [
+          -61.91153,
+          -61.55125
+        ]
+      },
+      "possible_support_in_probe": true
+    },
+    {
+      "name": "J5 head path",
+      "xy_mm": [
+        -4.95,
+        4.95
+      ],
+      "z_range_mm": [
+        -57.9,
+        -35.0
+      ],
+      "nominal_bore_mm": 6.5,
+      "probe_D_mm": 5.7,
+      "body": {
+        "slab_diameter_lower_mm": 6.270659493627048,
+        "rounded_estimated_D_mm": 6.334723439020388,
+        "index": 251793,
+        "feature_center_G_mm": [
+          -5.1227,
+          8.2799,
+          -38.8726
+        ],
+        "slab_zspan": [
+          -39.05455,
+          -38.69065
+        ]
+      },
+      "possible_support_in_probe": false,
+      "head_path_at_seat_relief_mm__slab_D__rounded_D": [
+        [
+          0.28,
+          6.270659493627048,
+          6.334723439020388
+        ],
+        [
+          0.2,
+          6.270659493627048,
+          6.334723439020388
+        ],
+        [
+          0.16,
+          6.270659493627048,
+          6.334723439020388
+        ],
+        [
+          0.12,
+          6.270659493627048,
+          6.334723439020388
+        ],
+        [
+          0.08,
+          6.088790209333101,
+          6.334723439020388
+        ],
+        [
+          0.04,
+          3.398018010656107,
+          3.6513479455503006
+        ],
+        [
+          0.0,
+          3.345808456514673,
+          3.348714574047427
+        ]
+      ]
+    },
+    {
+      "name": "F6 PA2",
+      "xy_mm": [
+        -10.25,
+        8.3
+      ],
+      "z_range_mm": [
+        -65.0,
+        -35.0
+      ],
+      "nominal_bore_mm": 2.4,
+      "probe_D_mm": 2.0,
+      "body": {
+        "slab_diameter_lower_mm": 2.1996414557774315,
+        "rounded_estimated_D_mm": 2.2636861360438836,
+        "index": 242796,
+        "feature_center_G_mm": [
+          -10.3802,
+          9.5927,
+          -38.885
+        ],
+        "slab_zspan": [
+          -39.06817,
+          -38.70187
+        ]
+      },
+      "possible_support_in_probe": true
+    },
+    {
+      "name": "F6 head path",
+      "xy_mm": [
+        -10.25,
+        8.3
+      ],
+      "z_range_mm": [
+        -65.0,
+        -40.6
+      ],
+      "nominal_bore_mm": 4.2,
+      "probe_D_mm": 3.9,
+      "body": {
+        "slab_diameter_lower_mm": 3.963523109505916,
+        "rounded_estimated_D_mm": 4.025195692397559,
+        "index": 240275,
+        "feature_center_G_mm": [
+          -11.1452,
+          6.2785,
+          -41.7832
+        ],
+        "slab_zspan": [
+          -41.98412,
+          -41.58219
+        ]
+      },
+      "possible_support_in_probe": true,
+      "head_path_at_seat_relief_mm__slab_D__rounded_D": [
+        [
+          0.28,
+          3.963523109505916,
+          4.025195692397559
+        ],
+        [
+          0.2,
+          3.963523109505916,
+          4.025195692397559
+        ],
+        [
+          0.16,
+          3.963523109505916,
+          4.025195692397559
+        ],
+        [
+          0.12,
+          3.963523109505916,
+          4.025195692397559
+        ],
+        [
+          0.08,
+          3.963523109505916,
+          4.025195692397559
+        ],
+        [
+          0.04,
+          2.439216152229884,
+          2.6946282347689063
+        ],
+        [
+          0.0,
+          2.379938286126507,
+          2.3842374390440693
+        ]
+      ]
+    },
+    {
+      "name": "F6 PA2",
+      "xy_mm": [
+        -10.25,
+        32.75
+      ],
+      "z_range_mm": [
+        -65.0,
+        -35.0
+      ],
+      "nominal_bore_mm": 2.4,
+      "probe_D_mm": 2.0,
+      "body": {
+        "slab_diameter_lower_mm": 2.1662411073344163,
+        "rounded_estimated_D_mm": 2.228380740109555,
+        "index": 91892,
+        "feature_center_G_mm": [
+          -10.7142,
+          34.0561,
+          -39.0824
+        ],
+        "slab_zspan": [
+          -39.35441,
+          -38.81034
+        ]
+      },
+      "possible_support_in_probe": true
+    },
+    {
+      "name": "F6 head path",
+      "xy_mm": [
+        -10.25,
+        32.75
+      ],
+      "z_range_mm": [
+        -65.0,
+        -40.6
+      ],
+      "nominal_bore_mm": 4.2,
+      "probe_D_mm": 3.9,
+      "body": {
+        "slab_diameter_lower_mm": 3.986717443328526,
+        "rounded_estimated_D_mm": 4.050771198151068,
+        "index": 91527,
+        "feature_center_G_mm": [
+          -10.1543,
+          30.5608,
+          -41.7162
+        ],
+        "slab_zspan": [
+          -41.89936,
+          -41.53306
+        ]
+      },
+      "possible_support_in_probe": true,
+      "head_path_at_seat_relief_mm__slab_D__rounded_D": [
+        [
+          0.28,
+          3.986717443328526,
+          4.050771198151068
+        ],
+        [
+          0.2,
+          3.986717443328526,
+          4.050771198151068
+        ],
+        [
+          0.16,
+          3.986717443328526,
+          4.050771198151068
+        ],
+        [
+          0.12,
+          3.986717443328526,
+          4.050771198151068
+        ],
+        [
+          0.08,
+          3.986717443328526,
+          4.023609090676347
+        ],
+        [
+          0.04,
+          2.441826814191245,
+          2.692063882299096
+        ],
+        [
+          0.0,
+          2.3823684960078193,
+          2.385414385522592
+        ]
+      ]
+    },
+    {
+      "name": "J5 M3",
+      "xy_mm": [
+        4.95,
+        -4.95
+      ],
+      "z_range_mm": [
+        -65.0,
+        -35.0
+      ],
+      "nominal_bore_mm": 3.34,
+      "probe_D_mm": 3.0,
+      "body": {
+        "slab_diameter_lower_mm": 3.0474719480985524,
+        "rounded_estimated_D_mm": 3.1115440319783243,
+        "index": 146475,
+        "feature_center_G_mm": [
+          4.9518,
+          -6.6714,
+          -61.759
+        ],
+        "slab_zspan": [
+          -61.93554,
+          -61.58248
+        ]
+      },
+      "possible_support_in_probe": true
+    },
+    {
+      "name": "J5 head path",
+      "xy_mm": [
+        4.95,
+        -4.95
+      ],
+      "z_range_mm": [
+        -57.9,
+        -35.0
+      ],
+      "nominal_bore_mm": 6.5,
+      "probe_D_mm": 5.7,
+      "body": {
+        "slab_diameter_lower_mm": 6.313953271325241,
+        "rounded_estimated_D_mm": 6.355769840959478,
+        "index": 269814,
+        "feature_center_G_mm": [
+          2.0393,
+          -3.0742,
+          -45.0244
+        ],
+        "slab_zspan": [
+          -45.34263,
+          -44.70617
+        ]
+      },
+      "possible_support_in_probe": false,
+      "head_path_at_seat_relief_mm__slab_D__rounded_D": [
+        [
+          0.28,
+          6.313953271325241,
+          6.355769840959478
+        ],
+        [
+          0.2,
+          6.313953271325241,
+          6.355769840959478
+        ],
+        [
+          0.16,
+          6.313953271325241,
+          6.355769840959478
+        ],
+        [
+          0.12,
+          6.313953271325241,
+          6.355769840959478
+        ],
+        [
+          0.08,
+          3.611356235643011,
+          3.6747266043021867
+        ],
+        [
+          0.04,
+          3.397786305491752,
+          3.5051973086087203
+        ],
+        [
+          0.0,
+          3.338207953787398,
+          3.3455221595898053
+        ]
+      ]
+    },
+    {
+      "name": "J5 M3",
+      "xy_mm": [
+        4.95,
+        4.95
+      ],
+      "z_range_mm": [
+        -65.0,
+        -35.0
+      ],
+      "nominal_bore_mm": 3.34,
+      "probe_D_mm": 3.0,
+      "body": {
+        "slab_diameter_lower_mm": 3.1032711090284253,
+        "rounded_estimated_D_mm": 3.1673350544217658,
+        "index": 95816,
+        "feature_center_G_mm": [
+          5.0382,
+          3.2022,
+          -61.7314
+        ],
+        "slab_zspan": [
+          -61.91153,
+          -61.55125
+        ]
+      },
+      "possible_support_in_probe": true
+    },
+    {
+      "name": "J5 head path",
+      "xy_mm": [
+        4.95,
+        4.95
+      ],
+      "z_range_mm": [
+        -57.9,
+        -35.0
+      ],
+      "nominal_bore_mm": 6.5,
+      "probe_D_mm": 5.7,
+      "body": {
+        "slab_diameter_lower_mm": 6.271333367408809,
+        "rounded_estimated_D_mm": 6.335394370851586,
+        "index": 251749,
+        "feature_center_G_mm": [
+          4.7492,
+          8.2791,
+          -38.8732
+        ],
+        "slab_zspan": [
+          -39.05575,
+          -38.69065
+        ]
+      },
+      "possible_support_in_probe": false,
+      "head_path_at_seat_relief_mm__slab_D__rounded_D": [
+        [
+          0.28,
+          6.271333367408809,
+          6.335394370851586
+        ],
+        [
+          0.2,
+          6.271333367408809,
+          6.335394370851586
+        ],
+        [
+          0.16,
+          6.271333367408809,
+          6.335394370851586
+        ],
+        [
+          0.12,
+          6.271333367408809,
+          6.335394370851586
+        ],
+        [
+          0.08,
+          5.759843889602026,
+          6.335394370851586
+        ],
+        [
+          0.04,
+          3.398017342339036,
+          3.6513495627355628
+        ],
+        [
+          0.0,
+          3.345807778121566,
+          3.3487140833895874
+        ]
+      ]
+    },
+    {
+      "name": "F6 PA2",
+      "xy_mm": [
+        10.25,
+        8.3
+      ],
+      "z_range_mm": [
+        -65.0,
+        -35.0
+      ],
+      "nominal_bore_mm": 2.4,
+      "probe_D_mm": 2.0,
+      "body": {
+        "slab_diameter_lower_mm": 2.199640723689289,
+        "rounded_estimated_D_mm": 2.263685403955741,
+        "index": 243207,
+        "feature_center_G_mm": [
+          10.1198,
+          9.5927,
+          -38.885
+        ],
+        "slab_zspan": [
+          -39.06817,
+          -38.70187
+        ]
+      },
+      "possible_support_in_probe": true
+    },
+    {
+      "name": "F6 head path",
+      "xy_mm": [
+        10.25,
+        8.3
+      ],
+      "z_range_mm": [
+        -65.0,
+        -40.6
+      ],
+      "nominal_bore_mm": 4.2,
+      "probe_D_mm": 3.9,
+      "body": {
+        "slab_diameter_lower_mm": 4.011454799264691,
+        "rounded_estimated_D_mm": 4.070682667671602,
+        "index": 242234,
+        "feature_center_G_mm": [
+          11.4287,
+          6.3116,
+          -41.5579
+        ],
+        "slab_zspan": [
+          -41.8425,
+          -41.27325
+        ]
+      },
+      "possible_support_in_probe": true,
+      "head_path_at_seat_relief_mm__slab_D__rounded_D": [
+        [
+          0.28,
+          4.011454799264691,
+          4.070682667671602
+        ],
+        [
+          0.2,
+          4.011454799264691,
+          4.070682667671602
+        ],
+        [
+          0.16,
+          4.011454799264691,
+          4.070682667671602
+        ],
+        [
+          0.12,
+          4.011454799264691,
+          4.070682667671602
+        ],
+        [
+          0.08,
+          4.011454799264691,
+          4.042310762016368
+        ],
+        [
+          0.04,
+          2.439216152229884,
+          2.6946282347689063
+        ],
+        [
+          0.0,
+          2.379938286126507,
+          2.3842374390440693
+        ]
+      ]
+    },
+    {
+      "name": "F6 PA2",
+      "xy_mm": [
+        10.25,
+        32.75
+      ],
+      "z_range_mm": [
+        -65.0,
+        -35.0
+      ],
+      "nominal_bore_mm": 2.4,
+      "probe_D_mm": 2.0,
+      "body": {
+        "slab_diameter_lower_mm": 2.166235453076642,
+        "rounded_estimated_D_mm": 2.228375147744645,
+        "index": 91431,
+        "feature_center_G_mm": [
+          9.7858,
+          34.0561,
+          -39.0824
+        ],
+        "slab_zspan": [
+          -39.35441,
+          -38.81034
+        ]
+      },
+      "possible_support_in_probe": true
+    },
+    {
+      "name": "F6 head path",
+      "xy_mm": [
+        10.25,
+        32.75
+      ],
+      "z_range_mm": [
+        -65.0,
+        -40.6
+      ],
+      "nominal_bore_mm": 4.2,
+      "probe_D_mm": 3.9,
+      "body": {
+        "slab_diameter_lower_mm": 3.9867180423857733,
+        "rounded_estimated_D_mm": 4.0507717972083155,
+        "index": 91449,
+        "feature_center_G_mm": [
+          10.3458,
+          30.5608,
+          -41.7162
+        ],
+        "slab_zspan": [
+          -41.89936,
+          -41.53306
+        ]
+      },
+      "possible_support_in_probe": true,
+      "head_path_at_seat_relief_mm__slab_D__rounded_D": [
+        [
+          0.28,
+          3.9867180423857733,
+          4.0507717972083155
+        ],
+        [
+          0.2,
+          3.9867180423857733,
+          4.0507717972083155
+        ],
+        [
+          0.16,
+          3.9867180423857733,
+          4.0507717972083155
+        ],
+        [
+          0.12,
+          3.9867180423857733,
+          4.0507717972083155
+        ],
+        [
+          0.08,
+          3.9867180423857733,
+          4.0236095695497225
+        ],
+        [
+          0.04,
+          2.44182933261785,
+          2.6920595485687793
+        ],
+        [
+          0.0,
+          2.3823710144344243,
+          2.3854171662160417
+        ]
+      ]
+    },
+    {
+      "name": "J5 central shaft",
+      "xy_mm": [
+        0.0,
+        0.0
+      ],
+      "z_range_mm": [
+        -65.0,
+        -44.95
+      ],
+      "nominal_bore_mm": 4.15,
+      "probe_D_mm": 3.4,
+      "body": {
+        "slab_diameter_lower_mm": 3.974709437384464,
+        "rounded_estimated_D_mm": 4.037934656539647,
+        "index": 240669,
+        "feature_center_G_mm": [
+          0.4443,
+          2.2103,
+          -44.8488
+        ],
+        "slab_zspan": [
+          -45.10252,
+          -44.59508
+        ]
+      },
+      "possible_support_in_probe": true
+    }
+  ]
+}

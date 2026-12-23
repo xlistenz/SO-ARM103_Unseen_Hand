@@ -2,7 +2,7 @@
 
 [English](../en/GALLERY.md) · [繁體中文](../zh-TW/GALLERY.md) · [हिन्दी](../hi/GALLERY.md) · [Español](../es/GALLERY.md) · [Français](../fr/GALLERY.md) · [العربية](../ar/GALLERY.md) · [বাংলা](../bn/GALLERY.md) · [Русский](../ru/GALLERY.md) · **Português** · [Bahasa Indonesia](../id/GALLERY.md) · [日本語](../ja/GALLERY.md)
 
-[Visão geral](README.md)　·　18 PNG　·　UH02H
+[Visão geral](README.md)　·　18 PNG · [F50I · Suporte da garra com fixação integrada para a câmera B201](README.md#f50i)　·　UH02H
 
 As imagens vêm do modelo CAD e de simulações. A força de preensão e a capacidade de carga ainda precisam ser medidas no protótipo físico.
 

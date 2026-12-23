@@ -2,17 +2,27 @@
 
 **English** · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · [Bahasa Indonesia](../id/BUILD.md) · [日本語](../ja/BUILD.md)
 
-> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　The centre rib now joins the lower rail on both turrets. Replace 01 and 03 from the v0.2.0 archives before printing. Already printed the rest? Use the two single-part files.
+> **[v0.2.2 · F50I · B201](README.md#f50i)**　Use **03 v0.2.2** with 01, 02 and 04 from v0.2.1. It includes one F50I in place of F50. If you already printed the earlier orange set, print just F50I for the upgrade. Skip the old motor clip. Earlier drawings show F50.
 >
-> [01 Purple](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Orange](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+> [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 Purple](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Orange](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
-[Overview](README.md) · [Parts catalogue](PARTS.md) · [Interactive checklist](../../print/v0.2.1/Checklist.html#en) · [Illustrated guide](../../engineering/Guide_zh-TW.pdf)
+[Overview](README.md) · [Parts catalogue](PARTS.md) · [Interactive checklist](../../print/v0.2.2/Checklist.html#en) · [Illustrated guide](../../engineering/Guide_zh-TW.pdf)
+
+## F50I · [One-piece gripper carrier with B201 camera mount](README.md#f50i)
+
+Disconnect power and USB. Mount F50I on J5, fit F6 and F61, then **install F60 before the camera** so the frame clears the lens.
+
+Keep the wrist separate from J4. Leave J5 and F6 unplugged while sliding F6 in from the +X side. Fit the four rear PA2 × 6 screws in order, 41 and 48 first, then 47 and 46 through the F40 service holes. Connect J5 before closing the wrist.
+
+[Project page](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=en) · [Installation in 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Guide in Traditional Chinese](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 [Overview](README.md) · [Illustrated production guide](../../engineering/Guide_zh-TW.pdf) · [Fit and acceptance form](../../engineering/Fit_Check.html)
 
 This guide describes the **UH02H** mechanical revision and the **J** colour split. The naming of the optional J016 covers refers to the latch geometry. Part numbers stay the same between views and across languages. Original engineering interfaces and drawings are in Traditional Chinese. Use pages 7–10 for the colour split, section C for the arms, D for the gripper, pages 45–67 for cable service and pages 104–105 for slicing and torque.
 
 **[Workshop kit · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Full engineering archive · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Checksums](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+
+> The v0.2.0 archives still contain the original 01 and 03. Use the updated projects linked above.
 
 [00 · Fit samples](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -29,7 +39,7 @@ Use the [Pro Kit listing](https://robotkingdom.com.tw/product/so-arm101-ai-arm-k
 | Fasteners | 90 low-head M3 × 6 and 60 PA2 × 6 self-tapping screws, including centre screws in the total |
 | Additional hardware for the follower | Two uncut Ø6 × 125 mm rods and two MF106 flanged bearings, 6 mm bore × 10 mm body OD × 3 mm width |
 
-**Keep power and USB disconnected for assembly.** The kit lists a 5 V adapter alongside 7.4 V leader servos. The [C001 manufacturer specification](https://ftservo.github.io/ftservo-wiki/products/models/st-3215-c001/main/) gives a 6–7.4 V operating range. Confirm the supplied board, servo labels, polarity, connection and permitted voltage with the vendor. Never connect the follower's 12 V supply to the leader. The optional camera, cable and mount are outside this BOM.
+**Keep power and USB disconnected for assembly.** The kit lists a 5 V adapter alongside 7.4 V leader servos. The [C001 manufacturer specification](https://ftservo.github.io/ftservo-wiki/products/models/st-3215-c001/main/) gives a 6–7.4 V operating range. Confirm the supplied board, servo labels, polarity, connection and permitted voltage with the vendor. Never connect the follower's 12 V supply to the leader. Source the optional camera, cable, standoffs and screws separately.
 
 ## 2. Prove the fits on your printer
 
@@ -37,7 +47,7 @@ Use the [Pro Kit listing](https://robotkingdom.com.tw/product/so-arm101-ai-arm-k
 2. The saved profile uses Generic PETG, X1 Carbon, 0.4 mm nozzle, textured PEI, 255 °C nozzle, 70 °C bed, 0.20 mm first layer, flow ratio 0.95 and a 10 mm³/s volumetric limit. See [project settings](../../engineering/05_bambu/saved_parameters.json) and [per-part overrides](../../engineering/05_bambu/process_by_part.csv). Check material guidance, drying, calibration, orientation, support interfaces and thin branches in the preview.
 3. Let samples cool before measuring. Test sliding clearance on both rods, Q05 for clip whitening, Q06/Q07/Q10 for bearings and Q08 for simultaneous engagement of all four pinion lugs. Measure the flange. The design assumes **11.2 mm OD and 0.60 mm thickness** in addition to the specified bearing body.
 4. The standard H latch projects 0.21 mm per side. If cleaned Q12/Q13 remain too tight, test the VJ short sample from [fit options](../../engineering/05_bambu/options/). Only after a successful fit, substitute the affected [J016 covers](../../engineering/05_bambu/colors/J016/) with 0.16 mm projection. Use one cover per location.
-5. Print 01–04 only once. With a 10% reserve, budget 487 g purple, 68 g green, 513 g orange and 83 g red, excluding samples and tools. Inspect [support paths](../../engineering/Supports.html), especially behind the long links and around L02/F02. Clear every groove. Avoid cutting through a thin rib or latch.
+5. Print 01–04 only once. With a 10% reserve, budget 487 g purple, 68 g green, 517 g orange and 83 g red, excluding samples and tools. Inspect [support paths](../../engineering/Supports.html), especially behind the long links and around L02/F02. Clear every groove. Avoid cutting through a thin rib or latch.
 
 ## 3. Assemble the arms
 
@@ -51,7 +61,7 @@ Use the [assembly viewer](../../engineering/UnseenHand.html) and [actual-size re
 1. Separate the L and F groups. Reserve 46 M3 and 29 PA2 for the leader, 44 M3 and 31 PA2 for the follower. Match each screw to its location and check its head clearance and available thread depth.
 2. Identify the 00 base, 01 support and 02 board plate. Keep the board ports accessible and use two clamps per arm on a secure desk edge. Verify cable exit clearance before closing the base.
 3. Check the drive horn and rear disk sides at each joint. Follow 10 turntable, 11 shoulder, 20 upper arm, 30 forearm, 31 wrist bracket and 40 roll mount in the illustrated sequence. Support the free section while seating a joint. Check that the rear disks turn freely.
-4. **Connect both J5 plugs before closing the wrist.** Install L50, L51 and L60 on the leader and check the trigger through its free travel. Prepare the F50 carrier and follower drive separately.
+4. **Connect both J5 plugs before closing the wrist.** Install L50, L51 and L60 on the leader and check the trigger through its free travel. Prepare the F50I carrier and follower drive separately.
 
 ## 4. Set up the parallel gripper
 
@@ -71,7 +81,7 @@ _The assembly illustrations use reference colours. Follow the J plate list for p
 
 Use the local gripper coordinate system G, [assembly sequence](../../engineering/02_mechanism/assembly_sequence.json), [gauges](../../engineering/05_bambu/tools/) and section D. Looking through the back window reverses the apparent left and right.
 
-1. Finish the four rear F50 screws. Seat the F6 horn and align the four lugs of F61 with the horn holes. Check simultaneous contact and a flush face before fitting the single M3 × 6 centre screw. Stop if a lug rocks, the screw bottoms out or the gear tilts. The [load-sharing study](../../engineering/03_analysis/grip/sharing/) shows that uneven contact can overload a lug.
+1. Finish the four rear F50I screws. Seat the F6 horn and align the four lugs of F61 with the horn holes. Check simultaneous contact and a flush face before fitting the single M3 × 6 centre screw. Stop if a lug rocks, the screw bottoms out or the gear tilts. The [load-sharing study](../../engineering/03_analysis/grip/sharing/) shows that uneven contact can overload a lug.
 2. Fit both MF106 bearings to F60 with flanges facing F65. Each printed washer must bear on the inner ring alone. Use one M3 × 6 per washer and verify that the outer ring still turns. These bearings support the racks.
 3. Pass each full rod through both F62 sliders at 32 mm spacing. Check smooth motion outside the frame. At 74 mm opening, insert T74 from the fingertips with the ribs towards the racks. Insert F63 through the rear, teeth toward the centre. Offset each rack inward 0.84 mm. Leave both pins out.
 4. Support both rods and seat all four ends evenly. Withdraw T74 toward the fingertips while maintaining 74 mm. Slide the racks outward to their shoulders. Feed each F64 narrow end first through the rear window and matching hole. If blocked, recheck seating.
@@ -101,4 +111,4 @@ Run `python -B engineering/src/verify.py` on the unchanged checkout. The [rebuil
 
 ![Cable covers · BUS / CAM](../../workshop/cable-map.png)
 
-[Overview](README.md) · [Parts catalogue](PARTS.md) · [Interactive checklist](../../print/v0.2.1/Checklist.html#en) · [Illustrated guide](../../engineering/Guide_zh-TW.pdf)
+[Overview](README.md) · [Parts catalogue](PARTS.md) · [Interactive checklist](../../print/v0.2.2/Checklist.html#en) · [Illustrated guide](../../engineering/Guide_zh-TW.pdf)

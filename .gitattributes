@@ -13,3 +13,8 @@ workshop/** -text
 *.obj -text -diff
 engineering/*.html -text -diff
 workshop/*.html -text -diff
+docs/f50i/** -text whitespace=cr-at-eol
+docs/f50i/notices/** -text -diff
+docs/f50i/notices/CHANGES.md -text diff
+docs/f50i/*.html -text -diff
+print/v0.2.2/** -text whitespace=cr-at-eol

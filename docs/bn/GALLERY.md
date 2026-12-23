@@ -2,7 +2,7 @@
 
 [English](../en/GALLERY.md) · [繁體中文](../zh-TW/GALLERY.md) · [हिन्दी](../hi/GALLERY.md) · [Español](../es/GALLERY.md) · [Français](../fr/GALLERY.md) · [العربية](../ar/GALLERY.md) · **বাংলা** · [Русский](../ru/GALLERY.md) · [Português](../pt/GALLERY.md) · [Bahasa Indonesia](../id/GALLERY.md) · [日本語](../ja/GALLERY.md)
 
-[পরিচিতি](README.md)　·　18 PNG　·　UH02H
+[পরিচিতি](README.md)　·　18 PNG · [F50I · B201 ক্যামেরার মাউন্টসহ এক খণ্ডে তৈরি গ্রিপারের ভিত্তি](README.md#f50i)　·　UH02H
 
 ছবিগুলো CAD মডেল ও চলনের সিমুলেশন থেকে নেওয়া। বাস্তব প্রোটোটাইপে আঁকড়ে ধরার বল ও ভারবহন ক্ষমতা এখনও মাপা হয়নি।
 

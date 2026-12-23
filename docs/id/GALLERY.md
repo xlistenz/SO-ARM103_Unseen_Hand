@@ -2,7 +2,7 @@
 
 [English](../en/GALLERY.md) · [繁體中文](../zh-TW/GALLERY.md) · [हिन्दी](../hi/GALLERY.md) · [Español](../es/GALLERY.md) · [Français](../fr/GALLERY.md) · [العربية](../ar/GALLERY.md) · [বাংলা](../bn/GALLERY.md) · [Русский](../ru/GALLERY.md) · [Português](../pt/GALLERY.md) · **Bahasa Indonesia** · [日本語](../ja/GALLERY.md)
 
-[Ikhtisar](README.md)　·　18 PNG　·　UH02H
+[Ikhtisar](README.md)　·　18 PNG · [F50I · Dudukan penjepit dengan dudukan kamera B201 terintegrasi](README.md#f50i)　·　UH02H
 
 Gambar ini berasal dari model CAD dan simulasi gerak. Gaya jepit dan kapasitas beban masih perlu diukur pada prototipe fisik.
 

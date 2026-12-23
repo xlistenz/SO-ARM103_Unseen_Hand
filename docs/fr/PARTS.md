@@ -2,11 +2,11 @@
 
 [English](../en/PARTS.md) · [繁體中文](../zh-TW/PARTS.md) · [हिन्दी](../hi/PARTS.md) · [Español](../es/PARTS.md) · **Français** · [العربية](../ar/PARTS.md) · [বাংলা](../bn/PARTS.md) · [Русский](../ru/PARTS.md) · [Português](../pt/PARTS.md) · [Bahasa Indonesia](../id/PARTS.md) · [日本語](../ja/PARTS.md)
 
-[Vue d’ensemble](README.md) · [Montage et essais](BUILD.md) · [Liste de contrôle interactive](../../print/v0.2.1/Checklist.html#fr) · [Vue 3D](../../workshop/Service.html) · [Manuel illustré](../../engineering/Guide_zh-TW.pdf)
+[Vue d’ensemble](README.md) · [Montage et essais](BUILD.md) · [Liste de contrôle interactive](../../print/v0.2.2/Checklist.html#fr) · [Vue 3D](../../workshop/Service.html) · [Manuel illustré](../../engineering/Guide_zh-TW.pdf)
 
-> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　La nervure centrale des deux tourelles rejoint désormais la traverse inférieure. Remplacez les projets 01 et 03 des archives v0.2.0 avant impression. Si les autres pièces sont déjà imprimées, seuls L10 et F10 sont à réimprimer.
+> **[v0.2.2 · F50I · B201](README.md#f50i)**　Utiliser **03 v0.2.2** avec 01, 02 et 04 de la v0.2.1. Le projet orange contient déjà un support F50I qui remplace le F50 des anciens plans. Si les pièces orange sont déjà imprimées, imprimer uniquement F50I. L’ancien clip moteur est inutile.
 >
-> [01 Violet](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Orange](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+> [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 Violet](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Orange](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
 Imprimer un exemplaire de chacune des 56 pièces. La numérotation des plateaux reprend à 1 pour chaque couleur. Les 24 caches sont inclus dans le total. Les schémas indiquent leur position. Consulter le manuel pour connaître l’ordre de dépose.
 
@@ -72,7 +72,7 @@ Imprimer un exemplaire de chacune des 56 pièces. La numérotation des plateaux 
 
 ## 03 · Suiveur · Orange
 
-[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
+[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
 
 ### Plateau 1 · PETG avec supports 233.86 g · Durée d’impression 24 h 34 min
 
@@ -86,7 +86,7 @@ Imprimer un exemplaire de chacune des 56 pièces. La numérotation des plateaux 
 | `F31` | Support de poignet | 13.514 g | [STEP](../../engineering/04_cad/STEP/02/F31%20-%20Wrist%20saddle.step) | [STL](../../engineering/04_cad/STL/02/F31%20-%20Wrist%20saddle.stl) |
 | `F40` | Monture de tangage et de roulis du poignet | 33.498 g | [STEP](../../engineering/04_cad/STEP/02/F40%20-%20Pitch%20and%20roll%20mount.step) | [STL](../../engineering/04_cad/STL/02/F40%20-%20Pitch%20and%20roll%20mount.stl) |
 
-### Plateau 2 · PETG avec supports 179.37 g · Durée d’impression 15 h 30 min
+### Plateau 2 · PETG avec supports 179.38 g · Durée d’impression 15 h 31 min
 
 **Pièces avec supports**　F00, F01, F02, F10
 
@@ -97,13 +97,13 @@ Imprimer un exemplaire de chacune des 56 pièces. La numérotation des plateaux 
 | `F02` | Support de carte de commande | 9.966 g | [STEP](../../engineering/04_cad/STEP/03F/F02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03F/F02%20-%20XIAO%20plate.stl) |
 | `F10` | Tourelle | 47.419 g | [STEP](../../print/v0.2.1/cad/F10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/F10%20-%20Turret.stl) |
 
-### Plateau 3 · PETG avec supports 47.22 g · Durée d’impression 6 h 07 min
+### Plateau 3 · PETG avec supports 50.88 g · Durée d’impression 7 h 10 min
 
-**Pièces avec supports**　F50, F60
+**Pièces avec supports**　F50I, F60
 
 | ID | Pièce | Masse de la pièce | CAD | STL |
 |---|---|---:|---|---|
-| `F50` | Support de pince | 11.936 g | [STEP](../../engineering/04_cad/STEP/04/F50%20-%20Gripper%20carrier.step) | [STL](../../engineering/04_cad/STL/04/F50%20-%20Gripper%20carrier.stl) |
+| `F50I` | Support de pince · B201 | 16.415 g | [STEP](../../docs/f50i/cad/F50I_Orange_B201.step) | [STL](../../docs/f50i/stl/F50I_Orange_B201.stl) |
 | `F60` | Cadre de guidage | 29.353 g | [STEP](../../engineering/04_cad/STEP/04/F60%20-%20Guide%20frame.step) | [STL](../../engineering/04_cad/STL/04/F60%20-%20Guide%20frame.stl) |
 
 ### Plateau 4 · PETG avec supports 5.41 g · Durée d’impression 1 h 26 min
@@ -160,4 +160,4 @@ Imprimer un exemplaire de chacune des 56 pièces. La numérotation des plateaux 
 
 ![Caches de câbles](../../workshop/cable-map.png)
 
-[Vue d’ensemble](README.md) · [Montage et essais](BUILD.md) · [Liste de contrôle interactive](../../print/v0.2.1/Checklist.html#fr) · [Vue 3D](../../workshop/Service.html) · [Manuel illustré](../../engineering/Guide_zh-TW.pdf)
+[Vue d’ensemble](README.md) · [Montage et essais](BUILD.md) · [Liste de contrôle interactive](../../print/v0.2.2/Checklist.html#fr) · [Vue 3D](../../workshop/Service.html) · [Manuel illustré](../../engineering/Guide_zh-TW.pdf)

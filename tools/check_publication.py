@@ -4,7 +4,7 @@ from urllib.parse import unquote,urlsplit
 from hashlib import file_digest
 from collections import Counter
 import posixpath,re,json,sys
-from catalogue import LANG,T,ROOT,E,REL,DATA,TRIAL,B,data,generate
+from catalogue import LANG,T,ROOT,E,REL,DATA,TRIAL,B,generate
 if not __debug__: raise SystemExit("Run without -O")
 def digest(p):
     with p.open('rb') as f:return file_digest(f,'sha256').hexdigest()
@@ -12,16 +12,29 @@ def main():
     generate(True)
     import catalogue as cat
     active=cat.PACK
-    for line in (active/'SHA256SUMS.txt').read_text('utf8').splitlines():
-        checksum,key=line.split('  ',1)
-        dest=(active/key).resolve()
-        assert dest.is_relative_to(active.resolve()) and digest(dest)==checksum,key
+    for folder in (ROOT/cat.BASE, active):
+        for line in (folder/'SHA256SUMS.txt').read_text('utf8').splitlines():
+            checksum,key=line.split('  ',1)
+            dest=(folder/key).resolve()
+            assert dest.is_relative_to(folder.resolve()) and digest(dest)==checksum,key
+    parts,plates=cat.current()
     for part in ('L10','F10'):
-        assert cat.current()[0][part]['step'].startswith(cat.ACTIVE+'/cad/')
+        assert parts[part]['step'].startswith(cat.BASE+'/cad/')
+    assert len(parts)==56 and 'F50' not in parts and 'F50I' in parts
+    assert parts['F50I']['step'].startswith('docs/f50i/cad/')
+    assert parts['F50I']['stl'].startswith('docs/f50i/stl/')
+    assert [(p['i'],p['p']) for p in plates if 'F50I' in p['ids']]==[(2,3)]
+    for i,a in enumerate(DATA['items']):
+        folder=active if i==2 else ROOT/cat.BASE
+        report=json.loads((folder/'checks/projects.json').read_bytes())[f'{i+1:02d}']
+        assert digest(folder/a['filename'])==report['sha256']
+        assert all(p['project']==folder.relative_to(ROOT).as_posix()+'/'+a['filename']
+                   for p in plates if p['i']==i)
     for code in LANG:
         for doc in ('README','PARTS','BUILD'):
             body=(ROOT/'docs'/code/(doc+'.md')).read_text('utf8')
             assert cat.notice(code) in body
+            assert cat.BASE+'/03_' not in body and cat.BASE+'/Checklist.html' not in body
             assert 'engineering/05_bambu/colors/01_' not in body and 'engineering/05_bambu/colors/03_' not in body
     assets={}
     for line in (ROOT/'docs/SHA256SUMS.txt').read_text('utf8').splitlines():
@@ -58,7 +71,6 @@ def main():
                 links['local']+=1
                 target=posixpath.normpath(posixpath.join(posixpath.dirname(rel),unquote(u.path)))
                 if target not in paths:errors.append((rel,target))
-    parts,plates=data()
     for c in LANG:
         base=ROOT/'docs'/c
         assert len(T[c]['types'])==21
@@ -66,7 +78,7 @@ def main():
             s=(base/page).read_text('utf8')
             assert all(f'../{language}/{page}' in s for language in LANG if language!=c), (c,page)
             if page=='PARTS.md':
-                assert Counter(re.findall(r'^\| `([LF]\d\d[LR]?)` \|',s,re.M))==Counter(list(parts)),c
+                assert Counter(re.findall(r'^\| `([LF]\d\d[LR]?|F50I)` \|',s,re.M))==Counter(list(parts)),c
                 assert s.count('[STEP](')==s.count('[STL](')==56,c
             elif page=='BUILD.md':
                 assert all(k in s for k in ('MF106','F61','T74','T82','F43','F52','C001','C018','100')),c

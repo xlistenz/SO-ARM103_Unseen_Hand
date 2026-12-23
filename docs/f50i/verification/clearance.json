@@ -1,0 +1,697 @@
+{
+  "note": "Nominal CAD at 40 mm opening unless stated. G coordinates, millimetres. Rigid moving-part bounds also cover 2 to 84 mm. Camera back components are a conservative blanket outside clear post positions. Port and wire are examples. Fasteners are screened by circumscribed cylinders. Threads, fit and friction not simulated.",
+  "by_pitch": {
+    "27.8": {
+      "to_gripper": {
+        "spacers": [
+          9.1906,
+          "F6servo13"
+        ],
+        "front_heads": [
+          7.2399,
+          "F6servo13"
+        ],
+        "back_hardware": [
+          13.855,
+          "F50"
+        ],
+        "nut_case": [
+          13.49,
+          "F50"
+        ]
+      },
+      "recess_radial_clearance": 0.7520252531694172,
+      "slot_radius_margin": 0.20999999999999996,
+      "thumb": 0.49497474683058273
+    },
+    "28.0": {
+      "to_gripper": {
+        "spacers": [
+          9.138,
+          "F6servo13"
+        ],
+        "front_heads": [
+          7.1922,
+          "F6servo13"
+        ],
+        "back_hardware": [
+          13.7606,
+          "F50"
+        ],
+        "nut_case": [
+          13.3959,
+          "F50"
+        ]
+      },
+      "recess_radial_clearance": 0.8934466094067262,
+      "slot_radius_margin": 0.20999999999999996,
+      "thumb": 0.35355339059327373
+    },
+    "28.5": {
+      "to_gripper": {
+        "spacers": [
+          9.0102,
+          "F6servo13"
+        ],
+        "front_heads": [
+          7.0784,
+          "F6servo13"
+        ],
+        "back_hardware": [
+          13.5249,
+          "F50"
+        ],
+        "nut_case": [
+          13.161,
+          "F50"
+        ]
+      },
+      "recess_radial_clearance": 1.2469999999999999,
+      "slot_radius_margin": 0.20999999999999996,
+      "thumb": 0.0
+    },
+    "29.0": {
+      "to_gripper": {
+        "spacers": [
+          8.8892,
+          "F6servo13"
+        ],
+        "front_heads": [
+          6.9733,
+          "F6servo13"
+        ],
+        "back_hardware": [
+          13.2897,
+          "F50"
+        ],
+        "nut_case": [
+          12.9267,
+          "F50"
+        ]
+      },
+      "recess_radial_clearance": 0.8934466094067262,
+      "slot_radius_margin": 0.20999999999999996,
+      "thumb": 0.35355339059327373
+    },
+    "29.2": {
+      "to_gripper": {
+        "spacers": [
+          8.8418,
+          "F6servo13"
+        ],
+        "front_heads": [
+          6.9322,
+          "F6servo13"
+        ],
+        "back_hardware": [
+          13.1957,
+          "F50"
+        ],
+        "nut_case": [
+          12.8331,
+          "F50"
+        ]
+      },
+      "recess_radial_clearance": 0.7520252531694172,
+      "slot_radius_margin": 0.20999999999999996,
+      "thumb": 0.49497474683058273
+    }
+  },
+  "extension_to_gripper": {
+    "F52": [
+      2.7685,
+      "added"
+    ],
+    "F60": [
+      25.1956,
+      "added"
+    ],
+    "F65L": [
+      41.5745,
+      "added"
+    ],
+    "F65R": [
+      64.5122,
+      "added"
+    ],
+    "F6servo13": [
+      0.8328,
+      "added"
+    ],
+    "F6servo18": [
+      21.1638,
+      "added"
+    ],
+    "metal": [
+      38.5445,
+      "added"
+    ],
+    "screw": [
+      1.1887,
+      "added"
+    ],
+    "FM5H": [
+      32.7153,
+      "added"
+    ],
+    "F62R": [
+      44.961,
+      "added"
+    ],
+    "F62L": [
+      42.2109,
+      "added"
+    ],
+    "F63R": [
+      56.0654,
+      "added"
+    ],
+    "F63L": [
+      43.5261,
+      "added"
+    ],
+    "F64R": [
+      57.4109,
+      "added"
+    ],
+    "F64L": [
+      46.3625,
+      "added"
+    ],
+    "F61": [
+      42.1148,
+      "added"
+    ],
+    "F6horn": [
+      40.3314,
+      "added"
+    ],
+    "F6screw": [
+      45.1444,
+      "added"
+    ]
+  },
+  "camera_to_gripper": {
+    "PCB": [
+      5.8615,
+      "F6servo13"
+    ],
+    "front IC": [
+      6.4438,
+      "F6servo13"
+    ],
+    "rear IC": [
+      8.5212,
+      "F6servo13"
+    ],
+    "barrel block": [
+      7.7232,
+      "F6servo13"
+    ],
+    "lens": [
+      3.9122,
+      "F60"
+    ],
+    "example_plug": [
+      14.0238,
+      "F6servo13"
+    ]
+  },
+  "camera_to_extension": {
+    "PCB": [
+      9.0,
+      "added"
+    ],
+    "front IC": [
+      10.5,
+      "added"
+    ],
+    "rear IC": [
+      2.25,
+      "added"
+    ],
+    "barrel block": [
+      10.5,
+      "added"
+    ],
+    "lens": [
+      17.7503,
+      "added"
+    ],
+    "example_plug": [
+      1.0485,
+      "added"
+    ]
+  },
+  "axis_G": [
+    0.0,
+    0.0,
+    64.30382376208583
+  ],
+  "board_centre_G": [
+    0.0,
+    56.68696040713501,
+    -10.922313499603899
+  ],
+  "lens_end_G": [
+    0.0,
+    41.19022356096977,
+    9.642550884113891
+  ],
+  "jaws_pinion": {
+    "jaw_YZ_separation_bound": {
+      "F62R": [
+        11.80113948059137,
+        "lens"
+      ],
+      "F62L": [
+        11.801139480591374,
+        "lens"
+      ],
+      "F63R": [
+        36.801139480591374,
+        "lens"
+      ],
+      "F63L": [
+        19.801139480591374,
+        "lens"
+      ],
+      "F64R": [
+        40.80113948059143,
+        "lens"
+      ],
+      "F64L": [
+        23.801139480591374,
+        "lens"
+      ]
+    },
+    "pinion_radial_bound": {
+      "F61": 25.976139071753963,
+      "F6horn": 24.801139418581215,
+      "F6screw": 31.951139424726474
+    },
+    "r_mount_min": 34.80113948059143
+  },
+  "lead_full_fit": {
+    "radius_mm": 2.0,
+    "max_chord_mm": 0.2617322834645748,
+    "node_distance_capped_28mm": 3.314999747063215,
+    "clearance_lower_mm": 1.312415640582758,
+    "closest": "F52",
+    "linear_index": 2,
+    "near_G": [
+      -19.715,
+      3.203464566929134,
+      -38.1
+    ],
+    "samples": 517
+  },
+  "lead_to_mount": {
+    "radius_mm": 2.0,
+    "max_chord_mm": 0.2617322834645748,
+    "node_distance_capped_28mm": 3.5244565818056843,
+    "clearance_lower_mm": 1.5220261569133062,
+    "closest": "added",
+    "linear_index": 422,
+    "near_G": [
+      -9.568884953982959,
+      60.26098676073569,
+      -28.7064481591705
+    ],
+    "samples": 517
+  },
+  "motor_slide_min_by_Y": 0.6899993896484347,
+  "PA2_driver_D3p4_by_Y": 1.3399993896484332,
+  "driver_by_hole": {
+    "27.8": {
+      "rear_on_installed_arm": {
+        "0": [
+          37.7026,
+          "F6servo13"
+        ],
+        "1": [
+          13.8616,
+          "F50"
+        ],
+        "2": [
+          37.7026,
+          "F6servo13"
+        ],
+        "3": [
+          13.8616,
+          "F50"
+        ]
+      },
+      "front_on_installed_arm": {
+        "0": [
+          8.9877,
+          "F62L"
+        ],
+        "1": [
+          -0.0249,
+          "F60"
+        ],
+        "2": [
+          8.9877,
+          "F62R"
+        ],
+        "3": [
+          -0.0625,
+          "F60"
+        ]
+      },
+      "front_on_bench": {
+        "0": [
+          3.5054,
+          "barrel"
+        ],
+        "1": [
+          3.5054,
+          "barrel"
+        ],
+        "2": [
+          3.5054,
+          "barrel"
+        ],
+        "3": [
+          3.5054,
+          "barrel"
+        ]
+      },
+      "rear_to_frame": {
+        "0": [
+          0.04,
+          "added"
+        ],
+        "1": [
+          0.04,
+          "added"
+        ],
+        "2": [
+          0.04,
+          "added"
+        ],
+        "3": [
+          0.04,
+          "added"
+        ]
+      }
+    },
+    "28.0": {
+      "rear_on_installed_arm": {
+        "0": [
+          37.7903,
+          "F6servo13"
+        ],
+        "1": [
+          13.7673,
+          "F50"
+        ],
+        "2": [
+          37.7903,
+          "F6servo13"
+        ],
+        "3": [
+          13.7673,
+          "F50"
+        ]
+      },
+      "front_on_installed_arm": {
+        "0": [
+          8.9967,
+          "F62L"
+        ],
+        "1": [
+          -0.1353,
+          "F60"
+        ],
+        "2": [
+          8.9967,
+          "F62R"
+        ],
+        "3": [
+          -0.0997,
+          "F60"
+        ]
+      },
+      "front_on_bench": {
+        "0": [
+          3.6469,
+          "barrel"
+        ],
+        "1": [
+          3.6469,
+          "barrel"
+        ],
+        "2": [
+          3.6469,
+          "barrel"
+        ],
+        "3": [
+          3.6469,
+          "barrel"
+        ]
+      },
+      "rear_to_frame": {
+        "0": [
+          0.04,
+          "added"
+        ],
+        "1": [
+          0.04,
+          "added"
+        ],
+        "2": [
+          0.04,
+          "added"
+        ],
+        "3": [
+          0.04,
+          "added"
+        ]
+      }
+    },
+    "28.5": {
+      "rear_on_installed_arm": {
+        "0": [
+          37.9703,
+          "F60"
+        ],
+        "1": [
+          13.5318,
+          "F50"
+        ],
+        "2": [
+          37.9703,
+          "F60"
+        ],
+        "3": [
+          13.5318,
+          "F50"
+        ]
+      },
+      "front_on_installed_arm": {
+        "0": [
+          9.0273,
+          "F62L"
+        ],
+        "1": [
+          -1.1098,
+          "F60"
+        ],
+        "2": [
+          9.0273,
+          "F62R"
+        ],
+        "3": [
+          -0.2052,
+          "F60"
+        ]
+      },
+      "front_on_bench": {
+        "0": [
+          4.0004,
+          "barrel"
+        ],
+        "1": [
+          4.0004,
+          "barrel"
+        ],
+        "2": [
+          4.0004,
+          "barrel"
+        ],
+        "3": [
+          4.0004,
+          "barrel"
+        ]
+      },
+      "rear_to_frame": {
+        "0": [
+          0.04,
+          "added"
+        ],
+        "1": [
+          0.04,
+          "added"
+        ],
+        "2": [
+          0.04,
+          "added"
+        ],
+        "3": [
+          0.04,
+          "added"
+        ]
+      }
+    },
+    "29.0": {
+      "rear_on_installed_arm": {
+        "0": [
+          38.1454,
+          "F60"
+        ],
+        "1": [
+          13.2968,
+          "F50"
+        ],
+        "2": [
+          38.1454,
+          "F60"
+        ],
+        "3": [
+          13.2968,
+          "F50"
+        ]
+      },
+      "front_on_installed_arm": {
+        "0": [
+          9.0669,
+          "F62L"
+        ],
+        "1": [
+          -0.0328,
+          "metal"
+        ],
+        "2": [
+          9.0669,
+          "F62R"
+        ],
+        "3": [
+          -0.0328,
+          "metal"
+        ]
+      },
+      "front_on_bench": {
+        "0": [
+          4.354,
+          "barrel"
+        ],
+        "1": [
+          4.354,
+          "barrel"
+        ],
+        "2": [
+          4.354,
+          "barrel"
+        ],
+        "3": [
+          4.354,
+          "barrel"
+        ]
+      },
+      "rear_to_frame": {
+        "0": [
+          0.04,
+          "added"
+        ],
+        "1": [
+          0.04,
+          "added"
+        ],
+        "2": [
+          0.04,
+          "added"
+        ],
+        "3": [
+          0.04,
+          "added"
+        ]
+      }
+    },
+    "29.2": {
+      "rear_on_installed_arm": {
+        "0": [
+          38.2157,
+          "F60"
+        ],
+        "1": [
+          13.203,
+          "F50"
+        ],
+        "2": [
+          38.2157,
+          "F60"
+        ],
+        "3": [
+          13.203,
+          "F50"
+        ]
+      },
+      "front_on_installed_arm": {
+        "0": [
+          9.0862,
+          "F62L"
+        ],
+        "1": [
+          -0.1328,
+          "metal"
+        ],
+        "2": [
+          9.0862,
+          "F62R"
+        ],
+        "3": [
+          -0.0112,
+          "metal"
+        ]
+      },
+      "front_on_bench": {
+        "0": [
+          4.4954,
+          "barrel"
+        ],
+        "1": [
+          4.4954,
+          "barrel"
+        ],
+        "2": [
+          4.4954,
+          "barrel"
+        ],
+        "3": [
+          4.4954,
+          "barrel"
+        ]
+      },
+      "rear_to_frame": {
+        "0": [
+          0.04,
+          "added"
+        ],
+        "1": [
+          0.04,
+          "added"
+        ],
+        "2": [
+          0.04,
+          "added"
+        ],
+        "3": [
+          0.04,
+          "added"
+        ]
+      }
+    }
+  }
+}

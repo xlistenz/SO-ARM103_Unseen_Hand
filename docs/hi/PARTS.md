@@ -2,11 +2,11 @@
 
 [English](../en/PARTS.md) · [繁體中文](../zh-TW/PARTS.md) · **हिन्दी** · [Español](../es/PARTS.md) · [Français](../fr/PARTS.md) · [العربية](../ar/PARTS.md) · [বাংলা](../bn/PARTS.md) · [Русский](../ru/PARTS.md) · [Português](../pt/PARTS.md) · [Bahasa Indonesia](../id/PARTS.md) · [日本語](../ja/PARTS.md)
 
-[परिचय](README.md) · [संयोजन और परीक्षण](BUILD.md) · [इंटरैक्टिव जाँच सूची](../../print/v0.2.1/Checklist.html#hi) · [3D दृश्य](../../workshop/Service.html) · [सचित्र पुस्तिका](../../engineering/Guide_zh-TW.pdf)
+[परिचय](README.md) · [संयोजन और परीक्षण](BUILD.md) · [इंटरैक्टिव जाँच सूची](../../print/v0.2.2/Checklist.html#hi) · [3D दृश्य](../../workshop/Service.html) · [सचित्र पुस्तिका](../../engineering/Guide_zh-TW.pdf)
 
-> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　दोनों घूर्णन आधारों की बीच वाली पसली अब नीचे की पट्टी से जुड़ी है। प्रिंट करने से पहले v0.2.0 के संग्रह की 01 और 03 फ़ाइलें बदलें। बाकी पुर्ज़े बन चुके हैं तो केवल L10 और F10 प्रिंट करें।
+> **[v0.2.2 · F50I · B201](README.md#f50i)**　**03 का v0.2.2** और 01, 02 व 04 के v0.2.1 इस्तेमाल करें। नारंगी प्रोजेक्ट में पुराने चित्रों के F50 की जगह एक F50I पहले से है। अगर पुराना सेट छप चुका है तो अपग्रेड के लिए केवल F50I छापें। मोटर की पुरानी क्लिप की ज़रूरत नहीं है।
 >
-> [01 बैंगनी](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 नारंगी](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+> [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 बैंगनी](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 नारंगी](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
 56 पुर्जों में से हर एक को एक बार छापें। हर रंग में प्लेटों की गिनती 1 से शुरू होती है। 24 कवर इन 56 में शामिल हैं। चित्र पुर्जों की जगह दिखाते हैं। खोलने का क्रम अलग हो सकता है।
 
@@ -72,7 +72,7 @@
 
 ## 03 · दूसरी भुजा · नारंगी
 
-[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
+[03_Follower_Orange_X1C_PETG_04_UH02H.3mf](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf)
 
 ### प्लेट 1 · सपोर्ट सहित PETG 233.86 g · छपाई का समय 24 h 34 min
 
@@ -86,7 +86,7 @@
 | `F31` | कलाई का सहारा | 13.514 g | [STEP](../../engineering/04_cad/STEP/02/F31%20-%20Wrist%20saddle.step) | [STL](../../engineering/04_cad/STL/02/F31%20-%20Wrist%20saddle.stl) |
 | `F40` | कलाई झुकाने और घुमाने का आसन | 33.498 g | [STEP](../../engineering/04_cad/STEP/02/F40%20-%20Pitch%20and%20roll%20mount.step) | [STL](../../engineering/04_cad/STL/02/F40%20-%20Pitch%20and%20roll%20mount.stl) |
 
-### प्लेट 2 · सपोर्ट सहित PETG 179.37 g · छपाई का समय 15 h 30 min
+### प्लेट 2 · सपोर्ट सहित PETG 179.38 g · छपाई का समय 15 h 31 min
 
 **सपोर्ट वाले पुर्जे**　F00, F01, F02, F10
 
@@ -97,13 +97,13 @@
 | `F02` | नियंत्रक बोर्ड का आसन | 9.966 g | [STEP](../../engineering/04_cad/STEP/03F/F02%20-%20XIAO%20plate.step) | [STL](../../engineering/04_cad/STL/03F/F02%20-%20XIAO%20plate.stl) |
 | `F10` | घूर्णन आधार | 47.419 g | [STEP](../../print/v0.2.1/cad/F10%20-%20Turret.step) | [STL](../../print/v0.2.1/cad/F10%20-%20Turret.stl) |
 
-### प्लेट 3 · सपोर्ट सहित PETG 47.22 g · छपाई का समय 6 h 07 min
+### प्लेट 3 · सपोर्ट सहित PETG 50.88 g · छपाई का समय 7 h 10 min
 
-**सपोर्ट वाले पुर्जे**　F50, F60
+**सपोर्ट वाले पुर्जे**　F50I, F60
 
 | ID | पुर्जा | पुर्जे का द्रव्यमान | CAD | STL |
 |---|---|---:|---|---|
-| `F50` | ग्रिपर का आसन | 11.936 g | [STEP](../../engineering/04_cad/STEP/04/F50%20-%20Gripper%20carrier.step) | [STL](../../engineering/04_cad/STL/04/F50%20-%20Gripper%20carrier.stl) |
+| `F50I` | ग्रिपर का आसन · B201 | 16.415 g | [STEP](../../docs/f50i/cad/F50I_Orange_B201.step) | [STL](../../docs/f50i/stl/F50I_Orange_B201.stl) |
 | `F60` | गाइड फ़्रेम | 29.353 g | [STEP](../../engineering/04_cad/STEP/04/F60%20-%20Guide%20frame.step) | [STL](../../engineering/04_cad/STL/04/F60%20-%20Guide%20frame.stl) |
 
 ### प्लेट 4 · सपोर्ट सहित PETG 5.41 g · छपाई का समय 1 h 26 min
@@ -160,4 +160,4 @@
 
 ![तार के कवर](../../workshop/cable-map.png)
 
-[परिचय](README.md) · [संयोजन और परीक्षण](BUILD.md) · [इंटरैक्टिव जाँच सूची](../../print/v0.2.1/Checklist.html#hi) · [3D दृश्य](../../workshop/Service.html) · [सचित्र पुस्तिका](../../engineering/Guide_zh-TW.pdf)
+[परिचय](README.md) · [संयोजन और परीक्षण](BUILD.md) · [इंटरैक्टिव जाँच सूची](../../print/v0.2.2/Checklist.html#hi) · [3D दृश्य](../../workshop/Service.html) · [सचित्र पुस्तिका](../../engineering/Guide_zh-TW.pdf)

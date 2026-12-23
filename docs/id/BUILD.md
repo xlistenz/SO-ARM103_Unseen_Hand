@@ -2,17 +2,27 @@
 
 [English](../en/BUILD.md) · [繁體中文](../zh-TW/BUILD.md) · [हिन्दी](../hi/BUILD.md) · [Español](../es/BUILD.md) · [Français](../fr/BUILD.md) · [العربية](../ar/BUILD.md) · [বাংলা](../bn/BUILD.md) · [Русский](../ru/BUILD.md) · [Português](../pt/BUILD.md) · **Bahasa Indonesia** · [日本語](../ja/BUILD.md)
 
-> **[v0.2.1 · L10 / F10](../../print/v0.2.1/README.md)**　Rusuk tengah pada kedua dudukan putar kini menyatu dengan palang bawah. Ganti proyek 01 dan 03 dari arsip v0.2.0 sebelum mencetak. Jika komponen lain sudah dicetak, cukup cetak ulang L10 dan F10.
+> **[v0.2.2 · F50I · B201](README.md#f50i)**　Gunakan **03 v0.2.2** bersama 01, 02 dan 04 dari v0.2.1. Proyek oranye sudah memuat satu F50I sebagai pengganti F50 pada gambar lama. Jika versi lama sudah dicetak, cukup cetak F50I. Klip motor lama tidak diperlukan.
 >
-> [01 Ungu](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Oranye](../../print/v0.2.1/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
+> [v0.2.1 · L10 / F10](../../print/v0.2.1/README.md) · [01 Ungu](../../print/v0.2.1/01_Leader_Purple_X1C_PETG_04_UH02H.3mf) · [03 Oranye](../../print/v0.2.2/03_Follower_Orange_X1C_PETG_04_UH02H.3mf) · [L10](../../print/v0.2.1/reprint/L10_Leader_Purple_X1C_PETG.3mf) · [F10](../../print/v0.2.1/reprint/F10_Follower_Orange_X1C_PETG.3mf)
 
-[Ikhtisar](README.md) · [Katalog komponen](PARTS.md) · [Daftar periksa interaktif](../../print/v0.2.1/Checklist.html#id) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
+[Ikhtisar](README.md) · [Katalog komponen](PARTS.md) · [Daftar periksa interaktif](../../print/v0.2.2/Checklist.html#id) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
+
+## F50I · [Dudukan penjepit dengan dudukan kamera B201 terintegrasi](README.md#f50i)
+
+Cabut daya dan USB. Pasang F50I pada J5, lalu F6 dan F61. **Pasang F60 sebelum kamera** agar rangka tidak membentur lensa.
+
+Pisahkan pergelangan dari J4 dan biarkan J5 serta F6 tidak tersambung. Masukkan F6 dari sisi +X. Pasang empat sekrup belakang PA2 × 6, mulai dari 41 dan 48, lalu 47 dan 46 lewat lubang servis F40. Sambungkan J5 sebelum menutup pergelangan.
+
+[Halaman proyek](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/?lang=id) · [Pemasangan 3D](https://xlistenz.github.io/SO-ARM103_Unseen_Hand/f50i/F50_B201_3D.html#service) · [Panduan berbahasa Mandarin tradisional](../f50i/F50_B201_Guide_zh-Hant.pdf)
 
 [Ikhtisar proyek](README.md) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf) · [Lembar pengujian](../../engineering/Fit_Check.html)
 
-Gunakan panduan ini untuk UH02H, warna J. Cetak formulir dan gambar ukuran asli pada skala 100%. Ukur garis acuan sebelum menggunakan gambar sebagai mal. Dalam PDF asli berbahasa Tionghoa Tradisional, halaman 7–10 mencantumkan warna dan nomor baki, 45–67 membahas kabel dan kait, sedangkan 104–105 memuat pemeriksaan pengirisan dan torsi. Nomor komponen mengikuti huruf Latin pada [daftar cetak](../../print/v0.2.1/checks/parts.csv).
+Gunakan panduan ini untuk UH02H, warna J. Cetak formulir dan gambar ukuran asli pada skala 100%. Ukur garis acuan sebelum menggunakan gambar sebagai mal. Dalam PDF asli berbahasa Tionghoa Tradisional, halaman 7–10 mencantumkan warna dan nomor baki, 45–67 membahas kabel dan kait, sedangkan 104–105 memuat pemeriksaan pengirisan dan torsi. Nomor komponen mengikuti huruf Latin pada [daftar cetak](../../print/v0.2.2/checks/parts.csv).
 
 **[Paket kerja · 141 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_J_Workshop.zip)**　·　[Arsip teknik lengkap · 738 MB · v0.2.0](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/UnseenHand_UH02H_J_Full.zip)　·　[Nilai pemeriksaan berkas](https://github.com/xlistenz/SO-ARM103_Unseen_Hand/releases/download/v0.2.0/SHA256SUMS.txt)
+
+> Arsip v0.2.0 masih memuat proyek lama 01 dan 03. Gunakan versi terbaru dari tautan di atas.
 
 [00 · Sampel uji suaian](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PETG_04_UH02H.3mf)　·　[A4 · PDF](../../workshop/FieldCard_zh-TW.pdf)　·　[3D · HTML](../../workshop/Service.html)
 
@@ -39,7 +49,7 @@ Buka [proyek 00](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PET
 - Cetak 00A untuk memeriksa suaian. Lanjutkan dengan 00B untuk transmisi dan 00C untuk cabang tipis. Ketiga baki berisi 28 sampel dengan perkiraan 97,78 g dan 14 jam 53 menit. Ulangi pemeriksaan yang relevan jika berganti gulung.
 - Setelah dingin, bersihkan sisa penyangga. Periksa Q05 untuk tanda pemutihan pada kait poros. Gunakan Q06, Q07 dan Q10 untuk memastikan dudukan dan kebebasan bantalan. Ukur flensa asli. Diameter luar 11,2 mm dan tebal 0,60 mm masih berupa asumsi.
 - Kaitan standar H menonjol 0,21 mm per sisi. Jika Q12 dan Q13 terlalu ketat setelah dibersihkan, uji sampel pendek VJ 0,16 mm dari [opsi suaian](../../engineering/05_bambu/options/). Hanya setelah lolos, gunakan [J016](../../engineering/05_bambu/colors/J016/) sebagai pengganti penutup yang perlu dilonggarkan. Jangan memasang dua lapis.
-- Pertahankan orientasi, dinding, penguat lokal dan penyangga setiap benda dalam proyek 01–04. Sediakan sekitar 487 g ungu, 68 g hijau, 513 g oranye dan 83 g merah dengan cadangan 10%. Periksa [irisan penyangga](../../engineering/Supports.html), terutama belakang lengan dan dudukan L02/F02. Bersihkan alur tanpa melukai cabang.
+- Pertahankan orientasi, dinding, penguat lokal dan penyangga setiap benda dalam proyek 01–04. Sediakan sekitar 487 g ungu, 68 g hijau, 517 g oranye dan 83 g merah dengan cadangan 10%. Periksa [irisan penyangga](../../engineering/Supports.html), terutama belakang lengan dan dudukan L02/F02. Bersihkan alur tanpa melukai cabang.
 
 ## 3. Rakit kedua lengan
 
@@ -51,7 +61,7 @@ Buka [proyek 00](../../engineering/05_bambu/colors/Trials/00_Calibration_X1C_PET
 1. Pisahkan komponen menurut L dan F. Siapkan 46 M3 dan 29 PA2 untuk L, 44 M3 dan 31 PA2 untuk F. [Tabel sekrup](../../engineering/01_inputs/Fasteners.csv) mencantumkan titik pemasangan. Sekrup tengah sudah dihitung. Periksa tinggi kepala dan panjang efektif sebelum memasang.
 2. Tinjau urutan di [model rakitan](../../engineering/UnseenHand.html). Cocokkan bagian 00, 01 dan 02 untuk alas, penyangga dan papan kendali. Sisakan akses ke port. Pastikan kedua klem pada setiap alas mencengkeram tepi meja dengan mantap.
 3. Pasangkan cakram penggerak dan cakram belakang sesuai sumbu. Pada J1–J4, pastikan sisi belakang dapat berputar bebas. Cocokkan meja putar 10 dan dudukan bahu 11, lalu pasang lengan atas 20, lengan bawah 30, dudukan 31 dan pergelangan 40. Topang segmen yang belum terkunci. Jangan memaksa sendi melewati batas.
-4. Pasang kabel J5 sebelum menutup rakitan pergelangan. Pada L, periksa pangkal L50, pegangan L51 dan tuas L60. Pastikan kabel tidak terjepit ketika tuas bergerak. Pada F, siapkan dudukan F50 dan unit penjepit secara terpisah.
+4. Pasang kabel J5 sebelum menutup rakitan pergelangan. Pada L, periksa pangkal L50, pegangan L51 dan tuas L60. Pastikan kabel tidak terjepit ketika tuas bergerak. Pada F, siapkan dudukan F50I dan unit penjepit secara terpisah.
 
 ## 4. Selaraskan penjepit paralel
 
@@ -71,7 +81,7 @@ _Warna pada gambar membantu mengenali komponen. Gunakan daftar pelat J saat menc
 
 Gunakan [alat bantu](../../engineering/05_bambu/tools/) T74 dan T82 serta gambar bagian D. Arah sumbu G mengikuti koordinat penjepit. Perhatikan bahwa pandangan dari belakang membalik sisi kanan dan kiri pada layar.
 
-1. Pasang empat sekrup belakang F50. Cocokkan keempat tonjolan roda gigi F61 dengan lubang cakram penggerak. Pastikan semuanya bersentuhan merata sebelum memasang sekrup. Jika tidak sejajar, jangan mengoreksinya dengan mengencangkan sekrup. Beban yang terkonsentrasi pada satu tonjolan dapat merusaknya.
+1. Pasang empat sekrup belakang F50I. Cocokkan keempat tonjolan roda gigi F61 dengan lubang cakram penggerak. Pastikan semuanya bersentuhan merata sebelum memasang sekrup. Jika tidak sejajar, jangan mengoreksinya dengan mengencangkan sekrup. Beban yang terkonsentrasi pada satu tonjolan dapat merusaknya.
 2. Letakkan dua MF106 pada F60 dengan flensa menghadap keluar ke F65. Gunakan dua bantalan penekan F65 dan dua M3 × 6. Tekanan hanya boleh mengenai cincin dalam. Cincin luar harus bebas berputar untuk menopang punggung batang gigi.
 3. Lewatkan kedua batang Ø6 melalui kedua rahang F62L/R. Jarak antarsumbu 32 mm. Sejajarkan titik tengah batang dan hadapkan bidang jepit satu sama lain. Atur bukaan 74 mm. Masukkan T74 dari sisi ujung rahang dengan rusuk mengarah ke batang gigi.
 4. Masukkan kedua F63 dari belakang, gigi menghadap pusat. Geser masing-masing 0,84 mm ke dalam untuk melewati flensa. Tunda pemasangan F64. Dudukkan kedua batang serentak pada keempat tumpuan. Jangan menekan ujung gigi atau memukul kait.
@@ -81,7 +91,7 @@ Gunakan [alat bantu](../../engineering/05_bambu/tools/) T74 dan T82 serta gambar
 
 ## 5. Pasang dan rawat kabel
 
-Ukur panjang lentur di antara ujung konektor sesuai [tabel kabel](../../engineering/01_inputs/BUS_lengths.csv). Model memakai 150 mm per ruas. Ruas 34 memerlukan sekitar 145,6 mm bagian lentur. Letakkan kabel dari samping lalu periksa lengkung bebas pada putaran alas, bahu, pergelangan dan ujung. Selubung acuan berdiameter 3,2 mm untuk bus servo dan 4 mm untuk jalur kamera sepanjang nominal 684 mm. Kamera, kabel dan dudukannya tidak termasuk.
+Ukur panjang lentur di antara ujung konektor sesuai [tabel kabel](../../engineering/01_inputs/BUS_lengths.csv). Model memakai 150 mm per ruas. Ruas 34 memerlukan sekitar 145,6 mm bagian lentur. Letakkan kabel dari samping lalu periksa lengkung bebas pada putaran alas, bahu, pergelangan dan ujung. Selubung acuan berdiameter 3,2 mm untuk bus servo dan 4 mm untuk jalur kamera sepanjang nominal 684 mm. Kamera, kabel, penjarak dan sekrup kamera tidak termasuk.
 
 | Jalur | Kode penutup dari alas ke ujung |
 |---|---|
@@ -101,4 +111,4 @@ Di direktori `engineering/` jalankan `python src/verify.py` dengan Python 3.12 t
 
 ![Penutup kabel · BUS / CAM](../../workshop/cable-map.png)
 
-[Ikhtisar](README.md) · [Katalog komponen](PARTS.md) · [Daftar periksa interaktif](../../print/v0.2.1/Checklist.html#id) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)
+[Ikhtisar](README.md) · [Katalog komponen](PARTS.md) · [Daftar periksa interaktif](../../print/v0.2.2/Checklist.html#id) · [Panduan bergambar](../../engineering/Guide_zh-TW.pdf)

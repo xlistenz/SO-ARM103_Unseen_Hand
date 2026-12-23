@@ -1,0 +1,36 @@
+{
+  "travel": "Disconnect and free the cable first. Remove BOTH back screws. PCB and posts travel together. First +N 2 mm then +V 55 mm, same orientation. The connector envelope is detached. No fingers or tools. Reference pitch P=28 mm.",
+  "vs_gripper": {
+    "start": [
+      0.0,
+      -0.0,
+      0.0
+    ],
+    "end": [
+      0.0,
+      42.721323006297006,
+      34.69709729345724
+    ],
+    "samples": 119,
+    "minimum": 3.9121655822677472,
+    "between_samples_lower": 3.662165582267746,
+    "pair": [
+      "lens",
+      "F60"
+    ],
+    "at_G_offset": [
+      0.0,
+      -0.7522687789400604,
+      0.998294387559116
+    ],
+    "largest_step_mm": 0.500000000000003
+  },
+  "raised_root_max_V": -29.88605781378575,
+  "stack_min_V": -19.000000000000004,
+  "base_check": "No raised root below the moved stack in V. Use a plane bound above all mast triangles, including crossing the root transition.",
+  "raised_root_max_V_triangle_bound": -29.816403743504285,
+  "mast_max_N_above_root": 0.7400028233692737,
+  "motor_insertion_Y_gap_with_camera": 5.861524448872409,
+  "lens_motor_YZ_hull_gap": 6.69412959272737,
+  "scope": "The original F50/servo and gripper fits are inherited. Y and YZ screens cover only new geometry versus the moving motor."
+}

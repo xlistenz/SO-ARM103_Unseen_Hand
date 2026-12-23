@@ -2,7 +2,7 @@
 
 [English](../en/GALLERY.md) · [繁體中文](../zh-TW/GALLERY.md) · **हिन्दी** · [Español](../es/GALLERY.md) · [Français](../fr/GALLERY.md) · [العربية](../ar/GALLERY.md) · [বাংলা](../bn/GALLERY.md) · [Русский](../ru/GALLERY.md) · [Português](../pt/GALLERY.md) · [Bahasa Indonesia](../id/GALLERY.md) · [日本語](../ja/GALLERY.md)
 
-[परिचय](README.md)　·　18 PNG　·　UH02H
+[परिचय](README.md)　·　18 PNG · [F50I · B201 कैमरे के लिए एकीकृत माउंट वाला ग्रिपर आधार](README.md#f50i)　·　UH02H
 
 ये चित्र CAD मॉडल और गति के सिमुलेशन से लिए गए हैं। पकड़ का बल और भार उठाने की क्षमता वास्तविक प्रोटोटाइप पर मापना अभी बाकी है।
 

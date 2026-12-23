@@ -2,7 +2,7 @@
 
 [English](../en/GALLERY.md) · [繁體中文](../zh-TW/GALLERY.md) · [हिन्दी](../hi/GALLERY.md) · **Español** · [Français](../fr/GALLERY.md) · [العربية](../ar/GALLERY.md) · [বাংলা](../bn/GALLERY.md) · [Русский](../ru/GALLERY.md) · [Português](../pt/GALLERY.md) · [Bahasa Indonesia](../id/GALLERY.md) · [日本語](../ja/GALLERY.md)
 
-[Descripción general](README.md)　·　18 PNG　·　UH02H
+[Descripción general](README.md)　·　18 PNG · [F50I · Soporte de pinza con anclaje integrado para la cámara B201](README.md#f50i)　·　UH02H
 
 Las imágenes proceden del modelo CAD y de simulaciones. La fuerza de agarre y la carga útil aún deben medirse en el prototipo físico.
 

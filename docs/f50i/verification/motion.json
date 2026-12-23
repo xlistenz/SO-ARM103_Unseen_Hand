@@ -1,0 +1,102 @@
+{
+  "housing": {
+    "Y4_max": -81.10000076293946,
+    "wrist_min_bound_mm": 12.807961262939457,
+    "forearm_min_bound_mm": 62.80353764694984
+  },
+  "incl_example_plug_and_tail": {
+    "Y4_max": -81.10000076293946,
+    "wrist_min_bound_mm": 12.807961262939457,
+    "forearm_min_bound_mm": 62.80353764694984
+  },
+  "C45": {
+    "sampled_bound_mm": 65.10000076293942,
+    "q4_samples": 335
+  },
+  "56a": {
+    "sampled_bound_mm": 50.500000762939365,
+    "q4_samples": 335
+  },
+  "45a": {
+    "sampled_bound_mm": 25.247374743898114,
+    "q4_samples": 335
+  },
+  "45b": {
+    "sampled_bound_mm": 50.500000762939386,
+    "q4_samples": 335
+  },
+  "C56": {
+    "radius_mm": 2.0,
+    "max_chord_mm": 0.544475978704836,
+    "node_distance_capped_28mm": 28.0,
+    "clearance_lower_mm": 25.99867651295599,
+    "closest": "added",
+    "linear_index": 0,
+    "near_G": [
+      -3.9934650708456614,
+      31.563372153937173,
+      -93.5
+    ],
+    "samples": 60092,
+    "q5_samples": 332,
+    "Q5_at_near": -80.0
+  },
+  "56b": {
+    "radius_mm": 1.6,
+    "max_chord_mm": 2.700000000000017,
+    "node_distance_capped_28mm": 12.87320235498159,
+    "clearance_lower_mm": 11.202220075920565,
+    "closest": "added",
+    "linear_index": 44651,
+    "near_G": [
+      -17.095202495608532,
+      36.67823862959452,
+      -54.434354270933014
+    ],
+    "samples": 60424,
+    "q5_samples": 332,
+    "Q5_at_near": 42.0
+  },
+  "plug_gap": {
+    "plug": [
+      1.0485,
+      "added"
+    ]
+  },
+  "CG52_tail": {
+    "radius_mm": 2.0,
+    "max_chord_mm": 0.2617322834645748,
+    "node_distance_capped_28mm": 3.5244565818056843,
+    "clearance_lower_mm": 1.5220261569133062,
+    "closest": "added",
+    "linear_index": 422,
+    "near_G": [
+      -9.568884953982959,
+      60.26098676073569,
+      -28.7064481591705
+    ],
+    "samples": 517
+  },
+  "tail_details": {
+    "example_only": true,
+    "sample_min_R_mm": 16.068289733183626,
+    "wire_after_F52_mm": 40.33703383891453,
+    "port_end_local": [
+      -2.9,
+      -5.710000000000001,
+      -1.0799999999999983
+    ],
+    "port_bounds_G": [
+      [
+        -2.9000000000000004,
+        49.223843769930376,
+        -27.92344312789428
+      ],
+      [
+        8.6,
+        63.79810440692491,
+        -12.430030817098963
+      ]
+    ]
+  }
+}
